@@ -33,6 +33,7 @@ NEW_PER_RUN = int(os.environ.get("PULSE_NEW_PER_RUN", "12"))
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(), "gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"] if m]
 THEMES = ["macro", "mercati", "fisco", "legale", "patrimonio", "mondo"]
+THEME_WORD = {"macro": "Macro", "mercati": "Mercati", "fisco": "Fisco", "legale": "Diritto", "patrimonio": "Patrimonio", "mondo": "Mondo"}
 
 KEYWORDS = {
     "macro": ["bce", "ecb", "fed", "tassi", "rates", "inflazione", "inflation", "pil", "gdp", "recessione", "recession", "occupazione", "jobs", "spread", "lagarde", "powell", "banca centrale", "central bank", "debito pubblico", "deficit"],
@@ -76,11 +77,25 @@ def load(p, default):
         return default
 
 
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+
+
+def get(url, reddit=False):
+    headers = {"User-Agent": UA if reddit else BROWSER_UA, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5",
+               "Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}
+    for attempt in range(3):
+        r = requests.get(url, headers=headers, timeout=25)
+        if r.status_code == 429 and attempt < 2:
+            time.sleep(8 * (attempt + 1))
+            continue
+        r.raise_for_status()
+        return r
+
+
 def fetch(src):
     t0 = time.time()
     try:
-        r = requests.get(src["url"], headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"}, timeout=20)
-        r.raise_for_status()
+        r = get(src["url"], reddit="reddit.com" in src["url"])
         fp = feedparser.parse(r.content)
         items = []
         max_age = timedelta(hours=MAX_AGE_H[src["tier"]])
@@ -102,6 +117,7 @@ def fetch(src):
                     name = pub
                     title = re.sub(r"\s+-\s+" + re.escape(pub) + r"$", "", title)
             items.append({
+                "direct": not src.get("aggregator"),
                 "src_id": src["id"], "source": name, "tier": src["tier"], "theme_hint": src["theme"],
                 "title": title, "summary": clean(e.get("summary") or e.get("description"), 600),
                 "link": link, "time": (dt or NOW).isoformat(),
@@ -111,11 +127,24 @@ def fetch(src):
         return src["id"], [], {"ok": False, "error": str(ex)[:200]}
 
 
+TRUSTED = ["sole 24 ore", "ansa", "corriere", "repubblica", "stampa", "milano finanza", "milanofinanza", "il post", "reuters", "bloomberg", "financial times", "ft.com",
+           "wall street journal", "economist", "cnbc", "bbc", "guardian", "new york times", "agenzia", "banca d'italia", "bce", "european central bank", "imf",
+           "fmi", "ocse", "oecd", "consob", "esma", "altalex", "fiscoetasse", "fiscal focus", "fiscooggi", "ipsoa", "notariato", "we wealth", "advisoronline",
+           "bluerating", "focusrisparmio", "morningstar", "citywire", "step", "campden", "politico", "euronews", "nikkei", "money.it", "informazione fiscale",
+           "commercialista telematico", "italia oggi", "italiaoggi", "huffpost", "messaggero", "giornale", "avvenire", "fanpage", "today.it", "sky tg24", "rai",
+           "forbes", "fortune", "barron", "marketwatch", "associated press", "ap news", "afp", "dow jones", "investing.com", "teleborsa", "radiocor"]
+
+
+def trusted(it):
+    return any(t in it["source"].lower() for t in TRUSTED)
+
+
 def score(it, n_src):
     text = (it["title"] + " " + it["summary"]).lower()
     kw = sum(1 for words in KEYWORDS.values() for w in words if w in text)
     age_h = (NOW - datetime.fromisoformat(it["time"])).total_seconds() / 3600
-    return kw * 2 + TIER_W[it["tier"]] + (n_src - 1) * 3 - age_h / 12
+    pen = 0 if it.get("direct") or trusted(it) else 4
+    return kw * 2 + TIER_W[it["tier"]] + (n_src - 1) * 3 - age_h / 12 - pen
 
 
 def guess_theme(it):
@@ -231,8 +260,13 @@ def main():
     cutoff = (NOW - timedelta(days=7)).timestamp()
     seen = {k: v for k, v in seen.items() if v > cutoff}
 
+    slow = [x for x in SOURCES if "news.google.com" in x["url"] or "reddit.com" in x["url"]]
+    fast = [x for x in SOURCES if x not in slow]
     with ThreadPoolExecutor(max_workers=10) as ex:
-        results = list(ex.map(fetch, SOURCES))
+        results = list(ex.map(fetch, fast))
+    for x in slow:
+        results.append(fetch(x))
+        time.sleep(2.5)
     status = {sid: st for sid, _, st in results}
     items = [it for _, its, _ in results for it in its]
     ok = sum(1 for s in status.values() if s["ok"])
@@ -299,13 +333,13 @@ def main():
             feed.setdefault("pillole", []).append({"id": "p" + h(today), "day": today, "titolo": clean(pl.get("titolo"), 90), "testo": clean(pl.get("testo"), 520), "termine": clean(pl.get("termine"), 40)})
     elif cand:
         log("modalità semplice (senza AI)")
-        picks = [g for g in cand if g["lead"]["tier"] != "community"][:NEW_PER_RUN]
+        picks = [g for g in cand if g["lead"]["tier"] != "community" and (g["lead"].get("direct") or trusted(g["lead"]))][:NEW_PER_RUN]
         for g in picks:
             l = g["lead"]
             new_posts.append({
                 "id": h(l["link"]), "t": guess_theme(l), "time": l["time"], "tier": l["tier"], "src": l["source"], "url": l["link"],
                 "conferme": g["sources"][:6], "links": [{"s": it["source"], "u": it["link"]} for it in g["items"][:5]],
-                "big": num_from(l["title"] + " " + l["summary"]) or l["source"][:10], "kick": l["source"], "title": l["title"],
+                "big": num_from(l["title"] + " " + l["summary"]) or THEME_WORD[guess_theme(l)], "kick": l["source"], "title": l["title"],
                 "cosa": l["summary"][:320], "perche": "", "concetto": {"termine": "", "spiegazione": ""}, "impatto": "medio",
                 "cap": "", "orig_title": l["title"], "ai": False,
             })
