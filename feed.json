@@ -61,309 +61,94 @@
    "ai": true
   },
   {
-   "id": "1840ab798adc50ac",
+   "id": "ff1a5d92515cf699",
+   "t": "mondo",
+   "time": "2026-12-01T15:37:08+00:00",
+   "tier": "testata",
+   "src": "CNBC Finance",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "conferme": [
+    "CNBC Finance"
+   ],
+   "links": [
+    {
+     "s": "CNBC Finance",
+     "u": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    }
+   ],
+   "big": "Robotica",
+   "kick": "Geopolitica e tech",
+   "title": "Cina: restrizioni sulle esportazioni di robot umanoidi e tecnologie",
+   "cosa": "La Cina ha introdotto nuove misure per limitare l'esportazione dei robot più potenti e delle tecnologie sottostanti.",
+   "perche": "Interessa le strategie di investimento globale nei settori dell'intelligenza artificiale e dell'automazione industriale.",
+   "concetto": {
+    "termine": "Controllo delle esportazioni",
+    "spiegazione": "Insieme di restrizioni normative imposte dai governi per limitare la vendita transfrontaliera di tecnologie ritenute strategiche o sensibili."
+   },
+   "impatto": "medio",
+   "cap": "Stretta di Pechino sull'export di robot umanoidi avanzati.",
+   "orig_title": "China restricts exports of humanoid robots — and underlying tech",
+   "ai": true
+  },
+  {
+   "id": "dba149d646d8cb5c",
    "t": "mercati",
-   "time": "2026-12-01T16:03:00+00:00",
-   "tier": "testata",
-   "src": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "time": "2026-12-01T14:51:42+00:00",
+   "tier": "esperto",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHc4RlZDQlJLWEVJS1Nnd2xjUm5nUkJMMDhSTE9WbTl5T01Xc2FkN3ZqNXRFdEVoMFFCSWJlOFQwUmVvTE42WGpUWjNFRDlFNWdmempDQ1BvU1NrSGU3MXdwWW9WYXE3WlpDWTFsdDFKWHhDZkl5OTVXSkY0R3ZHQVZQVjZqOE9lbXJtNVBMRmo5Qmt5UFJOMmxpeVg0QkhIQTVlek4xNzJhLTVqSHlOQURjaw?oc=5",
    "conferme": [
-    "MarketWatch"
+    "Bloomberg.com"
    ],
    "links": [
     {
-     "s": "MarketWatch",
-     "u": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories"
+     "s": "Bloomberg.com",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHc4RlZDQlJLWEVJS1Nnd2xjUm5nUkJMMDhSTE9WbTl5T01Xc2FkN3ZqNXRFdEVoMFFCSWJlOFQwUmVvTE42WGpUWjNFRDlFNWdmempDQ1BvU1NrSGU3MXdwWW9WYXE3WlpDWTFsdDFKWHhDZkl5OTVXSkY0R3ZHQVZQVjZqOE9lbXJtNVBMRmo5Qmt5UFJOMmxpeVg0QkhIQTVlek4xNzJhLTVqSHlOQURjaw?oc=5"
     }
    ],
-   "big": "Mercati",
-   "kick": "MarketWatch",
-   "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-   "cosa": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
-   "perche": "",
+   "big": "JPMorgan",
+   "kick": "Punto di vista esperto",
+   "title": "Per JPMorgan i mercati sono vicini al punto di massimo ottimismo",
+   "cosa": "Secondo Bob Michele di JPMorgan, i mercati azionari si trovano in una fase definita 'good-as-it-gets' in vista dei prossimi movimenti della Fed.",
+   "perche": "Aiuta a calibrare le strategie di asset allocation e la gestione del rischio in un momento di possibile svolta monetaria.",
    "concetto": {
-    "termine": "",
-    "spiegazione": ""
+    "termine": "Asset allocation",
+    "spiegazione": "La distribuzione degli investimenti tra diverse categorie di attività per ottimizzare il rapporto tra rischio e rendimento."
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-   "ai": false
+   "impatto": "alto",
+   "cap": "La visione di JPMorgan sui mercati prima delle mosse della Federal Reserve.",
+   "orig_title": "JPMorgan’s Michele Sees ‘Good-as-It-Gets’ Market Before Fed Hike",
+   "ai": true
   },
   {
-   "id": "c9f4af9f96342ecd",
-   "t": "fisco",
-   "time": "2026-12-01T16:01:12+00:00",
-   "tier": "ufficiale",
-   "src": "International Monetary Fund | IMF",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUzVFTExKbVJWY3JFMnpjV0J2b3dMeWw4SUQ1Rl93LVNhMnNUUkY2SExBTGVrUkgzLUlpd1BFZGtMbGxmUEdXQTNYZGVQcXdYdzZPaWNWUUtRZ29rVEZuNl9fUEc5elhBRjB4MG55eWpCMXpQLTBqaGJ6enBWd1RxcWJTeFdadU1QYVdHZjNMNnVmUXBmLUFqaVJMdE1QVGxLN3J0MEMtX21FRDNpbWxnejFmbFdmQS1ZZ3RvdFhZMjJYSUlVbVFPOXZlclU?oc=5",
-   "conferme": [
-    "International Monetary Fund | IMF"
-   ],
-   "links": [
-    {
-     "s": "International Monetary Fund | IMF",
-     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUzVFTExKbVJWY3JFMnpjV0J2b3dMeWw4SUQ1Rl93LVNhMnNUUkY2SExBTGVrUkgzLUlpd1BFZGtMbGxmUEdXQTNYZGVQcXdYdzZPaWNWUUtRZ29rVEZuNl9fUEc5elhBRjB4MG55eWpCMXpQLTBqaGJ6enBWd1RxcWJTeFdadU1QYVdHZjNMNnVmUXBmLUFqaVJMdE1QVGxLN3J0MEMtX21FRDNpbWxnejFmbFdmQS1ZZ3RvdFhZMjJYSUlVbVFPOXZlclU?oc=5"
-    }
-   ],
-   "big": "Fisco",
-   "kick": "International Monetary Fund | IMF",
-   "title": "A Tax on Public Trust: Why Fighting Corruption Matters for Growth and People",
-   "cosa": "A Tax on Public Trust: Why Fighting Corruption Matters for Growth and People International Monetary Fund | IMF",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "A Tax on Public Trust: Why Fighting Corruption Matters for Growth and People",
-   "ai": false
-  },
-  {
-   "id": "cc3e1840fd067116",
-   "t": "mercati",
-   "time": "2026-12-01T15:59:39+00:00",
-   "tier": "ufficiale",
-   "src": "Commissione europea",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655",
-   "conferme": [
-    "Commissione europea"
-   ],
-   "links": [
-    {
-     "s": "Commissione europea",
-     "u": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655"
-    }
-   ],
-   "big": "Mercati",
-   "kick": "Commissione europea",
-   "title": "Remarks by Executive Vice-President Fitto on the 10th Cohesion Report",
-   "cosa": "European Commission Speech Brussels, 01 Dec 2026 Good afternoon, First, let me apologise for the delay in presenting this important Report to the press. Unfortunately, I could not be in Strasbourg last week. T...",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Remarks by Executive Vice-President Fitto on the 10th Cohesion Report",
-   "ai": false
-  },
-  {
-   "id": "b3515fb9603d66da",
-   "t": "fisco",
-   "time": "2026-12-01T15:55:00+00:00",
-   "tier": "testata",
-   "src": "Wall Street Journal",
-   "url": "https://www.wsj.com/finance/investing/the-forgotten-prehistory-of-private-funds-66b6a2b0?mod=rss_markets_main",
-   "conferme": [
-    "Wall Street Journal"
-   ],
-   "links": [
-    {
-     "s": "Wall Street Journal",
-     "u": "https://www.wsj.com/finance/investing/the-forgotten-prehistory-of-private-funds-66b6a2b0?mod=rss_markets_main"
-    }
-   ],
-   "big": "Fisco",
-   "kick": "Wall Street Journal",
-   "title": "The Forgotten Prehistory of Private Funds",
-   "cosa": "Plus, is there any way of escaping the AI trade?",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "The Forgotten Prehistory of Private Funds",
-   "ai": false
-  },
-  {
-   "id": "040dd8a7afadb4eb",
-   "t": "fisco",
-   "time": "2026-12-01T15:51:00+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/holding-period-esenzione-fiscale-plusvalenze-chiarimenti",
-   "conferme": [
-    "Informazione Fiscale"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/holding-period-esenzione-fiscale-plusvalenze-chiarimenti"
-    }
-   ],
-   "big": "Fisco",
-   "kick": "Informazione Fiscale",
-   "title": "Holding period: chiarimenti dell'AdE sull'esenzione fiscale delle plusvalenze",
-   "cosa": "Holding period e plusvalenze esenti (PEX): il punto dell'Agenzia delle Entrate sul calcolo del periodo di possesso nella cessione di azioni o quote societarie - Ires / Pubblico , Agenzia delle Entrate , D.p.r. 917/1986",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Holding period: chiarimenti dell'AdE sull'esenzione fiscale delle plusvalenze",
-   "ai": false
-  },
-  {
-   "id": "57d6ead7a3d7a3d4",
-   "t": "mercati",
-   "time": "2026-12-01T15:36:39+00:00",
-   "tier": "testata",
-   "src": "Money.it",
-   "url": "https://www.money.it/gps-telefono-aziendale-garante-privacy-multa-sicuritalia-guardie-giurate",
-   "conferme": [
-    "Money.it"
-   ],
-   "links": [
-    {
-     "s": "Money.it",
-     "u": "https://www.money.it/gps-telefono-aziendale-garante-privacy-multa-sicuritalia-guardie-giurate"
-    }
-   ],
-   "big": "2 milioni",
-   "kick": "Money.it",
-   "title": "GPS sul telefono aziendale senza accordo sindacale: multa da 2 milioni a Sicuritalia per le guardie giurate",
-   "cosa": "Il Garante privacy sanziona Sicuritalia per 2.055.000 euro: per quasi nove anni l'app NavNet ha localizzato le guardie giurate ogni due minuti senza accordo sindacale, senza autorizzazione dell'Ispettorato e senza un'informativa adeguata. Cosa dice il provvedimento e cosa può fare chi ha un dispositivo aziendale con il",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "GPS sul telefono aziendale senza accordo sindacale: multa da 2 milioni a Sicuritalia per le guardie giurate",
-   "ai": false
-  },
-  {
-   "id": "6fb91231310e617a",
+   "id": "5bc200e3bb3b347c",
    "t": "macro",
-   "time": "2026-12-01T15:32:17.730449+00:00",
-   "tier": "ufficiale",
-   "src": "ESMA",
-   "url": "https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance",
-   "conferme": [
-    "ESMA"
-   ],
-   "links": [
-    {
-     "s": "ESMA",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance"
-    }
-   ],
-   "big": "ESMA",
-   "kick": "ESMA",
-   "title": "EU seeks nominations for stakeholder group on tokenisation standards in finance",
-   "cosa": "EU seeks nominations for stakeholder group on tokenisation standards in finance 09 November 2026 Digital Finance and Innovation The European Central Bank (ECB), together with the European Commission and the European Securities and Markets Authority (ESMA), is calling upon wholesale financial industry stakeholders to ex",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "EU seeks nominations for stakeholder group on tokenisation standards in finance",
-   "ai": false
-  },
-  {
-   "id": "a3564bd927ce3f41",
-   "t": "mercati",
-   "time": "2026-12-01T14:52:00+00:00",
+   "time": "2026-12-01T14:04:15+00:00",
    "tier": "testata",
-   "src": "Wall Street Journal",
-   "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/buch-bce-rischio-picco-insolvenza-imprese-un-anno-dopo-shock-petrolifero_b1cbe84d-8398-439c-b3f0-46d3859f2216.html",
    "conferme": [
-    "Wall Street Journal"
+    "ANSA Economia"
    ],
    "links": [
     {
-     "s": "Wall Street Journal",
-     "u": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main"
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/01/buch-bce-rischio-picco-insolvenza-imprese-un-anno-dopo-shock-petrolifero_b1cbe84d-8398-439c-b3f0-46d3859f2216.html"
     }
    ],
-   "big": "Mercati",
-   "kick": "Wall Street Journal",
-   "title": "Nasdaq Ticks Higher at Open as Markets Continue to Stabilize",
-   "cosa": "U.S. stocks were ticking higher, with chip and crypto-linked stocks leading gains.",
-   "perche": "",
+   "big": "Insolvenza",
+   "kick": "BCE e stabilità",
+   "title": "BCE: rischio picco di insolvenza per le imprese e attenzione al credito",
+   "cosa": "Secondo la BCE, si registrano elevati rischi per la stabilità finanziaria, con particolare attenzione al credito al consumo e alle imprese.",
+   "perche": "Offre indicazioni vitali per valutare il rischio di credito e la tenuta del tessuto imprenditoriale nei portafogli di investimento.",
    "concetto": {
-    "termine": "",
-    "spiegazione": ""
+    "termine": "Rischio di insolvenza",
+    "spiegazione": "La probabilità che un debitore non riesca a far fronte al rimborso del capitale o degli interessi sui prestiti ricevuti."
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Nasdaq Ticks Higher at Open as Markets Continue to Stabilize",
-   "ai": false
-  },
-  {
-   "id": "4e8413ae2f4a33c5",
-   "t": "fisco",
-   "time": "2026-12-01T14:49:19+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/tasse-banche-mutui-conti-novita-manovra-2027-bce",
-   "conferme": [
-    "Informazione Fiscale",
-    "informazionefiscale.it"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/tasse-banche-mutui-conti-novita-manovra-2027-bce"
-    },
-    {
-     "s": "informazionefiscale.it",
-     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNejNwY0N3dVpoSnZnWWtzcDFSc0lBUU9xSnNYdGk3ekYxZk1FZW9JdFJ4TzNDYU5wVVp6bjMtakpESnlmV2Y0eTU5eDN3SFVURjFEMWtNbk9YX1ZsdE1FVE5DRkxWbkg2RWFaMnB5bXNKUE1aODZrLXBuWXB4TFFRdFV1NmNsT2xQSk5V?oc=5"
-    }
-   ],
-   "big": "Informazio",
-   "kick": "Informazione Fiscale",
-   "title": "Tassare le banche può costare a famiglie e imprese: l'alert BCE su mutui e conti",
-   "cosa": "Mutui più cari, credito ridotto e conti “fermi” : la BCE avverte sui rischi per famiglie e imprese legati al prelievo sulle banche previsto dalla Manovra 2027 - Fisco / Pubblico , Legge di Bilancio",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Tassare le banche può costare a famiglie e imprese: l'alert BCE su mutui e conti",
-   "ai": false
-  },
-  {
-   "id": "579065aceb9e2a75",
-   "t": "mercati",
-   "time": "2026-12-01T14:38:00+00:00",
-   "tier": "testata",
-   "src": "Il Sole 24 ORE",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdWdxWks1YXZCbHdXRTltazlEWUVaaWhEMm5kSXJhTVBMY0FhY1owVWNVZG84UDVPVmJMa2RGYUpJUEZtaGpfTEpDU25PV2trVWRFWUpCVm9TMTQ0MWVHdGRHYzlDUC1LbnBiZllCMmVReGcxM09POE5OOU4yTnNFZHV0MWdoRFJVTzdJd0JpYWVNWk9wSk5MNHFvT21CLVRWMTlxbjdGZlJIYzd4MzVlVFQxZHNrZ3ZvTjJseFpyS2ZKWkhNZkE?oc=5",
-   "conferme": [
-    "Il Sole 24 ORE"
-   ],
-   "links": [
-    {
-     "s": "Il Sole 24 ORE",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdWdxWks1YXZCbHdXRTltazlEWUVaaWhEMm5kSXJhTVBMY0FhY1owVWNVZG84UDVPVmJMa2RGYUpJUEZtaGpfTEpDU25PV2trVWRFWUpCVm9TMTQ0MWVHdGRHYzlDUC1LbnBiZllCMmVReGcxM09POE5OOU4yTnNFZHV0MWdoRFJVTzdJd0JpYWVNWk9wSk5MNHFvT21CLVRWMTlxbjdGZlJIYzd4MzVlVFQxZHNrZ3ZvTjJseFpyS2ZKWkhNZkE?oc=5"
-    }
-   ],
-   "big": "Mercati",
-   "kick": "Il Sole 24 ORE",
-   "title": "Fisco in pausa a dicembre: comunicazioni e lettere di compliance sospese fino a fine 2026",
-   "cosa": "Fisco in pausa a dicembre: comunicazioni e lettere di compliance sospese fino a fine 2026 Il Sole 24 ORE",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Fisco in pausa a dicembre: comunicazioni e lettere di compliance sospese fino a fine 2026",
-   "ai": false
+   "impatto": "alto",
+   "cap": "L'avvertimento della BCE sui rischi di insolvenza per le aziende.",
+   "orig_title": "Buch (Bce), rischio picco insolvenza imprese un anno dopo shock petrolifero",
+   "ai": true
   },
   {
    "id": "886b9f606da9f4b8",
@@ -396,578 +181,94 @@
    "ai": true
   },
   {
-   "id": "96c56f370580dde1",
-   "t": "macro",
-   "time": "2026-12-01T13:17:50+00:00",
-   "tier": "ufficiale",
-   "src": "European Central Bank",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlpnaGM4UjFQMHduVGwtZGszWUQ4VWpxOUlJLWgxT0tKT1hITFNBejhweDBNRXBQQm5uTTJZVjFvOURmS2EyZ1lGMzFaUktXRDM2SU1SeVNOR2V5NVdaTzN0SWxYTVRYWVlEOWFXQTJmMmF2NS1FRFVXVmYtbmJUOHdPdWpkdU9Lc2thZTFqTWxYdW5kU3VXRkZkS1FsYkR5bU5yTlVuQURNUUJoZTJWdmQzenoyS0xGb2k5Z1Fla1o3Sl9FOHc?oc=5",
-   "conferme": [
-    "European Central Bank"
-   ],
-   "links": [
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlpnaGM4UjFQMHduVGwtZGszWUQ4VWpxOUlJLWgxT0tKT1hITFNBejhweDBNRXBQQm5uTTJZVjFvOURmS2EyZ1lGMzFaUktXRDM2SU1SeVNOR2V5NVdaTzN0SWxYTVRYWVlEOWFXQTJmMmF2NS1FRFVXVmYtbmJUOHdPdWpkdU9Lc2thZTFqTWxYdW5kU3VXRkZkS1FsYkR5bU5yTlVuQURNUUJoZTJWdmQzenoyS0xGb2k5Z1Fla1o3Sl9FOHc?oc=5"
-    }
-   ],
-   "big": "Macro",
-   "kick": "European Central Bank",
-   "title": "https://www.ecb.europa.eu/data/exdi/ecb.pontespilotoperationalstatusmessage261029180000.en.xml?1f2f82075f2e3e8860e61e58178cc006",
-   "cosa": "https://www.ecb.europa.eu/data/exdi/ecb.pontespilotoperationalstatusmessage261029180000.en.xml?1f2f82075f2e3e8860e61e58178cc006 European Central Bank",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "https://www.ecb.europa.eu/data/exdi/ecb.pontespilotoperationalstatusmessage261029180000.en.xml?1f2f82075f2e3e8860e61e58178cc006",
-   "ai": false
-  },
-  {
-   "id": "3e7c1a0d08ede3bd",
-   "t": "mondo",
-   "time": "2026-12-01T12:29:51+00:00",
+   "id": "1c0bd863c3e9269e",
+   "t": "patrimonio",
+   "time": "2026-12-01T13:50:44+00:00",
    "tier": "testata",
-   "src": "Euronews Business",
-   "url": "https://www.euronews.com/2026/12/01/trumps-crypto-token-drops-nearly-70-amid-scrutiny-of-binance-futures-closures",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/gas-ecco-verso-linverno-piu-caro-di-sempre-a-milano-fino-a-210_4262e3a2-ef82-4cb8-abba-3f7a0474287e.html",
    "conferme": [
-    "Euronews Business"
+    "ANSA Economia"
    ],
    "links": [
     {
-     "s": "Euronews Business",
-     "u": "https://www.euronews.com/2026/12/01/trumps-crypto-token-drops-nearly-70-amid-scrutiny-of-binance-futures-closures"
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/01/gas-ecco-verso-linverno-piu-caro-di-sempre-a-milano-fino-a-210_4262e3a2-ef82-4cb8-abba-3f7a0474287e.html"
     }
    ],
-   "big": "70%",
-   "kick": "Euronews Business",
-   "title": "Trump's crypto token drops nearly 70% amid scrutiny of Binance futures closures",
-   "cosa": "World Liberty Financial, the crypto venture co-founded by US President Donald Trump and his sons, has seen its WLFI token lose nearly 70% of its value since Friday. The company said Binance had automatically closed traders' WLFI futures positions.",
-   "perche": "",
+   "big": "+210 €",
+   "kick": "Costi energetici",
+   "title": "Gas: verso un inverno molto caro con aumenti significativi a Milano",
+   "cosa": "Analisi sui rincari del gas per le famiglie, con incrementi stimati fino a cifre considerevoli rispetto agli anni passati.",
+   "perche": "L'inflazione energetica incide direttamente sui costi di gestione dei patrimoni immobiliari e sul potere d'acquisto.",
    "concetto": {
-    "termine": "",
-    "spiegazione": ""
+    "termine": "Inflazione energetica",
+    "spiegazione": "L'aumento generalizzato dei prezzi di beni energetici come gas ed elettricità che si ripercuote sull'intera economia."
    },
    "impatto": "medio",
-   "cap": "",
-   "orig_title": "Trump's crypto token drops nearly 70% amid scrutiny of Binance futures closures",
-   "ai": false
+   "cap": "Stime in forte rialzo per i costi del gas in vista dell'inverno.",
+   "orig_title": "Gas, Ecco: verso l'inverno più caro di sempre, a Milano fino a 210 euro in più al mese",
+   "ai": true
   },
   {
-   "id": "8c2214dd3352d45b",
+   "id": "fd3553d272cfc0e1",
    "t": "mercati",
-   "time": "2026-12-01T12:08:24+00:00",
-   "tier": "ufficiale",
-   "src": "Commissione europea",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2643",
+   "time": "2026-12-01T13:25:00+00:00",
+   "tier": "testata",
+   "src": "Milano Finanza",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2M1OEdJRWJmc1BrNS1MXzRuOTVYQlpPUEs0eWU5dGNiSEFOSElYdy1XVGNEd19SVmd5eng4WDlTQWV3QXNHZ0hwODVUT1hONmgwejRuQlpueHBlUjhpeC1wekM1RlFzRFJsY19qMmZnd0VObS1EdDFUbzV6dXdoNTl2T0ZQaXdJV0VlWkdMU0VuTWdGbWdTZ0dUektXNjVDU3JGSTN2V2U5bEs0TTdMaTU5ZHBaeTZoRXd4VnhIN2NZUG9L?oc=5",
    "conferme": [
-    "Commissione europea"
+    "Milano Finanza"
    ],
    "links": [
     {
-     "s": "Commissione europea",
-     "u": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2643"
+     "s": "Milano Finanza",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2M1OEdJRWJmc1BrNS1MXzRuOTVYQlpPUEs0eWU5dGNiSEFOSElYdy1XVGNEd19SVmd5eng4WDlTQWV3QXNHZ0hwODVUT1hONmgwejRuQlpueHBlUjhpeC1wekM1RlFzRFJsY19qMmZnd0VObS1EdDFUbzV6dXdoNTl2T0ZQaXdJV0VlWkdMU0VuTWdGbWdTZ0dUektXNjVDU3JGSTN2V2U5bEs0TTdMaTU5ZHBaeTZoRXd4VnhIN2NZUG9L?oc=5"
     }
    ],
-   "big": "Mercati",
-   "kick": "Commissione europea",
-   "title": "Readout of the meeting between Commissioner Šefčovič and Foreign Minister Quirno",
-   "cosa": "European Commission Statement Buenos Aires, 01 Dec 2026 EU-Argentina: Commissioner Šefčovič and Foreign Minister Quirno reaffirm strong economic partnership and cooperation on sustainable trade - readout On the marg...",
-   "perche": "",
+   "big": "Intermonte",
+   "kick": "Punto di vista esperto",
+   "title": "Per Intermonte un rally di fine anno delle borse appare improbabile",
+   "cosa": "Secondo le stime di Intermonte, le condizioni attuali dei mercati rendono difficile il verificarsi del tradizionale rally di fine anno.",
+   "perche": "Fornisce una prospettiva prudente e locale sulle aspettative di performance borsistiche a breve termine.",
    "concetto": {
-    "termine": "",
-    "spiegazione": ""
+    "termine": "Rally di fine anno",
+    "spiegazione": "Un tendenziale incremento dei prezzi delle azioni che storicamente si verifica spesso durante l'ultimo mese dell'anno solare."
    },
    "impatto": "medio",
-   "cap": "",
-   "orig_title": "Readout of the meeting between Commissioner Šefčovič and Foreign Minister Quirno",
-   "ai": false
+   "cap": "Le previsioni caute di Intermonte sull'andamento delle borse a fine anno.",
+   "orig_title": "MARKET DRIVER: borse, rally di fine anno improbabile (Intermonte)",
+   "ai": true
   },
   {
-   "id": "ebd4783ae9e0de31",
-   "t": "mercati",
-   "time": "2026-12-01T12:00:02+00:00",
+   "id": "0069f121d5ae8bbe",
+   "t": "mondo",
+   "time": "2026-12-01T12:54:56+00:00",
    "tier": "testata",
    "src": "Financial Times",
-   "url": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
+   "url": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
    "conferme": [
     "Financial Times"
    ],
    "links": [
     {
      "s": "Financial Times",
-     "u": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1"
+     "u": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1"
     }
    ],
-   "big": "Mercati",
-   "kick": "Financial Times",
-   "title": "Colombia’s oil and gas revival faces stiff competition",
-   "cosa": "Attracting companies may prove difficult in a region where Venezuela, Guyana and Brazil are increasing production",
-   "perche": "",
+   "big": "Panama",
+   "kick": "Tassazione globale",
+   "title": "Panama si unisce a Arabia Saudita e USA contro la carbon tax marittima",
+   "cosa": "Panama si oppone all'introduzione di una tassa globale sul carbonio per il settore delle spedizioni navali, citando costi sproporzionati.",
+   "perche": "Illustra le tensioni geopolitiche e fiscali legate alle politiche ambientali nel settore dei trasporti globali.",
    "concetto": {
-    "termine": "",
-    "spiegazione": ""
+    "termine": "Carbon tax",
+    "spiegazione": "Un'imposta sulle emissioni di diossido di carbonio associate all'uso di combustibili fossili, finalizzata a ridurne l'impatto ambientale."
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Colombia’s oil and gas revival faces stiff competition",
-   "ai": false
-  },
-  {
-   "id": "3aa6871dd72ad3fb",
-   "t": "mercati",
-   "time": "2026-12-01T12:00:00+00:00",
-   "tier": "testata",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmdkaEtpYWZxNGhzWmNXZEU5X0x6MW1CTnpFbUJuNHlLOVNHeUxZYmpYWXA5bEhsNUZLaV9OM0k5Vm93WHFIdXZBUUxHOE1JdUh2NVlMamZlZGxUTDVQdTRwZEtBUDZtazZPWXo0OVR2WmI2RXZ5NVl6QVFFZHkwcEJOV3lLUTVkeUtjUUdWeHlFSmdmdmlxNXRZTnFXSTk4YklLZHA3aGx0Z3ZhSTJpR2hlRk1KUQ?oc=5",
-   "conferme": [
-    "Bloomberg.com"
-   ],
-   "links": [
-    {
-     "s": "Bloomberg.com",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmdkaEtpYWZxNGhzWmNXZEU5X0x6MW1CTnpFbUJuNHlLOVNHeUxZYmpYWXA5bEhsNUZLaV9OM0k5Vm93WHFIdXZBUUxHOE1JdUh2NVlMamZlZGxUTDVQdTRwZEtBUDZtazZPWXo0OVR2WmI2RXZ5NVl6QVFFZHkwcEJOV3lLUTVkeUtjUUdWeHlFSmdmdmlxNXRZTnFXSTk4YklLZHA3aGx0Z3ZhSTJpR2hlRk1KUQ?oc=5"
-    }
-   ],
-   "big": "Mercati",
-   "kick": "Bloomberg.com",
-   "title": "BlackRock Says Lofty Treasury Yields Should Limit Further Losses",
-   "cosa": "BlackRock Says Lofty Treasury Yields Should Limit Further Losses Bloomberg.com",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "BlackRock Says Lofty Treasury Yields Should Limit Further Losses",
-   "ai": false
-  },
-  {
-   "id": "b011ada25b6f5a74",
-   "t": "fisco",
-   "time": "2026-12-01T11:46:00+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/tregua-fiscale-natale-controlli-agenzia-entrate-dicembre",
-   "conferme": [
-    "Informazione Fiscale",
-    "informazionefiscale.it"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/tregua-fiscale-natale-controlli-agenzia-entrate-dicembre"
-    },
-    {
-     "s": "informazionefiscale.it",
-     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFdzek4yelQzdm9TN2s3TDFvNTBuZHlrWEduRVdBYXplMng4dGQtUk9ibE91cUo4M1dMallNNFotN1otZm11dXdNVjQtTXdWbk1tRWFHNFJLX2oxZFNncE4tX3NCMThVMzk4RGh5NGlKM1NRei1zeDBkYzF4UzhRbEcwZWVjRno0TTVBWGhCazE4emlaQmc?oc=5"
-    }
-   ],
-   "big": "Informazio",
-   "kick": "Informazione Fiscale",
-   "title": "Fisco, parte la tregua di Natale: stop ai controlli dal 1° dicembre",
-   "cosa": "Al via dal 1° dicembre la tregua dai controlli del Fisco: accertamenti e atti non urgenti vanno in vacanza nel periodo di Natale, secondo il programma delineato dalla riforma fiscale - Imposte / Pubblico , Agenzia delle Entrate , Tregua fiscale",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Fisco, parte la tregua di Natale: stop ai controlli dal 1° dicembre",
-   "ai": false
-  },
-  {
-   "id": "ccdaad6135d4ba09",
-   "t": "mercati",
-   "time": "2026-12-01T11:40:36+00:00",
-   "tier": "testata",
-   "src": "Ipsoa",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXNOZk1vc3A2OFNRbkFYaEZSWkhZMUF4X1VIVFo2VGJ0ZHA0alEwYmNXeHZxa21CR2UzRFhEc3otMDVzaHp4Xzg4RHl6OFN2am1GazJaUDlDXzI4YWxJSHQwNFJmY1NjUnNFY2pIczdVTHBjdkRITUtlVFJwdWV0a1REM2ptLUdadk13aTBIbE5WRDdudWpsbnZtZVZ1dzBiN0xvZ29kbWsxN2JUS3M5MkFoSQ?oc=5",
-   "conferme": [
-    "Ipsoa"
-   ],
-   "links": [
-    {
-     "s": "Ipsoa",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXNOZk1vc3A2OFNRbkFYaEZSWkhZMUF4X1VIVFo2VGJ0ZHA0alEwYmNXeHZxa21CR2UzRFhEc3otMDVzaHp4Xzg4RHl6OFN2am1GazJaUDlDXzI4YWxJSHQwNFJmY1NjUnNFY2pIczdVTHBjdkRITUtlVFJwdWV0a1REM2ptLUdadk13aTBIbE5WRDdudWpsbnZtZVZ1dzBiN0xvZ29kbWsxN2JUS3M5MkFoSQ?oc=5"
-    }
-   ],
-   "big": "30%",
-   "kick": "Ipsoa",
-   "title": "Credito d’imposta per l’acquisto della carta: proroga al 2027 e 2028 con aliquota al 30%",
-   "cosa": "Credito d’imposta per l’acquisto della carta: proroga al 2027 e 2028 con aliquota al 30% Ipsoa",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Credito d’imposta per l’acquisto della carta: proroga al 2027 e 2028 con aliquota al 30%",
-   "ai": false
-  },
-  {
-   "id": "eb140d057630d633",
-   "t": "fisco",
-   "time": "2026-12-01T11:38:43+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/regime-forfettario-2027-regole-iva-imposte-redditi",
-   "conferme": [
-    "Informazione Fiscale"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/regime-forfettario-2027-regole-iva-imposte-redditi"
-    }
-   ],
-   "big": "Informazio",
-   "kick": "Informazione Fiscale",
-   "title": "Regime forfettario “ibrido” dal 2027: le regole nella fascia tra 85.001 e 100.000 euro",
-   "cosa": "Il regime forfettario sale a 100.000 euro solo ai fini delle imposte sui redditi, mentre restano inalterati gli obblighi IVA oltre gli 85.000 euro. Un focus sulla novità della Manovra 2027 e in particolare su chi chiude il 2026 con ricavi a partire da 85.001 ed entro la nuova soglia - Irpef / Pubblico , Agenzia delle E",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Regime forfettario “ibrido” dal 2027: le regole nella fascia tra 85.001 e 100.000 euro",
-   "ai": false
-  },
-  {
-   "id": "ffa8defcf891c6c8",
-   "t": "legale",
-   "time": "2026-12-01T11:33:04+00:00",
-   "tier": "testata",
-   "src": "ANSA",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0s2SUdvaXk0UEd3UjJ2YUJXN0k3b1FoSDVrdWJUbThvbTdhQ3RCcEljTlp6aHF5UlBBVXVQMW9TejZuZWRqekpzRTlUZlZrRFpxSXlEb1pmc2xQT2dnc1NfM1NqSEdzYXpzeHZWQzJEUDVvN1lZaXVhazhxR2NQTEk5TVdyZzg2OWhvaDJDNGF0VU5adGs4UEs4WmlabmotUHpqOHlpUld5MUJRdDRBdGFITGRiYzZTU2Z0dngtdVg0VUV4WGlz?oc=5",
-   "conferme": [
-    "ANSA",
-    "Traders Union"
-   ],
-   "links": [
-    {
-     "s": "ANSA",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0s2SUdvaXk0UEd3UjJ2YUJXN0k3b1FoSDVrdWJUbThvbTdhQ3RCcEljTlp6aHF5UlBBVXVQMW9TejZuZWRqekpzRTlUZlZrRFpxSXlEb1pmc2xQT2dnc1NfM1NqSEdzYXpzeHZWQzJEUDVvN1lZaXVhazhxR2NQTEk5TVdyZzg2OWhvaDJDNGF0VU5adGs4UEs4WmlabmotUHpqOHlpUld5MUJRdDRBdGFITGRiYzZTU2Z0dngtdVg0VUV4WGlz?oc=5"
-    },
-    {
-     "s": "Traders Union",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEZhaEZjVHR4YnZ1OTBjU0NwMmZKUUtZTEc1d2tYUWp0NWpvWEFFdDNJWTVLQTFYNFJlc3FVeG5ZWng2VWlpNFFza2hJNExqbE9kbHptVlJIVzRWekdxakVZc1VfdnczWmhWc2UxOFljeFdBMjQ4OEJVX3JYUkhqcDFKaVFMX0V6bHVydGVsMWJTSGpycDRmVQ?oc=5"
-    }
-   ],
-   "big": "Diritto",
-   "kick": "ANSA",
-   "title": "L’ESMA e le autorità nazionali esamineranno l’uso dell’AI nei servizi di investimento",
-   "cosa": "L’ESMA e le autorità nazionali esamineranno l’uso dell’AI nei servizi di investimento ANSA",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "L’ESMA e le autorità nazionali esamineranno l’uso dell’AI nei servizi di investimento",
-   "ai": false
-  },
-  {
-   "id": "5c7d4c89f0f102f1",
-   "t": "mercati",
-   "time": "2026-12-01T11:29:23+00:00",
-   "tier": "testata",
-   "src": "Bluerating",
-   "url": "https://www.bluerating.com/mercati/882314/azionario-moneyfarm-le-valutazioni-non-sono-eccessive",
-   "conferme": [
-    "Bluerating"
-   ],
-   "links": [
-    {
-     "s": "Bluerating",
-     "u": "https://www.bluerating.com/mercati/882314/azionario-moneyfarm-le-valutazioni-non-sono-eccessive"
-    }
-   ],
-   "big": "Mercati",
-   "kick": "Bluerating",
-   "title": "Azionario, Moneyfarm: “Le valutazioni non sono eccessive”",
-   "cosa": "Dopo una fase di forte volatilità sui mercati azionari, un posizionamento neutrale o leggermente prudente appare appropriato. A spiegarlo è Richard Flax, Chief Investment Officer di Moneyfarm, secondo cui resta aperta la possibilità di aumentare l’esposizione azionaria qualora il ciclo legato all’intelligenza artificia",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Azionario, Moneyfarm: “Le valutazioni non sono eccessive”",
-   "ai": false
-  },
-  {
-   "id": "7d02d0dfc1f5c5d0",
-   "t": "mercati",
-   "time": "2026-12-01T11:07:55+00:00",
-   "tier": "testata",
-   "src": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/borsa-leuropa-resta-vivace-dopo-linflazione-ue-milano-1-e-spread-a-quota-99_2c65ed16-2b85-419c-9e6a-3bbdb86ebe91.html",
-   "conferme": [
-    "ANSA Economia"
-   ],
-   "links": [
-    {
-     "s": "ANSA Economia",
-     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/01/borsa-leuropa-resta-vivace-dopo-linflazione-ue-milano-1-e-spread-a-quota-99_2c65ed16-2b85-419c-9e6a-3bbdb86ebe91.html"
-    }
-   ],
-   "big": "+1%",
-   "kick": "ANSA Economia",
-   "title": "Borsa: l'Europa resta vivace dopo l'inflazione Ue, Milano +1% e spread a quota 99",
-   "cosa": "Accelerano anche i future Usa, deboli i titoli di Stato, corre il petrolio",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Borsa: l'Europa resta vivace dopo l'inflazione Ue, Milano +1% e spread a quota 99",
-   "ai": false
-  },
-  {
-   "id": "f3e9b2201e301c9a",
-   "t": "mercati",
-   "time": "2026-12-01T11:03:00+00:00",
-   "tier": "testata",
-   "src": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN09abUJ3bUlDdHZpbWRvQ1ZERFBCLTNkZG9saHRlazNWU2dGODJ2N2JpWVZpUDlmRnVsYTFKZHp2RFNROVlrYnlXZnhaUm5oZllfWWRHVnhaTVZEX1RVYzl2aFptU3ZOMHhSRTZaLVE5NjlBaGd1M2IzNUxFSFdqenVyRXo4Tkx2RHdCbjJTVXQ0YS1YaDZkZDVVdzhjNy13dFZERDA1eFFUNjVSTndyV0YxOXNVQ2VVc0R3aTY1c0tXaVY2Sk1tZElScXZTYnpfaEF5akVKMDBad1E?oc=5",
-   "conferme": [
-    "Investing.com - Quotazioni, Borsa, Economia e Finanza"
-   ],
-   "links": [
-    {
-     "s": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
-     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN09abUJ3bUlDdHZpbWRvQ1ZERFBCLTNkZG9saHRlazNWU2dGODJ2N2JpWVZpUDlmRnVsYTFKZHp2RFNROVlrYnlXZnhaUm5oZllfWWRHVnhaTVZEX1RVYzl2aFptU3ZOMHhSRTZaLVE5NjlBaGd1M2IzNUxFSFdqenVyRXo4Tkx2RHdCbjJTVXQ0YS1YaDZkZDVVdzhjNy13dFZERDA1eFFUNjVSTndyV0YxOXNVQ2VVc0R3aTY1c0tXaVY2Sk1tZElScXZTYnpfaEF5akVKMDBad1E?oc=5"
-    }
-   ],
-   "big": "45%",
-   "kick": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
-   "title": "Il Fair Value di InvestingPro aveva previsto il calo del 45% di Carpenter Technology Da Investing.com",
-   "cosa": "Il Fair Value di InvestingPro aveva previsto il calo del 45% di Carpenter Technology Da Investing.com Investing.com - Quotazioni, Borsa, Economia e Finanza",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Il Fair Value di InvestingPro aveva previsto il calo del 45% di Carpenter Technology Da Investing.com",
-   "ai": false
-  },
-  {
-   "id": "818339014d888329",
-   "t": "fisco",
-   "time": "2026-12-01T10:54:31+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/aumenti-busta-paga-flat-tax-novita-livelli-nuove-assunzioni",
-   "conferme": [
-    "Informazione Fiscale",
-    "informazionefiscale.it"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/aumenti-busta-paga-flat-tax-novita-livelli-nuove-assunzioni"
-    },
-    {
-     "s": "informazionefiscale.it",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNGh3aUM0UThxV3VwdEVQT0JUOXpUb2EzSUxKZXBaTE5HYVVZTjR6TUJiWWF1Y0daeHZGN0lXZVlZNWlsX3hyajZGVWlUeGtqUWhVUTEzeFp2UmVMZ3MyTl94NVkzUHhsMHU5R2ZBRUdET2RyclZVS0hYZ0w0SmkzSjduSWxnRUstbVpHeE9XX0d5YjBHaXk1MXZR?oc=5"
-    }
-   ],
-   "big": "5%",
-   "kick": "Informazione Fiscale",
-   "title": "Aumenti in busta paga, flat tax al 5% anche per riclassificazione e nuove assunzioni",
-   "cosa": "La flat tax del 5 per cento, che la Manovra confermerà anche per il 2027, si applica alle diverse quote degli aumenti retributivi e anche a lavoratrici e lavoratori assunti dopo la decorrenza del nuovo CCNL - Imposte / Pubblico , Agenzia delle Entrate",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Aumenti in busta paga, flat tax al 5% anche per riclassificazione e nuove assunzioni",
-   "ai": false
-  },
-  {
-   "id": "380e64c13f488ab7",
-   "t": "mercati",
-   "time": "2026-12-01T10:45:37+00:00",
-   "tier": "testata",
-   "src": "Bluerating",
-   "url": "https://www.bluerating.com/etf/882341/wisdomtree-amplia-la-gamma-di-etf-autocallable-a-gestione-attiva",
-   "conferme": [
-    "Bluerating",
-    "Milano Finanza"
-   ],
-   "links": [
-    {
-     "s": "Bluerating",
-     "u": "https://www.bluerating.com/etf/882341/wisdomtree-amplia-la-gamma-di-etf-autocallable-a-gestione-attiva"
-    },
-    {
-     "s": "Milano Finanza",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeGFiTE5qYV93eEdzZGJCa0tta3d2OEwxN0VRYUVHUGxUWDhjZlY0MHVoQjY2dTZnUTlMZFA3SUQzOHhBa2dDUEc0Sk1KcWN4Vy1jM1VwckctcE9rR3VYZkZsNzRySFF6QjVIUmVGZ1I1c21uN0RwaFNMLVlNRmtRN2lKMm9lb0k0ZHZiNzIzNVNJcUxiVDZzUi1VRDNFSXk0Y2VwTV9yUDdUNjVqZWJKdVFOWUFkbDRkaGd2QmhGNmxoNTlFSF9NelpSRmdZREZsZjNYcXBKRXBRdw?oc=5"
-    }
-   ],
-   "big": "0,65%",
-   "kick": "Bluerating",
-   "title": "WisdomTree amplia la gamma di Etf autocallable a gestione attiva",
-   "cosa": "WisdomTree ha ampliato la propria gamma di ETF a rendimento definito con il lancio del WisdomTree Global Defined Return Autocallable Active UCITS ETF (GDRT). L’ETF è stato quotato su Xetra, Borsa Italiana e SIX, con un Ter dello 0,65%, e sarà quotato anche su London Stock Exchange domani. Il WisdomTree Global Defined R",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "WisdomTree amplia la gamma di Etf autocallable a gestione attiva",
-   "ai": false
-  },
-  {
-   "id": "4d1ca4e81c2d0ad1",
-   "t": "macro",
-   "time": "2026-12-01T10:00:45+00:00",
-   "tier": "ufficiale",
-   "src": "Istat",
-   "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dei-servizi-iii-trimestre-2026/",
-   "conferme": [
-    "ANSA Economia",
-    "Istat"
-   ],
-   "links": [
-    {
-     "s": "Istat",
-     "u": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dei-servizi-iii-trimestre-2026/"
-    },
-    {
-     "s": "ANSA Economia",
-     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/01/istat-prezzi-alla-produzione-dei-servizi-nel-iii-trimestre-5-annuo_8d76739b-d368-401e-86a1-94416f23d2fc.html"
-    }
-   ],
-   "big": "1,0%",
-   "kick": "Istat",
-   "title": "Prezzi alla produzione dei servizi – III trimestre 2026",
-   "cosa": "Nel III trimestre 2026 i prezzi alla produzione dei servizi per il mercato business (BtoB) aumentano dell’1,0% sul II trimestre e del 5,0% su base annua",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Prezzi alla produzione dei servizi – III trimestre 2026",
-   "ai": false
-  },
-  {
-   "id": "36abe2bac06ec8c9",
-   "t": "fisco",
-   "time": "2026-12-01T09:56:00+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/scadenze-fiscali-dicembre-2026-imu-acconto-iva-rottamazione",
-   "conferme": [
-    "Il Commercialista Telematico",
-    "Informazione Fiscale"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/scadenze-fiscali-dicembre-2026-imu-acconto-iva-rottamazione"
-    },
-    {
-     "s": "Il Commercialista Telematico",
-     "u": "https://www.commercialistatelematico.com/articoli/2026/12/scadenze-fiscali-di-dicembre-2026.html"
-    }
-   ],
-   "big": "Informazio",
-   "kick": "Informazione Fiscale",
-   "title": "IMU, acconto IVA e rottamazione: tutte le scadenze fiscali di dicembre 2026",
-   "cosa": "A dicembre il Fisco concede un periodo di tregua, ma non sulle scadenze fiscali: in focus la seconda rata dell'IMU 2026, così come l'acconto IVA e la chiamata ultima della rottamazione delle tasse locali. Il calendario dettagliato - Scadenze fiscali / Pubblico , Agenzia delle Entrate , Imposte e tasse locali , Rottamaz",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "IMU, acconto IVA e rottamazione: tutte le scadenze fiscali di dicembre 2026",
-   "ai": false
-  },
-  {
-   "id": "aa52faf7c0e9682f",
-   "t": "mercati",
-   "time": "2026-12-01T09:46:09+00:00",
-   "tier": "testata",
-   "src": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/borsa-leuropa-tonica-in-attesa-dellinflazione-svetta-milano-11_a56de5b5-99d9-47a2-b748-711acf433a01.html",
-   "conferme": [
-    "ANSA Economia"
-   ],
-   "links": [
-    {
-     "s": "ANSA Economia",
-     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/01/borsa-leuropa-tonica-in-attesa-dellinflazione-svetta-milano-11_a56de5b5-99d9-47a2-b748-711acf433a01.html"
-    }
-   ],
-   "big": "+1,1%",
-   "kick": "ANSA Economia",
-   "title": "Borsa: l'Europa tonica in attesa dell'inflazione, svetta Milano (+1,1%)",
-   "cosa": "In rialzo i future Usa, deboli i bond ma lo spread Btp-Bund tiene sotto quota 100",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Borsa: l'Europa tonica in attesa dell'inflazione, svetta Milano (+1,1%)",
-   "ai": false
-  },
-  {
-   "id": "a77c87962a3d9b04",
-   "t": "macro",
-   "time": "2026-12-01T09:05:26+00:00",
-   "tier": "ufficiale",
-   "src": "European Central Bank",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYk84YTBjV3Vxd0MyR1VqSC1SS1c1TXRXUlMyQjktTEg0em5GZFktZmJMTGd6bmNSM1UwZllEWDFKMFZ0ZWZTMFBEd1hsaGJST0UxYmh5bl9CbVB0MlhsN25uMUpoTmhid0duSlNxUWlqZUlEQzI3UDhGbFlhdko2Y29zQUhmaGxzd3pjUmJR?oc=5",
-   "conferme": [
-    "European Central Bank"
-   ],
-   "links": [
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYk84YTBjV3Vxd0MyR1VqSC1SS1c1TXRXUlMyQjktTEg0em5GZFktZmJMTGd6bmNSM1UwZllEWDFKMFZ0ZWZTMFBEd1hsaGJST0UxYmh5bl9CbVB0MlhsN25uMUpoTmhid0duSlNxUWlqZUlEQzI3UDhGbFlhdko2Y29zQUhmaGxzd3pjUmJR?oc=5"
-    },
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUWlxOGl2cE5JVlRxb1F3NlNMY1kzckZGNU1abC0xU2ZaN09xMlh5eE9NRDJ0MmRXUURoaDBackVtM3JuZGhIVldWWld4Y0ZlWGFKTjBEVG1sa0tQMlpnQXdIa3hadVhRSEotOXlDRk96eGJKUDJsdm1sS1hkSGl4WmVFaEF4V1dRUGZOTVB3?oc=5"
-    }
-   ],
-   "big": "Macro",
-   "kick": "European Central Bank",
-   "title": "ECB Conference on Financial Stability and Macroprudential Policy 2026",
-   "cosa": "ECB Conference on Financial Stability and Macroprudential Policy 2026 European Central Bank",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "ECB Conference on Financial Stability and Macroprudential Policy 2026",
-   "ai": false
+   "impatto": "basso",
+   "cap": "Resistenza internazionale alla tassa globale sulle emissioni marittime.",
+   "orig_title": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
+   "ai": true
   },
   {
    "id": "ef792c179ca8280a",
@@ -1003,239 +304,6 @@
    "cap": "Boom dei semiconduttori e dei flussi commerciali esteri per la Corea del Sud.",
    "orig_title": "South Korea exports more than double in November as chip shipments surge 265%",
    "ai": true
-  },
-  {
-   "id": "b19a53dd7912abcd",
-   "t": "macro",
-   "time": "2026-12-01T08:21:26+00:00",
-   "tier": "ufficiale",
-   "src": "European Central Bank",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XbjF6cVNwRFpoM2plVnFfT2I2QWVMeHlyeGlOLXZBZXFYRmpVaXV3TzBWTVJZUjFCOUVnUC03ZUFLQjUxQkVndkdNay02RENwREUtMVdqel8zcUI3QkE5c1lmNGRzMnc?oc=5",
-   "conferme": [
-    "European Central Bank"
-   ],
-   "links": [
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XbjF6cVNwRFpoM2plVnFfT2I2QWVMeHlyeGlOLXZBZXFYRmpVaXV3TzBWTVJZUjFCOUVnUC03ZUFLQjUxQkVndkdNay02RENwREUtMVdqel8zcUI3QkE5c1lmNGRzMnc?oc=5"
-    }
-   ],
-   "big": "Macro",
-   "kick": "European Central Bank",
-   "title": "Euro Foreign Exchange Reference Rates",
-   "cosa": "Euro Foreign Exchange Reference Rates European Central Bank",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Euro Foreign Exchange Reference Rates",
-   "ai": false
-  },
-  {
-   "id": "565b5c98106bb5ed",
-   "t": "macro",
-   "time": "2026-12-01T08:08:31+00:00",
-   "tier": "testata",
-   "src": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html",
-   "conferme": [
-    "ANSA Economia",
-    "Il Sole 24 ORE"
-   ],
-   "links": [
-    {
-     "s": "ANSA Economia",
-     "u": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html"
-    },
-    {
-     "s": "Il Sole 24 ORE",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXhhcEIyVGpxbVRYdFJNNGMzdWtoWmIzVVZwS0ZFU1haZTJWMTh0cjdMRXNkZWtlSWRlS2plTUV1M3R4XzNWaDAwVG9lZFZNQ1d6SVE2WkNPQVZFM2FLX3labDdOYmNhZWR1X1l5NWtDYXAybnllaDJJWXJsanRRU0NEenQ2TWRGdWpiOVI3Z0ZUTWhVbk9WWXhiejk?oc=5"
-    }
-   ],
-   "big": "Macro",
-   "kick": "ANSA Economia",
-   "title": "Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'",
-   "cosa": "Alert anche sullo spalma-crediti. Interlocuzioni in corso fra il governo e l'Abi",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'",
-   "ai": false
-  },
-  {
-   "id": "d8e25340424e7ada",
-   "t": "mercati",
-   "time": "2026-12-01T08:00:00+00:00",
-   "tier": "ufficiale",
-   "src": "BCE",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-   "conferme": [
-    "BCE",
-    "European Central Bank"
-   ],
-   "links": [
-    {
-     "s": "BCE",
-     "u": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
-    },
-    {
-     "s": "BCE",
-     "u": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
-    },
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUhqcmhBSEI1V0dfSTdvOVJRVUdOX25wby02bHZxT3dOV1ZXN19qMnhTXzhPZHFZcmVzT1pMcDYtd0ZZcm0wbFJtWk83a1FWaktvVHZ2UU1nM193RmFBYnFVeHAyOUZ2WFFaaHVWTUMtVW9JNUJadzNBbEFyVVJVWEdwQnpnZVk0WDdBYQ?oc=5"
-    }
-   ],
-   "big": "Mercati",
-   "kick": "BCE",
-   "title": "Piero Cipollone: Interview with The Banker",
-   "cosa": "",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Piero Cipollone: Interview with The Banker",
-   "ai": false
-  },
-  {
-   "id": "044863660e0a6e30",
-   "t": "patrimonio",
-   "time": "2026-12-01T07:45:40+00:00",
-   "tier": "testata",
-   "src": "Corriere Etneo",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaDVjZC1OTlQ4NXZmLXZYOHJsNHlRZjgwYU8xWmxfLVlWX1NxS2o1c0JHVTR4dmtjdGZvX2FCSnRERjAya0tlbXFyNzc3MExLSG9CRU1iSmh3dTNMOEpjTWw0UzlZWVBZWFB2M3FlVmx4cUdzeG95OVdXdnpWcUtyZ3dVeWtfZnBuV1d0YkdlOWp4enZnU0l3S3ppZ0RDbHoydkZaV2ktNGxYNUdwNEpNczdHc3l4LWhFbEkyd3UxWVZhTUtsRU92VWVqT2FOLUFqR2hxN2dtbE1LNjRLby1FV2E4TE5JZHB5UDExbFl3?oc=5",
-   "conferme": [
-    "Corriere Etneo"
-   ],
-   "links": [
-    {
-     "s": "Corriere Etneo",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaDVjZC1OTlQ4NXZmLXZYOHJsNHlRZjgwYU8xWmxfLVlWX1NxS2o1c0JHVTR4dmtjdGZvX2FCSnRERjAya0tlbXFyNzc3MExLSG9CRU1iSmh3dTNMOEpjTWw0UzlZWVBZWFB2M3FlVmx4cUdzeG95OVdXdnpWcUtyZ3dVeWtfZnBuV1d0YkdlOWp4enZnU0l3S3ppZ0RDbHoydkZaV2ktNGxYNUdwNEpNczdHc3l4LWhFbEkyd3UxWVZhTUtsRU92VWVqT2FOLUFqR2hxN2dtbE1LNjRLby1FV2E4TE5JZHB5UDExbFl3?oc=5"
-    },
-    {
-     "s": "Corriere Etneo",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaDVjZC1OTlQ4NXZmLXZYOHJsNHlRZjgwYU8xWmxfLVlWX1NxS2o1c0JHVTR4dmtjdGZvX2FCSnRERjAya0tlbXFyNzc3MExLSG9CRU1iSmh3dTNMOEpjTWw0UzlZWVBZWFB2M3FlVmx4cUdzeG95OVdXdnpWcUtyZ3dVeWtfZnBuV1d0YkdlOWp4enZnU0l3S3ppZ0RDbHoydkZaV2ktNGxYNUdwNEpNczdHc3l4LWhFbEkyd3UxWVZhTUtsRU92VWVqT2FOLUFqR2hxN2dtbE1LNjRLby1FV2E4TE5JZHB5UDExbFl3?oc=5"
-    }
-   ],
-   "big": "-40%",
-   "kick": "Corriere Etneo",
-   "title": "Successioni e donazioni, emendamento alla manovra 2027 propone aliquote al 20-40%: Italia «paradiso fiscale» delle eredità",
-   "cosa": "Successioni e donazioni, emendamento alla manovra 2027 propone aliquote al 20-40%: Italia «paradiso fiscale» delle eredità Corriere Etneo",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Successioni e donazioni, emendamento alla manovra 2027 propone aliquote al 20-40%: Italia «paradiso fiscale» delle eredità",
-   "ai": false
-  },
-  {
-   "id": "75a08bbdef866459",
-   "t": "fisco",
-   "time": "2026-12-01T07:00:00+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/01/news/condono_edilizio_manovra_2027_governo-425763189/?rss",
-   "conferme": [
-    "Repubblica Economia",
-    "la Repubblica"
-   ],
-   "links": [
-    {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/01/news/condono_edilizio_manovra_2027_governo-425763189/?rss"
-    },
-    {
-     "s": "la Repubblica",
-     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWmJ4QU03aDRuMThlVWxFY3pRbkJKNWZHS1c2QU56dEZpeEZKeGIyTUY5akxlb012WUdZeVM2NTh5YlRub1NEcVNmbmNkbDEzZDVSU0Q5SVFkaWk2Yk85R01oWi1mYWlabWczNVR6UWprMWhFX2pvNEQ1cC1XX3h3cGdoQ1dsVWhNWXBwQ1RrcUQxUmlFTEplMHkzc1kyUjNGU0tzNGZMcW1Ob2puZnRFTVU1cEJVczVuTk9DelVvWXNodmR2a0ZfelNEc2M3LVlrT0xOLVdDZVJoTUNfaUE?oc=5"
-    }
-   ],
-   "big": "95%",
-   "kick": "Repubblica Economia",
-   "title": "Manovra, la maggioranza fa il pieno di condoni. Dieci emendamenti tra fisco e mattone",
-   "cosa": "FdI punta a sanare anche gli abusi edilizi del 2025, la Lega vuole riaprire le liti tributarie con sconti fino al 95%. Dalla regolarizzazione dei magazzini nuove risorse per le pensioni anticipate",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Manovra, la maggioranza fa il pieno di condoni. Dieci emendamenti tra fisco e mattone",
-   "ai": false
-  },
-  {
-   "id": "6ec61da2b8e6e3ad",
-   "t": "legale",
-   "time": "2026-12-01T05:06:08+00:00",
-   "tier": "testata",
-   "src": "Il Commercialista Telematico",
-   "url": "https://www.commercialistatelematico.com/articoli/2026/12/detrazione-iva-fatture-cavallo-anno-corte-ue.html",
-   "conferme": [
-    "Il Commercialista Telematico"
-   ],
-   "links": [
-    {
-     "s": "Il Commercialista Telematico",
-     "u": "https://www.commercialistatelematico.com/articoli/2026/12/detrazione-iva-fatture-cavallo-anno-corte-ue.html"
-    }
-   ],
-   "big": "Il Commerc",
-   "kick": "Il Commercialista Telematico",
-   "title": "Detrazione IVA fatture a cavallo d’anno: il riesame della Corte UE",
-   "cosa": "Detrazione IVA e fatture a cavallo d’anno: la Corte UE annulla l’apertura del Tribunale. Restano da coordinare decreto Omnibus, liquidazioni periodiche e dichiarazione annuale, distinguendo la sentenza dalle interpretazioni di ANC e Confimi.",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Detrazione IVA fatture a cavallo d’anno: il riesame della Corte UE",
-   "ai": false
-  },
-  {
-   "id": "d472a050b08b00fd",
-   "t": "mercati",
-   "time": "2026-12-01T05:01:27+00:00",
-   "tier": "testata",
-   "src": "Il Commercialista Telematico",
-   "url": "https://www.commercialistatelematico.com/articoli/2026/12/la-casa-della-societa-data-in-uso-ai-familiari-costituisce-reddito-anche-se-non-viene-usata-diario-quotidiano-del-1-dicembre-2026.html",
-   "conferme": [
-    "Il Commercialista Telematico"
-   ],
-   "links": [
-    {
-     "s": "Il Commercialista Telematico",
-     "u": "https://www.commercialistatelematico.com/articoli/2026/12/la-casa-della-societa-data-in-uso-ai-familiari-costituisce-reddito-anche-se-non-viene-usata-diario-quotidiano-del-1-dicembre-2026.html"
-    }
-   ],
-   "big": "Mercati",
-   "kick": "Il Commercialista Telematico",
-   "title": "La casa della società data in uso ai familiari costituisce reddito, anche se non viene usata – Diario Quotidiano del 1° dicembre 2026",
-   "cosa": "Nel DQ del 1° dicembre: 1) INPS, sgravi per la gente di mare estesi a più cittadini: cosa cambia dal 10 maggio 2026 2) Dicembre, in pagamento la quattordicesima \"tardiva\" e i 154,94 euro: chi li riceve 3) Esonero contributivo 2024 per le cooperative agricole colpite dalle alluvioni: domande entro il 21 dicembre 4) Ex I",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "La casa della società data in uso ai familiari costituisce reddito, anche se non viene usata – Diario Quotidiano del 1° dicembre 2026",
-   "ai": false
   },
   {
    "id": "db0a78d4c4efd86d",
@@ -1302,166 +370,34 @@
    "ai": true
   },
   {
-   "id": "4b94945025a7035b",
-   "t": "fisco",
-   "time": "2026-12-01T02:00:00+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/diritti-e-consumi/2026/12/01/news/elettricita_da_oggi_si_puo_cambiare_operatore_in_pochi_giorni-425761611/?rss",
+   "id": "b3b005d6eaeaf1f5",
+   "t": "mercati",
+   "time": "2026-11-30T19:33:39+00:00",
+   "tier": "esperto",
+   "src": "Investing.com India",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0d5SEJ6ajlQMlk1TFZ5elVmZE13eU9JLVlkV0h1OHBnUHFWaUg3OTdlTnRQUVpsR1ZtekdzOE5EUkhDLXluMXBrejRFZXJWeW1rby1HNnFybjh4OTBtVE12VTFfTGdwOWdjYkw1NDlfMDRJYkZjOVRwcUFXRldRQVlxSjZNYVZZQXJGLTktN2NlSnR0Z3FzOUEyNFI3Y1g4aTRsUVh2QVgxYlZTRllISUtGOGlEMDM5N1VlWVl0S2pHX0hWR1E?oc=5",
    "conferme": [
-    "Repubblica Economia"
+    "Investing.com India"
    ],
    "links": [
     {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/diritti-e-consumi/2026/12/01/news/elettricita_da_oggi_si_puo_cambiare_operatore_in_pochi_giorni-425761611/?rss"
+     "s": "Investing.com India",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0d5SEJ6ajlQMlk1TFZ5elVmZE13eU9JLVlkV0h1OHBnUHFWaUg3OTdlTnRQUVpsR1ZtekdzOE5EUkhDLXluMXBrejRFZXJWeW1rby1HNnFybjh4OTBtVE12VTFfTGdwOWdjYkw1NDlfMDRJYkZjOVRwcUFXRldRQVlxSjZNYVZZQXJGLTktN2NlSnR0Z3FzOUEyNFI3Y1g4aTRsUVh2QVgxYlZTRllISUtGOGlEMDM5N1VlWVl0S2pHX0hWR1E?oc=5"
     }
    ],
-   "big": "Fisco",
-   "kick": "Repubblica Economia",
-   "title": "Elettricità, da oggi si può cambiare operatore in pochi giorni",
-   "cosa": "È in vigore la normativa che prevede lo switch in 24 ore, ma tra verifiche e diritto di ripensamento ci vorranno, di fatto, tra una e due settimane",
-   "perche": "",
+   "big": "Morgan Stanl",
+   "kick": "Punto di vista esperto",
+   "title": "Morgan Stanley vede il momento opportuno per le azioni USA",
+   "cosa": "Secondo Morgan Stanley è arrivato il momento propizio per i titoli azionari statunitensi, con l'aggiunta di nuove aziende nella lista d'acquisto.",
+   "perche": "Segnala opportunità di investimento mirate sul mercato azionario americano per i grandi portafogli.",
    "concetto": {
-    "termine": "",
-    "spiegazione": ""
+    "termine": "Bull market",
+    "spiegazione": "Un mercato finanziario in cui i prezzi delle azioni sono in rialzo prolungato, accompagnato da fiducia degli investitori."
    },
    "impatto": "medio",
-   "cap": "",
-   "orig_title": "Elettricità, da oggi si può cambiare operatore in pochi giorni",
-   "ai": false
-  },
-  {
-   "id": "0d705f9741dde349",
-   "t": "fisco",
-   "time": "2026-12-01T02:00:00+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/2027/01/01/news/buoni_pasto_emendamento_fdi_alla_manovra_per_salire_sopra_i_7_euro_anche_nel_pubblico-425761661/?rss",
-   "conferme": [
-    "Repubblica Economia"
-   ],
-   "links": [
-    {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/2027/01/01/news/buoni_pasto_emendamento_fdi_alla_manovra_per_salire_sopra_i_7_euro_anche_nel_pubblico-425761661/?rss"
-    }
-   ],
-   "big": "Fisco",
-   "kick": "Repubblica Economia",
-   "title": "Buoni pasto, emendamento FdI alla manovra per salire sopra i 7 euro anche nel pubblico",
-   "cosa": "La modifica tra i “super segnalati” rimanda ai contratti collettivi. Flp: così i benefici arrivano solo tra anni. Cgil: Ma servono nuove risorse, diversamente sarà un derby tra aumenti di stipendio e ticket",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Buoni pasto, emendamento FdI alla manovra per salire sopra i 7 euro anche nel pubblico",
-   "ai": false
-  },
-  {
-   "id": "d88f2df695db16ca",
-   "t": "fisco",
-   "time": "2026-12-01T02:00:00+00:00",
-   "tier": "testata",
-   "src": "ItaliaOggi",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRmZnQURzd3NWM0dRdWZYM2NCbFhFbXAyWERSS1Z4ZlhCTnU5OXl6OGowYTNobnFIVnV1WEVOUlc5TzFRcW9lcEd4TngwX21VcFJWWU9ScDBPQjZ6bjRmTHZEMzQ3RFY1UWxqU0lKaksteGdCd3FPRXdydFlqWjNKMEpEQTNFSVpSTFM3V3dlVWJIQ2U4aFg0enNXYi1KNzRPOXRlWk1CNHFXcURUYks1WG91djV6QVRxRHlvWHVmX3A3SlJBTXNDOUQtOHkybzB0U3paSkJqbW0weG5zMFNpNFJ2eFBBcEg2ejd5SkJnZ1YyTTJXODdV?oc=5",
-   "conferme": [
-    "ItaliaOggi"
-   ],
-   "links": [
-    {
-     "s": "ItaliaOggi",
-     "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRmZnQURzd3NWM0dRdWZYM2NCbFhFbXAyWERSS1Z4ZlhCTnU5OXl6OGowYTNobnFIVnV1WEVOUlc5TzFRcW9lcEd4TngwX21VcFJWWU9ScDBPQjZ6bjRmTHZEMzQ3RFY1UWxqU0lKaksteGdCd3FPRXdydFlqWjNKMEpEQTNFSVpSTFM3V3dlVWJIQ2U4aFg0enNXYi1KNzRPOXRlWk1CNHFXcURUYks1WG91djV6QVRxRHlvWHVmX3A3SlJBTXNDOUQtOHkybzB0U3paSkJqbW0weG5zMFNpNFJ2eFBBcEg2ejd5SkJnZ1YyTTJXODdV?oc=5"
-    }
-   ],
-   "big": "7%",
-   "kick": "ItaliaOggi",
-   "title": "Pensione integrativa britannica, accesso alla flat tax del 7% per chi si trasferisce in Italia",
-   "cosa": "Pensione integrativa britannica, accesso alla flat tax del 7% per chi si trasferisce in Italia ItaliaOggi",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Pensione integrativa britannica, accesso alla flat tax del 7% per chi si trasferisce in Italia",
-   "ai": false
-  },
-  {
-   "id": "23eb07c74ad0db56",
-   "t": "mondo",
-   "time": "2026-11-30T23:00:00+00:00",
-   "tier": "ufficiale",
-   "src": "Commissione europea",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2615",
-   "conferme": [
-    "Commissione europea"
-   ],
-   "links": [
-    {
-     "s": "Commissione europea",
-     "u": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2615"
-    }
-   ],
-   "big": "Mondo",
-   "kick": "Commissione europea",
-   "title": "Commission approves €175 million Latvian State aid for airBaltic",
-   "cosa": "European Commission Press release Brussels, 01 Dec 2026 The European Commission has approved, under EU State aid rules, Latvia's plans to grant A/S Air Baltic Corporation ('airBaltic') up to €175 million in rescue aid to help keep the company operating for the next six months.",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Commission approves €175 million Latvian State aid for airBaltic",
-   "ai": false
-  },
-  {
-   "id": "96b25f0c4ef4455d",
-   "t": "fisco",
-   "time": "2026-11-30T19:34:36+00:00",
-   "tier": "ufficiale",
-   "src": "Gazzetta Ufficiale",
-   "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06200/SG",
-   "conferme": [
-    "Gazzetta Ufficiale"
-   ],
-   "links": [
-    {
-     "s": "Gazzetta Ufficiale",
-     "u": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06200/SG"
-    },
-    {
-     "s": "Gazzetta Ufficiale",
-     "u": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06201/SG"
-    },
-    {
-     "s": "Gazzetta Ufficiale",
-     "u": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06202/SG"
-    },
-    {
-     "s": "Gazzetta Ufficiale",
-     "u": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06203/SG"
-    }
-   ],
-   "big": "Fisco",
-   "kick": "Gazzetta Ufficiale",
-   "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
-   "cosa": "Liquidazione coatta amministrativa della «Sviluppo Italia societa' cooperativa in liquidazione», in Roma e nomina del commissario liquidatore. (26A06200)",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
-   "ai": false
+   "cap": "Morgan Stanley individua nuove opportunità sul mercato azionario statunitense.",
+   "orig_title": "Morgan Stanley sees ‘go time’ for U.S. stocks, adds these stocks to buy list",
+   "ai": true
   },
   {
    "id": "abd22b8c931d0c63",
@@ -1533,134 +469,34 @@
    "ai": true
   },
   {
-   "id": "05ee6a8bb1c9a0ca",
-   "t": "mercati",
-   "time": "2026-11-30T18:06:50+00:00",
+   "id": "6bf7d88301887210",
+   "t": "legale",
+   "time": "2026-11-30T16:12:18+00:00",
    "tier": "testata",
-   "src": "Teleborsa",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYzJRNWhlTDZmaDF3TkJqYVRjZUNvdkstcS1jeGpsOHlDNy1VQmVBQU1nX21POXByNkpTaWY4eURDcE8xQ2FjejA4R1dEdVQzS29GaG94U3d3WXNWU3ZjUVJldTJza0kzelVOV3JXNlVEaVowSmVJWXFoUkJJWUtnVUJsa3lsZzJ5c3M0bFd5QjZZZXdGUXdyYjNZQjFNbm56b0JKeg?oc=5",
+   "src": "Informazione Fiscale",
+   "url": "https://www.informazionefiscale.it/SPID-cruscotto-anagrafe-controlli-identita-digitale-novita",
    "conferme": [
-    "InsurZine",
-    "Teleborsa"
+    "Informazione Fiscale"
    ],
    "links": [
     {
-     "s": "Teleborsa",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYzJRNWhlTDZmaDF3TkJqYVRjZUNvdkstcS1jeGpsOHlDNy1VQmVBQU1nX21POXByNkpTaWY4eURDcE8xQ2FjejA4R1dEdVQzS29GaG94U3d3WXNWU3ZjUVJldTJza0kzelVOV3JXNlVEaVowSmVJWXFoUkJJWUtnVUJsa3lsZzJ5c3M0bFd5QjZZZXdGUXdyYjNZQjFNbm56b0JKeg?oc=5"
-    },
-    {
-     "s": "InsurZine",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVRZRi1JRWY0eDJlT3dRdF8yOGNCQUFJSUl4MXYzQ2R5MU93b0pxQ2ZUdDB6b0dlMVM4QnR6NXU5SThTSHV0MHZ0djYzTmdQQXpxQkswd0l4QXgtRDVqZFJsZDBiVE5IejJxSFZnbTdLN1lmcXptbzEzWDE5UGxLSllwOVAwdUdhR1p6aG56UXEyaXl1NUJ6cjdEN1RVWW51UnVWaTdSMA?oc=5"
+     "s": "Informazione Fiscale",
+     "u": "https://www.informazionefiscale.it/SPID-cruscotto-anagrafe-controlli-identita-digitale-novita"
     }
    ],
-   "big": "+0,5%",
-   "kick": "Teleborsa",
-   "title": "Ivass, raccolta assicurazioni +0,5% nel semestre",
-   "cosa": "Ivass, raccolta assicurazioni +0,5% nel semestre Teleborsa",
-   "perche": "",
+   "big": "SPID",
+   "kick": "Compliance",
+   "title": "SPID: via ai nuovi controlli sulle identità digitali con il cruscotto AgID",
+   "cosa": "L'AgID, con l'approvazione del Garante della privacy, introduce un nuovo strumento per monitorare e gestire le identità digitali.",
+   "perche": "Rilevante per la sicurezza informatica e la conformità normativa nella gestione digitale delle pratiche personali e societarie.",
    "concetto": {
-    "termine": "",
-    "spiegazione": ""
+    "termine": "Identità digitale",
+    "spiegazione": "La rappresentazione informatica dell'identità di un utente, utilizzata per l'accesso sicuro ai servizi online della Pubblica Amministrazione."
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Ivass, raccolta assicurazioni +0,5% nel semestre",
-   "ai": false
-  },
-  {
-   "id": "882a5041c250fbd1",
-   "t": "fisco",
-   "time": "2026-11-30T17:25:25+00:00",
-   "tier": "testata",
-   "src": "Money.it",
-   "url": "https://www.money.it/busta-paga-dal-1-gennaio-cosa-cambia-e-per-chi",
-   "conferme": [
-    "Money.it"
-   ],
-   "links": [
-    {
-     "s": "Money.it",
-     "u": "https://www.money.it/busta-paga-dal-1-gennaio-cosa-cambia-e-per-chi"
-    }
-   ],
-   "big": "33%",
-   "kick": "Money.it",
-   "title": "Busta paga dal 1° gennaio 2027: cosa cambia con la manovra, Irpef, flat tax e aumenti in busta",
-   "cosa": "Busta paga dal 1° gennaio 2027: cosa prevede il ddl di Bilancio su Irpef al 33% fino a 55.000 euro, 1% sugli aumenti degli under 30, 5% sui rinnovi, 15% sui notturni e fringe benefit. - Diritto del lavoro / IRPEF , Busta paga , Stipendio , Legge di Bilancio 2027",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Busta paga dal 1° gennaio 2027: cosa cambia con la manovra, Irpef, flat tax e aumenti in busta",
-   "ai": false
-  },
-  {
-   "id": "fffa5c67deebad2b",
-   "t": "mercati",
-   "time": "2026-11-30T15:46:42+00:00",
-   "tier": "ufficiale",
-   "src": "ANSA",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmFCQ1NjS0lUTkluSnhsWGIzc3NZVUI5RW9RMmZDVG8xTGNHNDZ3cEF3QVhUTVFnTzE0UDdvQzUyeFpTSkxJbGEwdVBsQm1RSnNTbmxuRE9Jb0xGNFptbURNX1lZd1FOQ1NQX1ZJdlBYZFFuaEE5RVdTZEt5RC1RV3ctbi1OR0kzYUpFRUdaYlIzSHZqQzFhOUg4S3l2bS1IaGJrMDdZNlpWWHFhOURlLWl2YzNTaHphTTRV?oc=5",
-   "conferme": [
-    "ANSA"
-   ],
-   "links": [
-    {
-     "s": "ANSA",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmFCQ1NjS0lUTkluSnhsWGIzc3NZVUI5RW9RMmZDVG8xTGNHNDZ3cEF3QVhUTVFnTzE0UDdvQzUyeFpTSkxJbGEwdVBsQm1RSnNTbmxuRE9Jb0xGNFptbURNX1lZd1FOQ1NQX1ZJdlBYZFFuaEE5RVdTZEt5RC1RV3ctbi1OR0kzYUpFRUdaYlIzSHZqQzFhOUg4S3l2bS1IaGJrMDdZNlpWWHFhOURlLWl2YzNTaHphTTRV?oc=5"
-    }
-   ],
-   "big": "6 miliardi",
-   "kick": "ANSA",
-   "title": "Tesoro, il 2 dicembre riacquisto per massimi 6 miliardi di euro su sei BTP",
-   "cosa": "Tesoro, il 2 dicembre riacquisto per massimi 6 miliardi di euro su sei BTP ANSA",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Tesoro, il 2 dicembre riacquisto per massimi 6 miliardi di euro su sei BTP",
-   "ai": false
-  },
-  {
-   "id": "cab1d3303d1671d8",
-   "t": "macro",
-   "time": "2026-11-30T14:30:00+00:00",
-   "tier": "ufficiale",
-   "src": "BCE",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "conferme": [
-    "BCE",
-    "European Central Bank"
-   ],
-   "links": [
-    {
-     "s": "BCE",
-     "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
-    },
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVBHOWZWSW9aazZQZ29IWWpldkxBRlBfbDZRWWJKWE11R1dxMWZDVEFzaWRMdWZFUlVXNi1XNDlCeDh6R2pSVHdTbDhiMUw2Y0xSSnplUHlJdXNPczZldmlLSEJvanNQUmVjOW9RajBXdkZMWmdQYU91a1I2UkJBYzlsSDZhNWdvb0E?oc=5"
-    }
-   ],
-   "big": "Macro",
-   "kick": "BCE",
-   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "cosa": "",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "ai": false
+   "impatto": "basso",
+   "cap": "Maggiore trasparenza e controlli sulle identità digitali SPID.",
+   "orig_title": "SPID: più controlli sulle identità digitali con il cruscotto dell'anagrafe",
+   "ai": true
   },
   {
    "id": "bc8da6e1b7e55d1a",
@@ -1693,99 +529,34 @@
    "ai": true
   },
   {
-   "id": "c76281f3fef56499",
+   "id": "d51478dd07650974",
    "t": "fisco",
-   "time": "2026-11-30T11:30:15+00:00",
+   "time": "2026-11-30T12:40:00+00:00",
    "tier": "testata",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDl4dVFCQnF4ZWVWdGpTOGJYZ0VkUzkwU2cwUW9vbVlydkhrTlFxVVRyUHY2MHJpNTQzOUJEZUl6UlVpU1dLYWdFa3hJTkt1RnFNZjZlQTF4UVZMMjZpNU8zVGhoVE44UnVJV1BPdFg3eURkYlhEMjlIR0ZibGhjd0Z4bG12VUxoNEhXWlRtNXpDWUZXRlpSY2xXTGQtSjlVeFZTLXpKVQ?oc=5",
+   "src": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxXS0tTSDhaeC1iV2p6djhSeHgzVWFxeFFkU3daMnRFR01NMG1yQmpYcWxrOEl2ZWZWQllHaUYxcE9HTUs5YV9IZWFwWjNrQkllM0Jnb3BwWjAxc1lHWm9tNkZpN1g1RVJYb0MxSl9YLW9jdWNwLVFac1RscWl6aENFX2RRalUtYVI2Q25HR3NSVnQxTUFiYWc5VkYyWTJ3dUtMSFVoVFRXTHZWUVVPdkJyblJPVEgxX05HYk9nbnIwZ2FhcHctYkMwbFM2Q3ZybEU2clRuTGhjQnMxUFpGemw2RUlnV25oeGZSZnptcHdJSHoySFdEaFdjckhzUQ?oc=5",
    "conferme": [
-    "Bloomberg.com"
+    "Il Sole 24 ORE"
    ],
    "links": [
     {
-     "s": "Bloomberg.com",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDl4dVFCQnF4ZWVWdGpTOGJYZ0VkUzkwU2cwUW9vbVlydkhrTlFxVVRyUHY2MHJpNTQzOUJEZUl6UlVpU1dLYWdFa3hJTkt1RnFNZjZlQTF4UVZMMjZpNU8zVGhoVE44UnVJV1BPdFg3eURkYlhEMjlIR0ZibGhjd0Z4bG12VUxoNEhXWlRtNXpDWUZXRlpSY2xXTGQtSjlVeFZTLXpKVQ?oc=5"
+     "s": "Il Sole 24 ORE",
+     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxXS0tTSDhaeC1iV2p6djhSeHgzVWFxeFFkU3daMnRFR01NMG1yQmpYcWxrOEl2ZWZWQllHaUYxcE9HTUs5YV9IZWFwWjNrQkllM0Jnb3BwWjAxc1lHWm9tNkZpN1g1RVJYb0MxSl9YLW9jdWNwLVFac1RscWl6aENFX2RRalUtYVI2Q25HR3NSVnQxTUFiYWc5VkYyWTJ3dUtMSFVoVFRXTHZWUVVPdkJyblJPVEgxX05HYk9nbnIwZ2FhcHctYkMwbFM2Q3ZybEU2clRuTGhjQnMxUFpGemw2RUlnV25oeGZSZnptcHdJSHoySFdEaFdjckhzUQ?oc=5"
     }
    ],
-   "big": "Fisco",
-   "kick": "Bloomberg.com",
-   "title": "A Wealth Tax Won’t Make Progressive Dreams Come True",
-   "cosa": "A Wealth Tax Won’t Make Progressive Dreams Come True Bloomberg.com",
-   "perche": "",
+   "big": "Exit tax",
+   "kick": "Novità fiscali",
+   "title": "Exit tax, una nuova imposta con più di un interrogativo",
+   "cosa": "Analisi delle criticità e dei dubbi interpretativi legati alla nuova normativa in materia di exit tax.",
+   "perche": "Un tema cruciale per i patrimoni mobiliari e immobiliari di soggetti che valutano il trasferimento della residenza fiscale all'estero.",
    "concetto": {
-    "termine": "",
-    "spiegazione": ""
+    "termine": "Exit tax",
+    "spiegazione": "Imposta applicata dallo Stato sui capitali e sulle plusvalenze non ancora realize di un contribuente o di un'azienda che trasferisce la residenza fiscale all'estero."
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "A Wealth Tax Won’t Make Progressive Dreams Come True",
-   "ai": false
-  },
-  {
-   "id": "36e03e96032ed641",
-   "t": "fisco",
-   "time": "2026-11-30T10:55:26+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/irpef-novita-manvora-2027-assunzione-giovani-flat-tax",
-   "conferme": [
-    "Informazione Fiscale",
-    "informazionefiscale.it"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/irpef-novita-manvora-2027-assunzione-giovani-flat-tax"
-    },
-    {
-     "s": "informazionefiscale.it",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWtxV2ItR2EtN2dYeEtINHhJQjRtcU1pWEh2UzBSZTdhZWgxMzRLX2c2bXRCazRwS1hMdTR3c1lvaGxFVjhCTE1raGtkdEZ3WG9nMm9Wa09mZ3laUGZLOWVhN3pVa3hKTWVRN0NBcmpncnZqMmhxdGVnNDc0cm9VTklYeENTWVI5UEg0a0dBOWJZQQ?oc=5"
-    }
-   ],
-   "big": "Informazio",
-   "kick": "Informazione Fiscale",
-   "title": "Mini IRPEF per le prime assunzioni, l'alternativa alla flat tax per i giovani della Manovra 2027",
-   "cosa": "Al posto della flat tax dell'1 per cento sugli aumenti di stipendio per i giovani, nella Manovra 2027 potrebbe trovare posto una IRPEF dimezzata per le persone uder 30 alla prima assunzione: la novità tra gli emendamenti segnalati - Irpef / Pubblico , MEF - Ministero dell'Economia e delle Finanze , Legge di Bilancio , ",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Mini IRPEF per le prime assunzioni, l'alternativa alla flat tax per i giovani della Manovra 2027",
-   "ai": false
-  },
-  {
-   "id": "7078182af473d432",
-   "t": "macro",
-   "time": "2026-11-30T10:39:58+00:00",
-   "tier": "ufficiale",
-   "src": "European Central Bank",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsR3Q1Q2Vyc1llVGRvMDNNYnFra2w2WVRXOWVpdWhFR0VUbG43RE1DZm1BN05CMndzQzM3QWJDQkdjT0xMUnktLWFiR0E4RjRuQVVzUTg3VzFDVE5ybXBYQnhXRWJya0JTZHpfeURqYXVWdDN5Z1JIVQ?oc=5",
-   "conferme": [
-    "European Central Bank"
-   ],
-   "links": [
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsR3Q1Q2Vyc1llVGRvMDNNYnFra2w2WVRXOWVpdWhFR0VUbG43RE1DZm1BN05CMndzQzM3QWJDQkdjT0xMUnktLWFiR0E4RjRuQVVzUTg3VzFDVE5ybXBYQnhXRWJya0JTZHpfeURqYXVWdDN5Z1JIVQ?oc=5"
-    }
-   ],
-   "big": "Macro",
-   "kick": "European Central Bank",
-   "title": "A multivariate scenario simulator",
-   "cosa": "A multivariate scenario simulator European Central Bank",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "A multivariate scenario simulator",
-   "ai": false
+   "impatto": "alto",
+   "cap": "Dubbi e questioni aperte sulla nuova imposta per il trasferimento della residenza all'estero.",
+   "orig_title": "Exit tax, una nuova imposta con più di un interrogativo",
+   "ai": true
   },
   {
    "id": "8a2f186783f223b8",
@@ -1846,36 +617,6 @@
    "cap": "Crescono le attese per futuri rialzi dei tassi da parte della banca centrale nipponica.",
    "orig_title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
    "ai": true
-  },
-  {
-   "id": "e264f028dcbfdd4e",
-   "t": "fisco",
-   "time": "2026-11-30T05:07:41+00:00",
-   "tier": "testata",
-   "src": "Il Commercialista Telematico",
-   "url": "https://www.commercialistatelematico.com/articoli/2026/11/rettifica-valore-immobili-atti-comparativi.html",
-   "conferme": [
-    "Il Commercialista Telematico"
-   ],
-   "links": [
-    {
-     "s": "Il Commercialista Telematico",
-     "u": "https://www.commercialistatelematico.com/articoli/2026/11/rettifica-valore-immobili-atti-comparativi.html"
-    }
-   ],
-   "big": "Fisco",
-   "kick": "Il Commercialista Telematico",
-   "title": "Rettifica fiscale del valore degli immobili: atti comparativi da identificare",
-   "cosa": "La rettifica del valore degli immobili con metodo comparativo richiede una motivazione che permetta di identificare i beni utilizzati come riferimento. L’ordinanza della Cassazione n. 26058/2026 offre l’occasione per distinguere allegazione degli atti, riproduzione del contenuto essenziale e prova del maggior valore, c",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Rettifica fiscale del valore degli immobili: atti comparativi da identificare",
-   "ai": false
   }
  ],
  "quiz": [
@@ -1928,23 +669,23 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49984.58,
-   "ch": 1.4
+   "v": 49936.7,
+   "ch": 1.3
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6132.48,
-   "ch": 0.66
+   "v": 6137.36,
+   "ch": 0.74
   },
   {
    "n": "S&P 500",
-   "v": 7394.29,
-   "ch": 0.67
+   "v": 7406.54,
+   "ch": 0.84
   },
   {
    "n": "Nasdaq",
-   "v": 24711.79,
-   "ch": 0.95
+   "v": 24760.62,
+   "ch": 1.15
   },
   {
    "n": "EUR/USD",
@@ -1953,37 +694,37 @@
   },
   {
    "n": "Oro $/oz",
-   "v": 3626.5,
-   "ch": -1.07
+   "v": 3634.8,
+   "ch": -0.85
   },
   {
    "n": "Petrolio Brent",
-   "v": 92.16,
-   "ch": -3.66
+   "v": 92.22,
+   "ch": -3.6
   },
   {
    "n": "Bitcoin $",
-   "v": 60590.87,
-   "ch": 1.77
+   "v": 60791.95,
+   "ch": 2.11
   },
   {
    "n": "T-Note 10a",
    "v": 5.05,
-   "ch": 2.62
+   "ch": 2.66
   }
  ],
- "updated": "2026-12-01T16:35:11.088832+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-01T16:46:26.538872+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-latest: 503, riprovo",
+  "gemini-flash-latest: 503, riprovo",
   "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-omni-1.2-flash: 429, riprovo",
-  "gemini-omni-1.2-flash: 429, riprovo",
-  "gemini-omni-1.2-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "gemini-omni-1.1-flash: 429, riprovo",
-  "gemini-omni-1.1-flash: 429, riprovo",
-  "gemini-omni-1.1-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "AI ok con gemini-flash-lite-latest: 11 post"
+  "AI ok con gemini-3.5-flash-lite: 9 post"
  ]
 }
