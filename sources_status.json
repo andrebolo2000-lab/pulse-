@@ -1,0 +1,587 @@
+{
+ "updated": "2026-12-01T15:32:17.730449+00:00",
+ "sources": {
+  "bce": {
+   "ok": true,
+   "items": 4,
+   "entries": 15,
+   "ms": 436
+  },
+  "bce_blog": {
+   "ok": true,
+   "items": 1,
+   "entries": 15,
+   "ms": 418
+  },
+  "fed": {
+   "ok": true,
+   "items": 0,
+   "entries": 20,
+   "ms": 78
+  },
+  "imf": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.imf.org/en/News/RSS?Language=ENG"
+  },
+  "istat": {
+   "ok": true,
+   "items": 10,
+   "entries": 10,
+   "ms": 11990
+  },
+  "fiscooggi": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.fiscooggi.it/rss.xml"
+  },
+  "gu": {
+   "ok": true,
+   "items": 31,
+   "entries": 31,
+   "ms": 3664
+  },
+  "ansa": {
+   "ok": true,
+   "items": 40,
+   "entries": 54,
+   "ms": 1067
+  },
+  "sole_eco": {
+   "ok": true,
+   "items": 11,
+   "entries": 11,
+   "ms": 640
+  },
+  "sole_fin": {
+   "ok": true,
+   "items": 4,
+   "entries": 9,
+   "ms": 544
+  },
+  "sole_norme": {
+   "ok": true,
+   "items": 4,
+   "entries": 4,
+   "ms": 321
+  },
+  "corriere": {
+   "ok": true,
+   "items": 0,
+   "entries": 23,
+   "ms": 645
+  },
+  "repubblica": {
+   "ok": true,
+   "items": 25,
+   "entries": 25,
+   "ms": 491
+  },
+  "ilpost": {
+   "ok": true,
+   "items": 1,
+   "entries": 10,
+   "ms": 232
+  },
+  "infofiscale": {
+   "ok": true,
+   "items": 16,
+   "entries": 17,
+   "ms": 1031
+  },
+  "wewealth": {
+   "ok": true,
+   "items": 0,
+   "entries": 0,
+   "ms": 813
+  },
+  "focusris": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.focusrisparmio.com/feed"
+  },
+  "money": {
+   "ok": true,
+   "items": 40,
+   "entries": 89,
+   "ms": 3693
+  },
+  "ft_econ": {
+   "ok": true,
+   "items": 25,
+   "entries": 25,
+   "ms": 447
+  },
+  "ft_mkt": {
+   "ok": true,
+   "items": 25,
+   "entries": 25,
+   "ms": 262
+  },
+  "economist": {
+   "ok": true,
+   "items": 1,
+   "entries": 300,
+   "ms": 132
+  },
+  "wsj_mkt": {
+   "ok": true,
+   "items": 28,
+   "entries": 61,
+   "ms": 140
+  },
+  "marketwatch": {
+   "ok": true,
+   "items": 10,
+   "entries": 10,
+   "ms": 72
+  },
+  "cnbc_econ": {
+   "ok": true,
+   "items": 5,
+   "entries": 30,
+   "ms": 317
+  },
+  "bbc": {
+   "ok": true,
+   "items": 18,
+   "entries": 55,
+   "ms": 101
+  },
+  "guardian": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss"
+  },
+  "nyt": {
+   "ok": true,
+   "items": 1,
+   "entries": 20,
+   "ms": 168
+  },
+  "gn_succ": {
+   "ok": true,
+   "items": 28,
+   "entries": 58,
+   "ms": 547
+  },
+  "gn_trust": {
+   "ok": true,
+   "items": 32,
+   "entries": 52,
+   "ms": 614
+  },
+  "gn_fisco": {
+   "ok": true,
+   "items": 20,
+   "entries": 23,
+   "ms": 415
+  },
+  "gn_manovra": {
+   "ok": true,
+   "items": 37,
+   "entries": 56,
+   "ms": 482
+  },
+  "gn_reuters": {
+   "ok": true,
+   "items": 40,
+   "entries": 100,
+   "ms": 600
+  },
+  "gn_bloomberg": {
+   "ok": true,
+   "items": 40,
+   "entries": 100,
+   "ms": 578
+  },
+  "gn_wealth": {
+   "ok": true,
+   "items": 35,
+   "entries": 53,
+   "ms": 525
+  },
+  "r_econ": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/Economics/top/.rss?t=day"
+  },
+  "r_invest": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/investing/top/.rss?t=day"
+  },
+  "r_ipf": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/ItaliaPersonalFinance/top/.rss?t=day"
+  },
+  "r_eupf": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/eupersonalfinance/top/.rss?t=day"
+  },
+  "bce_speech": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.ecb.europa.eu/rss/speeches.html"
+  },
+  "boe": {
+   "ok": true,
+   "items": 2,
+   "entries": 50,
+   "ms": 622
+  },
+  "nyfed": {
+   "ok": true,
+   "items": 0,
+   "entries": 100,
+   "ms": 803
+  },
+  "imf_blog": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.imf.org/en/Blogs/rss"
+  },
+  "bis": {
+   "ok": true,
+   "items": 0,
+   "entries": 3,
+   "ms": 483
+  },
+  "eu_comm": {
+   "ok": true,
+   "items": 10,
+   "entries": 10,
+   "ms": 439
+  },
+  "notariato": {
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='notariato.it', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: u"
+  },
+  "consob": {
+   "ok": true,
+   "items": 0,
+   "entries": 0,
+   "ms": 1293
+  },
+  "esma": {
+   "ok": true,
+   "items": 6,
+   "entries": 10,
+   "ms": 442
+  },
+  "bdi": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.bancaditalia.it/media/rss/notizie.xml"
+  },
+  "gn_bdi": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Banca+d%27Italia%22+OR+Bankitalia+when%3A2d&hl=it&gl=IT&ceid=IT:it"
+  },
+  "gn_mef": {
+   "ok": true,
+   "items": 15,
+   "entries": 16,
+   "ms": 422
+  },
+  "gn_consob": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Consob+OR+ESMA+OR+IVASS+when%3A3d&hl=it&gl=IT&ceid=IT:it"
+  },
+  "milanofin": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.milanofinanza.it/rss"
+  },
+  "morningstar": {
+   "ok": true,
+   "items": 0,
+   "entries": 0,
+   "ms": 604
+  },
+  "advisoronline": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://advisoronline.it/feed"
+  },
+  "bluerating": {
+   "ok": true,
+   "items": 30,
+   "entries": 30,
+   "ms": 313
+  },
+  "altalex": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.altalex.com/rss/news"
+  },
+  "fiscoetasse": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.fiscoetasse.com/rss/rss.xml"
+  },
+  "commtelematico": {
+   "ok": true,
+   "items": 10,
+   "entries": 10,
+   "ms": 2946
+  },
+  "fiscalfocus": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.fiscal-focus.it/rss"
+  },
+  "wealthbriefing": {
+   "ok": true,
+   "items": 0,
+   "entries": 0,
+   "ms": 2312
+  },
+  "campden": {
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.campdenfb.com', port=443): Max retries exceeded with url: /rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='www.campdenfb.com', port=443): Failed to resolve "
+  },
+  "step": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.step.org/rss.xml"
+  },
+  "cnbc_fin": {
+   "ok": true,
+   "items": 3,
+   "entries": 30,
+   "ms": 117
+  },
+  "yahoo": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex"
+  },
+  "investing_it": {
+   "ok": true,
+   "items": 10,
+   "entries": 10,
+   "ms": 233
+  },
+  "politico_eu": {
+   "ok": true,
+   "items": 0,
+   "entries": 0,
+   "ms": 272
+  },
+  "euronews": {
+   "ok": true,
+   "items": 13,
+   "entries": 50,
+   "ms": 160
+  },
+  "nikkei": {
+   "ok": true,
+   "items": 6,
+   "entries": 50,
+   "ms": 106
+  },
+  "gn_ft": {
+   "ok": true,
+   "items": 40,
+   "entries": 100,
+   "ms": 525
+  },
+  "gn_sole": {
+   "ok": true,
+   "items": 40,
+   "entries": 100,
+   "ms": 565
+  },
+  "gn_famoffice": {
+   "ok": true,
+   "items": 40,
+   "entries": 100,
+   "ms": 592
+  },
+  "gn_holding": {
+   "ok": true,
+   "items": 0,
+   "entries": 2,
+   "ms": 306
+  },
+  "gn_crs": {
+   "ok": true,
+   "items": 9,
+   "entries": 21,
+   "ms": 444
+  },
+  "gn_immobili": {
+   "ok": true,
+   "items": 40,
+   "entries": 66,
+   "ms": 489
+  },
+  "gn_blackrock": {
+   "ok": true,
+   "items": 32,
+   "entries": 32,
+   "ms": 460
+  },
+  "gn_gs": {
+   "ok": true,
+   "items": 19,
+   "entries": 19,
+   "ms": 340
+  },
+  "gn_jpm": {
+   "ok": true,
+   "items": 17,
+   "entries": 17,
+   "ms": 320
+  },
+  "gn_ms": {
+   "ok": true,
+   "items": 40,
+   "entries": 51,
+   "ms": 411
+  },
+  "gn_pimco": {
+   "ok": true,
+   "items": 12,
+   "entries": 13,
+   "ms": 371
+  },
+  "gn_ubs": {
+   "ok": true,
+   "items": 18,
+   "entries": 19,
+   "ms": 358
+  },
+  "gn_amundi": {
+   "ok": true,
+   "items": 3,
+   "entries": 3,
+   "ms": 416
+  },
+  "gn_bofa": {
+   "ok": true,
+   "items": 15,
+   "entries": 25,
+   "ms": 329
+  },
+  "schroders": {
+   "ok": true,
+   "items": 0,
+   "entries": 0,
+   "ms": 1227
+  },
+  "ark": {
+   "ok": true,
+   "items": 0,
+   "entries": 10,
+   "ms": 635
+  },
+  "lavoce": {
+   "ok": true,
+   "items": 8,
+   "entries": 10,
+   "ms": 1906
+  },
+  "ocpi": {
+   "ok": true,
+   "items": 0,
+   "entries": 0,
+   "ms": 774
+  },
+  "phastidio": {
+   "ok": true,
+   "items": 3,
+   "entries": 10,
+   "ms": 359
+  },
+  "bruegel": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.bruegel.org/rss.xml"
+  },
+  "cepr": {
+   "ok": true,
+   "items": 8,
+   "entries": 50,
+   "ms": 322
+  },
+  "piie": {
+   "ok": true,
+   "items": 3,
+   "entries": 10,
+   "ms": 255
+  },
+  "brookings": {
+   "ok": true,
+   "items": 0,
+   "entries": 0,
+   "ms": 839
+  },
+  "ispi": {
+   "ok": true,
+   "items": 0,
+   "entries": 2,
+   "ms": 964
+  },
+  "tooze": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
+  },
+  "krugman": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://paulkrugman.substack.com/feed"
+  },
+  "noah": {
+   "ok": true,
+   "items": 4,
+   "entries": 20,
+   "ms": 286
+  },
+  "apricitas": {
+   "ok": true,
+   "items": 0,
+   "entries": 20,
+   "ms": 499
+  },
+  "overshoot": {
+   "ok": true,
+   "items": 0,
+   "entries": 20,
+   "ms": 318
+  },
+  "calcrisk": {
+   "ok": true,
+   "items": 0,
+   "entries": 25,
+   "ms": 573
+  },
+  "klement": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://klementoninvesting.substack.com/feed"
+  },
+  "kyla": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://kyla.substack.com/feed"
+  },
+  "marginal": {
+   "ok": true,
+   "items": 15,
+   "entries": 15,
+   "ms": 266
+  },
+  "elerian": {
+   "ok": true,
+   "items": 14,
+   "entries": 14,
+   "ms": 391
+  },
+  "r_econmon": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/econmonitor/top/.rss?t=day"
+  },
+  "r_askecon": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/AskEconomics/top/.rss?t=day"
+  },
+  "r_fatfire": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/fatFIRE/top/.rss?t=day"
+  },
+  "r_bonds": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/bonds/top/.rss?t=day"
+  },
+  "r_europefire": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/EuropeFIRE/top/.rss?t=day"
+  },
+  "r_finance": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/finance/top/.rss?t=day"
+  }
+ }
+}
