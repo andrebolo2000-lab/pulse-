@@ -166,33 +166,77 @@ def cluster(items):
     return groups
 
 
+AI_LOG = []
+
+
+def pick_models():
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models", params={"key": GEMINI_KEY, "pageSize": 200}, timeout=30)
+        if r.status_code != 200:
+            AI_LOG.append(f"lista modelli: {r.status_code} {r.text[:200]}")
+            return MODELS
+        names = [m["name"].split("/")[-1] for m in r.json().get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
+        flash = [n for n in names if "flash" in n and "image" not in n and "tts" not in n and "live" not in n and "audio" not in n]
+        pref = []
+        for want in [os.environ.get("GEMINI_MODEL", "").strip(), "gemini-2.5-flash", "gemini-flash-latest"]:
+            if want and want in names and want not in pref:
+                pref.append(want)
+        rest = sorted([n for n in flash if "lite" not in n and "preview" not in n and "exp" not in n and n not in pref], reverse=True)
+        lite = sorted([n for n in flash if "lite" in n and "preview" not in n and n not in pref], reverse=True)
+        out = pref + rest[:2] + lite[:1]
+        AI_LOG.append("modelli scelti: " + ", ".join(out))
+        return out or MODELS
+    except Exception as ex:
+        AI_LOG.append(f"lista modelli errore: {str(ex)[:150]}")
+        return MODELS
+
+
+def parse_json(txt):
+    txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
+    try:
+        return json.loads(txt)
+    except Exception:
+        a, b = txt.find("{"), txt.rfind("}")
+        return json.loads(txt[a:b + 1])
+
+
 def gemini(prompt):
     if not GEMINI_KEY:
         return None
-    body = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.35, "responseMimeType": "application/json", "maxOutputTokens": 16000},
-    }
-    for model in MODELS:
+    for model in pick_models():
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(2):
+        cfg = {"temperature": 0.35, "responseMimeType": "application/json", "maxOutputTokens": 24000}
+        if "2.5" in model:
+            cfg["thinkingConfig"] = {"thinkingBudget": 0}
+        for attempt in range(3):
             try:
-                r = requests.post(url, params={"key": GEMINI_KEY}, json=body, timeout=180)
-                if r.status_code == 404:
-                    log(f"modello {model} non disponibile")
-                    break
-                if r.status_code in (429, 500, 503):
-                    log(f"{model}: {r.status_code}, riprovo")
-                    time.sleep(20)
+                r = requests.post(url, params={"key": GEMINI_KEY}, json={"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg}, timeout=240)
+                if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in cfg:
+                    cfg.pop("thinkingConfig")
                     continue
-                r.raise_for_status()
-                txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-                txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
-                log(f"AI ok con {model}")
-                return json.loads(txt)
+                if r.status_code in (429, 500, 503) and attempt < 2:
+                    AI_LOG.append(f"{model}: {r.status_code}, riprovo")
+                    time.sleep(25)
+                    continue
+                if r.status_code != 200:
+                    AI_LOG.append(f"{model}: {r.status_code} {r.text[:300]}")
+                    break
+                data = r.json()
+                cand = (data.get("candidates") or [{}])[0]
+                parts = (cand.get("content") or {}).get("parts") or []
+                txt = "".join(pt.get("text", "") for pt in parts if not pt.get("thought"))
+                if not txt:
+                    AI_LOG.append(f"{model}: risposta vuota, finishReason={cand.get('finishReason')}")
+                    break
+                out = parse_json(txt)
+                AI_LOG.append(f"AI ok con {model}: {len(out.get('posts', []))} post")
+                log(AI_LOG[-1])
+                return out
             except Exception as ex:
-                log(f"{model}: errore {str(ex)[:200]}")
-                time.sleep(5)
+                AI_LOG.append(f"{model}: errore {str(ex)[:200]}")
+                break
+    for l in AI_LOG:
+        log(l)
     return None
 
 
@@ -362,10 +406,11 @@ def main():
     feed["fonti_attive"] = ok
     feed["fonti_totali"] = len(SOURCES)
     feed["ai"] = bool(GEMINI_KEY)
+    feed["ai_log"] = AI_LOG[-8:]
 
     FEED.write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
     SEEN.write_text(json.dumps(seen), encoding="utf-8")
-    STATUS.write_text(json.dumps({"updated": NOW.isoformat(), "sources": status}, ensure_ascii=False, indent=1), encoding="utf-8")
+    STATUS.write_text(json.dumps({"updated": NOW.isoformat(), "ai_log": AI_LOG, "sources": status}, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"nuovi post {len(new_posts)}, totale {len(feed['posts'])}")
 
 
