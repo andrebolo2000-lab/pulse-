@@ -1,6 +1,6 @@
 """Pulse: legge le fonti, sceglie le notizie che contano e scrive data/feed.json.
 
-Gira ogni ora su GitHub Actions. Senza GEMINI_API_KEY funziona lo stesso,
+Gira ogni ora su GitHub Actions. Tutti i file stanno nella cartella principale del repository. Senza GEMINI_API_KEY funziona lo stesso,
 con post più semplici (titolo e sommario della fonte).
 """
 import hashlib
@@ -17,12 +17,12 @@ from pathlib import Path
 import feedparser
 import requests
 
-ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT
 FEED = DATA / "feed.json"
 SEEN = DATA / "seen.json"
 STATUS = DATA / "sources_status.json"
-SOURCES = json.loads((ROOT / "scripts" / "sources.json").read_text(encoding="utf-8"))
+SOURCES = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
 
 UA = "Mozilla/5.0 (compatible; PulseNewsReader/1.0; +https://github.com/Dago30/pulse)"
 NOW = datetime.now(timezone.utc)

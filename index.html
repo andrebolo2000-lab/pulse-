@@ -11,8 +11,8 @@
 <meta name="apple-mobile-web-app-title" content="Pulse">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icons/icon-180.png">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -185,7 +185,7 @@ function ago(iso){const m=Math.max(0,(Date.now()-new Date(iso))/6e4);if(m<60)ret
 const fmt=(v,d)=>Number(v).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});
 async function load(){
  try{
-  const r=await fetch('data/feed.json?t='+Date.now(),{cache:'no-store'});
+  const r=await fetch('feed.json?t='+Date.now(),{cache:'no-store'});
   if(!r.ok)throw new Error(r.status);
   D=await r.json();
   const u=new Date(D.updated);
