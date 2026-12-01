@@ -1,0 +1,339 @@
+"""Pulse: legge le fonti, sceglie le notizie che contano e scrive data/feed.json.
+
+Gira ogni ora su GitHub Actions. Senza GEMINI_API_KEY funziona lo stesso,
+con post più semplici (titolo e sommario della fonte).
+"""
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import feedparser
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+FEED = DATA / "feed.json"
+SEEN = DATA / "seen.json"
+STATUS = DATA / "sources_status.json"
+SOURCES = json.loads((ROOT / "scripts" / "sources.json").read_text(encoding="utf-8"))
+
+UA = "Mozilla/5.0 (compatible; PulseNewsReader/1.0; +https://github.com/Dago30/pulse)"
+NOW = datetime.now(timezone.utc)
+MAX_AGE_H = {"ufficiale": 96, "testata": 36, "esperto": 96, "community": 30}
+KEEP_DAYS = 4
+MAX_POSTS = 220
+NEW_PER_RUN = int(os.environ.get("PULSE_NEW_PER_RUN", "12"))
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(), "gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"] if m]
+THEMES = ["macro", "mercati", "fisco", "legale", "patrimonio", "mondo"]
+
+KEYWORDS = {
+    "macro": ["bce", "ecb", "fed", "tassi", "rates", "inflazione", "inflation", "pil", "gdp", "recessione", "recession", "occupazione", "jobs", "spread", "lagarde", "powell", "banca centrale", "central bank", "debito pubblico", "deficit"],
+    "mercati": ["borsa", "borse", "stocks", "azioni", "bond", "btp", "bund", "treasury", "rendimenti", "yields", "oro", "gold", "petrolio", "oil", "dollaro", "euro", "bitcoin", "etf", "s&p", "nasdaq", "ftse", "dax", "ipo", "dividend"],
+    "fisco": ["fisco", "fiscale", "imposta", "imposte", "tasse", "tax", "irpef", "iva", "agenzia delle entrate", "circolare", "interpello", "risoluzione", "manovra", "legge di bilancio", "cedolare", "flat tax", "detrazione", "superbollo", "redditi"],
+    "legale": ["cassazione", "sentenza", "decreto", "gazzetta ufficiale", "consob", "esma", "normativa", "regolamento", "direttiva", "corte", "legge", "riforma"],
+    "patrimonio": ["successione", "successioni", "eredità", "eredi", "donazione", "donazioni", "trust", "family office", "passaggio generazionale", "patti di famiglia", "testamento", "patrimonio", "wealth", "inheritance", "estate", "holding", "immobili", "polizza", "previdenza", "risparmio"],
+    "mondo": ["cina", "china", "usa", "dazi", "tariffs", "ocse", "oecd", "fmi", "imf", "g7", "g20", "ue ", "eu ", "commissione europea", "geopolit", "trade"],
+}
+TIER_W = {"ufficiale": 4, "testata": 2, "esperto": 2, "community": 0}
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def clean(s, n=500):
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
+    s = re.sub(r"\s+", " ", s).strip()
+    return s[:n]
+
+
+def tokens(s):
+    s = re.sub(r"[^a-z0-9àèéìòù ]", " ", (s or "").lower())
+    stop = {"il", "lo", "la", "i", "gli", "le", "di", "a", "da", "in", "con", "su", "per", "tra", "fra", "e", "che", "un", "una", "del", "della", "dei", "delle", "al", "alla", "the", "of", "to", "and", "in", "on", "for", "a", "an", "is", "as", "at", "by", "with", "its", "è", "non", "più"}
+    return {w for w in s.split() if len(w) > 2 and w not in stop}
+
+
+def jacc(a, b):
+    return len(a & b) / max(1, len(a | b))
+
+
+def h(s):
+    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:16]
+
+
+def load(p, default):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def fetch(src):
+    t0 = time.time()
+    try:
+        r = requests.get(src["url"], headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"}, timeout=20)
+        r.raise_for_status()
+        fp = feedparser.parse(r.content)
+        items = []
+        max_age = timedelta(hours=MAX_AGE_H[src["tier"]])
+        for i, e in enumerate(fp.entries[:40]):
+            tp = e.get("published_parsed") or e.get("updated_parsed")
+            dt = datetime(*tp[:6], tzinfo=timezone.utc) if tp else None
+            if dt and NOW - dt > max_age:
+                continue
+            if not dt and i >= 6:
+                continue
+            title = clean(e.get("title"), 220)
+            link = e.get("link", "")
+            if not title or not link:
+                continue
+            name = src["name"]
+            if src.get("aggregator"):
+                pub = (e.get("source") or {}).get("title") if isinstance(e.get("source"), dict) else None
+                if pub:
+                    name = pub
+                    title = re.sub(r"\s+-\s+" + re.escape(pub) + r"$", "", title)
+            items.append({
+                "src_id": src["id"], "source": name, "tier": src["tier"], "theme_hint": src["theme"],
+                "title": title, "summary": clean(e.get("summary") or e.get("description"), 600),
+                "link": link, "time": (dt or NOW).isoformat(),
+            })
+        return src["id"], items, {"ok": True, "items": len(items), "entries": len(fp.entries), "ms": int((time.time() - t0) * 1000)}
+    except Exception as ex:
+        return src["id"], [], {"ok": False, "error": str(ex)[:200]}
+
+
+def score(it, n_src):
+    text = (it["title"] + " " + it["summary"]).lower()
+    kw = sum(1 for words in KEYWORDS.values() for w in words if w in text)
+    age_h = (NOW - datetime.fromisoformat(it["time"])).total_seconds() / 3600
+    return kw * 2 + TIER_W[it["tier"]] + (n_src - 1) * 3 - age_h / 12
+
+
+def guess_theme(it):
+    text = (it["title"] + " " + it["summary"]).lower()
+    best = max(THEMES, key=lambda t: sum(1 for w in KEYWORDS[t] if w in text))
+    return best if any(w in text for w in KEYWORDS[best]) else it["theme_hint"]
+
+
+def cluster(items):
+    groups = []
+    for it in sorted(items, key=lambda x: TIER_W[x["tier"]], reverse=True):
+        tk = tokens(it["title"])
+        for g in groups:
+            if jacc(tk, g["tk"]) >= 0.42:
+                g["items"].append(it)
+                break
+        else:
+            groups.append({"tk": tk, "items": [it]})
+    return groups
+
+
+def gemini(prompt):
+    if not GEMINI_KEY:
+        return None
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.35, "responseMimeType": "application/json", "maxOutputTokens": 16000},
+    }
+    for model in MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(2):
+            try:
+                r = requests.post(url, params={"key": GEMINI_KEY}, json=body, timeout=180)
+                if r.status_code == 404:
+                    log(f"modello {model} non disponibile")
+                    break
+                if r.status_code in (429, 500, 503):
+                    log(f"{model}: {r.status_code}, riprovo")
+                    time.sleep(20)
+                    continue
+                r.raise_for_status()
+                txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
+                log(f"AI ok con {model}")
+                return json.loads(txt)
+            except Exception as ex:
+                log(f"{model}: errore {str(ex)[:200]}")
+                time.sleep(5)
+    return None
+
+
+EDITOR = """Sei il caporedattore di "Pulse", un feed personale per un family office manager italiano esperto (trust, successioni, fiscalità patrimoniale, mercati, macroeconomia).
+Ricevi notizie appena uscite. Ogni notizia ha: idx, fonti (quante testate diverse la riportano), affidabilità (ufficiale, testata, esperto, community), titolo e sommario originali.
+
+COMPITO
+1. Scegli al massimo {n} notizie davvero interessanti e utili. Priorità: decisioni di banche centrali e dati macro, mosse di mercato rilevanti (non il rumore quotidiano), novità fiscali, legali e normative italiane ed europee, temi di patrimonio, successioni, trust, family business, grandi tendenze mondiali. Scarta: cronaca, gossip, singole aziende senza impatto generale, clickbait, pubblicità, doppioni, notizie già viste.
+2. Le voci "esperto" sono analisi e opinioni di società finanziarie, centri studi ed economisti: scegline 2 o 3 tra le più utili e attribuiscile sempre all'autore ("Secondo BlackRock...", "Per Lavoce.info..."), presentandole come punto di vista e non come fatto.
+3. Le notizie "community" (Reddit) sono segnali, non fonti: scegline al massimo 1 e solo se tratta un tema serio e discusso. Non presentarle mai come fatti verificati.
+4. Per ogni notizia scelta scrivi un post in ITALIANO, chiaro e coinvolgente, mai sensazionalistico.
+
+REGOLE DI AFFIDABILITÀ (fondamentali)
+- Usa SOLO i fatti presenti nel titolo e nel sommario. Non aggiungere numeri, date, nomi o dettagli che non ci sono.
+- "big" è il dato chiave (max 10 caratteri), preso dal testo: per esempio "2,25%", "+3,1%", "1 mln €". Se nel testo non c'è un numero, usa una parola chiave breve (per esempio "Trust", "BCE", "Dazi").
+- Se il sommario è povero, resta generico invece di inventare.
+- "perche" spiega perché conta per chi gestisce patrimoni familiari: puoi ragionare, ma senza inventare fatti.
+- "concetto" è formativo: spiega in 2 frasi un termine tecnico citato nella notizia (per esempio "spread", "tassazione in uscita", "quantitative tightening"). Deve essere corretto in generale, non riferito a fatti nuovi.
+
+{extra}
+Rispondi SOLO con JSON valido in questo formato:
+{{"posts":[{{"idx":0,"theme":"macro|mercati|fisco|legale|patrimonio|mondo","big":"","kick":"breve etichetta del dato (max 40 car.)","title":"titolo in italiano (max 90 car.)","cosa":"cosa è successo (max 260 car.)","perche":"perché ti interessa (max 240 car.)","concetto":{{"termine":"","spiegazione":"max 240 car."}},"impatto":"alto|medio|basso","caption":"una frase da didascalia (max 120 car.)"}}]{extra_schema}}}
+
+NOTIZIE
+{items}
+"""
+
+EXTRA_DAILY = """INOLTRE, perché oggi non ci sono ancora contenuti formativi:
+- "quiz": 3 domande a scelta multipla (3 opzioni, una corretta) su concetti di macroeconomia, fiscalità o pianificazione patrimoniale italiana. Devono essere fatti certi e stabili (regole consolidate, definizioni), non notizie del giorno. In caso di dubbio su una cifra, scegli un'altra domanda.
+- "pillola": una mini lezione (max 450 caratteri) su un concetto utile collegato ai temi del giorno, corretta e stabile nel tempo.
+"""
+EXTRA_SCHEMA = ',"quiz":[{"domanda":"","opzioni":["","",""],"corretta":0,"spiegazione":"max 220 car."}],"pillola":{"titolo":"","testo":"","termine":""}'
+
+
+def num_from(text):
+    m = re.search(r"[+-]?\d+(?:[.,]\d+)?\s?(?:%|mld|miliardi|mln|milioni|bn|bp|punti base)", text, re.I)
+    return m.group(0)[:10] if m else None
+
+
+def market_data():
+    syms = [("FTSE MIB", "FTSEMIB.MI"), ("Euro Stoxx 50", "^STOXX50E"), ("S&P 500", "^GSPC"), ("Nasdaq", "^IXIC"),
+            ("EUR/USD", "EURUSD=X"), ("Oro $/oz", "GC=F"), ("Petrolio Brent", "BZ=F"), ("Bitcoin $", "BTC-USD"), ("T-Note 10a", "^TNX")]
+    out = []
+    for name, s in syms:
+        try:
+            r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{s}", params={"range": "5d", "interval": "1d"},
+                             headers={"User-Agent": "Mozilla/5.0"}, timeout=15)
+            res = r.json()["chart"]["result"][0]
+            closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+            price = res["meta"].get("regularMarketPrice") or closes[-1]
+            prev = res["meta"].get("chartPreviousClose") if len(closes) < 2 else closes[-2]
+            if price == closes[-1] and len(closes) >= 2:
+                prev = closes[-2]
+            ch = (price / prev - 1) * 100 if prev else None
+            out.append({"n": name, "v": round(price, 4 if s == "EURUSD=X" else 2), "ch": round(ch, 2) if ch is not None else None})
+        except Exception as ex:
+            log(f"mercati {s}: {str(ex)[:120]}")
+    return out
+
+
+def main():
+    DATA.mkdir(exist_ok=True)
+    feed = load(FEED, {"posts": [], "quiz": [], "pillole": []})
+    seen = load(SEEN, {})
+    cutoff = (NOW - timedelta(days=7)).timestamp()
+    seen = {k: v for k, v in seen.items() if v > cutoff}
+
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        results = list(ex.map(fetch, SOURCES))
+    status = {sid: st for sid, _, st in results}
+    items = [it for _, its, _ in results for it in its]
+    ok = sum(1 for s in status.values() if s["ok"])
+    log(f"fonti ok {ok}/{len(SOURCES)}, notizie lette {len(items)}")
+
+    old_tokens = [tokens(p.get("orig_title", p["title"])) for p in feed["posts"]]
+    fresh = [it for it in items if h(it["link"]) not in seen]
+    groups = []
+    for g in cluster(fresh):
+        if any(jacc(g["tk"], ot) >= 0.5 for ot in old_tokens):
+            for it in g["items"]:
+                seen[h(it["link"])] = NOW.timestamp()
+            continue
+        srcs = sorted({it["source"] for it in g["items"] if it["tier"] != "community"})
+        lead = g["items"][0]
+        groups.append({"lead": lead, "items": g["items"], "sources": srcs, "score": score(lead, max(1, len(srcs)))})
+    groups.sort(key=lambda g: g["score"], reverse=True)
+    news = [g for g in groups if g["lead"]["tier"] in ("ufficiale", "testata")][:50]
+    expert = [g for g in groups if g["lead"]["tier"] == "esperto"][:16]
+    comm = [g for g in groups if g["lead"]["tier"] == "community"][:6]
+    cand = news + expert + comm
+    log(f"candidate nuove {len(cand)}")
+
+    today = NOW.astimezone(timezone(timedelta(hours=1))).date().isoformat()
+    need_daily = not any(q.get("day") == today for q in feed.get("quiz", []))
+
+    new_posts, ai = [], None
+    if cand and GEMINI_KEY:
+        lines = []
+        for i, g in enumerate(cand):
+            l = g["lead"]
+            lines.append(json.dumps({"idx": i, "fonti": max(1, len(g["sources"])), "affidabilita": l["tier"], "fonte": l["source"],
+                                     "titolo": l["title"], "sommario": l["summary"][:450]}, ensure_ascii=False))
+        prompt = EDITOR.format(n=NEW_PER_RUN, items="\n".join(lines),
+                               extra=EXTRA_DAILY if need_daily else "", extra_schema=EXTRA_SCHEMA if need_daily else "")
+        ai = gemini(prompt)
+
+    if ai and isinstance(ai.get("posts"), list):
+        for p in ai["posts"][:NEW_PER_RUN]:
+            try:
+                g = cand[int(p["idx"])]
+            except Exception:
+                continue
+            l = g["lead"]
+            theme = p.get("theme") if p.get("theme") in THEMES else guess_theme(l)
+            new_posts.append({
+                "id": h(l["link"]), "t": theme, "time": l["time"], "tier": l["tier"],
+                "src": l["source"], "url": l["link"], "conferme": g["sources"][:6],
+                "links": [{"s": it["source"], "u": it["link"]} for it in g["items"][:5]],
+                "big": clean(p.get("big"), 12) or l["source"][:10], "kick": clean(p.get("kick"), 50),
+                "title": clean(p.get("title"), 110) or l["title"], "cosa": clean(p.get("cosa"), 320),
+                "perche": clean(p.get("perche"), 300),
+                "concetto": {"termine": clean((p.get("concetto") or {}).get("termine"), 50), "spiegazione": clean((p.get("concetto") or {}).get("spiegazione"), 300)},
+                "impatto": p.get("impatto") if p.get("impatto") in ("alto", "medio", "basso") else "medio",
+                "cap": clean(p.get("caption"), 140), "orig_title": l["title"], "ai": True,
+            })
+        if need_daily and ai.get("quiz"):
+            for q in ai["quiz"][:3]:
+                if isinstance(q.get("opzioni"), list) and len(q["opzioni"]) >= 2 and isinstance(q.get("corretta"), int) and 0 <= q["corretta"] < len(q["opzioni"]):
+                    feed.setdefault("quiz", []).append({"id": "q" + h(q.get("domanda", "") + today), "day": today, "domanda": clean(q.get("domanda"), 200),
+                                                        "opzioni": [clean(o, 80) for o in q["opzioni"][:4]], "corretta": q["corretta"], "spiegazione": clean(q.get("spiegazione"), 260)})
+        if need_daily and isinstance(ai.get("pillola"), dict) and ai["pillola"].get("testo"):
+            pl = ai["pillola"]
+            feed.setdefault("pillole", []).append({"id": "p" + h(today), "day": today, "titolo": clean(pl.get("titolo"), 90), "testo": clean(pl.get("testo"), 520), "termine": clean(pl.get("termine"), 40)})
+    elif cand:
+        log("modalità semplice (senza AI)")
+        picks = [g for g in cand if g["lead"]["tier"] != "community"][:NEW_PER_RUN]
+        for g in picks:
+            l = g["lead"]
+            new_posts.append({
+                "id": h(l["link"]), "t": guess_theme(l), "time": l["time"], "tier": l["tier"], "src": l["source"], "url": l["link"],
+                "conferme": g["sources"][:6], "links": [{"s": it["source"], "u": it["link"]} for it in g["items"][:5]],
+                "big": num_from(l["title"] + " " + l["summary"]) or l["source"][:10], "kick": l["source"], "title": l["title"],
+                "cosa": l["summary"][:320], "perche": "", "concetto": {"termine": "", "spiegazione": ""}, "impatto": "medio",
+                "cap": "", "orig_title": l["title"], "ai": False,
+            })
+
+    for g in cand:
+        for it in g["items"]:
+            seen[h(it["link"])] = NOW.timestamp()
+
+    keep_from = NOW - timedelta(days=KEEP_DAYS)
+    ids = {p["id"] for p in new_posts}
+    posts = new_posts + [p for p in feed["posts"] if p["id"] not in ids and datetime.fromisoformat(p["time"]) > keep_from]
+    posts.sort(key=lambda p: p["time"], reverse=True)
+    feed["posts"] = posts[:MAX_POSTS]
+    feed["quiz"] = feed.get("quiz", [])[-30:]
+    feed["pillole"] = feed.get("pillole", [])[-14:]
+    m = market_data()
+    if m:
+        feed["mercati"] = m
+    feed["updated"] = NOW.isoformat()
+    feed["fonti_attive"] = ok
+    feed["fonti_totali"] = len(SOURCES)
+    feed["ai"] = bool(GEMINI_KEY)
+
+    FEED.write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
+    SEEN.write_text(json.dumps(seen), encoding="utf-8")
+    STATUS.write_text(json.dumps({"updated": NOW.isoformat(), "sources": status}, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"nuovi post {len(new_posts)}, totale {len(feed['posts'])}")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
