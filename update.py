@@ -177,13 +177,16 @@ def pick_models():
             return MODELS
         names = [m["name"].split("/")[-1] for m in r.json().get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
         flash = [n for n in names if "flash" in n and "image" not in n and "tts" not in n and "live" not in n and "audio" not in n]
-        pref = []
-        for want in [os.environ.get("GEMINI_MODEL", "").strip(), "gemini-2.5-flash", "gemini-flash-latest"]:
-            if want and want in names and want not in pref:
-                pref.append(want)
-        rest = sorted([n for n in flash if "lite" not in n and "preview" not in n and "exp" not in n and n not in pref], reverse=True)
-        lite = sorted([n for n in flash if "lite" in n and "preview" not in n and n not in pref], reverse=True)
-        out = pref + rest[:2] + lite[:1]
+        def ver(n):
+            m = re.search(r"gemini-([\d.]+)-flash", n)
+            return tuple(int(x) for x in m.group(1).split(".")) if m else (0,)
+        env = os.environ.get("GEMINI_MODEL", "").strip()
+        main = sorted([n for n in names if re.fullmatch(r"gemini-[\d.]+-flash", n)], key=ver, reverse=True)
+        lite = sorted([n for n in names if re.fullmatch(r"gemini-[\d.]+-flash-lite", n)], key=ver, reverse=True)
+        out = []
+        for n in ([env] if env in names else []) + main[:2] + ["gemini-flash-latest"] + lite[:1] + ["gemini-flash-lite-latest"]:
+            if n in names and n not in out:
+                out.append(n)
         AI_LOG.append("modelli scelti: " + ", ".join(out))
         return out or MODELS
     except Exception as ex:
@@ -265,8 +268,8 @@ NOTIZIE
 """
 
 EXTRA_DAILY = """INOLTRE, perché oggi non ci sono ancora contenuti formativi:
-- "quiz": 3 domande a scelta multipla (3 opzioni, una corretta) su concetti di macroeconomia, fiscalità o pianificazione patrimoniale italiana. Devono essere fatti certi e stabili (regole consolidate, definizioni), non notizie del giorno. In caso di dubbio su una cifra, scegli un'altra domanda.
-- "pillola": una mini lezione (max 450 caratteri) su un concetto utile collegato ai temi del giorno, corretta e stabile nel tempo.
+- "quiz": 3 domande a scelta multipla (3 opzioni brevi, max 90 caratteri, una corretta) di livello AVANZATO per un professionista del settore (trust, successioni, fiscalità patrimoniale, macroeconomia, mercati): niente definizioni banali, meglio casi pratici e distinzioni tecniche. Devono essere fatti certi e stabili (regole consolidate, definizioni), non notizie del giorno. In caso di dubbio su una cifra, scegli un'altra domanda.
+- "pillola": una mini lezione (max 450 caratteri) di livello avanzato su un concetto tecnico collegato ai temi del giorno, corretta e stabile nel tempo.
 """
 EXTRA_SCHEMA = ',"quiz":[{"domanda":"","opzioni":["","",""],"corretta":0,"spiegazione":"max 220 car."}],"pillola":{"titolo":"","testo":"","termine":""}'
 
@@ -371,7 +374,7 @@ def main():
             for q in ai["quiz"][:3]:
                 if isinstance(q.get("opzioni"), list) and len(q["opzioni"]) >= 2 and isinstance(q.get("corretta"), int) and 0 <= q["corretta"] < len(q["opzioni"]):
                     feed.setdefault("quiz", []).append({"id": "q" + h(q.get("domanda", "") + today), "day": today, "domanda": clean(q.get("domanda"), 200),
-                                                        "opzioni": [clean(o, 80) for o in q["opzioni"][:4]], "corretta": q["corretta"], "spiegazione": clean(q.get("spiegazione"), 260)})
+                                                        "opzioni": [clean(o, 160) for o in q["opzioni"][:4]], "corretta": q["corretta"], "spiegazione": clean(q.get("spiegazione"), 260)})
         if need_daily and isinstance(ai.get("pillola"), dict) and ai["pillola"].get("testo"):
             pl = ai["pillola"]
             feed.setdefault("pillole", []).append({"id": "p" + h(today), "day": today, "titolo": clean(pl.get("titolo"), 90), "testo": clean(pl.get("testo"), 520), "termine": clean(pl.get("termine"), 40)})
@@ -394,7 +397,8 @@ def main():
 
     keep_from = NOW - timedelta(days=KEEP_DAYS)
     ids = {p["id"] for p in new_posts}
-    posts = new_posts + [p for p in feed["posts"] if p["id"] not in ids and datetime.fromisoformat(p["time"]) > keep_from]
+    ai_ok = any(p.get("ai") for p in new_posts)
+    posts = new_posts + [p for p in feed["posts"] if p["id"] not in ids and datetime.fromisoformat(p["time"]) > keep_from and (p.get("ai") or not ai_ok)]
     posts.sort(key=lambda p: p["time"], reverse=True)
     feed["posts"] = posts[:MAX_POSTS]
     feed["quiz"] = feed.get("quiz", [])[-30:]
