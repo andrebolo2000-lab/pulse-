@@ -196,30 +196,50 @@ def pick_models():
 
 def parse_json(txt):
     txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
+    a, b = txt.find("{"), txt.rfind("}")
+    if a >= 0 and b > a:
+        txt = txt[a:b + 1]
     try:
         return json.loads(txt)
     except Exception:
-        a, b = txt.find("{"), txt.rfind("}")
-        return json.loads(txt[a:b + 1])
+        fixed = re.sub(r",\s*([}\]])", r"\1", txt)
+        fixed = fixed.replace("\u201c", '"').replace("\u201d", '"')
+        return json.loads(fixed, strict=False)
 
 
-def gemini(prompt):
+MODELS_CACHE = []
+EXHAUSTED = set()
+
+
+def gemini(prompt, schema=None):
     if not GEMINI_KEY:
         return None
-    for model in pick_models():
+    if not MODELS_CACHE:
+        MODELS_CACHE.extend(pick_models())
+    for model in [m for m in MODELS_CACHE if m not in EXHAUSTED]:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        cfg = {"temperature": 0.35, "responseMimeType": "application/json", "maxOutputTokens": 24000}
+        cfg = {"temperature": 0.3, "responseMimeType": "application/json", "maxOutputTokens": 24000}
+        if schema:
+            cfg["responseSchema"] = schema
         if "2.5" in model:
             cfg["thinkingConfig"] = {"thinkingBudget": 0}
+        parse_fail = 0
         for attempt in range(3):
             try:
                 r = requests.post(url, params={"key": GEMINI_KEY}, json={"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg}, timeout=240)
                 if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in cfg:
                     cfg.pop("thinkingConfig")
                     continue
-                if r.status_code in (429, 500, 503) and attempt < 2:
+                if r.status_code == 400 and "responseSchema" in cfg and ("schema" in r.text.lower() or "response_schema" in r.text.lower()):
+                    cfg.pop("responseSchema")
+                    continue
+                if r.status_code == 429:
+                    AI_LOG.append(f"{model}: quota esaurita, passo al modello successivo")
+                    EXHAUSTED.add(model)
+                    break
+                if r.status_code in (500, 503) and attempt < 1:
                     AI_LOG.append(f"{model}: {r.status_code}, riprovo")
-                    time.sleep(25)
+                    time.sleep(20)
                     continue
                 if r.status_code != 200:
                     AI_LOG.append(f"{model}: {r.status_code} {r.text[:300]}")
@@ -231,8 +251,16 @@ def gemini(prompt):
                 if not txt:
                     AI_LOG.append(f"{model}: risposta vuota, finishReason={cand.get('finishReason')}")
                     break
-                out = parse_json(txt)
-                AI_LOG.append(f"AI ok con {model}: {len(out.get('posts', []))} post")
+                try:
+                    out = parse_json(txt)
+                except Exception as ex:
+                    parse_fail += 1
+                    AI_LOG.append(f"{model}: JSON non valido ({str(ex)[:80]})")
+                    if parse_fail < 2:
+                        cfg["temperature"] = 0
+                        continue
+                    break
+                AI_LOG.append(f"AI ok con {model}")
                 log(AI_LOG[-1])
                 return out
             except Exception as ex:
@@ -241,6 +269,22 @@ def gemini(prompt):
     for l in AI_LOG:
         log(l)
     return None
+
+
+S_STR = {"type": "STRING"}
+SCHEMA_NEWS = {"type": "OBJECT", "properties": {
+    "posts": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+        "idx": {"type": "INTEGER"}, "theme": S_STR, "big": S_STR, "kick": S_STR, "title": S_STR, "cosa": S_STR, "perche": S_STR,
+        "concetto": {"type": "OBJECT", "properties": {"termine": S_STR, "spiegazione": S_STR}}, "impatto": S_STR, "caption": S_STR},
+        "required": ["idx", "theme", "big", "title", "cosa", "perche"]}},
+    "quiz": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {"domanda": S_STR, "opzioni": {"type": "ARRAY", "items": S_STR},
+                                                                       "corretta": {"type": "INTEGER"}, "spiegazione": S_STR},
+                                       "required": ["domanda", "opzioni", "corretta", "spiegazione"]}},
+    "pillola": {"type": "OBJECT", "properties": {"titolo": S_STR, "testo": S_STR, "termine": S_STR}}},
+    "required": ["posts"]}
+SCHEMA_CRESCI = {"type": "OBJECT", "properties": {"scelti": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+    "idx": {"type": "INTEGER"}, "titolo": S_STR, "idea": S_STR, "punti": {"type": "ARRAY", "items": S_STR}, "perche": S_STR, "livello": S_STR},
+    "required": ["idx", "titolo", "idea", "punti", "perche", "livello"]}}}, "required": ["scelti"]}
 
 
 EDITOR = """Sei il caporedattore di "Pulse", un feed personale per un family office manager italiano esperto (trust, successioni, fiscalità patrimoniale, mercati, macroeconomia).
@@ -323,11 +367,21 @@ def resolve_feed(c, cache):
             m = (re.search(r'"externalId":"(UC[\w-]{22})"', r.text) or re.search(r'youtube\.com/channel/(UC[\w-]{22})', r.text)
                  or re.search(r'"channelId":"(UC[\w-]{22})"', r.text))
             if not m:
-                return None, f"canale non trovato ({r.status_code})"
+                q = c.get("cerca") or c["nome"]
+                r2 = requests.get("https://www.youtube.com/results", params={"search_query": q, "sp": "EgIQAg%3D%3D"}, headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.8"},
+                                  cookies={"CONSENT": "YES+cb", "SOCS": "CAI"}, timeout=25)
+                m2 = re.search(r'"channelRenderer":\{"channelId":"(UC[\w-]{22})","title":\{"simpleText":"([^"]+)"', r2.text)
+                if not m2 or not (tokens(m2.group(2)) & tokens(c["nome"])):
+                    return None, f"canale non trovato ({r.status_code})"
+                m = m2
             feed_url = "https://www.youtube.com/feeds/videos.xml?channel_id=" + m.group(1)
         else:
-            r = requests.get("https://itunes.apple.com/search", params={"term": c["podcast"], "media": "podcast", "entity": "podcast", "limit": 8}, timeout=25)
-            res = [x for x in r.json().get("results", []) if x.get("feedUrl")]
+            res = []
+            for term in [c["podcast"], c.get("cerca") or c["nome"]]:
+                r = requests.get("https://itunes.apple.com/search", params={"term": term, "media": "podcast", "entity": "podcast", "limit": 8}, timeout=25)
+                res = [x for x in r.json().get("results", []) if x.get("feedUrl")]
+                if res:
+                    break
             want = c["podcast"].lower()
             best = next((x for x in res if x.get("collectionName", "").lower() == want), None) or \
                 next((x for x in res if want in x.get("collectionName", "").lower()), None) or (res[0] if res else None)
@@ -367,7 +421,7 @@ def fetch_creator(args):
                 continue
             tp = e.get("published_parsed") or e.get("updated_parsed")
             dt = datetime(*tp[:6], tzinfo=timezone.utc) if tp else None
-            if not dt or NOW - dt > timedelta(days=10):
+            if not dt or NOW - dt > timedelta(days=21):
                 continue
             kind = "video" if c.get("yt") else ("podcast" if c.get("podcast") else "articolo")
             audio = None
@@ -433,7 +487,7 @@ def run_cresci(feed, seen, cache):
     if cand and GEMINI_KEY:
         lines = [json.dumps({"idx": i, "tipo": it["kind"], "creator": it["creator"], "lingua": it["lingua"], "titolo": it["title"], "descrizione": it["desc"][:600]}, ensure_ascii=False)
                  for i, it in enumerate(cand)]
-        ai = gemini(CRESCI_PROMPT.format(n=CRESCI_PER_RUN, items="\n".join(lines)))
+        ai = gemini(CRESCI_PROMPT.format(n=CRESCI_PER_RUN, items="\n".join(lines)), SCHEMA_CRESCI)
         if ai is None:
             CRESCI_LOG.append("AI non disponibile, riprovo al prossimo giro")
             return status
@@ -509,7 +563,7 @@ def main():
                                      "titolo": l["title"], "sommario": l["summary"][:450]}, ensure_ascii=False))
         prompt = EDITOR.format(n=NEW_PER_RUN, items="\n".join(lines),
                                extra=EXTRA_DAILY if need_daily else "", extra_schema=EXTRA_SCHEMA if need_daily else "")
-        ai = gemini(prompt)
+        ai = gemini(prompt, SCHEMA_NEWS)
 
     if ai and isinstance(ai.get("posts"), list):
         for p in ai["posts"][:NEW_PER_RUN]:
