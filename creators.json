@@ -1,0 +1,66 @@
+{
+  "_nota": "Lista dei creator di Cresci. 'yt' = handle YouTube (con @), 'podcast' = nome esatto del podcast (cercato su Apple Podcasts), 'rss' = feed diretto. Per togliere qualcuno basta cancellare la riga.",
+  "categorie": {
+    "finanza": "Finanza e patrimonio",
+    "psicologia": "Psicologia e decisioni",
+    "marketing": "Marketing e vendita",
+    "leadership": "Leadership e negoziazione",
+    "crescita": "Produttività e crescita",
+    "tech": "AI e tecnologia",
+    "mondo": "Storia e geopolitica"
+  },
+  "creator": [
+    {"nome": "Ben Felix", "cat": "finanza", "yt": "@BenFelixCSI", "lingua": "en"},
+    {"nome": "Patrick Boyle", "cat": "finanza", "yt": "@PBoyle", "lingua": "en"},
+    {"nome": "The Plain Bagel", "cat": "finanza", "yt": "@ThePlainBagel", "lingua": "en"},
+    {"nome": "Money & Macro", "cat": "finanza", "yt": "@MoneyMacro", "lingua": "en"},
+    {"nome": "Aswath Damodaran", "cat": "finanza", "yt": "@AswathDamodaranonValuation", "lingua": "en"},
+    {"nome": "The Compound", "cat": "finanza", "yt": "@TheCompoundNews", "lingua": "en"},
+    {"nome": "Mr. RIP", "cat": "finanza", "yt": "@MrRIP", "lingua": "it"},
+    {"nome": "Paolo Coletti", "cat": "finanza", "yt": "@paolocoletti", "lingua": "it"},
+    {"nome": "Starting Finance", "cat": "finanza", "yt": "@StartingFinance", "lingua": "it"},
+    {"nome": "Rational Reminder", "cat": "finanza", "podcast": "The Rational Reminder Podcast", "lingua": "en"},
+    {"nome": "Odd Lots (Bloomberg)", "cat": "finanza", "podcast": "Odd Lots", "lingua": "en"},
+    {"nome": "Masters in Business", "cat": "finanza", "podcast": "Masters in Business", "lingua": "en"},
+    {"nome": "Invest Like the Best", "cat": "finanza", "podcast": "Invest Like the Best with Patrick O'Shaughnessy", "lingua": "en"},
+    {"nome": "Planet Money", "cat": "finanza", "podcast": "Planet Money", "lingua": "en"},
+    {"nome": "Freakonomics Radio", "cat": "finanza", "podcast": "Freakonomics Radio", "lingua": "en"},
+
+    {"nome": "Hidden Brain", "cat": "psicologia", "podcast": "Hidden Brain", "lingua": "en"},
+    {"nome": "Choiceology (Katy Milkman)", "cat": "psicologia", "podcast": "Choiceology with Katy Milkman", "lingua": "en"},
+    {"nome": "Huberman Lab", "cat": "psicologia", "yt": "@hubermanlab", "lingua": "en"},
+    {"nome": "The School of Life", "cat": "psicologia", "yt": "@theschooloflifetv", "lingua": "en"},
+    {"nome": "Big Think", "cat": "psicologia", "yt": "@bigthink", "lingua": "en"},
+    {"nome": "Rick DuFer", "cat": "psicologia", "yt": "@RickDuFer", "lingua": "it"},
+
+    {"nome": "Seth Godin", "cat": "marketing", "rss": "https://seths.blog/feed/", "lingua": "en"},
+    {"nome": "Marketing Against the Grain", "cat": "marketing", "podcast": "Marketing Against the Grain", "lingua": "en"},
+    {"nome": "Alex Hormozi", "cat": "marketing", "yt": "@AlexHormozi", "lingua": "en"},
+    {"nome": "The Futur (Chris Do)", "cat": "marketing", "yt": "@thefutur", "lingua": "en"},
+    {"nome": "Marco Montemagno", "cat": "marketing", "yt": "@MarcoMontemagno", "lingua": "it"},
+    {"nome": "Lenny's Podcast", "cat": "marketing", "podcast": "Lenny's Podcast: Product | Career | Growth", "lingua": "en"},
+
+    {"nome": "The Knowledge Project", "cat": "leadership", "podcast": "The Knowledge Project", "lingua": "en"},
+    {"nome": "HBR IdeaCast", "cat": "leadership", "podcast": "HBR IdeaCast", "lingua": "en"},
+    {"nome": "WorkLife (Adam Grant)", "cat": "leadership", "podcast": "WorkLife with Adam Grant", "lingua": "en"},
+    {"nome": "Simon Sinek", "cat": "leadership", "yt": "@simonsinek", "lingua": "en"},
+    {"nome": "Founders (David Senra)", "cat": "leadership", "podcast": "Founders", "lingua": "en"},
+    {"nome": "The Tim Ferriss Show", "cat": "leadership", "podcast": "The Tim Ferriss Show", "lingua": "en"},
+
+    {"nome": "Ali Abdaal", "cat": "crescita", "yt": "@aliabdaal", "lingua": "en"},
+    {"nome": "Cal Newport (Deep Questions)", "cat": "crescita", "podcast": "Deep Questions with Cal Newport", "lingua": "en"},
+    {"nome": "TED", "cat": "crescita", "yt": "@TED", "lingua": "en"},
+    {"nome": "Farnam Street", "cat": "crescita", "rss": "https://fs.blog/feed/", "lingua": "en"},
+
+    {"nome": "AI Explained", "cat": "tech", "yt": "@aiexplained-official", "lingua": "en"},
+    {"nome": "Andrej Karpathy", "cat": "tech", "yt": "@AndrejKarpathy", "lingua": "en"},
+    {"nome": "Hard Fork (NYT)", "cat": "tech", "podcast": "Hard Fork", "lingua": "en"},
+    {"nome": "Two Minute Papers", "cat": "tech", "yt": "@TwoMinutePapers", "lingua": "en"},
+
+    {"nome": "Nova Lectio", "cat": "mondo", "yt": "@NovaLectio", "lingua": "it"},
+    {"nome": "Caspian Report", "cat": "mondo", "yt": "@CaspianReport", "lingua": "en"},
+    {"nome": "Globo (Il Post)", "cat": "mondo", "podcast": "Globo", "lingua": "it"},
+    {"nome": "Il Mondo (Internazionale)", "cat": "mondo", "podcast": "Il Mondo", "lingua": "it"},
+    {"nome": "Morning (Il Post)", "cat": "mondo", "podcast": "Morning", "lingua": "it"}
+  ]
+}

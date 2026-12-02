@@ -300,10 +300,170 @@ def market_data():
     return out
 
 
+
+# ---------------------------------------------------------------- CRESCI
+CREATORS_FILE = ROOT / "creators.json"
+CRESCI_KEEP_DAYS = 14
+CRESCI_MAX = 220
+CRESCI_PER_RUN = int(os.environ.get("PULSE_CRESCI_PER_RUN", "10"))
+CRESCI_LOG = []
+
+
+def resolve_feed(c, cache):
+    key = c.get("yt") or c.get("podcast") or c.get("rss")
+    if c.get("rss"):
+        return c["rss"], None
+    hit = cache.get(key)
+    if hit and hit.get("feed"):
+        return hit["feed"], None
+    try:
+        if c.get("yt"):
+            r = requests.get("https://www.youtube.com/" + c["yt"], headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.8"},
+                             cookies={"CONSENT": "YES+cb", "SOCS": "CAI"}, timeout=25)
+            m = (re.search(r'"externalId":"(UC[\w-]{22})"', r.text) or re.search(r'youtube\.com/channel/(UC[\w-]{22})', r.text)
+                 or re.search(r'"channelId":"(UC[\w-]{22})"', r.text))
+            if not m:
+                return None, f"canale non trovato ({r.status_code})"
+            feed_url = "https://www.youtube.com/feeds/videos.xml?channel_id=" + m.group(1)
+        else:
+            r = requests.get("https://itunes.apple.com/search", params={"term": c["podcast"], "media": "podcast", "entity": "podcast", "limit": 8}, timeout=25)
+            res = [x for x in r.json().get("results", []) if x.get("feedUrl")]
+            want = c["podcast"].lower()
+            best = next((x for x in res if x.get("collectionName", "").lower() == want), None) or \
+                next((x for x in res if want in x.get("collectionName", "").lower()), None) or (res[0] if res else None)
+            if not best:
+                return None, "podcast non trovato"
+            feed_url = best["feedUrl"]
+        cache[key] = {"feed": feed_url, "t": NOW.timestamp()}
+        return feed_url, None
+    except Exception as ex:
+        return None, str(ex)[:120]
+
+
+def parse_dur(v):
+    if not v:
+        return None
+    try:
+        parts = [int(float(x)) for x in str(v).split(":")]
+        sec = parts[0] if len(parts) == 1 else (parts[-3] * 3600 if len(parts) == 3 else 0) + parts[-2] * 60 + parts[-1]
+        return f"{max(1, round(sec / 60))} min" if sec else None
+    except Exception:
+        return None
+
+
+def fetch_creator(args):
+    c, cache = args
+    url, err = resolve_feed(c, cache)
+    name = c["nome"]
+    if not url:
+        return name, [], {"ok": False, "error": err}
+    try:
+        r = get(url)
+        fp = feedparser.parse(r.content)
+        out = []
+        for e in fp.entries[:15]:
+            link = e.get("link", "")
+            if "/shorts/" in link:
+                continue
+            tp = e.get("published_parsed") or e.get("updated_parsed")
+            dt = datetime(*tp[:6], tzinfo=timezone.utc) if tp else None
+            if not dt or NOW - dt > timedelta(days=10):
+                continue
+            kind = "video" if c.get("yt") else ("podcast" if c.get("podcast") else "articolo")
+            audio = None
+            if kind == "podcast":
+                for enc in e.get("enclosures", []) or []:
+                    if "audio" in (enc.get("type") or "") or (enc.get("href") or "").split("?")[0].endswith(".mp3"):
+                        audio = enc.get("href")
+                        break
+            vid = e.get("yt_videoid")
+            thumb = None
+            if vid:
+                thumb = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+            elif e.get("image") and isinstance(e.get("image"), dict):
+                thumb = e["image"].get("href")
+            desc = clean(e.get("summary") or e.get("description") or (e.get("media_description") or ""), 900)
+            out.append({"creator": name, "cat": c["cat"], "lingua": c.get("lingua", "en"), "kind": kind, "title": clean(e.get("title"), 200),
+                        "desc": desc, "url": link, "vid": vid, "audio": audio, "thumb": thumb, "durata": parse_dur(e.get("itunes_duration")),
+                        "time": dt.isoformat()})
+            if len(out) >= 2:
+                break
+        return name, out, {"ok": True, "items": len(out)}
+    except Exception as ex:
+        return name, [], {"ok": False, "error": str(ex)[:120]}
+
+
+CRESCI_PROMPT = """Sei il curatore di "Cresci", la sezione di crescita personale e professionale di un'app per un family office manager italiano esperto.
+Ricevi contenuti appena pubblicati da creator selezionati (video, podcast, articoli) con titolo e descrizione.
+
+COMPITO
+1. Scegli al massimo {n} contenuti ad ALTO VALORE: che insegnano qualcosa di concreto e duraturo su finanza, patrimonio, psicologia e decisioni, marketing, leadership, negoziazione, produttività, AI, geopolitica.
+2. SCARTA: promozioni e sponsor, annunci, trailer, Q&A generici, motivazione vuota, reaction, gossip, clickbait senza sostanza, cronaca spicciola, contenuti per principianti assoluti su temi che un professionista conosce già.
+3. Meglio pochi e ottimi che tanti e mediocri: se nessuno vale, restituisci una lista vuota.
+
+PER OGNI CONTENUTO SCELTO, in ITALIANO:
+- "titolo": titolo tradotto e reso chiaro (max 90 car.)
+- "idea": l'idea centrale in una frase forte (max 110 car.)
+- "punti": 2 o 3 punti su cosa si impara (max 120 car. ciascuno). Usa SOLO ciò che emerge da titolo e descrizione: se la descrizione è povera, scrivi di cosa parla senza inventare tesi o dati.
+- "perche": perché vale il tuo tempo (max 150 car.)
+- "livello": "base", "intermedio" o "avanzato"
+
+Rispondi SOLO con JSON: {{"scelti":[{{"idx":0,"titolo":"","idea":"","punti":["",""],"perche":"","livello":""}}]}}
+
+CONTENUTI
+{items}
+"""
+
+
+def run_cresci(feed, seen, cache):
+    try:
+        cfg = json.loads(CREATORS_FILE.read_text(encoding="utf-8"))
+    except Exception as ex:
+        CRESCI_LOG.append(f"creators.json non leggibile: {ex}")
+        return {}
+    feed["cresci_cat"] = cfg.get("categorie", {})
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        res = list(ex.map(fetch_creator, [(c, cache) for c in cfg.get("creator", [])]))
+    status = {name: st for name, _, st in res}
+    items = [it for _, its, _ in res for it in its if "c" + h(it["url"]) not in seen]
+    items.sort(key=lambda x: x["time"], reverse=True)
+    cand = items[:40]
+    CRESCI_LOG.append(f"creator ok {sum(1 for s in status.values() if s['ok'])}/{len(status)}, contenuti nuovi {len(items)}")
+    new = []
+    if cand and GEMINI_KEY:
+        lines = [json.dumps({"idx": i, "tipo": it["kind"], "creator": it["creator"], "lingua": it["lingua"], "titolo": it["title"], "descrizione": it["desc"][:600]}, ensure_ascii=False)
+                 for i, it in enumerate(cand)]
+        ai = gemini(CRESCI_PROMPT.format(n=CRESCI_PER_RUN, items="\n".join(lines)))
+        if ai is None:
+            CRESCI_LOG.append("AI non disponibile, riprovo al prossimo giro")
+            return status
+        for sel in (ai.get("scelti") or [])[:CRESCI_PER_RUN]:
+            try:
+                it = cand[int(sel["idx"])]
+            except Exception:
+                continue
+            new.append({"id": "c" + h(it["url"]), "cat": it["cat"], "kind": it["kind"], "creator": it["creator"], "lingua": it["lingua"],
+                        "url": it["url"], "vid": it["vid"], "audio": it["audio"], "thumb": it["thumb"], "durata": it["durata"], "time": it["time"],
+                        "titolo": clean(sel.get("titolo"), 120) or it["title"], "orig": it["title"], "idea": clean(sel.get("idea"), 140),
+                        "punti": [clean(x, 150) for x in (sel.get("punti") or [])[:3] if x], "perche": clean(sel.get("perche"), 180),
+                        "livello": sel.get("livello") if sel.get("livello") in ("base", "intermedio", "avanzato") else "intermedio"})
+    for it in cand:
+        seen["c" + h(it["url"])] = NOW.timestamp()
+    keep_from = NOW - timedelta(days=CRESCI_KEEP_DAYS)
+    ids = {x["id"] for x in new}
+    old = [x for x in feed.get("cresci", []) if x["id"] not in ids and datetime.fromisoformat(x["time"]) > keep_from]
+    allc = sorted(new + old, key=lambda x: x["time"], reverse=True)[:CRESCI_MAX]
+    feed["cresci"] = allc
+    CRESCI_LOG.append(f"cresci: {len(new)} nuovi, {len(allc)} totali")
+    log(CRESCI_LOG[-1])
+    return status
+
+
 def main():
     DATA.mkdir(exist_ok=True)
     feed = load(FEED, {"posts": [], "quiz": [], "pillole": []})
     seen = load(SEEN, {})
+    ccache = seen.pop("__creators__", {}) if isinstance(seen.get("__creators__"), dict) else {}
     cutoff = (NOW - timedelta(days=7)).timestamp()
     seen = {k: v for k, v in seen.items() if v > cutoff}
 
@@ -403,6 +563,11 @@ def main():
     feed["posts"] = posts[:MAX_POSTS]
     feed["quiz"] = feed.get("quiz", [])[-30:]
     feed["pillole"] = feed.get("pillole", [])[-14:]
+    try:
+        cstatus = run_cresci(feed, seen, ccache)
+    except Exception as ex:
+        cstatus = {}
+        CRESCI_LOG.append(f"errore cresci: {str(ex)[:200]}")
     m = market_data()
     if m:
         feed["mercati"] = m
@@ -413,8 +578,9 @@ def main():
     feed["ai_log"] = AI_LOG[-8:]
 
     FEED.write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
+    seen["__creators__"] = ccache
     SEEN.write_text(json.dumps(seen), encoding="utf-8")
-    STATUS.write_text(json.dumps({"updated": NOW.isoformat(), "ai_log": AI_LOG, "sources": status}, ensure_ascii=False, indent=1), encoding="utf-8")
+    STATUS.write_text(json.dumps({"updated": NOW.isoformat(), "ai_log": AI_LOG, "cresci_log": CRESCI_LOG, "creators": cstatus, "sources": status}, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"nuovi post {len(new_posts)}, totale {len(feed['posts'])}")
 
 
