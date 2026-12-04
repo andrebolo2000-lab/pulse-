@@ -592,7 +592,7 @@ def main():
         if need_daily and isinstance(ai.get("pillola"), dict) and ai["pillola"].get("testo"):
             pl = ai["pillola"]
             feed.setdefault("pillole", []).append({"id": "p" + h(today), "day": today, "titolo": clean(pl.get("titolo"), 90), "testo": clean(pl.get("testo"), 520), "termine": clean(pl.get("termine"), 40)})
-    elif cand:
+    elif cand and (not GEMINI_KEY or not any(p.get("ai") for p in feed["posts"])):
         log("modalità semplice (senza AI)")
         picks = [g for g in cand if g["lead"]["tier"] != "community" and (g["lead"].get("direct") or trusted(g["lead"]))][:NEW_PER_RUN]
         for g in picks:
@@ -605,9 +605,12 @@ def main():
                 "cap": "", "orig_title": l["title"], "ai": False,
             })
 
-    for g in cand:
-        for it in g["items"]:
-            seen[h(it["link"])] = NOW.timestamp()
+    if new_posts or not GEMINI_KEY:
+        for g in cand:
+            for it in g["items"]:
+                seen[h(it["link"])] = NOW.timestamp()
+    elif cand:
+        log("AI non disponibile: le notizie restano in coda per il prossimo giro")
 
     keep_from = NOW - timedelta(days=KEEP_DAYS)
     ids = {p["id"] for p in new_posts}
