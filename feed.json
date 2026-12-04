@@ -1,244 +1,343 @@
 {
  "posts": [
   {
-   "id": "4d12c17db1befde4",
+   "id": "b557be1996db6bad",
    "t": "macro",
-   "time": "2026-12-04T09:45:05+00:00",
-   "tier": "ufficiale",
-   "src": "European Central Bank",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHRIczdfa25ZcGlvLU5wWDBpZWZ0LWpHbGJiX1BfcVFFd0FPVkQzcE5iV2JvRk9TSFhTOVRKMlMxR2xDdHI2WjQzd2l0UGxRd2tucE5XaE1RT3MtNGhyNFcycWtKTXpOUXU5SnFuZ0VzQ1JBRUduTlZEai14WFp1TkVrLWt2UERSX1E?oc=5",
-   "conferme": [
-    "European Central Bank"
-   ],
-   "links": [
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHRIczdfa25ZcGlvLU5wWDBpZWZ0LWpHbGJiX1BfcVFFd0FPVkQzcE5iV2JvRk9TSFhTOVRKMlMxR2xDdHI2WjQzd2l0UGxRd2tucE5XaE1RT3MtNGhyNFcycWtKTXpOUXU5SnFuZ0VzQ1JBRUduTlZEai14WFp1TkVrLWt2UERSX1E?oc=5"
-    }
-   ],
-   "big": "Macro",
-   "kick": "European Central Bank",
-   "title": "The AI opportunity for the euro area and the ECB",
-   "cosa": "The AI opportunity for the euro area and the ECB European Central Bank",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "The AI opportunity for the euro area and the ECB",
-   "ai": false
-  },
-  {
-   "id": "5cfffe7b2a68b282",
-   "t": "mercati",
-   "time": "2026-12-04T09:38:21+00:00",
+   "time": "2026-12-04T15:16:02+00:00",
    "tier": "testata",
    "src": "Money.it",
-   "url": "https://www.money.it/ccnl-studi-professionali-rinnovo-aumento-201-euro-ipca",
+   "url": "https://www.money.it/payroll-usa-novembre-persi-6000-posti-lavoro-prima-della-fed",
    "conferme": [
     "Money.it"
    ],
    "links": [
     {
      "s": "Money.it",
-     "u": "https://www.money.it/ccnl-studi-professionali-rinnovo-aumento-201-euro-ipca"
+     "u": "https://www.money.it/payroll-usa-novembre-persi-6000-posti-lavoro-prima-della-fed"
     }
    ],
-   "big": "Mercati",
-   "kick": "Money.it",
-   "title": "CCNL studi professionali, firmata l'ipotesi di rinnovo: 201 euro di aumento e stipendi agganciati all'inflazione",
-   "cosa": "Confprofessioni e Filcams, Fisascat e Uiltucs hanno firmato l'ipotesi di rinnovo del CCNL studi professionali: 201 euro al terzo livello in quattro tranche dal 2027, clausola IPCA, welfare e maggiorazioni. Cosa cambia e quando. - Diritto del lavoro / Busta paga , Stipendio , Contratto , Sindacati",
-   "perche": "",
+   "big": "-6.000",
+   "kick": "Buste paga USA",
+   "title": "USA: a sorpresa persi 6.000 posti a novembre prima della Fed",
+   "cosa": "Il BLS registra un calo inatteso di 6.000 posti di lavoro a novembre a fronte di stime per circa +90.000. Il tasso di disoccupazione si attesta al 4,0% con salari a +0,2%, alla vigilia della riunione Fomc dell'8-9 dicembre.",
+   "perche": "I dati sul mercato del lavoro incidono direttamente sulle scelte della Federal Reserve sui tassi, influenzando le valutazioni di liquidità, valute e portafogli obbligazionari globali.",
    "concetto": {
-    "termine": "",
+    "termine": "Non Farm Payrolls (NFP e occupazione USA, escluso ",
     "spiegazione": ""
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "CCNL studi professionali, firmata l'ipotesi di rinnovo: 201 euro di aumento e stipendi agganciati all'inflazione",
-   "ai": false
+   "impatto": "alto",
+   "cap": "Mercato del lavoro USA inaspettatamente debole a novembre: riflettori puntati sul FOMC.",
+   "orig_title": "Usa, a sorpresa persi 6.000 posti di lavoro a novembre prima della Fed",
+   "ai": true
   },
   {
-   "id": "c7bf13f58e875348",
-   "t": "mercati",
-   "time": "2026-12-04T09:31:28+00:00",
+   "id": "d3c459f7f601477e",
+   "t": "legale",
+   "time": "2026-12-04T15:02:42+00:00",
    "tier": "testata",
-   "src": "Bluerating",
-   "url": "https://www.bluerating.com/mercati/882631/forex-euro-dollaro-la-discesa-non-e-ancora-al-capolinea",
+   "src": "Informazione Fiscale",
+   "url": "https://www.informazionefiscale.it/delega-agenzia-delle-entrate-servizi-scadenza-2027-fatturazione-cassetto-fiscale",
    "conferme": [
-    "Bluerating"
+    "Informazione Fiscale"
    ],
    "links": [
     {
-     "s": "Bluerating",
-     "u": "https://www.bluerating.com/mercati/882631/forex-euro-dollaro-la-discesa-non-e-ancora-al-capolinea"
+     "s": "Informazione Fiscale",
+     "u": "https://www.informazionefiscale.it/delega-agenzia-delle-entrate-servizi-scadenza-2027-fatturazione-cassetto-fiscale"
     }
    ],
-   "big": "10%",
-   "kick": "Bluerating",
-   "title": "Forex, Euro/Dollaro: la discesa non è ancora al capolinea",
-   "cosa": "Il cambio tra Euro e Dollaro Usa (Eur/Usd) è sceso dai massimi dello scorso 27 gennaio di oltre il 10% portando i corsi su un importante supporto statico posto in zona 1,090. Il raggiungimento di questa zona, carica di ordini in acquisto, mi ha portato a prevedere un possibile rimbalzo dato dagli estremi degli oscillat",
-   "perche": "",
+   "big": "Entrate",
+   "kick": "Servizi telematici",
+   "title": "Fisco: nuova procedura unica e revoca delle vecchie deleghe",
+   "cosa": "L'Agenzia delle Entrate e della Riscossione introduce una procedura unificata per la gestione delle deleghe digitali, mandando in pensione le vecchie autorizzazioni per cassetto fiscale e fatturazione elettronica.",
+   "perche": "I family office e gli studi professionali che gestiscono per conto dei clienti gli adempimenti e il cassetto fiscale devono aggiornare tempestivamente i mandati telematici per evitare blocchi operativi.",
    "concetto": {
-    "termine": "",
+    "termine": "Cassetto fiscale (Piattaforma telematica dell'Agen",
     "spiegazione": ""
    },
    "impatto": "medio",
-   "cap": "",
-   "orig_title": "Forex, Euro/Dollaro: la discesa non è ancora al capolinea",
-   "ai": false
+   "cap": "Aggiornamento necessario per le deleghe del cassetto fiscale con la nuova procedura unica.",
+   "orig_title": "Dalla fatturazione elettronica al cassetto fiscale, deleghe in scadenza a inizio anno",
+   "ai": true
   },
   {
-   "id": "997a151615027dfc",
-   "t": "mercati",
-   "time": "2026-12-04T09:20:40+00:00",
+   "id": "be4038f09cd7152d",
+   "t": "macro",
+   "time": "2026-12-04T14:57:16+00:00",
    "tier": "testata",
    "src": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-leuropa-debole-con-nuova-caduta-del-tech-lente-sul_bd7d6fe7-12bb-4b40-938a-bea4615ae535.html",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/nagel-alla-prossima-riunione-bce-entrera-in-territorio-piu-restrittivo_b5fd15ce-24bf-4705-8f2b-177c2b4da2d4.html",
    "conferme": [
     "ANSA Economia"
    ],
    "links": [
     {
      "s": "ANSA Economia",
-     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-leuropa-debole-con-nuova-caduta-del-tech-lente-sul_bd7d6fe7-12bb-4b40-938a-bea4615ae535.html"
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/04/nagel-alla-prossima-riunione-bce-entrera-in-territorio-piu-restrittivo_b5fd15ce-24bf-4705-8f2b-177c2b4da2d4.html"
     }
    ],
-   "big": "Mercati",
-   "kick": "ANSA Economia",
-   "title": "Borsa: l'Europa debole con nuova caduta del tech, lente sul lavoro Usa",
-   "cosa": "Vendite sul petrolio e il gas. Bitcoin su quota 50.900 dollari",
-   "perche": "",
+   "big": "BCE",
+   "kick": "Politica monetaria",
+   "title": "Nagel: la BCE entrerà in territorio più restrittivo",
+   "cosa": "Secondo Nagel, alla prossima riunione la Banca Centrale Europea entrerà in un'area ancora più restrittiva, sottolineando che i tassi d'interesse supportano il contenimento dell'inflazione, pur non incidendo direttamente sui costi energetici.",
+   "perche": "L'ulteriore stretta monetaria europea determina un rialzo del costo del credito e incide sui rendimenti governativi e corporate dell'area euro, cruciali per la gestione della liquidità.",
    "concetto": {
-    "termine": "",
+    "termine": "Politica monetaria restrittiva (Strategia di aumen",
     "spiegazione": ""
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Borsa: l'Europa debole con nuova caduta del tech, lente sul lavoro Usa",
-   "ai": false
+   "impatto": "alto",
+   "cap": "Nagel preannuncia una BCE ancora più restrittiva sui tassi per piegare l'inflazione.",
+   "orig_title": "Nagel, alla prossima riunione Bce entrerà in territorio più restrittivo",
+   "ai": true
   },
   {
-   "id": "565019ed8706876e",
-   "t": "mercati",
-   "time": "2026-12-04T09:16:42+00:00",
+   "id": "bbba7e18ecfd0c69",
+   "t": "patrimonio",
+   "time": "2026-12-04T14:42:16+00:00",
    "tier": "testata",
    "src": "Money.it",
-   "url": "https://www.money.it/anthropic-entra-nel-nasdaq-100-dal-21-dicembre-cosa-cambia-per-chi-investe-e-per-chi-ha-un-etf",
+   "url": "https://www.money.it/credito-imposta-prima-casa-cessione-quote-nuda-proprieta-risposta-237-2026",
    "conferme": [
     "Money.it"
    ],
    "links": [
     {
      "s": "Money.it",
-     "u": "https://www.money.it/anthropic-entra-nel-nasdaq-100-dal-21-dicembre-cosa-cambia-per-chi-investe-e-per-chi-ha-un-etf"
+     "u": "https://www.money.it/credito-imposta-prima-casa-cessione-quote-nuda-proprieta-risposta-237-2026"
     }
    ],
-   "big": "Mercati",
-   "kick": "Money.it",
-   "title": "Anthropic entra nel Nasdaq-100 dal 21 dicembre. Cosa cambia per chi investe e per chi ha un ETF?",
-   "cosa": "Anthropic entra nel Nasdaq-100 il 21 dicembre grazie alla regola Fast Entry. Gli acquisti stimati dei fondi, il peso nell'indice e cosa cambia per chi ha un ETF. - Borsa USA / ETF , IPO , Investimenti , Nasdaq , Anthropic",
-   "perche": "",
+   "big": "Risp. 237",
+   "kick": "Agevolazioni prima casa",
+   "title": "Cessione prima casa a quote: credito d'imposta proporzionale",
+   "cosa": "L'Agenzia delle Entrate, con la risposta 237/2026, ha chiarito che in caso di vendita frazionata in anni differenti il termine annuale per il riacquisto va verificato per ogni singola cessione, confermando l'applicazione anche alla nuda proprietà.",
+   "perche": "Rilevante per la pianificazione immobiliare familiare e i passaggi generazionali: evita la decadenza dalle agevolazioni prima casa nelle dismissioni progressive di quote di immobili.",
    "concetto": {
-    "termine": "",
+    "termine": "Nuda proprietà (Diritto reale di proprietà su un b",
     "spiegazione": ""
    },
    "impatto": "medio",
-   "cap": "",
-   "orig_title": "Anthropic entra nel Nasdaq-100 dal 21 dicembre. Cosa cambia per chi investe e per chi ha un ETF?",
-   "ai": false
+   "cap": "Chiarimenti delle Entrate sul credito prima casa per cessioni a quote e nuda proprietà.",
+   "orig_title": "Prima casa ceduta a quote in anni diversi: il credito d'imposta spetta solo pro quota",
+   "ai": true
   },
   {
-   "id": "2b3b50ca45d62114",
-   "t": "legale",
-   "time": "2026-12-04T08:12:36+00:00",
+   "id": "5038d1fbc82293fe",
+   "t": "macro",
+   "time": "2026-12-04T13:54:20+00:00",
    "tier": "testata",
-   "src": "Ipsoa",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcDltRzBWZEhZeFQtcTRVS2lFQ3lwS3FlQnRJZHJVWWlfei04TkV3TDFUaWNRSkhLVVNPZ3FyaTZXY0pBdGxhZWJ5d2k3UDBaTVFycGdnSlVOVmE4bHkwTzRkRVBuWXJybGdXUVVkTWxEN3ZpUHkyZkphWXpFYVVwaS1SRTE5R2pNYmVyV1RIcl9aakk0REFTVk4zcXRGamVhb012aGRrM2pJQVBlUnl3?oc=5",
+   "src": "Money.it",
+   "url": "https://www.money.it/fed-rialzo-tassi-9-dicembre-amundi-50-punti-base-due-riunioni",
    "conferme": [
-    "Ipsoa"
+    "Money.it"
    ],
    "links": [
     {
-     "s": "Ipsoa",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcDltRzBWZEhZeFQtcTRVS2lFQ3lwS3FlQnRJZHJVWWlfei04TkV3TDFUaWNRSkhLVVNPZ3FyaTZXY0pBdGxhZWJ5d2k3UDBaTVFycGdnSlVOVmE4bHkwTzRkRVBuWXJybGdXUVVkTWxEN3ZpUHkyZkphWXpFYVVwaS1SRTE5R2pNYmVyV1RIcl9aakk0REFTVk4zcXRGamVhb012aGRrM2pJQVBlUnl3?oc=5"
+     "s": "Money.it",
+     "u": "https://www.money.it/fed-rialzo-tassi-9-dicembre-amundi-50-punti-base-due-riunioni"
     }
    ],
-   "big": "Diritto",
-   "kick": "Ipsoa",
-   "title": "Riforma fiscale: il decreto correttivo dei Testi Unici è definitivo",
-   "cosa": "Riforma fiscale: il decreto correttivo dei Testi Unici è definitivo Ipsoa",
-   "perche": "",
+   "big": "+50 pb",
+   "kick": "Previsioni tassi USA",
+   "title": "Per Amundi necessari almeno 50 pb di rialzi Fed",
+   "cosa": "Secondo Alessia Berardi di Amundi, dopo la riunione FOMC del 9 dicembre la Federal Reserve dovrà varare almeno 50 punti base di rialzi nell'arco di due meeting per contrastare le dinamiche inflattive.",
+   "perche": "Una traiettoria di rialzo più aggressiva delle attese sostiene il dollaro e deprime le valutazioni dei bond a lunga scadenza, suggerendo prudenza sulla duration.",
    "concetto": {
-    "termine": "",
+    "termine": "Punto base (Unità di misura finanziaria corrispond",
     "spiegazione": ""
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Riforma fiscale: il decreto correttivo dei Testi Unici è definitivo",
-   "ai": false
+   "impatto": "alto",
+   "cap": "Amundi stima almeno 50 punti base di rialzi della Federal Reserve nelle prossime riunioni.",
+   "orig_title": "Fed, per Amundi almeno 50 punti base di rialzi in due riunioni",
+   "ai": true
   },
   {
-   "id": "93ba3fb82a99592f",
+   "id": "b0ba67881691bb7a",
    "t": "mercati",
-   "time": "2026-12-04T08:07:00+00:00",
+   "time": "2026-12-04T13:31:00+00:00",
    "tier": "testata",
-   "src": "Milano Finanza",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGZRdDhnNkk2OU43MVZ3MEI2RDRKbURCRWNFeDFwa0dlN3hnSHhielF6QnBFMUFHTU93ZHRrWks0QURNSG4zV2JFUjM0V1d2eUhBRjFNMTE5bXhZakxGdEpsQ3hybGNKSWZ6RV9MVTVLcFd0TGVRSzlHMTgzZXlfZDFNYnV3TlA4LTdaU0d5eWswbWFyaGozODg2TEUzMDBiRXpHb1ZlMDhDUm1V?oc=5",
+   "src": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
    "conferme": [
-    "Milano Finanza"
+    "MarketWatch"
    ],
    "links": [
     {
-     "s": "Milano Finanza",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGZRdDhnNkk2OU43MVZ3MEI2RDRKbURCRWNFeDFwa0dlN3hnSHhielF6QnBFMUFHTU93ZHRrWks0QURNSG4zV2JFUjM0V1d2eUhBRjFNMTE5bXhZakxGdEpsQ3hybGNKSWZ6RV9MVTVLcFd0TGVRSzlHMTgzZXlfZDFNYnV3TlA4LTdaU0d5eWswbWFyaGozODg2TEUzMDBiRXpHb1ZlMDhDUm1V?oc=5"
+     "s": "MarketWatch",
+     "u": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories"
+    },
+    {
+     "s": "MarketWatch",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5"
     }
    ],
-   "big": "100 punti ",
-   "kick": "Milano Finanza",
-   "title": "*BOND: spread Btp/Bund poco mosso a 100 punti base",
-   "cosa": "*BOND: spread Btp/Bund poco mosso a 100 punti base Milano Finanza",
-   "perche": "",
+   "big": "BofA",
+   "kick": "Strategia mercati",
+   "title": "Secondo Bank of America i bond avvertono di rischi stile 2008",
+   "cosa": "Lo strategist Michael Hartnett evidenzia come l'andamento dei rendimenti obbligazionari segnali tensioni paragonabili al 2008, suggerendo di attendere il completamento della stretta Fed prima di virare su portafogli pro-ciclici verso fine H1 2027.",
+   "perche": "Invita a non anticipare la ripresa ciclica prematuramente, mantenendo posizioni difensive ed elevata qualità del credito nei mandati di gestione patrimoniale.",
    "concetto": {
-    "termine": "",
+    "termine": "Portafoglio pro-ciclico (Strategia di investimento",
     "spiegazione": ""
    },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "*BOND: spread Btp/Bund poco mosso a 100 punti base",
-   "ai": false
+   "impatto": "alto",
+   "cap": "BofA avverte sui rendimenti bond e consiglia prudenza ciclica fino a fine primo semestre 2027.",
+   "orig_title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+   "ai": true
   },
   {
-   "id": "8789b45e58ab8921",
-   "t": "mercati",
-   "time": "2026-12-04T08:07:00+00:00",
+   "id": "d795275e26359483",
+   "t": "fisco",
+   "time": "2026-12-04T11:44:22+00:00",
    "tier": "testata",
-   "src": "Milano Finanza",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbzhYSGpwdHhYdVROZ1FoalVLOUM4WWRVUUN0MktMczladVFhNWNLUDlqOHBybTNGb1J2SEw0MGNWdWJUZG9uX1o4bVgtU0RYVS1PSGNQbk5MN3BjRTN1RzJrMDBsa1Y5cU05enZkR2w3ZWsxWjVVVW5GZHhzOURVOGJpZFJaaExHcUVFWVQxdnk3SEcxdmtDeW5sa3pkZGdfeFJJdXhnUHZaVW5MQXlTOEtPZXlLV2w0VHBkNVdsSnpKZw?oc=5",
+   "src": "Informazione Fiscale",
+   "url": "https://www.informazionefiscale.it/rimborso-fiscale-busta-paga-inflazione-dichiarazione-novita-manovra-2027",
    "conferme": [
-    "Milano Finanza"
+    "Informazione Fiscale",
+    "informazionefiscale.it"
    ],
    "links": [
     {
-     "s": "Milano Finanza",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbzhYSGpwdHhYdVROZ1FoalVLOUM4WWRVUUN0MktMczladVFhNWNLUDlqOHBybTNGb1J2SEw0MGNWdWJUZG9uX1o4bVgtU0RYVS1PSGNQbk5MN3BjRTN1RzJrMDBsa1Y5cU05enZkR2w3ZWsxWjVVVW5GZHhzOURVOGJpZFJaaExHcUVFWVQxdnk3SEcxdmtDeW5sa3pkZGdfeFJJdXhnUHZaVW5MQXlTOEtPZXlLV2w0VHBkNVdsSnpKZw?oc=5"
+     "s": "Informazione Fiscale",
+     "u": "https://www.informazionefiscale.it/rimborso-fiscale-busta-paga-inflazione-dichiarazione-novita-manovra-2027"
+    },
+    {
+     "s": "informazionefiscale.it",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcm8xUU9tcjNIa1hCYzhDLTAwYlY1OUthWEF4WVd5TjFiNXBBN0RieHVLN1dEaWpBVVA1Y080RmdHcTJkMzE3M2VyUEZvd2JTNlNhbGdmdGg5Qk9YRWEyS1hyZlBzOEtaemJkczN0WEpKZDB1ZGxscFBoS0xxX2NFSVdJaG1qREp4T2pFWUR4RW1MRHZaRzhodWJhS3JIQXpjQkhqWHpIX3JjQlE?oc=5"
     }
    ],
-   "big": "Mercati",
-   "kick": "Milano Finanza",
-   "title": "COMMENTO BOND: rendimenti fermi in attesa dati mercato lavoro Usa",
-   "cosa": "COMMENTO BOND: rendimenti fermi in attesa dati mercato lavoro Usa Milano Finanza",
-   "perche": "",
+   "big": "5,5%",
+   "kick": "Manovra e fisco",
+   "title": "Manovra 2027: escluso il rimborso IRPEF anti-inflazione",
+   "cosa": "Non trova spazio nella Manovra 2027 la proposta di un rimborso IRPEF straordinario contro il drenaggio fiscale. L'esecutivo prosegue lungo la linea di tagli, flat tax e bonus, mentre l'inflazione si attesta al 5,5%.",
+   "perche": "Il mancato adeguamento degli scaglioni all'inflazione amplifica il fiscal drag sui redditi imponibili delle persone fisiche e dei professionisti legati al gruppo familiare.",
    "concetto": {
-    "termine": "",
+    "termine": "Drenaggio fiscale (Fenomeno per cui l'inflazione i",
     "spiegazione": ""
    },
    "impatto": "medio",
-   "cap": "",
-   "orig_title": "COMMENTO BOND: rendimenti fermi in attesa dati mercato lavoro Usa",
-   "ai": false
+   "cap": "Niente rimborso straordinario IRPEF in Manovra 2027: resta l'effetto del drenaggio fiscale.",
+   "orig_title": "Rimborso fiscale anti-inflazione tra i primi grandi esclusi della Manovra 2027",
+   "ai": true
+  },
+  {
+   "id": "7bf8bdeab2bcb521",
+   "t": "macro",
+   "time": "2026-12-04T11:22:01+00:00",
+   "tier": "testata",
+   "src": "Repubblica Economia",
+   "url": "https://www.repubblica.it/economia/2026/12/04/news/l_ocse_migliora_la_stima_sull_economia_globale_ma_vede_l_italia_in_rallentamento-425771506/?rss",
+   "conferme": [
+    "Repubblica Economia"
+   ],
+   "links": [
+    {
+     "s": "Repubblica Economia",
+     "u": "https://www.repubblica.it/economia/2026/12/04/news/l_ocse_migliora_la_stima_sull_economia_globale_ma_vede_l_italia_in_rallentamento-425771506/?rss"
+    }
+   ],
+   "big": "+0,6%",
+   "kick": "Stime OCSE",
+   "title": "OCSE: economia globale in ripresa, ma l'Italia rallenta",
+   "cosa": "L'OCSE rivede al rialzo il PIL mondiale ma stima per l'Italia una crescita contenuta al +0,8% per quest'anno e al +0,6% per il prossimo, frenata dal peso dei costi dell'energia e dalla necessità di riforme sulla produttività.",
+   "perche": "La decelerazione dell'economia italiana richiede cautela nell'allocazione su asset domestici e PMI non diversificate, premiando investimenti con esposizione internazionale.",
+   "concetto": {
+    "termine": "Prodotto Interno Lordo (Valore monetario complessi",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "Stime OCSE: PIL globale in espansione ma l'Italia sconta i costi dell'energia al +0,6%.",
+   "orig_title": "L’Ocse migliora la stima sull’economia globale. Ma l’Italia rallenta",
+   "ai": true
+  },
+  {
+   "id": "6fd38e2e3159229d",
+   "t": "fisco",
+   "time": "2026-12-04T10:37:48+00:00",
+   "tier": "testata",
+   "src": "Informazione Fiscale",
+   "url": "https://www.informazionefiscale.it/regime-forfettario-controlli-fine-anno-novita-2027",
+   "conferme": [
+    "Informazione Fiscale"
+   ],
+   "links": [
+    {
+     "s": "Informazione Fiscale",
+     "u": "https://www.informazionefiscale.it/regime-forfettario-controlli-fine-anno-novita-2027"
+    }
+   ],
+   "big": "85.000 €",
+   "kick": "Partite IVA e controlli",
+   "title": "Regime forfettario: verifiche di fine anno sulla soglia ricavi",
+   "cosa": "Scattano le verifiche di fine anno per i forfettari sul limite di 85.000 euro di ricavi e compensi, in vista del sistema ibrido 2027. Sotto la lente anche cause di incompatibilità e tetti di reddito da lavoro dipendente e pensione.",
+   "perche": "Monitorare le soglie è essenziale per le holding familiari e i consulenti interni al fine di prevenire la fuoriuscita involontaria dal regime agevolato e contestazioni retroattive.",
+   "concetto": {
+    "termine": "Regime forfettario (Regime fiscale agevolato per p",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "Scattano le verifiche di fine anno per le partite IVA forfettarie in vista del 2027.",
+   "orig_title": "Regime forfettario, scattano i controlli di fine anno e le novità dal 2027 moltiplicano le verifiche",
+   "ai": true
+  },
+  {
+   "id": "0c65644179a3a519",
+   "t": "patrimonio",
+   "time": "2026-12-04T10:30:00+00:00",
+   "tier": "esperto",
+   "src": "Lavoce.info",
+   "url": "https://lavoce.info/archives/116422/il-punto-471/",
+   "conferme": [
+    "Lavoce.info"
+   ],
+   "links": [
+    {
+     "s": "Lavoce.info",
+     "u": "https://lavoce.info/archives/116422/il-punto-471/"
+    }
+   ],
+   "big": "Ddl 2027",
+   "kick": "Analisi previdenza",
+   "title": "Per Lavoce.info iniqua l'indicizzazione per fasce delle pensioni",
+   "cosa": "Secondo un'analisi di Lavoce.info, la perequazione per fasce prevista nella legge di bilancio genera iniquità e perdita di potere d'acquisto, usando i risparmi per sussidiare uscite anticipate a scapito della tenuta del sistema.",
+   "perche": "La costante erosione degli assegni previdenziali elevati rende indispensabile per i clienti private rafforzare la previdenza complementare e gli strumenti di accumulo patrimoniale autonomo.",
+   "concetto": {
+    "termine": "Perequazione pensionistica (Meccanismo di adeguame",
+    "spiegazione": ""
+   },
+   "impatto": "basso",
+   "cap": "Lavoce.info critica il modello di rivalutazione delle pensioni nella legge di bilancio.",
+   "orig_title": "Il Punto",
+   "ai": true
+  },
+  {
+   "id": "bb5ab6fab5eaa87f",
+   "t": "mercati",
+   "time": "2026-12-04T10:18:16+00:00",
+   "tier": "testata",
+   "src": "Money.it",
+   "url": "https://www.money.it/argento-calo-dollaro-fed-dati-lavoro-04-12-2026",
+   "conferme": [
+    "Money.it"
+   ],
+   "links": [
+    {
+     "s": "Money.it",
+     "u": "https://www.money.it/argento-calo-dollaro-fed-dati-lavoro-04-12-2026"
+    }
+   ],
+   "big": "-6,51%",
+   "kick": "Materie prime",
+   "title": "Argento in forte calo a 43,36 dollari per dollaro forte e Fed",
+   "cosa": "L'argento scivola a 43,365 dollari con una perdita del 6,51%, sottoperformando l'oro. A determinare la flessione sono il rafforzamento del biglietto verde e le attese per la politica monetaria restrittiva della Fed.",
+   "perche": "La correzione dei metalli preziosi e l'apprezzamento del dollaro impongono un riesame delle coperture valutarie e delle posizioni in materie prime tangibili nei portafogli difensivi.",
+   "concetto": {
+    "termine": "Correlazione dollaro-materie prime (Dinamica per c",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "Forte battuta d'arresto per l'argento: pesano il dollaro forte e la politica monetaria USA.",
+   "orig_title": "Argento giù del 6,5%: dollaro e Fed cancellano il rimbalzo prima dei dati sul lavoro",
+   "ai": true
   },
   {
    "id": "4bcdba8ddc3e7539",
@@ -576,96 +675,6 @@
    "ai": true
   },
   {
-   "id": "5f26991c8d0bb1bb",
-   "t": "mercati",
-   "time": "2026-12-03T10:50:14+00:00",
-   "tier": "ufficiale",
-   "src": "Commissione europea",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/it/mex_26_2681",
-   "conferme": [
-    "Commissione europea"
-   ],
-   "links": [
-    {
-     "s": "Commissione europea",
-     "u": "https://ec.europa.eu/commission/presscorner/detail/it/mex_26_2681"
-    }
-   ],
-   "big": "Mercati",
-   "kick": "Commissione europea",
-   "title": "Notizie giornaliere 03 / 12 / 2026",
-   "cosa": "European Commission Notizie giornaliere Brussels, 03 Dec 2026 La Commissione constata in via preliminare che Meta ha violato la legge sui servizi digitali per non aver protetto gli utenti di Instagram e Facebook dagli annu...",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Notizie giornaliere 03 / 12 / 2026",
-   "ai": false
-  },
-  {
-   "id": "853f85986275f41a",
-   "t": "mercati",
-   "time": "2026-12-03T10:49:15+00:00",
-   "tier": "testata",
-   "src": "Money.it",
-   "url": "https://www.money.it/fincantieri-borsa-folgiero-utile-500-milioni-2030-subacqueo-03-12-2026",
-   "conferme": [
-    "Money.it"
-   ],
-   "links": [
-    {
-     "s": "Money.it",
-     "u": "https://www.money.it/fincantieri-borsa-folgiero-utile-500-milioni-2030-subacqueo-03-12-2026"
-    }
-   ],
-   "big": "500 milion",
-   "kick": "Money.it",
-   "title": "Fincantieri corre in Borsa: Folgiero conferma l'utile da 500 milioni al 2030 e stima che il subacqueo valga quanto tutto il gruppo",
-   "cosa": "Fincantieri sale di oltre il 3% in un FTSE MIB in calo dopo l'intervista del CEO Folgiero al Corriere della Sera: confermato l'utile di circa 500 milioni al 2030 del piano 2026-2030 e numeri pro forma del subacqueo a 1,1 miliardi di ricavi e 220 milioni di EBITDA. Prezzo sopra la media a 200 sedute e le resistenze di 1",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Fincantieri corre in Borsa: Folgiero conferma l'utile da 500 milioni al 2030 e stima che il subacqueo valga quanto tutto il gruppo",
-   "ai": false
-  },
-  {
-   "id": "f773e9c6d539e2f0",
-   "t": "mondo",
-   "time": "2026-12-03T10:19:15+00:00",
-   "tier": "testata",
-   "src": "The Economist",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
-   "conferme": [
-    "The Economist"
-   ],
-   "links": [
-    {
-     "s": "The Economist",
-     "u": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe"
-    }
-   ],
-   "big": "Mondo",
-   "kick": "The Economist",
-   "title": "Diversifying supply chains is hard—just ask Europe",
-   "cosa": "The EU is trying to reduce its economic dependencies on China",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Diversifying supply chains is hard—just ask Europe",
-   "ai": false
-  },
-  {
    "id": "0523fdf17b9f15b4",
    "t": "patrimonio",
    "time": "2026-12-03T09:09:58+00:00",
@@ -814,36 +823,6 @@
    "cap": "",
    "orig_title": "BTP sopra il 4% o tasso variabile? Cosa conviene prima della BCE del 17 dicembre",
    "ai": true
-  },
-  {
-   "id": "60ec1455ac047cbf",
-   "t": "macro",
-   "time": "2026-12-02T22:19:15+00:00",
-   "tier": "ufficiale",
-   "src": "European Central Bank",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSE9ObFJLWjZ1YjYzMVJqbTMtbEI5a253bGdnT01vWVdnRHNKYzViWS1scTRCYjhIUlk2XzRWZllqSWlYUUpQQTFyR2ItaFZjZ1l5TnJacjdMc2JTXzV4UGZjZ1JNZUZMd2Z2UzMzMzI3eWgtY0VpN3ZnS2VIaVRoVnlKU3RkWU1wR1N2UDRMaUJqY2s?oc=5",
-   "conferme": [
-    "European Central Bank"
-   ],
-   "links": [
-    {
-     "s": "European Central Bank",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSE9ObFJLWjZ1YjYzMVJqbTMtbEI5a253bGdnT01vWVdnRHNKYzViWS1scTRCYjhIUlk2XzRWZllqSWlYUUpQQTFyR2ItaFZjZ1l5TnJacjdMc2JTXzV4UGZjZ1JNZUZMd2Z2UzMzMzI3eWgtY0VpN3ZnS2VIaVRoVnlKU3RkWU1wR1N2UDRMaUJqY2s?oc=5"
-    }
-   ],
-   "big": "Macro",
-   "kick": "European Central Bank",
-   "title": "Euro Foreign Exchange Reference Rates",
-   "cosa": "Euro Foreign Exchange Reference Rates European Central Bank",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Euro Foreign Exchange Reference Rates",
-   "ai": false
   },
   {
    "id": "192af5acf44b331c",
@@ -3264,66 +3243,6 @@
    "cap": "Maggiore trasparenza e controlli sulle identità digitali SPID.",
    "orig_title": "SPID: più controlli sulle identità digitali con il cruscotto dell'anagrafe",
    "ai": true
-  },
-  {
-   "id": "bc8da6e1b7e55d1a",
-   "t": "mercati",
-   "time": "2026-11-30T13:51:00+00:00",
-   "tier": "esperto",
-   "src": "Longbridge",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10VEtRXzZkbE8tVWdGVUc2aHhDZnRvZWIzY0ZVc2FkSEJPcGcyTWtWTXRzMHlodnZRaml4OHJKZS1tc3BSaGlyejNKX0dOMV9nZ3c?oc=5",
-   "conferme": [
-    "Longbridge"
-   ],
-   "links": [
-    {
-     "s": "Longbridge",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10VEtRXzZkbE8tVWdGVUc2aHhDZnRvZWIzY0ZVc2FkSEJPcGcyTWtWTXRzMHlodnZRaml4OHJKZS1tc3BSaGlyejNKX0dOMV9nZ3c?oc=5"
-    }
-   ],
-   "big": "Bull market",
-   "kick": "Analisi Morgan Stanley",
-   "title": "Per Morgan Stanley c'è spazio limitato per i rialzi dei tassi Fed",
-   "cosa": "Secondo le valutazioni di Morgan Stanley, i margini per ulteriori strette monetarie della Federal Reserve sono limitati e potrebbero preludere all'avvio di un nuovo mercato toro.",
-   "perche": "Aiuta i gestori a impostare le strategie obbligazionarie e azionarie in vista della prossima fase del ciclo economico americano.",
-   "concetto": {
-    "termine": "Mercato toro",
-    "spiegazione": "Fase prolungata dei mercati finanziari caratterizzata da una tendenza generale al rialzo dei prezzi degli asset e da forte fiducia degli investitori."
-   },
-   "impatto": "alto",
-   "cap": "Morgan Stanley intravede la fine della correzione e apre a scenari rialzisti.",
-   "orig_title": "Morgan Stanley's Wilson Urges Buying US Stocks: Limited Room for Fed Rate Hikes, Next Bull Market May Begin",
-   "ai": true
-  },
-  {
-   "id": "d51478dd07650974",
-   "t": "fisco",
-   "time": "2026-11-30T12:40:00+00:00",
-   "tier": "testata",
-   "src": "Il Sole 24 ORE",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxXS0tTSDhaeC1iV2p6djhSeHgzVWFxeFFkU3daMnRFR01NMG1yQmpYcWxrOEl2ZWZWQllHaUYxcE9HTUs5YV9IZWFwWjNrQkllM0Jnb3BwWjAxc1lHWm9tNkZpN1g1RVJYb0MxSl9YLW9jdWNwLVFac1RscWl6aENFX2RRalUtYVI2Q25HR3NSVnQxTUFiYWc5VkYyWTJ3dUtMSFVoVFRXTHZWUVVPdkJyblJPVEgxX05HYk9nbnIwZ2FhcHctYkMwbFM2Q3ZybEU2clRuTGhjQnMxUFpGemw2RUlnV25oeGZSZnptcHdJSHoySFdEaFdjckhzUQ?oc=5",
-   "conferme": [
-    "Il Sole 24 ORE"
-   ],
-   "links": [
-    {
-     "s": "Il Sole 24 ORE",
-     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxXS0tTSDhaeC1iV2p6djhSeHgzVWFxeFFkU3daMnRFR01NMG1yQmpYcWxrOEl2ZWZWQllHaUYxcE9HTUs5YV9IZWFwWjNrQkllM0Jnb3BwWjAxc1lHWm9tNkZpN1g1RVJYb0MxSl9YLW9jdWNwLVFac1RscWl6aENFX2RRalUtYVI2Q25HR3NSVnQxTUFiYWc5VkYyWTJ3dUtMSFVoVFRXTHZWUVVPdkJyblJPVEgxX05HYk9nbnIwZ2FhcHctYkMwbFM2Q3ZybEU2clRuTGhjQnMxUFpGemw2RUlnV25oeGZSZnptcHdJSHoySFdEaFdjckhzUQ?oc=5"
-    }
-   ],
-   "big": "Exit tax",
-   "kick": "Novità fiscali",
-   "title": "Exit tax, una nuova imposta con più di un interrogativo",
-   "cosa": "Analisi delle criticità e dei dubbi interpretativi legati alla nuova normativa in materia di exit tax.",
-   "perche": "Un tema cruciale per i patrimoni mobiliari e immobiliari di soggetti che valutano il trasferimento della residenza fiscale all'estero.",
-   "concetto": {
-    "termine": "Exit tax",
-    "spiegazione": "Imposta applicata dallo Stato sui capitali e sulle plusvalenze non ancora realize di un contribuente o di un'azienda che trasferisce la residenza fiscale all'estero."
-   },
-   "impatto": "alto",
-   "cap": "Dubbi e questioni aperte sulla nuova imposta per il trasferimento della residenza all'estero.",
-   "orig_title": "Exit tax, una nuova imposta con più di un interrogativo",
-   "ai": true
   }
  ],
  "quiz": [
@@ -3491,63 +3410,60 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49907.3,
-   "ch": -0.37
+   "v": 49953.5,
+   "ch": -0.28
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6206.53,
-   "ch": -0.23
+   "v": 6210.53,
+   "ch": -0.17
   },
   {
    "n": "S&P 500",
-   "v": 7405.98,
-   "ch": 0.06
+   "v": 7313.15,
+   "ch": -1.25
   },
   {
    "n": "Nasdaq",
-   "v": 24773.02,
-   "ch": 0.34
+   "v": 24174.04,
+   "ch": -2.42
   },
   {
    "n": "EUR/USD",
-   "v": 1.081,
-   "ch": -0.31
+   "v": 1.0846,
+   "ch": 0.02
   },
   {
    "n": "Oro $/oz",
-   "v": 3663.4,
-   "ch": -2.85
+   "v": 3761.3,
+   "ch": -0.25
   },
   {
    "n": "Petrolio Brent",
-   "v": 91.28,
-   "ch": -1.79
+   "v": 87.75,
+   "ch": -5.58
   },
   {
    "n": "Bitcoin $",
-   "v": 50367.84,
-   "ch": -4.54
+   "v": 51060.33,
+   "ch": -3.22
   },
   {
    "n": "T-Note 10a",
-   "v": 5.08,
-   "ch": -0.0
+   "v": 5.0,
+   "ch": -1.58
   }
  ],
- "updated": "2026-12-04T09:46:46.809574+00:00",
+ "updated": "2026-12-04T15:51:45.788705+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
+  "AI ok con gemini-3.8-flash",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.7-flash"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -3559,6 +3475,51 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c2ad9c4ba1ce8b560",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "The Compound",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=cy3dtWREBnE",
+   "vid": "cy3dtWREBnE",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/cy3dtWREBnE/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-04T11:00:16+00:00",
+   "titolo": "Investire nell'era della disruption: AI, mercati e quantum computing",
+   "orig": "Trading in a Time of Science Fiction | TCAF 271",
+   "idea": "Come navigare la dispersione dei mercati e l'impatto tecnologico dirompente sulla gestione degli asset.",
+   "punti": [
+    "L'eredità di Warren Buffett e il futuro di Berkshire Hathaway in un contesto di mercato in evoluzione.",
+    "L'impatto dell'AI sui mercati azionari e le opportunità per i titoli oltre i Magnificent 7.",
+    "Le implicazioni dell'avvento del quantum computing rispetto alla sicurezza di asset digitali come Bitcoin."
+   ],
+   "perche": "Offre una panoramica strategica sui grandi trend macro e tecnologici indispensabili per l'allocazione patrimoniale.",
+   "livello": "avanzato"
+  },
+  {
+   "id": "cbee0869137f1ba58",
+   "cat": "marketing",
+   "kind": "articolo",
+   "creator": "Seth Godin",
+   "lingua": "en",
+   "url": "https://seths.blog/2026/12/compared-to-2/",
+   "vid": null,
+   "audio": null,
+   "thumb": null,
+   "durata": null,
+   "time": "2026-12-04T10:03:00+00:00",
+   "titolo": "Psicologia del prezzo: il valore relativo e la narrazione economica",
+   "orig": "Compared to…",
+   "idea": "La percezione del prezzo non è mai assoluta: dipende dai contesti di confronto e dal racconto di valore.",
+   "punti": [
+    "Come l'ancoraggio e le abitudini plasmano la nostra disponibilità a pagare per un servizio.",
+    "L'importanza del framing psicologico nel determinare la percezione di equità economica."
+   ],
+   "perche": "Spiega in sintesi i bias decisionali legati al prezzo, utili in negoziazione e valutazione di proposte commerciali.",
+   "livello": "intermedio"
+  },
   {
    "id": "ca87ac4260a8b4d43",
    "cat": "finanza",
