@@ -87,6 +87,22 @@ header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-i
 .acts .saved svg{fill:currentColor}
 .acts .speaking{color:#ff3d7f}
 .cap{padding:0 16px 8px;font-size:15px}
+.s1.rich{justify-content:space-between;gap:14px}
+.s1.rich .big{font-size:clamp(40px,12vw,60px);margin-top:6px}
+.s1.rich h2{font-size:clamp(21px,6vw,27px)}
+.pts{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.pts li{color:#fff;font-weight:500;font-size:clamp(14px,3.9vw,16px);line-height:1.35;padding-left:16px;position:relative}
+.pts li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:#fff;opacity:.85}
+.desc{padding:0 16px;font-size:15px;line-height:1.55}
+.desc p{margin:0 0 10px}
+.desc b{font-weight:600}
+.crb .desc{padding:0}
+.desc.clamp{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.desc.clamp.long{-webkit-line-clamp:7}
+.desc.clamp p{display:inline}
+.desc.clamp p+p::before{content:" "}
+.morebtn{border:0;background:none;color:var(--mute);font:500 14px Inter,sans-serif;padding:2px 16px 10px;cursor:pointer}
+.crb .morebtn{padding:2px 0 10px}
 .cap b{margin-right:6px}
 details.src{padding:0 16px 8px;font-size:14px}
 details.src summary{color:var(--mute);cursor:pointer}
@@ -212,8 +228,8 @@ function crHTML(x){
    ${x.audio?`<audio controls preload="none" src="${esc(safeUrl(x.audio))}"></audio>`:''}
    <p class="idea">${esc(x.idea||x.titolo)}</p>
    <p class="orig">${esc(x.titolo)}</p>
-   ${pts.length?`<h4>Cosa impari</h4><ul>${pts.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
-   ${x.perche?`<p class="why">${esc(x.perche)}</p>`:''}
+   ${x.sunto?`<h4>${x.fonte_sunto==='video'?'Sunto del video':(x.kind==='podcast'?'Di cosa parla l\'episodio':'Di cosa parla')}</h4><div class="desc clamp long">${paras(x.sunto)}</div><button class="morebtn">altro</button>`
+     :(pts.length?`<ul>${pts.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:'')}
   </div>
   <div class="acts">
    <a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" aria-label="Apri l'originale">${ic.link}</a>
@@ -269,13 +285,16 @@ function badges(p){
  return b.join('');
 }
 function slidesOf(p){
- const s=[`<div class="sl s1"><div class="kick">${esc(p.kick||p.src)}</div><div class="big">${esc(p.big)}</div><h2>${esc(p.title)}</h2></div>`];
- if(p.cosa)s.push(['Cosa è successo',p.cosa]);
- if(p.perche)s.push(['Perché ti interessa',p.perche]);
+ const pts=(p.punti||[]).filter(Boolean);
+ const s=[pts.length?`<div class="sl s1 rich"><div><div class="kick">${esc(p.kick||p.src)}</div><div class="big">${esc(p.big)}</div></div><h2>${esc(p.title)}</h2><ul class="pts">${pts.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`
+   :`<div class="sl s1"><div class="kick">${esc(p.kick||p.src)}</div><div class="big">${esc(p.big)}</div><h2>${esc(p.title)}</h2></div>`];
+ if(!p.sunto&&p.cosa)s.push(['Cosa è successo',p.cosa]);
  const out=s.map((x,i)=>typeof x==='string'?x:`<div class="sl sx"><div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div><div class="n">${i+1}</div></div>`);
  if(p.concetto&&p.concetto.termine&&p.concetto.spiegazione)out.push(`<div class="sl sc"><div><h3>Il concetto</h3><div class="term">${esc(p.concetto.termine)}</div><p>${esc(p.concetto.spiegazione)}</p></div><div class="n" style="color:var(--bg)">Impara</div></div>`);
  return out;
 }
+function paras(t){return String(t||'').split(/\n\s*\n/).filter(Boolean).map(x=>`<p>${esc(x)}</p>`).join('')}
+function descHTML(label,text){return `<div class="desc clamp">${label?`<b>${esc(label)}</b> `:''}${paras(text)}</div><button class="morebtn">altro</button>`}
 function postHTML(p){
  const th=T[p.t]||T.macro,sl=slidesOf(p),n=sl.length;
  const links=(p.links||[]).filter(l=>l.u);
@@ -291,7 +310,7 @@ function postHTML(p){
    <span class="sp"></span>
    <button class="sv-btn${st.save[p.id]?' saved':''}" aria-label="Salva">${ic.save}</button>
   </div>
-  ${p.cap?`<div class="cap"><b>${esc(th.n.toLowerCase())}</b>${esc(p.cap)}</div>`:''}
+  ${p.sunto?descHTML(th.n.toLowerCase(),p.sunto):''}
   ${links.length?`<details class="src"><summary>Fonti (${links.length})</summary>${links.map(l=>`<a href="${esc(safeUrl(l.u))}" target="_blank" rel="noopener">${esc(l.s)} ↗</a>`).join('')}</details>`:''}
   <div class="more"><button data-m="1" class="${st.pref[p.t]>0?'on':''}">Più ${esc(th.n.toLowerCase())}</button><button data-m="-1" class="${st.pref[p.t]<0?'on':''}">Meno ${esc(th.n.toLowerCase())}</button></div>
  </article>`;
@@ -347,6 +366,7 @@ function stats(){
 }
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!st.read[id]){st.read[id]=Date.now();st.pts+=1;st.todayRead=(st.todayRead||0)+1;if(st.todayRead===15)toast('Obiettivo di oggi raggiunto');persist();stats()}}}),{threshold:.6});
 function wire(){
+ document.querySelectorAll('.desc.clamp').forEach(d=>{if(d.scrollHeight<=d.clientHeight+2){const n=d.nextElementSibling;if(n&&n.classList.contains('morebtn'))n.remove()}});
  document.querySelectorAll('.post').forEach(el=>{
   if(el.dataset.id)io.observe(el);
   const tr=el.querySelector('.track'),dots=[...el.querySelectorAll('.dots i')];
@@ -365,6 +385,7 @@ document.addEventListener('click',e=>{
  const post=b.closest('.post'),id=post?.dataset.id,p=id&&findPost(id);
  if(b.id==='top'){window.scrollTo({top:0,behavior:'smooth'});return}
  if(b.id==='reload'){$('#updTxt').textContent='Aggiorno…';load();return}
+ if(b.classList.contains('morebtn')){const d=b.previousElementSibling;const open=d.classList.toggle('clamp');b.textContent=open?'altro':'meno';return}
  if(b.dataset.play){const m=b.closest('.media');m.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.play)}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Video"></iframe>`;return}
  if('c' in b.dataset){cfilt=b.dataset.c||null;cshown=15;render();window.scrollTo({top:0});return}
  if(b.id==='cmore'){cshown+=15;const y=window.scrollY;render();window.scrollTo({top:y});return}
@@ -380,7 +401,7 @@ document.addEventListener('click',e=>{
  if(b.id==='stopBtn'){stop();return}
 });
 const setTab=()=>document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.tab===tab));
-const textOf=p=>[p.title+'.',p.cosa,p.perche?'Perché ti interessa. '+p.perche:''].filter(Boolean);
+const textOf=p=>[p.title+'.',...String(p.sunto||p.cosa||'').split(/\n\s*\n/)].filter(Boolean);
 let voices=[];
 const loadV=()=>{try{voices=speechSynthesis.getVoices()}catch(e){}};
 if('speechSynthesis' in window){loadV();speechSynthesis.onvoiceschanged=loadV}

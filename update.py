@@ -56,6 +56,35 @@ def clean(s, n=500):
     return s[:n]
 
 
+def clean_par(s, n=2000):
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
+    paras = [re.sub(r"\s+", " ", x).strip() for x in re.split(r"\n\s*\n|\\n\\n", s)]
+    out = "\n\n".join(x for x in paras if x)
+    return out[:n].rsplit(" ", 1)[0] if len(out) > n else out
+
+
+JUNK = re.compile(r"cookie|abbonat|subscribe|newsletter|iscriviti|accedi|sign up|log in|all rights reserved|riproduzione riservata|pubblicit", re.I)
+
+
+def article_text(url, limit=3500):
+    if not url or "news.google.com" in url or "reddit.com" in url:
+        return ""
+    try:
+        r = requests.get(url, headers={"User-Agent": BROWSER_UA, "Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}, timeout=12)
+        if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
+            return ""
+        doc = re.sub(r"(?is)<(script|style|noscript|nav|footer|header|aside|form)[^>]*>.*?</\1>", " ", r.text)
+        paras = []
+        for m in re.finditer(r"(?is)<p[^>]*>(.*?)</p>", doc):
+            t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))).strip()
+            if len(t) >= 70 and not JUNK.search(t[:120]):
+                paras.append(t)
+        text = "\n".join(dict.fromkeys(paras))
+        return text[:limit]
+    except Exception:
+        return ""
+
+
 def tokens(s):
     s = re.sub(r"[^a-z0-9àèéìòù ]", " ", (s or "").lower())
     stop = {"il", "lo", "la", "i", "gli", "le", "di", "a", "da", "in", "con", "su", "per", "tra", "fra", "e", "che", "un", "una", "del", "della", "dei", "delle", "al", "alla", "the", "of", "to", "and", "in", "on", "for", "a", "an", "is", "as", "at", "by", "with", "its", "è", "non", "più"}
@@ -211,7 +240,7 @@ MODELS_CACHE = []
 EXHAUSTED = set()
 
 
-def gemini(prompt, schema=None):
+def gemini(prompt, schema=None, parts=None, extra_cfg=None, timeout=240):
     if not GEMINI_KEY:
         return None
     if not MODELS_CACHE:
@@ -221,12 +250,17 @@ def gemini(prompt, schema=None):
         cfg = {"temperature": 0.3, "responseMimeType": "application/json", "maxOutputTokens": 24000}
         if schema:
             cfg["responseSchema"] = schema
+        if extra_cfg:
+            cfg.update(extra_cfg)
         if "2.5" in model:
             cfg["thinkingConfig"] = {"thinkingBudget": 0}
         parse_fail = 0
         for attempt in range(3):
             try:
-                r = requests.post(url, params={"key": GEMINI_KEY}, json={"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg}, timeout=240)
+                r = requests.post(url, params={"key": GEMINI_KEY}, json={"contents": [{"role": "user", "parts": (parts or []) + [{"text": prompt}]}], "generationConfig": cfg}, timeout=timeout)
+                if r.status_code == 400 and "mediaResolution" in cfg and "media" in r.text.lower():
+                    cfg.pop("mediaResolution")
+                    continue
                 if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in cfg:
                     cfg.pop("thinkingConfig")
                     continue
@@ -274,38 +308,44 @@ def gemini(prompt, schema=None):
 S_STR = {"type": "STRING"}
 SCHEMA_NEWS = {"type": "OBJECT", "properties": {
     "posts": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
-        "idx": {"type": "INTEGER"}, "theme": S_STR, "big": S_STR, "kick": S_STR, "title": S_STR, "cosa": S_STR, "perche": S_STR,
-        "concetto": {"type": "OBJECT", "properties": {"termine": S_STR, "spiegazione": S_STR}}, "impatto": S_STR, "caption": S_STR},
-        "required": ["idx", "theme", "big", "title", "cosa", "perche"]}},
+        "idx": {"type": "INTEGER"}, "theme": S_STR, "big": S_STR, "kick": S_STR, "title": S_STR, "punti": {"type": "ARRAY", "items": S_STR},
+        "sunto": S_STR, "concetto": {"type": "OBJECT", "properties": {"termine": S_STR, "spiegazione": S_STR}}, "impatto": S_STR},
+        "required": ["idx", "theme", "big", "kick", "title", "punti", "sunto"]}},
     "quiz": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {"domanda": S_STR, "opzioni": {"type": "ARRAY", "items": S_STR},
                                                                        "corretta": {"type": "INTEGER"}, "spiegazione": S_STR},
                                        "required": ["domanda", "opzioni", "corretta", "spiegazione"]}},
     "pillola": {"type": "OBJECT", "properties": {"titolo": S_STR, "testo": S_STR, "termine": S_STR}}},
     "required": ["posts"]}
 SCHEMA_CRESCI = {"type": "OBJECT", "properties": {"scelti": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
-    "idx": {"type": "INTEGER"}, "titolo": S_STR, "idea": S_STR, "punti": {"type": "ARRAY", "items": S_STR}, "perche": S_STR, "livello": S_STR},
-    "required": ["idx", "titolo", "idea", "punti", "perche", "livello"]}}}, "required": ["scelti"]}
+    "idx": {"type": "INTEGER"}, "titolo": S_STR, "idea": S_STR, "sunto": S_STR, "livello": S_STR},
+    "required": ["idx", "titolo", "idea", "sunto", "livello"]}}}, "required": ["scelti"]}
+SCHEMA_VIDEO = {"type": "OBJECT", "properties": {"idea": S_STR, "sunto": S_STR}, "required": ["idea", "sunto"]}
 
 
 EDITOR = """Sei il caporedattore di "Pulse", un feed personale per un family office manager italiano esperto (trust, successioni, fiscalità patrimoniale, mercati, macroeconomia).
-Ricevi notizie appena uscite. Ogni notizia ha: idx, fonti (quante testate diverse la riportano), affidabilità (ufficiale, testata, esperto, community), titolo e sommario originali.
+Ricevi notizie appena uscite. Ogni notizia ha: idx, fonti (quante testate diverse la riportano), affidabilità (ufficiale, testata, esperto, community), titolo, sommario e, quando disponibile, "testo" (estratto dell'articolo).
 
 COMPITO
-1. Scegli al massimo {n} notizie davvero interessanti e utili. Priorità: decisioni di banche centrali e dati macro, mosse di mercato rilevanti (non il rumore quotidiano), novità fiscali, legali e normative italiane ed europee, temi di patrimonio, successioni, trust, family business, grandi tendenze mondiali. Scarta: cronaca, gossip, singole aziende senza impatto generale, clickbait, pubblicità, doppioni, notizie già viste.
-2. Le voci "esperto" sono analisi e opinioni di società finanziarie, centri studi ed economisti: scegline 2 o 3 tra le più utili e attribuiscile sempre all'autore ("Secondo BlackRock...", "Per Lavoce.info..."), presentandole come punto di vista e non come fatto.
-3. Le notizie "community" (Reddit) sono segnali, non fonti: scegline al massimo 1 e solo se tratta un tema serio e discusso. Non presentarle mai come fatti verificati.
-4. Per ogni notizia scelta scrivi un post in ITALIANO, chiaro e coinvolgente, mai sensazionalistico.
+1. Scegli al massimo {n} notizie davvero interessanti e utili. Priorità: decisioni di banche centrali e dati macro, mosse di mercato rilevanti (non il rumore quotidiano), novità fiscali, legali e normative italiane ed europee, temi di patrimonio, successioni, trust, family business, grandi tendenze mondiali. Scarta: cronaca, gossip, singole aziende senza impatto generale, clickbait, pubblicità, doppioni. A parità di interesse preferisci le notizie con "testo", perché permettono un sunto completo.
+2. Le voci "esperto" sono analisi e opinioni di società finanziarie, centri studi ed economisti: scegline 2 o 3 tra le più utili e attribuiscile sempre all'autore ("Secondo BlackRock...", "Per Lavoce.info...").
+3. Le notizie "community" (Reddit) sono segnali, non fonti: al massimo 1, mai presentate come fatti verificati.
+
+PER OGNI NOTIZIA SCELTA, in ITALIANO:
+- "big": il dato chiave (max 10 caratteri) preso dal testo, per esempio "2,25%", "+3,1%", "1 mld €"; se non c'è un numero, una parola chiave breve.
+- "kick": etichetta del dato (max 40 car.), per esempio "Tasso sui depositi".
+- "title": titolo chiaro (max 90 car.).
+- "punti": 3 fatti chiave della notizia, concreti e specifici (chi, cosa, quanto, quando), max 95 caratteri ciascuno. Vanno sull'immagine del post.
+- "sunto": il riassunto completo della notizia, così il lettore NON deve aprire la fonte. 2 o 3 paragrafi separati da una riga vuota, in totale 700-1200 caratteri se c'è il "testo", 300-500 se c'è solo il sommario. Racconta i fatti, i numeri, il contesto, le posizioni delle parti e le conseguenze annunciate. Scrivi con parole tue, senza copiare frasi intere.
+- "concetto": un termine tecnico citato nella notizia spiegato in 2 frasi (formativo, corretto in generale).
+- "impatto": "alto", "medio" o "basso".
 
 REGOLE DI AFFIDABILITÀ (fondamentali)
-- Usa SOLO i fatti presenti nel titolo e nel sommario. Non aggiungere numeri, date, nomi o dettagli che non ci sono.
-- "big" è il dato chiave (max 10 caratteri), preso dal testo: per esempio "2,25%", "+3,1%", "1 mln €". Se nel testo non c'è un numero, usa una parola chiave breve (per esempio "Trust", "BCE", "Dazi").
-- Se il sommario è povero, resta generico invece di inventare.
-- "perche" spiega perché conta per chi gestisce patrimoni familiari: puoi ragionare, ma senza inventare fatti.
-- "concetto" è formativo: spiega in 2 frasi un termine tecnico citato nella notizia (per esempio "spread", "tassazione in uscita", "quantitative tightening"). Deve essere corretto in generale, non riferito a fatti nuovi.
+- Usa SOLO i fatti presenti in titolo, sommario e testo. Non aggiungere numeri, date, nomi o dettagli che non ci sono.
+- Se le informazioni sono poche, il sunto è più breve: mai riempire con frasi generiche o inventate.
+- Niente commenti su "perché ti interessa": solo il contenuto.
 
 {extra}
-Rispondi SOLO con JSON valido in questo formato:
-{{"posts":[{{"idx":0,"theme":"macro|mercati|fisco|legale|patrimonio|mondo","big":"","kick":"breve etichetta del dato (max 40 car.)","title":"titolo in italiano (max 90 car.)","cosa":"cosa è successo (max 260 car.)","perche":"perché ti interessa (max 240 car.)","concetto":{{"termine":"","spiegazione":"max 240 car."}},"impatto":"alto|medio|basso","caption":"una frase da didascalia (max 120 car.)"}}]{extra_schema}}}
+Rispondi SOLO con JSON valido nel formato indicato dallo schema: {{"posts":[{{"idx":0,"theme":"macro|mercati|fisco|legale|patrimonio|mondo","big":"","kick":"","title":"","punti":["","",""],"sunto":"","concetto":{{"termine":"","spiegazione":""}},"impatto":""}}]{extra_schema}}}
 
 NOTIZIE
 {items}
@@ -436,7 +476,7 @@ def fetch_creator(args):
                 thumb = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
             elif e.get("image") and isinstance(e.get("image"), dict):
                 thumb = e["image"].get("href")
-            desc = clean(e.get("summary") or e.get("description") or (e.get("media_description") or ""), 900)
+            desc = clean(e.get("summary") or e.get("description") or (e.get("media_description") or ""), 1500)
             out.append({"creator": name, "cat": c["cat"], "lingua": c.get("lingua", "en"), "kind": kind, "title": clean(e.get("title"), 200),
                         "desc": desc, "url": link, "vid": vid, "audio": audio, "thumb": thumb, "durata": parse_dur(e.get("itunes_duration")),
                         "time": dt.isoformat()})
@@ -451,22 +491,55 @@ CRESCI_PROMPT = """Sei il curatore di "Cresci", la sezione di crescita personale
 Ricevi contenuti appena pubblicati da creator selezionati (video, podcast, articoli) con titolo e descrizione.
 
 COMPITO
-1. Scegli al massimo {n} contenuti ad ALTO VALORE: che insegnano qualcosa di concreto e duraturo su finanza, patrimonio, psicologia e decisioni, marketing, leadership, negoziazione, produttività, AI, geopolitica.
-2. SCARTA: promozioni e sponsor, annunci, trailer, Q&A generici, motivazione vuota, reaction, gossip, clickbait senza sostanza, cronaca spicciola, contenuti per principianti assoluti su temi che un professionista conosce già.
+1. Scegli al massimo {n} contenuti ad ALTO VALORE: che insegnano qualcosa di concreto e duraturo su finanza, patrimonio, asset allocation, psicologia e decisioni, marketing, leadership, negoziazione, produttività, AI, geopolitica.
+2. SCARTA: promozioni e sponsor, annunci, trailer, Q&A generici, motivazione vuota, reaction, gossip, clickbait senza sostanza, cronaca spicciola, contenuti per principianti assoluti.
 3. Meglio pochi e ottimi che tanti e mediocri: se nessuno vale, restituisci una lista vuota.
 
 PER OGNI CONTENUTO SCELTO, in ITALIANO:
 - "titolo": titolo tradotto e reso chiaro (max 90 car.)
-- "idea": l'idea centrale in una frase forte (max 110 car.)
-- "punti": 2 o 3 punti su cosa si impara (max 120 car. ciascuno). Usa SOLO ciò che emerge da titolo e descrizione: se la descrizione è povera, scrivi di cosa parla senza inventare tesi o dati.
-- "perche": perché vale il tuo tempo (max 150 car.)
+- "idea": la tesi centrale in una frase (max 120 car.)
+- "sunto": di cosa parla nel dettaglio, ricavato da titolo e descrizione (argomenti trattati, tesi, ospiti, dati citati): 300-700 caratteri, in paragrafi separati da una riga vuota. Non inventare contenuti che non emergono dalla descrizione.
 - "livello": "base", "intermedio" o "avanzato"
 
-Rispondi SOLO con JSON: {{"scelti":[{{"idx":0,"titolo":"","idea":"","punti":["",""],"perche":"","livello":""}}]}}
+Rispondi SOLO con JSON: {{"scelti":[{{"idx":0,"titolo":"","idea":"","sunto":"","livello":""}}]}}
 
 CONTENUTI
 {items}
 """
+
+VIDEO_PROMPT = """Guarda e ascolta questo video di "{creator}" intitolato "{titolo}".
+Scrivi in ITALIANO il sunto completo di ciò che viene DETTO nel video, così chi legge conosce il contenuto senza guardarlo:
+- "idea": la tesi centrale in una frase (max 120 caratteri).
+- "sunto": 4-6 paragrafi separati da una riga vuota, 1200-2000 caratteri in totale. Segui l'ordine del video: argomenti, ragionamenti, dati e numeri citati, esempi, conclusioni e consigli pratici. Attribuisci le opinioni a chi parla. Niente frasi generiche, niente "in questo video si parla di": vai dritto ai contenuti.
+Rispondi solo con JSON: {{"idea":"","sunto":""}}
+"""
+VIDEO_PER_RUN = int(os.environ.get("PULSE_VIDEO_PER_RUN", "2"))
+VIDEO_PER_DAY = int(os.environ.get("PULSE_VIDEO_PER_DAY", "24"))
+
+
+def video_summaries(items, cache):
+    day = NOW.date().isoformat()
+    used = cache.get("__video__", {}).get(day, 0)
+    done = 0
+    for x in items:
+        if done >= VIDEO_PER_RUN or used >= VIDEO_PER_DAY:
+            break
+        if not x.get("vid") or x.get("fonte_sunto") == "video" or x.get("video_try", 0) >= 2:
+            continue
+        x["video_try"] = x.get("video_try", 0) + 1
+        used += 1
+        out = gemini(VIDEO_PROMPT.format(creator=x["creator"], titolo=x.get("orig") or x["titolo"]), SCHEMA_VIDEO,
+                     parts=[{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + x["vid"]}}],
+                     extra_cfg={"mediaResolution": "MEDIA_RESOLUTION_LOW"}, timeout=420)
+        if out and out.get("sunto") and len(out["sunto"]) > 300:
+            x["sunto"] = clean_par(out["sunto"], 2600)
+            x["idea"] = clean(out.get("idea"), 160) or x.get("idea")
+            x["fonte_sunto"] = "video"
+            done += 1
+            CRESCI_LOG.append(f"sunto video ok: {x['creator']} - {x['titolo'][:50]}")
+        else:
+            CRESCI_LOG.append(f"sunto video non riuscito: {x['creator']} - {x['titolo'][:50]}")
+    cache["__video__"] = {day: used}
 
 
 def run_cresci(feed, seen, cache):
@@ -485,7 +558,7 @@ def run_cresci(feed, seen, cache):
     CRESCI_LOG.append(f"creator ok {sum(1 for s in status.values() if s['ok'])}/{len(status)}, contenuti nuovi {len(items)}")
     new = []
     if cand and GEMINI_KEY:
-        lines = [json.dumps({"idx": i, "tipo": it["kind"], "creator": it["creator"], "lingua": it["lingua"], "titolo": it["title"], "descrizione": it["desc"][:600]}, ensure_ascii=False)
+        lines = [json.dumps({"idx": i, "tipo": it["kind"], "creator": it["creator"], "lingua": it["lingua"], "titolo": it["title"], "descrizione": it["desc"][:1200]}, ensure_ascii=False)
                  for i, it in enumerate(cand)]
         ai = gemini(CRESCI_PROMPT.format(n=CRESCI_PER_RUN, items="\n".join(lines)), SCHEMA_CRESCI)
         if ai is None:
@@ -498,8 +571,8 @@ def run_cresci(feed, seen, cache):
                 continue
             new.append({"id": "c" + h(it["url"]), "cat": it["cat"], "kind": it["kind"], "creator": it["creator"], "lingua": it["lingua"],
                         "url": it["url"], "vid": it["vid"], "audio": it["audio"], "thumb": it["thumb"], "durata": it["durata"], "time": it["time"],
-                        "titolo": clean(sel.get("titolo"), 120) or it["title"], "orig": it["title"], "idea": clean(sel.get("idea"), 140),
-                        "punti": [clean(x, 150) for x in (sel.get("punti") or [])[:3] if x], "perche": clean(sel.get("perche"), 180),
+                        "titolo": clean(sel.get("titolo"), 120) or it["title"], "orig": it["title"], "idea": clean(sel.get("idea"), 160),
+                        "sunto": clean_par(sel.get("sunto"), 1200), "fonte_sunto": "descrizione",
                         "livello": sel.get("livello") if sel.get("livello") in ("base", "intermedio", "avanzato") else "intermedio"})
     for it in cand:
         seen["c" + h(it["url"])] = NOW.timestamp()
@@ -507,6 +580,10 @@ def run_cresci(feed, seen, cache):
     ids = {x["id"] for x in new}
     old = [x for x in feed.get("cresci", []) if x["id"] not in ids and datetime.fromisoformat(x["time"]) > keep_from]
     allc = sorted(new + old, key=lambda x: x["time"], reverse=True)[:CRESCI_MAX]
+    try:
+        video_summaries(allc, cache)
+    except Exception as ex:
+        CRESCI_LOG.append(f"errore sunti video: {str(ex)[:150]}")
     feed["cresci"] = allc
     CRESCI_LOG.append(f"cresci: {len(new)} nuovi, {len(allc)} totali")
     log(CRESCI_LOG[-1])
@@ -556,11 +633,24 @@ def main():
 
     new_posts, ai = [], None
     if cand and GEMINI_KEY:
+        def best_text(g):
+            for it in g["items"][:3]:
+                t = article_text(it["link"])
+                if len(t) > 400:
+                    return t
+            return ""
+        top = cand[:30]
+        with ThreadPoolExecutor(max_workers=10) as ex:
+            texts = list(ex.map(best_text, top))
+        log(f"testi completi scaricati: {sum(1 for t in texts if t)}/{len(top)}")
         lines = []
         for i, g in enumerate(cand):
             l = g["lead"]
-            lines.append(json.dumps({"idx": i, "fonti": max(1, len(g["sources"])), "affidabilita": l["tier"], "fonte": l["source"],
-                                     "titolo": l["title"], "sommario": l["summary"][:450]}, ensure_ascii=False))
+            row = {"idx": i, "fonti": max(1, len(g["sources"])), "affidabilita": l["tier"], "fonte": l["source"],
+                   "titolo": l["title"], "sommario": l["summary"][:450]}
+            if i < len(texts) and texts[i]:
+                row["testo"] = texts[i][:2200]
+            lines.append(json.dumps(row, ensure_ascii=False))
         prompt = EDITOR.format(n=NEW_PER_RUN, items="\n".join(lines),
                                extra=EXTRA_DAILY if need_daily else "", extra_schema=EXTRA_SCHEMA if need_daily else "")
         ai = gemini(prompt, SCHEMA_NEWS)
@@ -578,11 +668,13 @@ def main():
                 "src": l["source"], "url": l["link"], "conferme": g["sources"][:6],
                 "links": [{"s": it["source"], "u": it["link"]} for it in g["items"][:5]],
                 "big": clean(p.get("big"), 12) or l["source"][:10], "kick": clean(p.get("kick"), 50),
-                "title": clean(p.get("title"), 110) or l["title"], "cosa": clean(p.get("cosa"), 320),
-                "perche": clean(p.get("perche"), 300),
+                "title": clean(p.get("title"), 110) or l["title"],
+                "punti": [clean(x, 120) for x in (p.get("punti") or [])[:3] if x],
+                "sunto": clean_par(p.get("sunto"), 1600),
+                "cosa": clean(clean_par(p.get("sunto"), 1600).split("\n\n")[0], 400), "perche": "",
                 "concetto": {"termine": clean((p.get("concetto") or {}).get("termine"), 50), "spiegazione": clean((p.get("concetto") or {}).get("spiegazione"), 300)},
                 "impatto": p.get("impatto") if p.get("impatto") in ("alto", "medio", "basso") else "medio",
-                "cap": clean(p.get("caption"), 140), "orig_title": l["title"], "ai": True,
+                "cap": "", "orig_title": l["title"], "ai": True,
             })
         if need_daily and ai.get("quiz"):
             for q in ai["quiz"][:3]:
