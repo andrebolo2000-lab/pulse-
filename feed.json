@@ -420,6 +420,42 @@
    "ai": true
   },
   {
+   "id": "fb05e39f1085761f",
+   "t": "legale",
+   "time": "2026-12-06T11:04:08+00:00",
+   "tier": "testata",
+   "src": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+   "conferme": [
+    "BBC Business"
+   ],
+   "links": [
+    {
+     "s": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "big": "18 anni",
+   "kick": "Detenzione prolungata all'estero",
+   "title": "Dubai rilascia due cittadini britannici dopo 18 anni di detenzione",
+   "punti": [
+    "Ryan Cornelius e Charles Ridley erano stati condannati nel 2011 per una frode da 501 milioni di dollari.",
+    "La detenzione era stata estesa di 20 anni nel 2018 per mancato pagamento di un debito di 430 milioni.",
+    "Il rilascio è avvenuto dopo le pressioni diplomatiche del governo britannico e della campagna internazionale."
+   ],
+   "sunto": "Due cittadini britannici, il promotore immobiliare Ryan Cornelius e il socio Charles Ridley, sono stati rilasciati e sono rientrati a Londra dopo essere stati trattenuti negli Emirati Arabi Uniti per 18 anni. Nel 2011 erano stati condannati a 10 anni di carcere per una frode legata a un prestito da 501 milioni di dollari ottenuto dalla Dubai Islamic Bank. Poco prima della scarcerazione prevista nel 2018, la detenzione era stata prorogata di ulteriori 20 anni a causa del mancato rimborso del debito. La svolta è arrivata grazie agli interventi diplomatici del Foreign Secretary Ed Miliband e degli inviati speciali britannici, dopo che l'ONU aveva definito arbitraria la prolungata detenzione.",
+   "cosa": "Due cittadini britannici, il promotore immobiliare Ryan Cornelius e il socio Charles Ridley, sono stati rilasciati e sono rientrati a Londra dopo essere stati trattenuti negli Emirati Arabi Uniti per 18 anni. Nel 2011 erano stati condannati a 10 anni di carcere per una frode legata a un prestito da 501 milioni di dollari ottenuto dalla Dubai Islamic Bank. Poco prima della scarcerazione prevista ne",
+   "perche": "",
+   "concetto": {
+    "termine": "Detenzione arbitraria secondo l'ONUggi sono 3.500.",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Two British men freed after 18 years in Dubai prison",
+   "ai": true
+  },
+  {
    "id": "ca26adf0c8bc5a92",
    "t": "macro",
    "time": "2026-12-06T10:34:00+00:00",
@@ -3004,36 +3040,6 @@
    "cap": "",
    "orig_title": "Azimut perfeziona l’acquisizione di YKP",
    "ai": true
-  },
-  {
-   "id": "8e5bea02bad2810f",
-   "t": "fisco",
-   "time": "2026-12-02T17:16:11+00:00",
-   "tier": "esperto",
-   "src": "Lavoce.info",
-   "url": "https://lavoce.info/archives/116374/stipendi-bassi-stagnanti-e-iper-tassati-soluzioni/",
-   "conferme": [
-    "Lavoce.info"
-   ],
-   "links": [
-    {
-     "s": "Lavoce.info",
-     "u": "https://lavoce.info/archives/116374/stipendi-bassi-stagnanti-e-iper-tassati-soluzioni/"
-    }
-   ],
-   "big": "Stipendi",
-   "kick": "Lavoce.info",
-   "title": "Secondo Lavoce.info: stipendi bassi e iper tassati, quali soluzioni?",
-   "cosa": "Per Lavoce.info, in un'analisi con Marco Leonardi e Leonzio Rizzo, si evidenzia come i prezzi in salita e gli stipendi stagnanti rendano difficile la busta paga italiana.",
-   "perche": "La pressione fiscale sul lavoro dipendente resta un tema centrale nel dibattito sulla competitività del sistema paese e sulla tutela del risparmio.",
-   "concetto": {
-    "termine": "Cuneo fiscale. La differenza tra il costo totale d",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Stipendi bassi, stagnanti e iper tassati: soluzioni?",
-   "ai": true
   }
  ],
  "quiz": [
@@ -3308,8 +3314,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46464.19,
-   "ch": 8.01
+   "v": 46648.32,
+   "ch": 8.44
   },
   {
    "n": "T-Note 10a",
@@ -3317,19 +3323,19 @@
    "ch": -1.06
   }
  ],
- "updated": "2026-12-06T17:14:24.142091+00:00",
+ "updated": "2026-12-06T17:27:19.182354+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-flash-latest",
-  "AI ok con gemini-3.8-flash",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite"
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -3543,7 +3549,7 @@
    "time": "2026-12-04T11:00:16+00:00",
    "titolo": "Investire nell'era della disruption: AI, mercati e quantum computing",
    "orig": "Trading in a Time of Science Fiction | TCAF 271",
-   "idea": "Come navigare la dispersione dei mercati e l'impatto tecnologico dirompente sulla gestione degli asset.",
+   "idea": "Il podcast analizza l'evoluzione dei mercati finanziari, confrontando l'era di Warren Buffett con la rivoluzione tecnologica e l'intelligenza artificiale.",
    "punti": [
     "L'eredità di Warren Buffett e il futuro di Berkshire Hathaway in un contesto di mercato in evoluzione.",
     "L'impatto dell'AI sui mercati azionari e le opportunità per i titoli oltre i Magnificent 7.",
@@ -3551,7 +3557,9 @@
    ],
    "perche": "Offre una panoramica strategica sui grandi trend macro e tecnologici indispensabili per l'allocazione patrimoniale.",
    "livello": "avanzato",
-   "video_try": 1
+   "video_try": 2,
+   "sunto": "Josh Brown, Michael Batnick, Shannon Saccocia e Owen Lamont aprono la puntata del podcast The Compound & Friends discutendo del concetto di 'dumb money', l'investitore retail tradizionalmente considerato poco sofisticato, e di come questo si sia evoluto nel tempo con l'avvento degli ETF e dei mercati internazionali. Owen Lamont, managing director di Acadian Asset Management, interviene spiegando come l'analisi dei flussi retail e dei dati governativi permetta di tracciare i comportamenti degli investitori, spesso in ritardo rispetto ai cicli di mercato. I partecipanti esaminano la psicologia degli investitori, evidenziando come cicli di mercato estremi spingano i piccoli risparmiatori a comportarsi in modo prevedibile e spesso opposto alle strategie di lungo termine.\n\nLa discussione si sposta poi su Warren Buffett e sulla straordinaria performance di Berkshire Hathaway. Josh Brown e Michael Batnick mostrano dati storici impressionanti, evidenziando come Berkshire sia cresciuta da un valore contabile di 19 dollari per azione nel 1964 a oltre 500.000 dollari, e come un ipotetico calo del 99% avrebbe comunque permesso di eguagliare i rendimenti dell'S&P 500 dal 1965. Vengono citati i principi fondamentali di Buffett: qualità, valore e bassa volatilità, interpretati non come formule rigide, ma come una filosofia basata sull'integrità, sulla gestione del capitale e sulla scelta di partner affidabili nel lungo periodo.\n\nShannon Saccocia e Owen Lamont introducono il tema dell'intelligenza artificiale e del suo impatto trasformativo sull'economia globale, paragonandola a rivoluzioni storiche come le ferrovie o l'adozione di internet. Vengono presentati dati di Bank of America che illustrano l'accelerazione dei cicli di produttività e la crescita esponenziale degli investimenti nei data center. Tuttavia, gli ospiti sollevano dubbi sulla velocità con cui l'innovazione si tradurrà in utili sostenibili per le aziende, mettendo in guardia contro l'eccessiva dispersione e volatilità tipica delle fasi di transizione tecnologica.\n\nI relatori affrontano il tema della concentrazione del mercato e del dominio delle grandi aziende tecnologiche, paragonando la situazione attuale alla bolla delle dot-com e sottolineando come l'ascesa dei giganti tecnologici ricordi le dinamiche di potere e centralizzazione economica del passato. Batnick osserva che la volatilità e l'incertezza geopolitica odierna rendono la selezione dei titoli e la gestione del rischio ancora più critiche per gli investitori istituzionali e retail.\n\nNella parte finale, il panel discute il futuro della",
+   "fonte_sunto": "video"
   },
   {
    "id": "cbee0869137f1ba58",
@@ -3769,14 +3777,17 @@
    "time": "2026-12-02T21:06:44+00:00",
    "titolo": "Memoria di Warren Buffett: eredità, lezioni di investimento e disciplina",
    "orig": "Remembering Warren Buffett | Animal Spirits",
-   "idea": "Riflessioni sulla straordinaria carriera, la filosofia e l'impatto duraturo di Warren Buffett sul mondo degli investimenti.",
+   "idea": "Ricordo di Warren Buffett, icona mondiale dell'investimento, dei suoi principi di valore, della performance di Berkshire Hathaway e dei suoi insegnamenti.",
    "punti": [
     "L'analisi del track record di investimento senza pari e l'evoluzione storica di Berkshire Hathaway.",
     "L'importanza cruciale della pazienza, della disciplina e di una visione di lungo termine.",
     "La capacità di rimanere rilevanti attraverso diverse generazioni di investitori e il lascito filantropico."
    ],
    "perche": "Un tributo analitico ai principi fondamentali del value investing e alla mentalità che ha guidato uno dei più grandi investitori della storia.",
-   "livello": "base"
+   "livello": "base",
+   "video_try": 1,
+   "sunto": "I conduttori del podcast 'Animal Spirits' aprono una puntata speciale dedicata alla memoria di Warren Buffett, definito la prima, unica e ultima icona globale dell'investimento. Ricordano come Buffett non abbia mai adottato le situazioni rischiose evitate da altri grandi investitori, lodando anche il tributo reso da Apple con una citazione sulla gentilezza. Si ripercorre la storia di Buffett partendo dai suoi inizi negli anni '50, quando praticava un vero e proprio 'deep value investing', cigar butt style, acquistando aziende scambiate sotto il loro valore netto contabile. I relatori esaminano il periodo della Buffett Partnership, Ltd. attiva dal 1957 al 1969, in cui Buffett ottenne risultati eccezionali, circa il 30% annuo lordo e il 25% netto, battendo nettamente il Dow Jones e dimostrando una straordinaria consistenza di rendimenti anno dopo anno.\n\nViene analizzata la performance di Berkshire Hathaway a lungo termine confrontata con l'S&P 500, evidenziando come, nonostante il rallentamento della sovraperformance nei decenni più recenti, Berkshire abbia continuato a battere il mercato in ben 41 anni su 62 dal 1965. I relatori mostrano grafici e tabelle che illustrano l'evoluzione del valore contabile di Berkshire, passato da 19 dollari per azione nel 1965 a oltre mezzo milione. Si discute anche la struttura operativa del conglomerato, dove le attività assicurative generano gran parte dei guadagni, affiancate da ferrovie come BNSF, energia e aziende manifatturiere e di servizi come Geico, Coca-Cola e American Express, mantenute per decenni grazie a una straordinaria pazienza e disciplina.\n\nDurante la discussione, vengono citati vari libri fondamentali sull'argomento, come 'The Warren Buffett Way', 'Warren Buffett's Ground Rules' di Jeremy C. Miller e le opere di Robert Hagstrom, sottolineando come la strategia di Buffett si fondasse sulla comprensione profonda delle aziende, sulla ricerca della qualità e sulla capacità di comunicare concetti complessi in modo semplice e accessibile ai normali investitori.\n\nVengono menzionati celebri articoli del Wall Street Journal, tra cui la vignetta 'Everyone Makes Investing Mistakes' del 2008 e le riflessioni di Buffett sul valore della pazienza e sulla gestione dei momenti di crisi di mercato, inclusa la sua celebre lettera 'Buy American. I Am' del 2008, in cui invitava a non farsi prendere dal panico e a sfruttare le opportunità offerte dalle recessioni.\n\nIn conclusione, i conduttori riflettono sugli insegnamenti morali e di vita lasciati da Buffett, ricordando il suo impegno filantropico attraverso la donazione",
+   "fonte_sunto": "video"
   },
   {
    "id": "c68c1fe180f066d4e",
@@ -3980,6 +3991,104 @@
    ],
    "perche": "Svela i processi decisionali interni di aziende che hanno ridefinito interi mercati globali.",
    "livello": "avanzato"
+  }
+ ],
+ "scorri": [
+  {
+   "id": "sdffa7ffd1cd7a7f4",
+   "tipo": "idea",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "titolo": "Il benefattore nascosto della volatilita",
+   "testo": "La maggior parte delle persone teme l'incertezza nei mercati, ma i sistemi antifragili non solo resistono agli scossoni: ne traggono vantaggio. Nel lavoro di un family office, proteggere un patrimonio non significa blindarlo nella stabilità assoluta, ma strutturarlo affinché tragga profitto dal caos e dalle crisi di mercato, sfruttando la volatilità come risorsa anziché subirla come un danno.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T17:27:19.182354+00:00"
+  },
+  {
+   "id": "s12a2b3ad18aceb22",
+   "tipo": "bias",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "titolo": "L'illusione della previsione economica",
+   "testo": "Tendiamo a sovrastimare la nostra capacita di prevedere il futuro e gli eventi cigno nero. I mercati e le famiglie imprenditoriali soffrono quando pianificano basandosi su modelli econometrici rigidi. Per difendersi, bisogna smettere di cercare di indovinare il domani e costruire portafogli e strutture societarie che siano semplicemente in grado di assorbire l'impatto di qualsiasi evento inatteso.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T17:27:19.182354+00:00"
+  },
+  {
+   "id": "s133d0370af7e651b",
+   "tipo": "idea",
+   "libro": "Sapiens",
+   "autore": "Yuval Noah Harari",
+   "tema": "storia",
+   "titolo": "Il potere delle finzioni collettive",
+   "testo": "Le grandi aziende, le banche e le valute non esistono nella realta fisica, ma sono storie condivise in cui crediamo tutti. Per un investitore o un consulente, comprendere questa dinamica significa capire che il valore di un asset e guidato dalla fiducia e dalla narrazione sociale piu che dalla materia. Sapere maneggiare queste percezioni e cruciale nelle trattative complesse tra soci o famiglie.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T17:27:19.182354+00:00"
+  },
+  {
+   "id": "s946c28fbdabca3c1",
+   "tipo": "idea",
+   "libro": "Sapiens",
+   "autore": "Yuval Noah Harari",
+   "tema": "storia",
+   "titolo": "Le quattro rivoluzioni della storia umana",
+   "testo": "L'evoluzione dell'umanita e dei suoi sistemi economici e passata attraverso tappe fondamentali che hanno ridisegnato il potere e la ricchezza globale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T17:27:19.182354+00:00"
+  },
+  {
+   "id": "s504625a850a07fe4",
+   "tipo": "idea",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "titolo": "L'eredita emotiva del denaro",
+   "testo": "Spesso nei passaggi generazionali di grandi patrimoni ci si concentra solo su aspetti fiscali e legali, ignorando lo shock culturale del nuovo erede. Chi entra in una famiglia benestante per matrimonio o per nascita sperimenta dinamiche di inadeguatezza simili a quelle di un immigrato in una terra straniera. Gestire la ricchezza significa prima di tutto mediare queste identità contrapposte.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T17:27:19.182354+00:00"
+  },
+  {
+   "id": "s17e9ca83a940917f",
+   "tipo": "modello",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "titolo": "Il framework di integrazione patrimoniale",
+   "testo": "Un modello per gestire i conflitti legati al denaro tra eredi con background culturali differenti all'interno della stessa famiglia. Applicalo mappando le aspettative individuali prima di definire qualsiasi strategia di governance o trust familiare.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T17:27:19.182354+00:00"
+  },
+  {
+   "id": "s55e12f6bbcaad57c",
+   "tipo": "citazione",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "titolo": "L'investimento nella conoscenza",
+   "testo": "Un investimento in conoscenza paga sempre il migliore interesse.",
+   "citazione": "Un investimento in conoscenza paga sempre il migliore interesse.",
+   "passi": [],
+   "time": "2026-12-06T17:27:19.182354+00:00"
+  },
+  {
+   "id": "s23568309ff2bfd83",
+   "tipo": "idea",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "titolo": "Il metodo dell'autodisciplina sistematica",
+   "testo": "Benjamin Franklin gestiva la sua crescita personale attraverso un registro giornaliero di virtu morali e professionali, correggendo un difetto alla volta. Nel lavoro di un consulente o di un imprenditore, il successo non e frutto del talento occasionale, ma di un metodo inflessibile di autocontrollo, misurazione delle performance e miglioramento continuo applicato giorno dopo giorno senza sconti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T17:27:19.182354+00:00"
   }
  ]
 }
