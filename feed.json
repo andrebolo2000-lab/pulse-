@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "d941aa0462bce030",
+   "t": "mercati",
+   "time": "2026-12-06T22:01:21.071883+00:00",
+   "tier": "testata",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/nikon-s-new-chipmaking-tools-to-feature-patterning-tech-from-us-company",
+   "conferme": [
+    "Nikkei Asia"
+   ],
+   "links": [
+    {
+     "s": "Nikkei Asia",
+     "u": "https://asia.nikkei.com/business/tech/semiconductors/nikon-s-new-chipmaking-tools-to-feature-patterning-tech-from-us-company"
+    }
+   ],
+   "big": "Deca",
+   "kick": "Nuove attrezzature per chip",
+   "title": "Nikon adotta la tecnologia Deca per migliorare la produzione di chip AI",
+   "punti": [
+    "Nikon integrerà la tecnologia di patterning della statunitense Deca Technologies.",
+    "Il sistema permette di regolare i circuiti anche in caso di disallineamento.",
+    "L'obiettivo è aumentare prestazioni e resa produttiva dei semiconduttori."
+   ],
+   "sunto": "Nikon ha annunciato l'introduzione di nuove attrezzature per la produzione di semiconduttori che integreranno la tecnologia di patterning della società statunitense Deca Technologies. Questa partnership strategica permetterà di regolare più facilmente le connessioni dei circuiti tra i chip, superando eventuali problemi di disallineamento che si verificano durante il processo produttivo.\n\nLa tecnologia, basata su un sistema litografico digitale, è progettata specificamente per incrementare le prestazioni e la resa produttiva dei semiconduttori avanzati, componenti fondamentali per lo sviluppo e l'applicazione dell'intelligenza artificiale.",
+   "cosa": "Nikon ha annunciato l'introduzione di nuove attrezzature per la produzione di semiconduttori che integreranno la tecnologia di patterning della società statunitense Deca Technologies. Questa partnership strategica permetterà di regolare più facilmente le connessioni dei circuiti tra i chip, superando eventuali problemi di disallineamento che si verificano durante il processo produttivo.",
+   "perche": "",
+   "concetto": {
+    "termine": "Resa produttiva (yield) quota dei chip privi di di",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Nikon's new chipmaking tools to feature patterning tech from US company",
+   "ai": true
+  },
+  {
    "id": "68d7725bf224c64f",
    "t": "macro",
    "time": "2026-12-06T19:46:12+00:00",
@@ -4211,8 +4247,8 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0824,
-   "ch": 0.1
+   "v": 1.0828,
+   "ch": 0.14
   },
   {
    "n": "Oro $/oz",
@@ -4226,8 +4262,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46545.9,
-   "ch": 8.2
+   "v": 46363.09,
+   "ch": 7.78
   },
   {
    "n": "T-Note 10a",
@@ -4235,17 +4271,17 @@
    "ch": -1.06
   }
  ],
- "updated": "2026-12-06T21:01:14.783869+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-06T22:01:21.071883+00:00",
+ "fonti_attive": 83,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 455))",
-  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 24 column 10 (char 91508))",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 1 column 8393 (char 8392))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1216))",
   "AI ok con gemini-flash-lite-latest",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -4278,6 +4314,25 @@
    "fonte_sunto": "video",
    "livello": "intermedio",
    "video_try": 1
+  },
+  {
+   "id": "c7b997d14009cf47b",
+   "cat": "marketing",
+   "kind": "podcast",
+   "creator": "Lenny's Podcast",
+   "lingua": "en",
+   "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+   "vid": null,
+   "audio": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/225823589/297e90c7ab707445f816611b1ebb93ab.mp3",
+   "thumb": "https://substackcdn.com/feed/podcast/10845/post/225823589/97db243de54fbc3310423255806922e4.jpg",
+   "durata": "94 min",
+   "time": "2026-12-06T13:31:28+00:00",
+   "titolo": "Dentro il ruolo tech in forte crescita: i Forward Deployed Engineers",
+   "orig": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+   "idea": "I Forward Deployed Engineers uniscono ingegneria e business, diventando il ruolo chiave nelle aziende AI-native.",
+   "sunto": "Jack Gaul, Lead Deployed Software Engineer presso la startup valutata oltre 3 miliardi Serval, analizza uno dei ruoli aziendali con la crescita più rapida nel settore tecnologico, con un aumento delle offerte di lavoro del 400% nell'ultimo anno. Durante la puntata viene spiegato cosa fa concretamente un FDE, perché aziende come Serval scelgono di non assumere product manager e quali sono le tre competenze fondamentali richieste. Vengono inoltre affrontate tematiche cruciali come la capacità di dire di no e le opportunità di carriera per chi proviene dal product management.\n\nL'episodio offre una panoramica approfondita sui nuovi modelli organizzativi aziendali guidati dall'intelligenza artificiale, mostrando come cambiano i confini tra sviluppo software e gestione del cliente in contesti ad altissima crescita.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
   },
   {
    "id": "c28b797b20909dfd7",
@@ -4791,6 +4846,25 @@
     "Come preparare il business a interagire con clienti che sono a tutti gli effetti agenti IA."
    ],
    "perche": "Indispensabile per comprendere l'evoluzione della comunicazione aziendale e del posizionamento strategico nell'era dell'IA.",
+   "livello": "avanzato"
+  },
+  {
+   "id": "cac63da5907c901c5",
+   "cat": "marketing",
+   "kind": "podcast",
+   "creator": "Lenny's Podcast",
+   "lingua": "en",
+   "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+   "vid": null,
+   "audio": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/225548309/dc87929fba18aa633872ebd6fd0aa58a.mp3",
+   "thumb": "https://substackcdn.com/feed/podcast/10845/post/225548309/0324a5b7400780182091d60c63c4034a.jpg",
+   "durata": "74 min",
+   "time": "2026-11-29T13:31:32+00:00",
+   "titolo": "Programmazione risolta: il futuro del lavoro per gli ingegneri software",
+   "orig": "Coding is solved—now what do we do? | Simon Willison",
+   "idea": "L'impatto dell'intelligenza artificiale sta ridefinendo il lavoro degli ingegneri, tra nuove opportunità e ansia esistenziale.",
+   "sunto": "Simon Willison, ingegnere software con 27 anni di esperienza, discute di come la professione sia cambiata nell'ultimo anno più che in tutto il resto della sua carriera. Vengono analizzate le previsioni tecnologiche, lo stato di immersione totale nell'IA e la cosiddetta angoscia esistenziale che colpisce ingegneri e matematici di fronte ai rapidi progressi dell'automazione.\n\nNel corso della conversazione si parla di come l'intelligenza artificiale stia semplificando lo sviluppo di videogiochi, dei progressi nella risoluzione dei problemi di sicurezza legati al prompt injection e della tesi secondo cui ogni ingegnere oggi avrebbe bisogno di un co-fondatore focalizzato sul marketing. Un'analisi lucida e tecnica sul futuro dello sviluppo software.",
+   "fonte_sunto": "descrizione",
    "livello": "avanzato"
   },
   {
@@ -6943,6 +7017,300 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-06T21:01:14.783869+00:00"
+  },
+  {
+   "id": "s355243d15a7edacb",
+   "tipo": "idea",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 20",
+   "titolo": "Il margine di sicurezza come scudo contro l'errore",
+   "testo": "Benjamin Graham sostiene che il segreto dell'investimento redditizio risiede nel concetto di margine di sicurezza. Poiché il futuro finanziario è intrinsecamente imprevedibile e le stime sui valori futuri possono rivelarsi errate, non bisogna mai pagare un titolo per il suo valore stimato, ma sempre a un prezzo significativamente inferiore. Questo divario protegge l'investitore da errori di calcolo, cali di mercato imprevisti e pessimismo temporaneo, garantendo che anche se le cose vanno peggio del previsto, il capitale rimanga intatto.\n\nNel contesto della gestione patrimoniale e delle trattative aziendali odierne, questo principio si traduce nel non accettare mai accordi basati su proiezioni di crescita ottimistiche. Che si tratti di acquisire una società o di strutturare un portafoglio immobiliare, occorre pretendere condizioni d'ingresso tali per cui, anche in caso di recessione o mancato raggiungimento dei target, l'investimento risulti comunque sostenibile e profittevole.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "sc94fc6d6d7246978",
+   "tipo": "schema",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 1",
+   "titolo": "La distinzione operativa tra investitore e speculatore",
+   "testo": "Graham definisce la linea di demarcazione fondamentale tra chi investe con metodo e chi insegue il guadagno rapido. Ecco i passaggi chiave per riconoscere e applicare questo approccio nel governo dei patrimoni.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Analisi rigorosa dei fondamentali prima di ogni esborso di c",
+     "d": ""
+    },
+    {
+     "t": "Protezione del capitale principale da perdite gravi, antepon",
+     "d": ""
+    },
+    {
+     "t": "Ricerca di un rendimento adeguato ma non miracoloso, accetta",
+     "d": ""
+    },
+    {
+     "t": "Trattare le fluttuazioni della Borsa come un socio imprevedi",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s9a9c678b17864115",
+   "tipo": "modello",
+   "libro": "Il cigno nero",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 4",
+   "titolo": "La fragilità nascosta nei modelli previsionali lineari",
+   "testo": "Nassim Nicholas Taleb spiega che i sistemi complessi, come i mercati finanziari o le catene di fornitura globali, non reagiscono in modo lineare agli stimoli. Affidarsi a modelli statistici basati sulla distribuzione normale porta a sottostimare sistematicamente gli eventi estremi. Quando un sistema viene ottimizzato eccessivamente per l'efficienza in tempi normali, diventa fragile e vulnerabile a shock improvvisi.\n\nPer applicare questo modello a una decisione strategica, bisogna sottoporre ogni piano di investimento o struttura aziendale a stress test severi. Invece di chiedersi cosa succederà se le cose andranno come previsto, ci si deve chiedere: cosa rompe questo sistema? Eliminare i punti di fragilità e inserire riserve e redundanze protegge il patrimonio dai cigni negativi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s2ba6bbdaf933c7cd",
+   "tipo": "bias",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il blocco del talento innato: quando la lode frena la crescita",
+   "testo": "Carol Dweck dimostra che lodare i giovani o i collaboratori per le loro doti innate (sei intelligentissimo, hai un talento naturale) crea una mentalità fissa. Chi riceve questo tipo di approccio sviluppa la paura di fallire, poiché un errore non è più un passaggio di apprendimento ma la prova che il talento non esiste. Di conseguenza, queste persone evitano le sfide complesse per non rischiare di apparire meno brillanti del previsto.\n\nNel contesto della leadership e della gestione dei successori in un'azienda familiare, questo bias si combatte spostando l'attenzione sul processo, sull'impegno e sulla strategia. Lodare la resilienza di fronte a un errore trasforma la percezione del fallimento, incoraggiando i futuri leader a sperimentare e ad affrontare i mercati complessi senza timore di perdere la faccia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s3e9cd4b4d398ef7f",
+   "tipo": "idea",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il tempo come risorsa unica: l'autodisciplina esecutiva",
+   "testo": "Peter Drucker osserva che il tempo è la risorsa più scarsa, rigida e irrecuperabile del manager. Tutti i piani di efficacia falliscono se non si parte dal controllo rigoroso del proprio tempo. Drucker non suggerisce di riempire ogni minuto, ma di analizzare dove il tempo effettivamente finisce, eliminando le attività a basso rendimento e accorpando i momenti di concentrazione in blocchi ampi e ininterrotti.\n\nPer un professionista o un amministratore delegato, questo significa smettere di farsi guidare dalle urgenze altrui. Registrare le proprie ore per due settimane rivela spesso una dispersione drammatica in riunioni superflue. Proteggere il tempo per le decisioni di lungo termine, come la strategia patrimoniale o la governance, distingue chi subisce la complessità da chi la governa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s8c3fa206134cc009",
+   "tipo": "citazione",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro 4",
+   "titolo": "Il potere sovrano della mente sul giudizio esterno",
+   "testo": "Questa riflessione di Marco Aurelio evidenzia come gli eventi esterni non abbiano alcun potere di per sé sulla nostra serenità; è il giudizio che formuliamo su di essi a creare turbamento o stabilità. Rimuovere l'opinione soggettiva equivale a rimuovere il danno, isolando la realtà nuda e cruda.\n\nNella gestione di trattative complesse o di crisi finanziarie improvvise, applicare questo principio significa separare il fatto oggettivo (il calo di un mercato, una mossa ostile) dalla drammatizzazione emotiva. Mantenere la lucidità permette di agire con precisione chirurgica, anziché reagire d'impulso alimentando il caos.",
+   "citazione": "Spezza l'opinione, sei salvato. Chi ti impedisce di spezzarla?",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "sfe519267ebb841bb",
+   "tipo": "domanda",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro 6",
+   "titolo": "Stai dedicando la tua energia a ciò che dipende davvero da te?",
+   "testo": "Marco Aurelio insiste sulla necessità di distinguere continuamente ciò che rientra nel nostro controllo da ciò che ne è totalmente al di fuori. Quando un professionista spende energie preziose a preoccuparsi di mercati globali, geopolitica o decisioni altrui, sta sprecando la propria risorsa più preziosa. Quali attività della tua giornata dipendono esclusivamente dalla tua volontà e quali invece stai subendo inutilmente?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s058765df75fdb208",
+   "tipo": "schema",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 7",
+   "titolo": "Il protocollo decisionale: trasformare le opinioni in ipotesi da testare",
+   "testo": "Drucker spiega che una decisione efficace non nasce da un consenso unanime immediato, ma dal dissenso ragionato e dalla verifica sistematica dei fatti. Ecco la sequenza per prendere decisioni che producono risultati duraturi.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Verificare se il problema è ricorrente o un evento isolato, ",
+     "d": ""
+    },
+    {
+     "t": "Definire con precisione i confini e le condizioni minime che",
+     "d": ""
+    },
+    {
+     "t": "Incentivare il dissenso interno e formulare sempre almeno un",
+     "d": ""
+    },
+    {
+     "t": "Integrare l'esecuzione nel processo decisionale fin dall'ini",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s13412d79512b56b7",
+   "tipo": "idea",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 4",
+   "titolo": "La creazione dell'offerta di valore asimmetrica",
+   "testo": "Per evitare la concorrenza sul prezzo, Alex Hormozi spiega che bisogna costruire un'offerta talmente vantaggiosa da rendere irrilevante il costo. Il processo si basa sull'aumento sproporzionato del valore percepito rispetto al prezzo richiesto, agendo su quattro leve fondamentali che trasformano un prodotto commoditizzato in una soluzione unica per clienti ad alto spendere.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s394a345d7142022a",
+   "tipo": "idea",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 7",
+   "titolo": "Il potere della garanzia incondizionata",
+   "testo": "Alex Hormozi sostiene che la percezione del rischio sia il principale freno all'acquisto per qualsiasi cliente, sia nel B2C che nei servizi di advisory patrimoniale. Spostare completamente il rischio dal cliente al fornitore attraverso una garanzia audace non solo elimina le resistenze iniziali, ma costringe l'organizzazione a mantenere standard di eccellenza assoluta per evitare rimborsi o contenziosi.\n\nNel settore dei family office o nella gestione di grandi investimenti, questo si traduce nell'allineare totalmente gli incentivi ai risultati. Ad esempio, strutturare compensi legati al raggiungimento di obiettivi specifici e misurabili, o rimborsare i costi di consulenza se determinati standard qualitativi non vengono rispettati, dimostra una sicurezza tale da azzerare immediatamente la diffidenza della controparte e giustificare tariffe premium.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s72294fb02e2ef561",
+   "tipo": "bias",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 1",
+   "titolo": "La confusione tra essere ricchi ed essere benestanti",
+   "testo": "Morgan Housel evidenzia come la maggior parte delle persone confonda la ricchezza visibile con il benessere reale. Essere ricchi significa avere un reddito elevato e beni di lusso esposti, mentre essere benestanti significa possedere riserve di denaro non spese, che garantiscono flessibilità, controllo sul proprio tempo e la capacità di assorbire shock finanziari imprevisti.\n\nQuesto errore cognitivo spinge spesso anche professionisti di successo a sovra-investire in apparenze e asset illiquidi per segnalare uno status sociale, erodendo il capitale che dovrebbe invece servire a comprare la cosa più preziosa in assoluto: la libertà di scelta. La vera ricchezza è ciò che non si vede, ovvero le auto non comprate, le case non acquistate e gli investimenti accumulati nel silenzio.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s2e919b4da730a5e7",
+   "tipo": "modello",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 14",
+   "titolo": "La riserva di sicurezza per le cigni neri",
+   "testo": "Il modello mentale fondamentale di Housel risiede nel concetto di pianificazione del margine di errore. Poiché il futuro è intrinsecamente imprevedibile e dominato da eventi a bassa probabilità ma ad alto impatto, la strategia finanziaria non deve basarsi su previsioni ottimistiche, ma sulla capacità di sopravvivere agli errori di calcolo e alle recessioni economiche.\n\nApplicare questo modello a un portafoglio di investimenti o alla gestione patrimoniale significa mantenere una liquidità apparentemente inefficiente ma strategicamente vitale. Non serve che il capitale renda al massimo ogni singolo anno; l'obiettivo primario è non essere mai costretti a vendere asset in perdita a causa di un'emergenza di breve termine, garantendo la continuità nel lungo periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s1f94bb46c744d17e",
+   "tipo": "citazione",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 3",
+   "titolo": "La supremazia della strategia senza combattimento",
+   "testo": "Sun Tzu afferma che sottomettere il nemico senza combattere è la massima espressione dell'arte militare. Nel contesto economico e professionale moderno, questa massima significa che il successo superiore si ottiene posizionandosi in un mercato o in una nicchia in modo tale che la concorrenza diventi irrilevante o impossibile, evitando guerre di prezzo distruttive.\n\nInvece di competere direttamente su terreni affollati, un leader o un investitore deve concentrarsi sulla creazione di barriere all'ingresso insormontabili, sull'alleanza con partner strategici e sulla costruzione di un vantaggio competitivo strutturale che renda ogni scontro superfluo prima ancora che abbia inizio.",
+   "citazione": "Sottomettere il nemico senza combattere è la massima abilità.",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "sefcc4d7f2c84dd01",
+   "tipo": "idea",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 3",
+   "titolo": "Il fallimento della concorrenza perfetta",
+   "testo": "Peter Thiel sostiene che la concorrenza feroce distrugga i profitti e costringa le aziende a lottare unicamente per la sopravvivenza quotidiana. Le imprese che ottengono un successo duraturo sono quelle che riescono a costruire un monopolio basato su un vantaggio tecnologico o di servizio così avanzato da lasciare la concorrenza irrimediabilmente indietro.\n\nNel campo degli investimenti, questo principio guida l'analisi verso aziende dotate di un profondo 'moat' economico, capaci di dominare una nicchia specifica anziché disperdersi in mercati affollati. Chi cerca rendite straordinarie deve puntare sulla verticalità e sull'innovazione radicale, evitando i settori commodities dove i margini vengono erosi dalla pressione dei concorrenti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s6382f73eeb5cc663",
+   "tipo": "idea",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 5",
+   "titolo": "I quattro leve della leva finanziaria moderna",
+   "testo": "Naval Ravikant spiega che per accumulare ricchezza scalabile non basta lavorare sodo, ma bisogna applicare la leva corretta. Il testo analizza come il lavoro, il capitale, il codice e i media costituiscano i quattro moltiplicatori di sforzo a disposizione del professionista contemporaneo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "sf03d40ee59ff3719",
+   "tipo": "domanda",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Se non fossi pagato per il tuo tempo, cosa faresti?",
+   "testo": "Naval Ravikant insiste sul fatto che il lavoro ad alto rendimento nasca dall'intersezione tra le proprie competenze specifiche e una curiosità innata che non pesa come fatica. Se la tua intera attività professionale si basa sullo scambio di tempo per denaro, sarai sempre limitato da un tetto massimo. Quali competenze uniche possiedi che potresti scalare senza la tua presenza fisica costante?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "s0eebb152aa77b1b6",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 8",
+   "titolo": "La crudeltà ben usata contro i ministri",
+   "testo": "Machiavelli analizza come la violenza e la severità debbano essere concentrate in un unico momento iniziale per stabilizzare il potere, anziché protratte nel tempo. Applicato alla gestione patrimoniale e alla leadership di un family office, significa che quando si deve ristrutturare una governance o tagliare rami secchi in un portafoglio di partecipazioni, bisogna agire con decisione immediata, evitando sanguinamenti prolungati che logorano la fiducia.",
+   "citazione": "Le crudeltà si debbono fare tutte insieme, acciocché, gustandosi meno, offendano meno.",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "sbb065d15af78e95e",
+   "tipo": "idea",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 3",
+   "titolo": "Il prezzo come variabile fondamentale dell'investimento",
+   "testo": "Howard Marks sostiene che la qualità di un asset non coincide con la qualità dell'investimento. Un'azienda eccellente, se acquistata a un prezzo che sconta aspettative irrealistiche, rappresenta un pessimo investimento. Al contrario, un'azienda mediocre comprata a un prezzo profondamente depresso offre un margine di sicurezza straordinario.\n\nNel contesto dei mercati privati e della gestione dei grandi patrimoni, questo principio vieta l'errore comune di innamorarsi della storia aziendale. Che si tratti di private equity o di immobili di prestigio, il rendimento non dipende da quanto è solido l'asset in assoluto, ma da quanto si è pagato rispetto al suo valore intrinseco, tenendo conto del consenso generale del mercato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-06T22:01:21.071883+00:00"
+  },
+  {
+   "id": "sce355b399e83c965",
+   "tipo": "schema",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "",
+   "titolo": "La formula difensiva per la gestione del capitale",
+   "testo": "Benjamin Graham delinea un processo rigoroso per l'investitore difensivo che vuole proteggere il proprio patrimonio dalla volatilità emotiva e dai cicli di mercato euforici.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Ripartizione fissa azionario-obbligazionariootg0101010101010",
+     "d": ""
+    },
+    {
+     "t": "Il coraggio calcolato",
+     "d": "La capacita di navigare in scenari incerti senza farsi paralizzare dal timore."
+    },
+    {
+     "t": "La consapevolezza del rischio",
+     "d": "L'analisi fredda dei propri limiti per evitare errori fatali nei momenti critici."
+    }
+   ],
+   "time": "2026-12-06T22:01:21.071883+00:00"
   }
  ]
 }
