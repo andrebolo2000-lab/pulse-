@@ -123,10 +123,12 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
 .player{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#141318;color:#fff;font-size:14px}
 .player span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .player button{border:0;background:#ff3d7f;color:#fff;border-radius:99px;padding:7px 14px;font:600 13px Inter;cursor:pointer}
-.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .sc-card{margin:14px 12px;border-radius:18px;overflow:hidden;background:color-mix(in srgb,var(--col) 9%,var(--bg));border:1px solid var(--line)}
 .sc-top{background:var(--col);color:#fff;padding:22px 20px 20px}
 .sc-lab{font:600 12px Inter,sans-serif;letter-spacing:.02em;opacity:.9;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px}
+.sc-book{font:600 14px Inter,sans-serif;margin:0 0 12px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline}
+.sc-book span{font-weight:400;opacity:.9}
 .sc-top h3{font:700 clamp(22px,6.4vw,28px)/1.15 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.015em;margin:0;color:#fff}
 .sc-body{padding:16px 20px 6px;font-size:16px;line-height:1.55}
 .sc-body p{margin:0 0 10px}
@@ -195,7 +197,7 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
     </div>
   </header>
   <div class="upd"><span id="updTxt">Caricamento…</span><button id="reload">Aggiorna</button></div>
-  <div class="mkt" id="mkt"></div>
+  <div class="mkt" id="mkt" hidden></div>
   <nav class="stories" id="stories" aria-label="Temi"></nav>
   <div id="filter"></div>
   <main id="feed"><div class="empty"><b>Sto caricando le notizie</b>Un attimo.</div></main>
@@ -205,9 +207,7 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
   <div class="player" id="player" hidden><span id="nowTxt">In ascolto</span><button id="stopBtn">Stop</button></div>
   <div class="tabs">
     <button class="on" data-tab="feed"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Feed</button>
-    <button data-tab="cresci"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 3 2.5 5.5 7 5.5z"/></svg>Cresci</button>
     <button data-tab="scorri"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M6 21h13"/><path d="M9 7h6"/></svg>Scorri</button>
-    <button data-tab="listen"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>Ascolta</button>
     <button data-tab="saved"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Salvati</button>
   </div>
 </div></div>
@@ -217,6 +217,7 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
 const T={
   oggi:{n:'Oggi',c:'#ff3d7f',a:'Oggi'},
   impara:{n:'Impara',c:'#5b5866',a:'?'},
+  video:{n:'Video',c:'#e11d48',a:'▶'},
   macro:{n:'Macro',c:'#6c4cf5',a:'Ma'},
   mercati:{n:'Mercati',c:'#0e9f6e',a:'Mk'},
   fisco:{n:'Fisco',c:'#f26b1d',a:'Fi'},
@@ -260,13 +261,13 @@ const TC={potere:'#b91c1c',psicologia:'#7c3aed',decisioni:'#2463eb',rischio:'#0f
 const TIPO={idea:'Idea',schema:'Schema',bias:'Bias cognitivo',modello:'Modello mentale',domanda:'Domanda per te',citazione:'Citazione'};
 let sQueue=null,sShown=12,sTema=null;
 function scHTML(x){
- const c=TC[x.tema]||'#141318',lab=`<div class="sc-lab"><span>${esc(TIPO[x.tipo]||'Idea')}</span><span>${esc(x.tema||'')}</span></div>`;
+ const c=TC[x.tema]||'#141318',lab=`<div class="sc-lab"><span>${esc(TIPO[x.tipo]||'Idea')}${x.rif?' · '+esc(x.rif):''}</span><span>${esc(x.tema||'')}</span></div>`,book=`<div class="sc-book">${esc(x.libro)}<span>${esc(x.autore)}</span></div>`;
  let head,body='';
- if(x.tipo==='citazione'){head=`<div class="sc-q">${lab}<blockquote>«${esc(x.citazione)}»</blockquote><div class="who">${esc(x.autore)}, ${esc(x.libro)}</div></div>`;body=x.testo?`<div class="sc-body">${paras(x.testo)}</div>`:'';}
- else{head=`<div class="sc-top">${lab}<h3>${esc(x.titolo)}</h3></div>`;
+ if(x.tipo==='citazione'){head=`<div class="sc-q">${lab}${book}<blockquote>«${esc(x.citazione)}»</blockquote><div class="who">${esc(x.autore)}, ${esc(x.libro)}</div></div>`;body=x.testo?`<div class="sc-body">${paras(x.testo)}</div>`:'';}
+ else{head=`<div class="sc-top">${lab}${book}<h3>${esc(x.titolo)}</h3></div>`;
   body=`<div class="sc-body">${paras(x.testo)}${x.tipo==='schema'&&x.passi&&x.passi.length?`<ol class="sc-steps">${x.passi.map(p=>`<li><div><b>${esc(p.t)}</b><span>${esc(p.d)}</span></div></li>`).join('')}</ol>`:''}</div>`;}
  return `<article class="post sc-card" data-id="${esc(x.id)}" data-sid="${esc(x.id)}" style="--col:${c}">${head}${body}
-  <div class="sc-foot"><span>${esc(x.libro)} · ${esc(x.autore)}</span><div class="acts"><button class="sv-btn${st.save[x.id]?' saved':''}" aria-label="Salva">${ic.save}</button></div></div></article>`;
+  <div class="sc-foot"><span>${esc(TIPO[x.tipo]||'')}</span><div class="acts"><button class="sv-btn${st.save[x.id]?' saved':''}" aria-label="Salva">${ic.save}</button></div></div></article>`;
 }
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 const MONTH=30*864e5;
@@ -356,7 +357,6 @@ function postHTML(p){
   ${n>1?`<div class="dots">${'<i></i>'.repeat(n)}</div>`:''}
   <div class="acts">
    <button class="lk${st.like[p.id]?' liked':''}" aria-label="Mi piace">${ic.heart}</button>
-   <button class="sp-btn" aria-label="Ascolta">${ic.play}</button>
    <a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener" aria-label="Apri la fonte">${ic.link}</a>
    <span class="sp"></span>
    <button class="sv-btn${st.save[p.id]?' saved':''}" aria-label="Salva">${ic.save}</button>
@@ -377,21 +377,21 @@ function pillHTML(p){
 }
 function ordered(){
  let l=D.posts.slice();
- if(filt&&T[filt]&&!['oggi','impara'].includes(filt))l=l.filter(p=>p.t===filt);
+ if(filt&&T[filt]&&!['oggi','impara','video'].includes(filt))l=l.filter(p=>p.t===filt);
  const now=Date.now();
  const sc=p=>(now-new Date(p.time))/36e5-(st.pref[p.t]||0)*5-(p.impatto==='alto'?3:0)+(p.tier==='community'?4:0);
  l.sort((a,b)=>sc(a)-sc(b));
  return l;
 }
 function render(){
- stories();markets();
- const isC=tab==='cresci'||tab==='scorri';$('#stories').hidden=isC;$('#mkt').hidden=isC;
- const f=!isC&&filt&&!['oggi'].includes(filt)?T[filt]:null;
+ stories();
+ const isC=tab==='scorri';$('#stories').hidden=isC;
+ const f=!isC&&filt&&!['oggi','video'].includes(filt)?T[filt]:null;
  $('#filter').innerHTML=f?`<div class="filter" style="--col:${f.c}"><span>Solo <b>${esc(f.n)}</b></span><button id="clr">Mostra tutto ✕</button></div>`:'';
  let html='';
  if(tab==='scorri'){
   html=scorriView();
- }else if(isC){
+ }else if(tab==='feed'&&filt==='video'){
   html=cresciView();
  }else if(tab==='saved'){
   const l=Object.values(st.saved).sort((a,b)=>new Date(b.time)-new Date(a.time));
@@ -402,7 +402,9 @@ function render(){
  }else{
   const l=ordered(),today=(D.quiz||[]).filter(q=>st.quiz[q.id]==null).slice(-3),pill=(D.pillole||[]).slice(-1);
   const parts=l.slice(0,shown).map(postHTML);
-  if(!filt){pill.forEach(p=>parts.splice(Math.min(3,parts.length),0,pillHTML(p)));today.forEach((q,i)=>parts.splice(Math.min(6+i*7,parts.length),0,quizHTML(q)))}
+  if(!filt){
+   const cr=(D.cresci||[]).slice().sort((a,b)=>new Date(b.time)-new Date(a.time)).slice(0,Math.ceil(shown/3));
+   cr.forEach((x,i)=>parts.splice(Math.min(2+i*4,parts.length),0,crHTML(x)));pill.forEach(p=>parts.splice(Math.min(3,parts.length),0,pillHTML(p)));today.forEach((q,i)=>parts.splice(Math.min(6+i*7,parts.length),0,quizHTML(q)))}
   html=parts.join('')||'<div class="empty"><b>Nessuna notizia</b>Prova un altro tema o torna più tardi.</div>';
   if(l.length>shown)html+=`<button class="loadmore" id="more">Mostra altre ${Math.min(20,l.length-shown)} notizie</button>`;
  }
