@@ -240,12 +240,12 @@ MODELS_CACHE = []
 EXHAUSTED = set()
 
 
-def gemini(prompt, schema=None, parts=None, extra_cfg=None, timeout=240):
+def gemini(prompt, schema=None, parts=None, extra_cfg=None, timeout=240, max_models=None):
     if not GEMINI_KEY:
         return None
     if not MODELS_CACHE:
         MODELS_CACHE.extend(pick_models())
-    for model in [m for m in MODELS_CACHE if m not in EXHAUSTED]:
+    for model in [m for m in MODELS_CACHE if m not in EXHAUSTED][:max_models]:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         cfg = {"temperature": 0.3, "responseMimeType": "application/json", "maxOutputTokens": 24000}
         if schema:
@@ -521,8 +521,9 @@ def video_summaries(items, cache):
     day = NOW.date().isoformat()
     used = cache.get("__video__", {}).get(day, 0)
     done = 0
+    t0 = time.time()
     for x in items:
-        if done >= VIDEO_PER_RUN or used >= VIDEO_PER_DAY:
+        if done >= VIDEO_PER_RUN or used >= VIDEO_PER_DAY or time.time() - t0 > 480:
             break
         if not x.get("vid") or x.get("fonte_sunto") == "video" or x.get("video_try", 0) >= 2:
             continue
@@ -530,7 +531,7 @@ def video_summaries(items, cache):
         used += 1
         out = gemini(VIDEO_PROMPT.format(creator=x["creator"], titolo=x.get("orig") or x["titolo"]), SCHEMA_VIDEO,
                      parts=[{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + x["vid"]}}],
-                     extra_cfg={"mediaResolution": "MEDIA_RESOLUTION_LOW"}, timeout=420)
+                     extra_cfg={"mediaResolution": "MEDIA_RESOLUTION_LOW"}, timeout=240, max_models=2)
         if out and out.get("sunto") and len(out["sunto"]) > 300:
             x["sunto"] = clean_par(out["sunto"], 2600)
             x["idea"] = clean(out.get("idea"), 160) or x.get("idea")
@@ -639,7 +640,7 @@ def main():
                 if len(t) > 400:
                     return t
             return ""
-        top = cand[:30]
+        top = cand[:22]
         with ThreadPoolExecutor(max_workers=10) as ex:
             texts = list(ex.map(best_text, top))
         log(f"testi completi scaricati: {sum(1 for t in texts if t)}/{len(top)}")
@@ -649,11 +650,11 @@ def main():
             row = {"idx": i, "fonti": max(1, len(g["sources"])), "affidabilita": l["tier"], "fonte": l["source"],
                    "titolo": l["title"], "sommario": l["summary"][:450]}
             if i < len(texts) and texts[i]:
-                row["testo"] = texts[i][:2200]
+                row["testo"] = texts[i][:1800]
             lines.append(json.dumps(row, ensure_ascii=False))
         prompt = EDITOR.format(n=NEW_PER_RUN, items="\n".join(lines),
                                extra=EXTRA_DAILY if need_daily else "", extra_schema=EXTRA_SCHEMA if need_daily else "")
-        ai = gemini(prompt, SCHEMA_NEWS)
+        ai = gemini(prompt, SCHEMA_NEWS, timeout=200)
 
     if ai and isinstance(ai.get("posts"), list):
         for p in ai["posts"][:NEW_PER_RUN]:
