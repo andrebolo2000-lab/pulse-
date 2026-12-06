@@ -123,7 +123,24 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
 .player{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#141318;color:#fff;font-size:14px}
 .player span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .player button{border:0;background:#ff3d7f;color:#fff;border-radius:99px;padding:7px 14px;font:600 13px Inter;cursor:pointer}
-.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.sc-card{margin:14px 12px;border-radius:18px;overflow:hidden;background:color-mix(in srgb,var(--col) 9%,var(--bg));border:1px solid var(--line)}
+.sc-top{background:var(--col);color:#fff;padding:22px 20px 20px}
+.sc-lab{font:600 12px Inter,sans-serif;letter-spacing:.02em;opacity:.9;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px}
+.sc-top h3{font:700 clamp(22px,6.4vw,28px)/1.15 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.015em;margin:0;color:#fff}
+.sc-body{padding:16px 20px 6px;font-size:16px;line-height:1.55}
+.sc-body p{margin:0 0 10px}
+.sc-q{background:#141318;color:#f3f2f7;padding:26px 22px 22px}
+.sc-q blockquote{margin:0 0 14px;font:400 clamp(22px,6.2vw,27px)/1.35 Georgia,'Times New Roman',serif}
+.sc-q .who{font:600 13px Inter,sans-serif;color:var(--col);filter:brightness(1.6)}
+.sc-steps{list-style:none;margin:4px 0 10px;padding:0;display:grid;gap:10px;counter-reset:st}
+.sc-steps li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}
+.sc-steps li::before{counter-increment:st;content:counter(st);width:28px;height:28px;border-radius:50%;background:var(--col);color:#fff;display:flex;align-items:center;justify-content:center;font:700 14px Inter,sans-serif}
+.sc-steps b{display:block;font-size:15px}
+.sc-steps span{font-size:14px;color:var(--mute)}
+.sc-foot{display:flex;align-items:center;justify-content:space-between;padding:4px 8px 6px 20px;font-size:13px;color:var(--mute)}
+.sc-foot .acts{padding:0}
+.sc-end{padding:26px 20px 40px;text-align:center;color:var(--mute);font-size:14px}
 .crchips{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;scrollbar-width:none;border-bottom:1px solid var(--line)}
 .crchips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 13px;font:500 13px Inter,sans-serif;cursor:pointer}
@@ -189,7 +206,8 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
   <div class="tabs">
     <button class="on" data-tab="feed"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Feed</button>
     <button data-tab="cresci"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 3 2.5 5.5 7 5.5z"/></svg>Cresci</button>
-    <button data-tab="listen"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>Ascolta tutto</button>
+    <button data-tab="scorri"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M6 21h13"/><path d="M9 7h6"/></svg>Scorri</button>
+    <button data-tab="listen"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>Ascolta</button>
     <button data-tab="saved"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Salvati</button>
   </div>
 </div></div>
@@ -238,6 +256,39 @@ function crHTML(x){
   </div>
  </article>`;
 }
+const TC={potere:'#b91c1c',psicologia:'#7c3aed',decisioni:'#2463eb',rischio:'#0f766e',investimenti:'#0e9f6e',patrimonio:'#d6246e',negoziazione:'#c2410c',relazioni:'#db2777',crescita:'#b7791f',stoicismo:'#57534e',leadership:'#1d4ed8',business:'#0891a6',marketing:'#ea580c',storia:'#a16207'};
+const TIPO={idea:'Idea',schema:'Schema',bias:'Bias cognitivo',modello:'Modello mentale',domanda:'Domanda per te',citazione:'Citazione'};
+let sQueue=null,sShown=12,sTema=null;
+function scHTML(x){
+ const c=TC[x.tema]||'#141318',lab=`<div class="sc-lab"><span>${esc(TIPO[x.tipo]||'Idea')}</span><span>${esc(x.tema||'')}</span></div>`;
+ let head,body='';
+ if(x.tipo==='citazione'){head=`<div class="sc-q">${lab}<blockquote>«${esc(x.citazione)}»</blockquote><div class="who">${esc(x.autore)}, ${esc(x.libro)}</div></div>`;body=x.testo?`<div class="sc-body">${paras(x.testo)}</div>`:'';}
+ else{head=`<div class="sc-top">${lab}<h3>${esc(x.titolo)}</h3></div>`;
+  body=`<div class="sc-body">${paras(x.testo)}${x.tipo==='schema'&&x.passi&&x.passi.length?`<ol class="sc-steps">${x.passi.map(p=>`<li><div><b>${esc(p.t)}</b><span>${esc(p.d)}</span></div></li>`).join('')}</ol>`:''}</div>`;}
+ return `<article class="post sc-card" data-id="${esc(x.id)}" data-sid="${esc(x.id)}" style="--col:${c}">${head}${body}
+  <div class="sc-foot"><span>${esc(x.libro)} · ${esc(x.autore)}</span><div class="acts"><button class="sv-btn${st.save[x.id]?' saved':''}" aria-label="Salva">${ic.save}</button></div></div></article>`;
+}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const MONTH=30*864e5;
+function pruneSeen(){const s0=st.sseen||{},now=Date.now(),out={};for(const k in s0){const t=s0[k]===1?now:s0[k];if(now-t<2*MONTH)out[k]=t}st.sseen=out}
+const recently=id=>{const t=(st.sseen||{})[id];return t&&Date.now()-(t===1?Date.now():t)<MONTH};
+function buildQueue(){
+ pruneSeen();
+ const all=(D.scorri||[]).filter(x=>!sTema||x.tema===sTema);
+ const fresh=all.filter(x=>!recently(x.id)).sort((a,b)=>new Date(b.time)-new Date(a.time));
+ const today=fresh.filter(x=>Date.now()-new Date(x.time)<864e5),older=fresh.filter(x=>Date.now()-new Date(x.time)>=864e5);
+ sQueue=shuffle(today).concat(shuffle(older));
+}
+function scorriView(){
+ const temi=[...new Set((D.scorri||[]).map(x=>x.tema))].sort();
+ $('#filter').innerHTML=`<div class="crchips"><button class="chip${!sTema?' on':''}" data-t="">Tutto</button>${temi.map(t=>`<button class="chip${sTema===t?' on':''}" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
+ if(!sQueue)buildQueue();
+ if(!sQueue.length)return (D.scorri||[]).length?'<div class="empty"><b>Hai visto tutto, per ora</b>Le card già viste non tornano per 30 giorni. Ne arrivano di nuove a ogni aggiornamento orario.</div>':'<div class="empty"><b>La libreria si sta riempiendo</b>Ogni aggiornamento aggiunge nuove card da libri di strategia, psicologia, investimenti e crescita.</div>';
+ const unseen=sQueue.filter(x=>!recently(x.id)).length;
+ let h=`<div class="crhead">${unseen} card nuove da vedere · ${new Set((D.scorri||[]).map(x=>x.libro)).size} libri</div>`+sQueue.slice(0,sShown).map(scHTML).join('');
+ h+=sShown<sQueue.length?'<div class="sc-end" id="sMore">…</div>':`<div class="sc-end">Per ora è tutto: nuove card in arrivo con il prossimo aggiornamento.</div>`;
+ return h;
+}
 function cresciView(){
  const cats=D.cresci_cat||{};
  $('#filter').innerHTML=`<div class="crchips"><button class="chip${!cfilt?' on':''}" data-c="">Tutto</button>${Object.entries(cats).map(([k,v])=>`<button class="chip${cfilt===k?' on':''}" data-c="${esc(k)}">${esc(v)}</button>`).join('')}</div>`;
@@ -261,7 +312,7 @@ async function load(){
  try{
   const r=await fetch('feed.json?t='+Date.now(),{cache:'no-store'});
   if(!r.ok)throw new Error(r.status);
-  D=await r.json();
+  D=await r.json();sQueue=null;
   const u=new Date(D.updated);
   $('#updTxt').textContent='Aggiornato alle '+u.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})+' · '+(D.fonti_attive||0)+' fonti attive'+(D.ai?'':' · modalità base');
  }catch(e){$('#updTxt').textContent='Non riesco ad aggiornare: mostro quello che ho'}
@@ -334,15 +385,17 @@ function ordered(){
 }
 function render(){
  stories();markets();
- const isC=tab==='cresci';$('#stories').hidden=isC;$('#mkt').hidden=isC;
+ const isC=tab==='cresci'||tab==='scorri';$('#stories').hidden=isC;$('#mkt').hidden=isC;
  const f=!isC&&filt&&!['oggi'].includes(filt)?T[filt]:null;
  $('#filter').innerHTML=f?`<div class="filter" style="--col:${f.c}"><span>Solo <b>${esc(f.n)}</b></span><button id="clr">Mostra tutto ✕</button></div>`:'';
  let html='';
- if(isC){
+ if(tab==='scorri'){
+  html=scorriView();
+ }else if(isC){
   html=cresciView();
  }else if(tab==='saved'){
   const l=Object.values(st.saved).sort((a,b)=>new Date(b.time)-new Date(a.time));
-  html=l.length?l.map(x=>x.kind?crHTML(x):postHTML(x)).join(''):'<div class="empty"><b>Niente di salvato</b>Tocca il segnalibro su un post per ritrovarlo qui, anche dopo giorni.</div>';
+  html=l.length?l.map(x=>x.kind?crHTML(x):(x.libro?scHTML(x):postHTML(x))).join(''):'<div class="empty"><b>Niente di salvato</b>Tocca il segnalibro su un post per ritrovarlo qui, anche dopo giorni.</div>';
  }else if(filt==='impara'){
   const qs=(D.quiz||[]).slice().reverse(),pl=(D.pillole||[]).slice().reverse();
   html=pl.map(pillHTML).join('')+qs.map(quizHTML).join('')||'<div class="empty"><b>Ancora niente da imparare</b>Quiz e pillole arrivano con il primo aggiornamento del mattino.</div>';
@@ -364,8 +417,10 @@ function stats(){
  $('#ringArc').setAttribute('stroke-dashoffset',(94.2*(1-Math.min(1,r/goal))).toFixed(1));
  $('#pts').textContent=st.pts;
 }
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;if(t.id==='sMore'){sio.unobserve(t);sShown+=12;const y=window.scrollY;render();window.scrollTo({top:y});return}const id=t.dataset.sid;if(id){st.sseen=st.sseen||{};if(!st.sseen[id]){st.sseen[id]=Date.now();persist()}}}),{threshold:.5});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!st.read[id]){st.read[id]=Date.now();st.pts+=1;st.todayRead=(st.todayRead||0)+1;if(st.todayRead===15)toast('Obiettivo di oggi raggiunto');persist();stats()}}}),{threshold:.6});
 function wire(){
+ document.querySelectorAll('[data-sid],#sMore').forEach(el=>sio.observe(el));
  document.querySelectorAll('.desc.clamp').forEach(d=>{if(d.scrollHeight<=d.clientHeight+2){const n=d.nextElementSibling;if(n&&n.classList.contains('morebtn'))n.remove()}});
  document.querySelectorAll('.post').forEach(el=>{
   if(el.dataset.id)io.observe(el);
@@ -379,7 +434,7 @@ function wire(){
   tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
  });
 }
-const findPost=id=>D.posts.find(x=>x.id===id)||(D.cresci||[]).find(x=>x.id===id)||st.saved[id];
+const findPost=id=>D.posts.find(x=>x.id===id)||(D.cresci||[]).find(x=>x.id===id)||(D.scorri||[]).find(x=>x.id===id)||st.saved[id];
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  const post=b.closest('.post'),id=post?.dataset.id,p=id&&findPost(id);
@@ -387,6 +442,7 @@ document.addEventListener('click',e=>{
  if(b.id==='reload'){$('#updTxt').textContent='Aggiorno…';load();return}
  if(b.classList.contains('morebtn')){const d=b.previousElementSibling;const open=d.classList.toggle('clamp');b.textContent=open?'altro':'meno';return}
  if(b.dataset.play){const m=b.closest('.media');m.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.play)}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Video"></iframe>`;return}
+ if('t' in b.dataset){sTema=b.dataset.t||null;sQueue=null;sShown=12;render();window.scrollTo({top:0});return}
  if('c' in b.dataset){cfilt=b.dataset.c||null;cshown=15;render();window.scrollTo({top:0});return}
  if(b.id==='cmore'){cshown+=15;const y=window.scrollY;render();window.scrollTo({top:y});return}
  if(b.id==='more'){shown+=20;const y=window.scrollY;render();window.scrollTo({top:y});return}

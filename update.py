@@ -591,6 +591,110 @@ def run_cresci(feed, seen, cache):
     return status
 
 
+# ---------------------------------------------------------------- SCORRI
+BOOKS_FILE = ROOT / "books.json"
+SCORRI_MAX = 1000
+SCORRI_PER_DAY = int(os.environ.get("PULSE_SCORRI_PER_DAY", "150"))
+SCORRI_NO_REPEAT_DAYS = 45
+SCORRI_LOG = []
+SCHEMA_SCORRI = {"type": "OBJECT", "properties": {"cards": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+    "libro": S_STR, "tipo": S_STR, "titolo": S_STR, "testo": S_STR, "citazione": S_STR,
+    "passi": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {"t": S_STR, "d": S_STR}}}},
+    "required": ["libro", "tipo", "titolo", "testo"]}}}, "required": ["cards"]}
+
+SCORRI_PROMPT = """Crei le card di "Scorri", una sezione da scorrere al posto dei social, per un professionista italiano (family office, patrimoni, investimenti) che vuole crescere.
+Libri di questo giro:
+{libri}
+
+Crea {n} card NUOVE, distribuite tra questi libri, variando i tipi:
+- "idea": un principio, una legge o una tesi centrale del libro, spiegata con parole tue e con un esempio pratico (anche da lavoro, trattative, famiglie, investimenti). Testo 350-600 caratteri.
+- "schema": un framework o processo del libro in 3-5 passi; in "passi" ogni passo ha "t" (titolo breve) e "d" (spiegazione max 110 caratteri). Testo introduttivo 120-250 caratteri.
+- "bias": un errore di ragionamento trattato nel libro, come si manifesta e come difendersi. 300-500 caratteri.
+- "modello": un modello mentale del libro e come applicarlo a una decisione concreta. 300-500 caratteri.
+- "domanda": una domanda di riflessione potente ispirata al libro, con 1-2 frasi di contesto in "testo".
+- "citazione": SOLO per i libri segnati [libero da diritti]. In "citazione" il testo celebre e certo dell'opera, in italiano; in "testo" 1-2 frasi su cosa significa oggi. Se non sei sicuro dell'esattezza, fai invece una card "idea".
+
+REGOLE
+- Per i libri moderni NON riportare frasi o passaggi del libro: spiega i concetti con parole tue. Nessuna citazione testuale.
+- Solo idee che il libro contiene davvero e che sono note: non inventare contenuti o attribuzioni.
+- "titolo": forte e specifico, max 70 caratteri (per esempio "Legge 4: dì sempre meno del necessario", "Il costo della perdita pesa il doppio").
+- "libro": il titolo esatto come scritto nell'elenco.
+- Non ripetere le card già fatte, elencate sotto ogni libro.
+- Tono diretto, concreto, niente motivazione generica.
+
+Rispondi solo con JSON: {{"cards":[{{"libro":"","tipo":"idea|schema|bias|modello|domanda|citazione","titolo":"","testo":"","citazione":"","passi":[{{"t":"","d":""}}]}}]}}
+"""
+
+
+def run_scorri(feed, cache):
+    import random
+    try:
+        books = json.loads(BOOKS_FILE.read_text(encoding="utf-8"))["libri"]
+    except Exception as ex:
+        SCORRI_LOG.append(f"books.json non leggibile: {ex}")
+        return
+    cards = feed.get("scorri", [])
+    if not GEMINI_KEY:
+        return
+    reg = cache.setdefault("__scorri__", {})
+    day = NOW.date().isoformat()
+    if reg.get("day") != day:
+        reg["day"], reg["n"] = day, 0
+    titles = reg.setdefault("titles", {})
+    limit_ts = (NOW - timedelta(days=SCORRI_NO_REPEAT_DAYS)).timestamp()
+    for k in list(titles):
+        titles[k] = [x for x in titles[k] if x[1] > limit_ts][-60:]
+    count = {k: len(v) for k, v in titles.items()}
+    if reg["n"] >= SCORRI_PER_DAY:
+        SCORRI_LOG.append(f"scorri: obiettivo giornaliero raggiunto ({reg['n']})")
+        return
+    calls = 3 if len(cards) < 150 else (2 if reg["n"] < SCORRI_PER_DAY / 3 and NOW.hour >= 8 else 1)
+    byname = {b["titolo"]: b for b in books}
+    for _ in range(calls):
+        pool = sorted(books, key=lambda b: (count.get(b["titolo"], 0), random.random()))[:12]
+        pick = random.sample(pool, 5)
+        desc = []
+        for b in pick:
+            done = [x[0] for x in titles.get(b["titolo"], [])][-40:]
+            desc.append(f'- "{b["titolo"]}" di {b["autore"]}' + (" [libero da diritti]" if b.get("pd") else "")
+                        + (("\n  già fatte: " + " | ".join(done)) if done else ""))
+        out = gemini(SCORRI_PROMPT.format(libri="\n".join(desc), n=10), SCHEMA_SCORRI, timeout=180, max_models=3)
+        if not out:
+            SCORRI_LOG.append("AI non disponibile per Scorri")
+            break
+        added = 0
+        have = {c["id"] for c in cards}
+        for c in out.get("cards", []):
+            b = byname.get(c.get("libro")) or next((x for x in pick if x["titolo"].lower() in str(c.get("libro", "")).lower()), None)
+            if not b:
+                continue
+            tipo = c.get("tipo") if c.get("tipo") in ("idea", "schema", "bias", "modello", "domanda", "citazione") else "idea"
+            cit = clean(c.get("citazione"), 400)
+            if tipo == "citazione" and (not b.get("pd") or not cit):
+                tipo, cit = "idea", ""
+            if tipo != "citazione":
+                cit = ""
+            passi = [{"t": clean(x.get("t"), 60), "d": clean(x.get("d"), 160)} for x in (c.get("passi") or [])[:5] if isinstance(x, dict) and x.get("t")]
+            if tipo == "schema" and len(passi) < 3:
+                tipo, passi = "idea", []
+            titolo = clean(c.get("titolo"), 90)
+            cid = "s" + h(b["titolo"] + titolo.lower())
+            if not titolo or cid in have:
+                continue
+            cards.append({"id": cid, "tipo": tipo, "libro": b["titolo"], "autore": b["autore"], "tema": b.get("tema", "crescita"),
+                          "titolo": titolo, "testo": clean_par(c.get("testo"), 900), "citazione": cit, "passi": passi if tipo == "schema" else [],
+                          "time": NOW.isoformat()})
+            have.add(cid)
+            count[b["titolo"]] = count.get(b["titolo"], 0) + 1
+            titles.setdefault(b["titolo"], []).append([titolo, NOW.timestamp()])
+            added += 1
+        reg["n"] += added
+        SCORRI_LOG.append(f"scorri: +{added} card (oggi {reg['n']})")
+    feed["scorri"] = cards[-SCORRI_MAX:]
+    SCORRI_LOG.append(f"scorri totale: {len(feed['scorri'])}")
+    log(SCORRI_LOG[-1])
+
+
 def main():
     DATA.mkdir(exist_ok=True)
     feed = load(FEED, {"posts": [], "quiz": [], "pillole": []})
@@ -718,6 +822,10 @@ def main():
     except Exception as ex:
         cstatus = {}
         CRESCI_LOG.append(f"errore cresci: {str(ex)[:200]}")
+    try:
+        run_scorri(feed, ccache)
+    except Exception as ex:
+        SCORRI_LOG.append(f"errore scorri: {str(ex)[:200]}")
     m = market_data()
     if m:
         feed["mercati"] = m
@@ -730,7 +838,7 @@ def main():
     FEED.write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
     seen["__creators__"] = ccache
     SEEN.write_text(json.dumps(seen), encoding="utf-8")
-    STATUS.write_text(json.dumps({"updated": NOW.isoformat(), "ai_log": AI_LOG, "cresci_log": CRESCI_LOG, "creators": cstatus, "sources": status}, ensure_ascii=False, indent=1), encoding="utf-8")
+    STATUS.write_text(json.dumps({"updated": NOW.isoformat(), "ai_log": AI_LOG, "cresci_log": CRESCI_LOG, "scorri_log": SCORRI_LOG, "creators": cstatus, "sources": status}, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"nuovi post {len(new_posts)}, totale {len(feed['posts'])}")
 
 
