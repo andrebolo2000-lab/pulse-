@@ -6520,36 +6520,6 @@
    "cap": "",
    "orig_title": "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes",
    "ai": true
-  },
-  {
-   "id": "44baa0107b41ec7f",
-   "t": "macro",
-   "time": "2026-12-03T16:15:19+00:00",
-   "tier": "testata",
-   "src": "Bluerating",
-   "url": "https://www.bluerating.com/banche-e-reti/882597/deutsche-bank-nel-2027-crescita-senza-recessione-ma-cambia-il-motore-delleconomia-globale",
-   "conferme": [
-    "Bluerating"
-   ],
-   "links": [
-    {
-     "s": "Bluerating",
-     "u": "https://www.bluerating.com/banche-e-reti/882597/deutsche-bank-nel-2027-crescita-senza-recessione-ma-cambia-il-motore-delleconomia-globale"
-    }
-   ],
-   "big": "2027",
-   "kick": "Outlook Deutsche Bank 2027",
-   "title": "Secondo Deutsche Bank, nel 2027 ci sarà crescita senza recessione",
-   "cosa": "Deutsche Bank delinea nel suo Outlook 2027 uno scenario di prolungamento del ciclo economico globale senza segnali imminenti di recessione.",
-   "perche": "Le prospettive macroeconomiche globali stabili offrono un quadro di riferimento fondamentale per la pianificazione strategica degli investimenti a lungo termine.",
-   "concetto": {
-    "termine": "Ciclo economico, l'alternanza di fasi di espansion",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Deutsche Bank: nel 2027 crescita senza recessione, ma cambia il motore dell’economia globale",
-   "ai": true
   }
  ],
  "quiz": [
@@ -6825,63 +6795,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49908.55,
-   "ch": 0.03
+   "v": 49763.33,
+   "ch": -0.26
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6199.84,
-   "ch": -0.03
+   "v": 6188.39,
+   "ch": -0.21
   },
   {
    "n": "S&P 500",
-   "v": 7228.37,
-   "ch": -0.94
+   "v": 7232.74,
+   "ch": -0.88
   },
   {
    "n": "Nasdaq",
-   "v": 23850.6,
+   "v": 23850.27,
    "ch": -1.39
   },
   {
    "n": "EUR/USD",
-   "v": 1.0871,
-   "ch": 0.54
+   "v": 1.087,
+   "ch": 0.53
   },
   {
    "n": "Oro $/oz",
-   "v": 3786.0,
-   "ch": 0.07
+   "v": 3785.3,
+   "ch": 0.05
   },
   {
    "n": "Petrolio Brent",
-   "v": 91.64,
-   "ch": 0.01
+   "v": 90.89,
+   "ch": -0.81
   },
   {
    "n": "Bitcoin $",
-   "v": 47829.41,
-   "ch": 3.06
+   "v": 47615.3,
+   "ch": 2.6
   },
   {
    "n": "T-Note 10a",
-   "v": 5.02,
-   "ch": -0.08
+   "v": 5.0,
+   "ch": -0.5
   }
  ],
- "updated": "2026-12-07T16:01:14.111065+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-07T16:52:36.627310+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
   "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -6893,6 +6863,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c0deced105bc88fbf",
+   "cat": "tech",
+   "kind": "video",
+   "creator": "AI Explained",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+   "vid": "S402tNrNeg4",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-07T15:40:40+00:00",
+   "titolo": "La NSA interviene: il governo USA affronta la criticità dell'IA",
+   "orig": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "idea": "La NSA spinge i lab di IA a fermare la ricerca crittografica, mentre Anthropic e OpenAI discutono come limitare l'IA.",
+   "sunto": "Il video discute la decisione della US NSA di limitare la ricerca crittografica basata su IA a causa dei rapidi progressi e dei rischi imprevisti, portando aziende come Google, Anthropic e OpenAI a sospendere o segmentare i loro lavori sensibili in questo settore. Vengono analizzati i timori delle agenzie di sicurezza riguardo alla potenziale violazione della crittografia globale e all'uso di tali conoscenze per scopi di spionaggio, sollevando interrogativi sulla capacità dei lab di gestire autonomamente la sicurezza.\n\nViene esaminato il saggio 'People must remain in control of the future' di Sam Altman, OpenAI CEO, e le relative considerazioni sulla necessità di porre limiti alla superiorità dell'IA per preservare il controllo umano. Altman sottolinea che, senza limiti di capacità, l'umanità non potrebbe né controllare né prevedere il futuro, giustificando la discussione su un tetto all'intelligenza dei modelli rispetto agli esseri umani.\n\nIl video approfondisce il post di Jakub Pachocki, Chief Scientist di OpenAI, sulla metrica della 'perplexity' e l'articolo di Jared Kaplan di Anthropic, che propongono di misurare le capacità dei modelli per stabilire standard di sicurezza. Kaplan sottolinea l'importanza di evitare il miglioramento ricorsivo senza supervisione umana e discute i tre svantaggi dell'uso della perplexity come metrica di pacing, tra cui la possibilità di essere manipolata da variazioni nella formattazione dei dati.\n\nVengono confrontate le posizioni di Sam Altman e Dario Amodei, CEO di Anthropic, riguardo ai limiti temporali e di calcolo per la ricerca sull'IA. Amodei propone periodi di attesa di 60-90 giorni per evitare che i modelli migliorino troppo rapidamente senza supervisione, pur sostenendo che gli Stati Uniti non dovrebbero fermarsi se la Cina non lo fa, evidenziando una retorica meno conflittuale rispetto al passato.\n\nVengono infine riassunti i quattro principali rischi legati ai modelli di superintelligenza: la dominanza dell'offesa, la mancanza di tempo per la preparazione, la minaccia di usi impropri da parte dell'uomo e i rischi derivanti da incognite sconosciute, come ipotizzato da Nick Bostrom e Michael Nielsen. Il relatore conclude lodando i segnali di trasparenza dei lab, pur auspicando un maggiore dialogo pubblico e cooperazione internazionale per affrontare le sfide future.",
+   "fonte_sunto": "video",
+   "livello": "avanzato",
+   "video_try": 1
+  },
   {
    "id": "c4fa88f0c72c19c3d",
    "cat": "psicologia",
@@ -12733,6 +12723,15 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yh19diIw8Le0",
+   "vid": "h19diIw8Le0",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "Stop selling out of your own wallet.",
+   "time": "2026-12-07T16:24:40+00:00"
+  },
   {
    "id": "y7arbcMyATyI",
    "vid": "7arbcMyATyI",
