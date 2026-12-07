@@ -209,11 +209,15 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
 .rpts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .rpts li{font:500 16px/1.35 Inter,sans-serif;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.14)}
 @media(max-height:760px){.rbig{font-size:clamp(50px,16vw,80px)}.rpts li{font-size:15px;padding:7px 10px}.rp{gap:10px}}
+@media(max-height:700px){.rbig{font-size:46px}.rbig.long{font-size:38px}.rtitle{font-size:22px!important;-webkit-line-clamp:3!important}.rpts li{font-size:14px;padding:6px 9px}.rpts li:nth-child(3){display:none}.rp .rtxt{-webkit-line-clamp:5}.clamp7{-webkit-line-clamp:4}.rp{gap:8px;padding-top:calc(96px + env(safe-area-inset-top,0px))}.rsteps{gap:5px;font-size:14px}.rsteps li:nth-child(n+5){display:none}}
 .rtxt{font-size:16.5px;line-height:1.5;margin:0;opacity:.96}
-.clamp7{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
-.rp .rtxt{display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
+.clamp7{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.rp .rtxt{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
 .rsteps{margin:0;padding-left:20px;display:grid;gap:8px;font-size:15px;line-height:1.4}
-.rmore{align-self:flex-start;border:0;background:#fff;color:#141318;font:600 14px Inter,sans-serif;padding:10px 16px;border-radius:99px;cursor:pointer}
+.rsteps li{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rmore{position:absolute!important;left:22px;bottom:26px;z-index:3;border:0;background:#fff;color:#141318;font:600 15px Inter,sans-serif;padding:12px 18px;border-radius:99px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.rp:has(.rmore){padding-bottom:96px}
+.rp .rtxt,.rp .rtitle{cursor:pointer}
 .rquote{margin:0;font:400 clamp(26px,7.6vw,36px)/1.3 Georgia,'Times New Roman',serif}
 .rquote.small{font-size:clamp(21px,6vw,27px)}
 .rauth{font:600 15px Inter,sans-serif;opacity:.9}
@@ -236,7 +240,8 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
 .ropt{border:0;border-radius:14px;padding:14px;background:#fff;color:#141318;font:600 17px Inter,sans-serif;text-align:left;cursor:pointer}
 .ropt.ok{background:#12b76a;color:#fff}.ropt.ko{opacity:.45}
 #rtop{position:fixed;top:0;left:0;right:0;max-width:480px;margin:0 auto;z-index:8;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) 16px 10px;color:#fff;font:600 15px Inter,sans-serif;background:linear-gradient(rgba(0,0,0,.35),transparent);pointer-events:none}
-#rtop .lg{font:700 24px 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.03em}
+#rtop .lg{font:700 24px 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.03em;pointer-events:auto;cursor:pointer;display:flex;align-items:center;gap:6px}
+#rtop .lg small{font:500 11px Inter,sans-serif;opacity:.8;letter-spacing:0}
 #rtop .lg b{color:#ff3d7f}
 #rtop .st2{display:flex;gap:12px}
 #sheet{position:fixed;left:0;right:0;bottom:0;max-width:480px;margin:0 auto;max-height:78svh;overflow-y:auto;background:var(--bg);color:var(--ink);border-radius:20px 20px 0 0;z-index:11;transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding:10px 20px calc(30px + env(safe-area-inset-bottom,0px))}
@@ -277,7 +282,7 @@ details.src a{display:block;color:var(--ink);padding:6px 0;border-bottom:1px sol
   <main id="feed"><div class="empty"><b>Sto caricando le notizie</b>Un attimo.</div></main>
 </div>
 
-<div id="rtop" hidden><span class="lg">pulse<b>.</b></span><span class="st2"><span>🔥 <span id="rStreak">0</span></span><span>⭐ <span id="rPts">0</span></span><span>👁 <span id="rToday">0</span></span></span></div>
+<div id="rtop" hidden><span class="lg" id="rlogo" role="button" aria-label="Aggiorna">pulse<b>.</b><small id="rupd"></small></span><span class="st2"><span>🔥 <span id="rStreak">0</span></span><span>⭐ <span id="rPts">0</span></span><span>👁 <span id="rToday">0</span></span></span></div>
 <div id="rchips" hidden></div>
 <div id="reel-feed" class="reel" hidden></div>
 <div id="reel-scorri" class="reel" hidden></div>
@@ -592,7 +597,7 @@ let lastTap=0,tapTimer=null,curMode=null;
 const todayKey=()=>new Date().toISOString().slice(0,10);
 function streak(){const d=st.days||[];let n=0;const t=new Date();for(let i=0;i<400;i++){const k=new Date(t-i*864e5).toISOString().slice(0,10);if(d.includes(k))n++;else if(i>0)break}return n}
 function markDay(){st.days=st.days||[];const k=todayKey();if(!st.days.includes(k)){st.days.push(k);st.days=st.days.slice(-400);persist()}}
-function rTop(){$('#rStreak').textContent=streak();$('#rPts').textContent=st.pts;$('#rToday').textContent=(st.todayRead||0)}
+function rTop(){try{$('#rupd').textContent=D.updated?'↻ '+new Date(D.updated).toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'}):''}catch(e){}$('#rStreak').textContent=streak();$('#rPts').textContent=st.pts;$('#rToday').textContent=(st.todayRead||0)}
 const M={
  feed:{el:$('#reel-feed'),q:[],pools:null,next:0,filter:null,pattern:['n','n','s','n','c','g','n','s','n','p','n','c','s','n']},
  scorri:{el:$('#reel-scorri'),q:[],pools:null,next:0,filter:null,pattern:['b','b','b','g','b','b','b','b','g']}
@@ -640,7 +645,7 @@ function rNews(p){
   ${A(`<div class="rkick">${esc(p.kick||'')}</div><div class="rbig${String(p.big||'').length>6?' long':''}" data-v="${esc(p.big)}">${esc(p.big)}</div>`,.15)}
   ${A(`<h2 class="rtitle">${esc(p.title)}</h2>`,.35)}
   ${pts.length?`<ul class="rpts">${pts.map((t,i)=>`<li class="a" style="--d:${.7+i*.45}s">${esc(t)}</li>`).join('')}</ul>`:(p.cosa?A(`<p class="rtxt">${esc(p.cosa)}</p>`,.7):'')}
-  ${A(`<button class="rmore" data-sheet="${esc(p.id)}">Leggi il sunto completo ↑</button>`,1.9)}
+  <button class="rmore a" style="--d:1.9s" data-sheet="${esc(p.id)}">Leggi il sunto completo ↑</button>
   ${rail(p.id,`<a class="rb" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener" aria-label="Fonte">${ic.link}</a>`)}
  </section>`;
 }
@@ -653,13 +658,14 @@ function rBook(x){
    <blockquote class="rquote">«${w.map((t,i)=>`<span class="a" style="--d:${.2+i*.07}s">${esc(t)} </span>`).join('')}»</blockquote>
    ${A(`<div class="rauth">${esc(x.autore)}</div>`,.4+w.length*.07)}
    ${x.testo?A(`<p class="rtxt">${esc(ps[0]||'')}</p>`,.8+w.length*.07):''}
+   <button class="rmore a" style="--d:${1+w.length*.07}s" data-sheet="${esc(x.id)}">Leggi tutta la card ↑</button>
    ${rail(x.id)}</section>`;
  }
  return `<section class="rp" data-k="b" data-id="${esc(x.id)}" style="--col:${c}">
   ${A(`<div class="rmeta">${esc(TIPO[x.tipo]||'Idea')}${x.rif?' · '+esc(x.rif):''}</div><div class="rbook">${esc(x.libro)} <span>${esc(x.autore)}</span></div>`,.05)}
   ${A(`<h2 class="rtitle">${esc(x.titolo)}</h2>`,.25)}
   ${x.tipo==='schema'&&x.passi&&x.passi.length?`<ol class="rsteps">${x.passi.map((s,i)=>`<li class="a" style="--d:${.6+i*.35}s"><b>${esc(s.t)}</b></li>`).join('')}</ol>`:A(`<p class="rtxt clamp7">${esc(ps[0]||'')}</p>`,.6)}
-  ${A(`<button class="rmore" data-sheet="${esc(x.id)}">Leggi tutta la card ↑</button>`,1.2)}
+  <button class="rmore a" style="--d:1.2s" data-sheet="${esc(x.id)}">Leggi tutta la card ↑</button>
   ${rail(x.id)}</section>`;
 }
 function rShort(x){
@@ -677,7 +683,7 @@ function rCr(x){
   ${A(`<h2 class="rtitle">${esc(x.idea||x.titolo)}</h2>`,.25)}
   ${x.vid?A(`<div class="rplay" data-play-r="${esc(x.vid)}"><img src="${esc(x.thumb||'')}" alt="" onerror="this.remove()"><span>▶</span></div>`,.5):''}
   ${A(`<p class="rtxt">${esc(first)}</p>`,.8)}
-  ${A(`<button class="rmore" data-sheet="${esc(x.id)}">${x.fonte_sunto==='video'?'Sunto completo del video':'Di cosa parla'} ↑</button>`,1.2)}
+  <button class="rmore a" style="--d:1.2s" data-sheet="${esc(x.id)}">${x.fonte_sunto==='video'?'Sunto completo del video':'Di cosa parla'} ↑</button>
   ${rail(x.id)}</section>`;
 }
 function rGame(g){
@@ -737,6 +743,7 @@ for(const mode in M){const m=M[mode];
  }),{root:m.el,threshold:[.6]});
  m.el.addEventListener('click',reelClick);
 }
+$('#rlogo').addEventListener('click',async()=>{toast('Aggiorno…');await load();toast('Aggiornato')});
 $('#rchips').addEventListener('click',e=>{const b=e.target.closest('[data-rf]');if(!b||!curMode)return;M[curMode].filter=b.dataset.rf||null;resetReel(curMode);openReel(curMode)});
 function burst(x,y,emoji){
  const n=emoji?1:22;for(let i=0;i<n;i++){const s=document.createElement('i');s.className=emoji?'heart':'conf';if(emoji)s.textContent=emoji;else s.style.background=['#ff3d7f','#ffd23f','#3ad29a','#6c4cf5','#fff'][i%5];
@@ -772,8 +779,9 @@ function reelClick(e){
  if(t.closest('a,button,audio,iframe'))return;
  const sec=t.closest('.rp');if(!sec||!sec.dataset.id)return;
  const now=Date.now();
- if(now-lastTap<300){clearTimeout(tapTimer);lastTap=0;saveItem(sec.dataset.id,true);burst(e.clientX,e.clientY,'❤️');return}
+ if(now-lastTap<300){clearTimeout(tapTimer);tapTimer=null;lastTap=0;saveItem(sec.dataset.id,true);burst(e.clientX,e.clientY,'❤️');return}
  lastTap=now;
+ if(sec.dataset.k!=='s'&&t.closest('.rtxt,.rtitle,.rpts,.rsteps,.rquote')&&(D.posts.some(x=>x.id===sec.dataset.id)||(D.scorri||[]).some(x=>x.id===sec.dataset.id)||(D.cresci||[]).some(x=>x.id===sec.dataset.id))){tapTimer=setTimeout(()=>openSheet(sec.dataset.id),300);return}
  if(sec.dataset.k==='s'){tapTimer=setTimeout(()=>{const f=sec.querySelector('iframe');if(!f)return;const muted=sec.dataset.snd!=='1';
   f.contentWindow.postMessage(JSON.stringify({event:'command',func:muted?'unMute':'mute',args:[]}),'*');f.contentWindow.postMessage(JSON.stringify({event:'command',func:'playVideo',args:[]}),'*');
   sec.dataset.snd=muted?'1':'0';const s=sec.querySelector('.rsnd');if(s)s.textContent=muted?'🔊 Audio attivo':'🔇 Tocca per l\'audio'},300)}
