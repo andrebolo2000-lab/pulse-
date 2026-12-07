@@ -541,6 +541,42 @@
    "ai": true
   },
   {
+   "id": "c901135eec250b55",
+   "t": "mercati",
+   "time": "2026-12-07T06:24:00+00:00",
+   "tier": "testata",
+   "src": "Il Sole 24 Ore",
+   "url": "https://www.ilsole24ore.com/art/borsa-taiwan-perde-47percento-le-vendite-massicce-semiconduttori-AJVPSAeC",
+   "conferme": [
+    "Il Sole 24 Ore"
+   ],
+   "links": [
+    {
+     "s": "Il Sole 24 Ore",
+     "u": "https://www.ilsole24ore.com/art/borsa-taiwan-perde-47percento-le-vendite-massicce-semiconduttori-AJVPSAeC"
+    }
+   ],
+   "big": "4,21%",
+   "kick": "Rendimento BTP e Borse",
+   "title": "Borsa, Europa fiacca con occhi sui tech e attesa Fed. A Milano bene Eni",
+   "punti": [
+    "Le Borse europee e Piazza Affari chiudono in calo per i timori sull'intelligenza artificiale.",
+    "Pesano sul settore tech i problemi di Nvidia, tra sospetti di contrabbando in Cina e trimestrale rinviata.",
+    "Lo spread BTP-Bund scende a 99 punti base, con il rendimento del decennale italiano al 4,21%."
+   ],
+   "sunto": "Le Borse europee registrano una seduta fiacca, condizionate dai timori sulle prospettive dell'intelligenza artificiale e in particolare dalle difficoltà di Nvidia. La maggiore società del settore è al centro di sospetti e accuse di contrabbando di chip in Cina, oltre ad aver rinviato la pubblicazione della trimestrale alla Sec.\n\nNel frattempo, gli investitori mantengono alta l'attenzione in vista della decisione sui tassi della Federal Reserve del 9 dicembre, preceduta da dati sull'occupazione statunitense apparsi in chiaroscuro. A Piazza Affari le vendite colpiscono i titoli tecnologici come Amplifon, STMicroelectronics e Technoprobe, mentre lo spread scende a 99 punti con il rendimento al 4,21% e l'Eni mostra un buon andamento.",
+   "cosa": "Le Borse europee registrano una seduta fiacca, condizionate dai timori sulle prospettive dell'intelligenza artificiale e in particolare dalle difficoltà di Nvidia. La maggiore società del settore è al centro di sospetti e accuse di contrabbando di chip in Cina, oltre ad aver rinviato la pubblicazione della trimestrale alla Sec.",
+   "perche": "",
+   "concetto": {
+    "termine": "Spread BTP-Bundhdi34y89ewyufhsdjkhfsiuhgiughuewgiu",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Borsa, Europa fiacca con occhi sui tech e attesa Fed. A Milano bene Eni",
+   "ai": true
+  },
+  {
    "id": "91b0d879b552093d",
    "t": "mercati",
    "time": "2026-12-07T06:08:54+00:00",
@@ -5764,36 +5800,6 @@
    "cap": "",
    "orig_title": "Apertura online della partita Iva attiva per artisti e professionisti",
    "ai": true
-  },
-  {
-   "id": "0523fdf17b9f15b4",
-   "t": "patrimonio",
-   "time": "2026-12-03T09:09:58+00:00",
-   "tier": "esperto",
-   "src": "Lavoce.info",
-   "url": "https://lavoce.info/archives/116396/lo-scambio-scellerato-fra-indicizzazione-e-pensionamento-anticipato/",
-   "conferme": [
-    "Lavoce.info"
-   ],
-   "links": [
-    {
-     "s": "Lavoce.info",
-     "u": "https://lavoce.info/archives/116396/lo-scambio-scellerato-fra-indicizzazione-e-pensionamento-anticipato/"
-    }
-   ],
-   "big": "Lavoce",
-   "kick": "Analisi previdenziale Lavoce",
-   "title": "Per Lavoce.info, il dilemma tra indicizzazione e pensioni anticipate",
-   "cosa": "Secondo Lavoce.info, l'indicizzazione per fasce penalizza il ceto medio per finanziare pensionamenti anticipati che espongono gli assegni a erosione.",
-   "perche": "L'analisi evidenza le criticità strutturali del sistema previdenziale pubblico, tema cruciale per la pianificazione finanziaria e familiare di lungo periodo.",
-   "concetto": {
-    "termine": "Indicizzazione, il meccanismo di adeguamento perio",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Il dilemma fra indicizzazione e pensionamento anticipato",
-   "ai": true
   }
  ],
  "quiz": [
@@ -6069,13 +6075,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49769.15,
-   "ch": -0.25
+   "v": 49929.13,
+   "ch": 0.07
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6183.84,
-   "ch": -0.29
+   "v": 6208.99,
+   "ch": 0.12
   },
   {
    "n": "S&P 500",
@@ -6089,23 +6095,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0859,
-   "ch": 0.42
+   "v": 1.086,
+   "ch": 0.43
   },
   {
    "n": "Oro $/oz",
-   "v": 3814.5,
-   "ch": 0.82
+   "v": 3803.7,
+   "ch": 0.54
   },
   {
    "n": "Petrolio Brent",
-   "v": 93.22,
-   "ch": 1.74
+   "v": 92.56,
+   "ch": 1.01
   },
   {
    "n": "Bitcoin $",
-   "v": 48676.96,
-   "ch": 4.89
+   "v": 47950.66,
+   "ch": 3.32
   },
   {
    "n": "T-Note 10a",
@@ -6113,19 +6119,19 @@
    "ch": -1.06
   }
  ],
- "updated": "2026-12-07T09:01:14.362209+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-07T10:01:14.497272+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -11446,6 +11452,123 @@
     }
    ],
    "time": "2026-12-07T09:01:14.362209+00:00"
+  },
+  {
+   "id": "s6e57efd04fb26689",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 23",
+   "titolo": "La fallacia della pianificazione nei grandi progetti",
+   "testo": "Daniel Kahneman definisce la fallacia della pianificazione come la tendenza a sovrastimare i benefici e a sottostimare costi, tempi e rischi nei progetti complessi. Questo errore nasce dall'eccessivo ottimismo e dalla focalizzazione sulle informazioni interne, ignorando completamente i dati statistici di iniziative simili già fallite o ritardate in passato.\n\nNel lavoro dei family office e nella gestione di grandi patrimoni, questo bias si manifesta regolarmente durante la valutazione di investimenti in private equity, ristrutturazioni immobiliari o piani di successione aziendale. Per difendersi, i professionisti devono adottare la tecnica della 'previsione di classe' (reference class forecasting): bisogna studiare la storia dei progetti analoghi sul mercato, accettando la cruda realtà delle probabilità anziché affidarsi alle proiezioni ottimistiche dei fondatori.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T10:01:14.497272+00:00"
+  },
+  {
+   "id": "sa26e259b887bf436",
+   "tipo": "modello",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 12",
+   "titolo": "Il sistema di controllo della WYSIATI",
+   "testo": "L'acronimo WYSIATI sta per 'What You See Is All There Is', ovvero 'quello che vedi è tutto ciò che c'è'. Il Sistema 1 della mente umana costruisce la storia migliore possibile basandosi esclusivamente sulle informazioni immediatamente disponibili, senza curarsi di ciò che manca. Ignora del tutto la qualità e la quantità delle prove, accontentandosi della coerenza narrativa.\n\nApplicare questo modello significa fermarsi sistematicamente prima di ogni delibera d'investimento per chiedersi: 'Quali informazioni cruciali non sto vedendo?'. Quando un pitch deck si presenta impeccabile e privo di punti deboli apparenti, il professionista accorto deve attivare il Sistema 2 per ricercare attivamente i dati mancanti, i rischi nascosti e le variabili non dichiarate che potrebbero ribaltare lo scenario.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T10:01:14.497272+00:00"
+  },
+  {
+   "id": "sf3fcbdd6a82b201b",
+   "tipo": "idea",
+   "libro": "Le armi della persuasione",
+   "autore": "Robert Cialdini",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "La coerenza automatica come prigione mentale",
+   "testo": "Robert Cialdini spiega che il bisogno di apparire coerenti con le decisioni prese in passato è una scorciatoia mentale potentissima che protegge l'individuo dalla fatica di pensare. Una volta presa una posizione pubblica o implicita, l'essere umano attiva una serie di giustificazioni automatiche per difenderla, persino quando i fatti dimostrano chiaramente che la scelta iniziale era errata.\n\nNel contesto delle trattative patrimoniali o della governance familiare, questo meccanismo viene sfruttato per blindare accordi strategici. Riuscire a far esprimere a una controparte un piccolo consenso iniziale su un principio guida crea un'ancora di coerenza. In seguito, sarà molto probabile ottenere il suo assenso su decisioni più grandi e complesse, poiché il suo cervello cercherà di allinearsi al precedente impegno assunto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T10:01:14.497272+00:00"
+  },
+  {
+   "id": "s6603b5e854e6af9e",
+   "tipo": "schema",
+   "libro": "Le armi della persuasione",
+   "autore": "Robert Cialdini",
+   "tema": "psicologia",
+   "rif": "Capitolo 8",
+   "titolo": "Il processo di difesa contro la scarsità manipolativa",
+   "testo": "La percezione di una risorsa limitata scatena reazioni emotive viscerali che inibiscono il pensiero critico. Cialdini mostra come l'urgenza artificiale venga usata per chiudere transazioni affrettate.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Rilevare l'emozione iniziale",
+     "d": ""
+    },
+    {
+     "t": "Separare il valore",
+     "d": ""
+    },
+    {
+     "t": "Neutralizzare l'urgenza",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-07T10:01:14.497272+00:00"
+  },
+  {
+   "id": "s7004677fc2464e91",
+   "tipo": "idea",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 28",
+   "titolo": "Legge 28: Entrare in azione con audacia",
+   "testo": "Robert Greene sostiene che se si commette un errore, farlo con audacia permette di rimediare o di apparire comunque autorevoli. L'esitazione crea dubbi e apre varchi agli avversari, mentre la sicurezza totale proietta una forza magnetica che intimidisce i critici e conquista gli alleati, poiché la società premia inconsciamente chi mostra di padroneggiare il proprio destino.\n\nNelle situazioni di crisi aziendale o durante il riposizionamento di un portafoglio di investimenti complessi, l'indecisione prolungata distrugge la fiducia dei clienti e dei partner. Agire con decisione calcolata, anche in condizioni di parziale incertezza, trasmette leadership e orienta il comportamento del gruppo verso la soluzione proposta, riducendo le resistenze esterne.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T10:01:14.497272+00:00"
+  },
+  {
+   "id": "s68933e539e57a50c",
+   "tipo": "domanda",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 37",
+   "titolo": "Stai giocando una partita tua o stai reagendo agli altri?",
+   "testo": "Greene evidenzia come chi insegue costantemente le mosse degli avversari perda il controllo del tempo e dello spazio strategico. Quando ti limiti a difenderti o a replicare alle provocazioni, stai abdicando al potere per diventare una marionetta nelle mani altrui. Quali decisioni recenti hai preso per iniziativa tua e quali invece solo per reazione a pressioni esterne?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T10:01:14.497272+00:00"
+  },
+  {
+   "id": "seb76fab7871cda5f",
+   "tipo": "idea",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 2",
+   "titolo": "La riprogrammazione della percezione nella mente",
+   "testo": "Al Ries e Jack Trout dimostrano che il posizionamento non riguarda ciò che si fa al prodotto, ma ciò che si fa alla mente del potenziale cliente. Poiché la mente è satura e rifiuta le informazioni che non confermano le sue convinzioni preesistenti, l'obiettivo primario non è educare il mercato, ma agganciarsi a idee e categorie già radicate per occupare uno spazio mentale esclusivo.\n\nPer un family office o una società di consulenza finanziaria di alto livello, questo significa smettere di elencare servizi generici come 'competenza' o 'affidabilità'. Bisogna invece identificare un vuoto specifico nella percezione della clientela altospendente e definirsi attraverso un attributo unico e proprietario che nessun concorrente possa facilmente replicare o confondere.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T10:01:14.497272+00:00"
+  },
+  {
+   "id": "s6052d178e822a724",
+   "tipo": "modello",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 3",
+   "titolo": "Il meccanismo di estrazione del surplus economico",
+   "testo": "Acemoglu e Robinson analizzano come le istituzioni estrattive concentrino il potere e la ricchezza nelle mani di una stretta élite, privando la popolazione dei frutti del proprio lavoro e dell'incentivo all'innovazione. Questo modello genera una crescita economica iniziale ma insostenibile nel lungo termine, poiché manca di un sistema basato sul merito, sulla certezza del diritto e sulla tutela dei beni privati.\n\nQuesto modello aiuta a leggere i rischi macroeconomici globali e la stabilità geopolitica dei mercati emergenti prima di allocare capitali a lungo termine. Valutare la solidità delle istituzioni inclusive locali (proprietà tutelate, concorrenza aperta, regole trasparenti) è l'unico modo per proteggere i patrimoni familiari dal rischio sistemico di espropriazioni palesi o mascherate.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T10:01:14.497272+00:00"
   }
  ]
 }
