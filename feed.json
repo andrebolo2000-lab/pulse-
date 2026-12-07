@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "id": "25f2b0d7f3188743",
+   "t": "patrimonio",
+   "time": "2026-12-06T22:42:00+00:00",
+   "tier": "testata",
+   "src": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGtoWF9ldVV4ODZOa0F1WDh3RzhkRjNLVlAxUm5jbHNCMXNnQVdnczFTVEFFUnM5NzU2clpzYnh6NjV3VWRBMjJ1Qm1PcGVfVHU5Ry1OVXdNcmVqS2E5QnZjU0YwbGlBV0RyVU5ka2pmTDJNYnM5aDJGU0w3ZFVHUVZvSV9TaURDSEYzTGI2NTQyRklDdUNLa2xHbFdFamZackE?oc=5",
+   "conferme": [
+    "Il Sole 24 ORE"
+   ],
+   "links": [
+    {
+     "s": "Il Sole 24 ORE",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGtoWF9ldVV4ODZOa0F1WDh3RzhkRjNLVlAxUm5jbHNCMXNnQVdnczFTVEFFUnM5NzU2clpzYnh6NjV3VWRBMjJ1Qm1PcGVfVHU5Ry1OVXdNcmVqS2E5QnZjU0YwbGlBV0RyVU5ka2pmTDJNYnM5aDJGU0w3ZFVHUVZvSV9TaURDSEYzTGI2NTQyRklDdUNLa2xHbFdFamZackE?oc=5"
+    },
+    {
+     "s": "Il Sole 24 ORE",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGtoWF9ldVV4ODZOa0F1WDh3RzhkRjNLVlAxUm5jbHNCMXNnQVdnczFTVEFFUnM5NzU2clpzYnh6NjV3VWRBMjJ1Qm1PcGVfVHU5Ry1OVXdNcmVqS2E5QnZjU0YwbGlBV0RyVU5ka2pmTDJNYnM5aDJGU0w3ZFVHUVZvSV9TaURDSEYzTGI2NTQyRklDdUNLa2xHbFdFamZackE?oc=5"
+    }
+   ],
+   "big": "Variabili",
+   "kick": "Imposte trust",
+   "title": "Trust per beneficiari, imposte variabili per l’apporto di terzi",
+   "punti": [
+    "Analisi delle imposte applicabili sui trust per beneficiari",
+    "Focus specifico sull'apporto effettuato da soggetti terzi",
+    "Novità e chiarimenti fiscali pubblicati da Il Sole 24 ORE"
+   ],
+   "sunto": "Il Sole 24 ORE analizza la complessa tematica dei trust istituiti a favore di beneficiari, concentrandosi in particolare sulle imposte variabili che si generano nel caso in cui vi sia l'apporto di beni o risorse da parte di terzi. La disamina approfondisce i criteri impositivi e le varie sfumature normative che regolano queste operazioni patrimoniali, offrendo un quadro utile per la gestione e la pianificazione di strutture fiduciarie complesse.",
+   "cosa": "Il Sole 24 ORE analizza la complessa tematica dei trust istituiti a favore di beneficiari, concentrandosi in particolare sulle imposte variabili che si generano nel caso in cui vi sia l'apporto di beni o risorse da parte di terzi. La disamina approfondisce i criteri impositivi e le varie sfumature normative che regolano queste operazioni patrimoniali, offrendo un quadro utile per la gestione e la ",
+   "perche": "",
+   "concetto": {
+    "termine": "Trust per beneficiari istituiti da terzi dinamica ",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Trust per beneficiari, imposte variabili per l’apporto di terzi",
+   "ai": true
+  },
+  {
    "id": "0e8ff4442d60d049",
    "t": "mondo",
    "time": "2026-12-06T22:31:10+00:00",
@@ -4504,18 +4544,18 @@
   },
   {
    "n": "Oro $/oz",
-   "v": 3783.3,
-   "ch": 0.33
+   "v": 3835.8,
+   "ch": 1.39
   },
   {
    "n": "Petrolio Brent",
-   "v": 91.63,
-   "ch": -1.41
+   "v": 91.4,
+   "ch": -0.25
   },
   {
    "n": "Bitcoin $",
-   "v": 45925.8,
-   "ch": 6.76
+   "v": 46555.79,
+   "ch": 8.22
   },
   {
    "n": "T-Note 10a",
@@ -4523,15 +4563,18 @@
    "ch": -1.06
   }
  ],
- "updated": "2026-12-06T23:01:21.752760+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-07T00:01:17.985399+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 833 (char 832))",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 468))",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -7949,6 +7992,257 @@
     }
    ],
    "time": "2026-12-06T22:21:04.057229+00:00"
+  },
+  {
+   "id": "sd76711c6f6a464d5",
+   "tipo": "bias",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 16",
+   "titolo": "Il bias di conformismo e il contagio emotivo di gruppo",
+   "testo": "Robert Greene spiega come la nostra razionalità individuale decada drasticamente all'interno di un gruppo a causa di una spinta biologica primordiale verso il conformismo. Sotto l'influenza della folla, il cervello adotta una mentalità tribale, sacrificando il pensiero critico per sentirsi protetto dall'appartenenza. Questo fenomeno amplifica la paura e l'euforia collettiva, rendendo gli individui ciechi ai segnali di pericolo.\n\nNel contesto della gestione patrimoniale e degli investimenti, questo bias spiega le bolle speculative e le vendite di panico sui mercati finanziari. Quando un comitato d'investimento o un gruppo di soci si muove all'unisono guidato dall'entusiasmo o dal terrore, il professionista deve isolarsi per analizzare i dati fondamentali in solitudine. Riconoscere il contagio emotivo permette di evitare decisioni catastrofiche dettate dalla pressione sociale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "sa7b869a8fbad9ecc",
+   "tipo": "schema",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 7",
+   "titolo": "Il protocollo per disinnescare l'invidia tossica",
+   "testo": "L'invidia è una delle passioni umane più distruttive e difficili da ammettere, persino a se stessi. Greene delinea un processo per riconoscerne i segnali nascosti negli interlocutori e proteggere la propria posizione di leadership o di successo economico.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Monitorare i complimenti ambigui",
+     "d": ""
+    },
+    {
+     "t": "Mascherare i propri successi",
+     "d": ""
+    },
+    {
+     "t": "Offrire una valvola di sfogo",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s9254d6252bd99f58",
+   "tipo": "idea",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 2",
+   "titolo": "La forza di essere il primo nella categoria",
+   "testo": "Al Ries e Jack Trout dimostrano che il marketing moderno non è una battaglia di prodotti, ma di percezioni nella mente del potenziale cliente. Essere il primo a entrare nella mente con una nuova categoria offre un vantaggio quasi inattaccabile, perché la mente umana resiste al cambiamento e tende a ricordare il pioniere come punto di riferimento assoluto. Il secondo arrivato, anche se offre un servizio qualitativamente superiore, è costretto a posizionarsi costantemente in relazione al leader.\n\nQuesta legge si applica perfettamente alla strutturazione di un family office o di una boutique di consulenza finanziaria patrimoniale. Invece di competere sui tassi o sulle commissioni generali contro i giganti bancari tradizionali, è necessario definire una nicchia ristretta in cui essere i primi in assoluto, come la gestione patrimoniale per imprenditori tecnologici o la pianificazione successoria internazionale. La specializzazione mentale batte la generalizzazione qualitativa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s08145482436cfab4",
+   "tipo": "modello",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 5",
+   "titolo": "Il modello del posizionamento opposto",
+   "testo": "Quando non è possibile essere i primi in una determinata categoria di mercato, il modello descritto da Ries e Trout suggerisce di trovare un angolo libero posizionandosi esattamente all'opposto del leader consolidato. Invece di cercare di fare la stessa cosa meglio o a un prezzo inferiore, si sfrutta la debolezza intrinseca del punto di forza del leader per creare una nuova opzione attraente per una fetta specifica di clienti.\n\nNel settore della consulenza patrimoniale, se i grandi istituti bancari puntano sulla digitalizzazione impersonale e sulla standardizzazione dei portafogli, il modello opposto consiste nell'offrire un servizio artigianale, focalizzato esclusivamente sul rapporto umano diretto, sulla riservatezza assoluta e su soluzioni sartoriali non scalabili. Si trasforma il limite della dimensione ridotta nel principale vantaggio competitivo percepito dal cliente facoltoso.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s283e60a8d5f5b471",
+   "tipo": "idea",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 3",
+   "titolo": "L'inesorabile regola della media aritmetica nei costi",
+   "testo": "John C. Bogle spiega che i mercati finanziari sono un gioco a somma zero prima dei costi, e un gioco a somma negativa dopo aver sottratto le commissioni di gestione, le spese di transazione e le tasse. Poiché i gestori attivi e i fondi comuni tradizionali comprano e vendono continuamente azioni, generano costi elevati che erodono sistematicamente il rendimento composto nel lungo periodo. Nessun gestore è in grado di battere il mercato a lungo termine dopo aver dedotto questi oneri.\n\nPer un investitore orientato alla protezione e alla crescita del proprio patrimonio familiare, questa evidenza matematica impone un cambio di paradigma radicale. Abbandonare la ricerca del fondo azionario o del gestore brillante in favore di fondi indicizzati a basso costo (ETF) significa trattenere per sé l'intera performance del mercato azionario globale, azzerando le spese inutili e massimizzando il potere dell'interesse composto nel corso dei decenni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s0d9628be5aa7161f",
+   "tipo": "schema",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Capitolo 6",
+   "titolo": "Il sistema di progettazione dell'ambiente decisionale",
+   "testo": "James Clear dimostra che la forza di volontà è una risorsa limitata e che il comportamento umano è guidato principalmente dai segnali presenti nell'ambiente circostante. Per migliorare le decisioni finanziarie o professionali, bisogna modificare lo spazio fisico e digitale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Rendere i segnali evidenti",
+     "d": ""
+    },
+    {
+     "t": "Rendere le cattive abitudini invisibili",
+     "d": ""
+    },
+    {
+     "t": "Ridurre l'attrito per le buone azioni",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s0f17775724923aba",
+   "tipo": "modello",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello dell'identità alla base dei comportamenti",
+   "testo": "Clear sostiene che il cambiamento duraturo non deve basarsi su ciò che vogliamo ottenere (obiettivi), ma su chi vogliamo diventare (identità). I cambiamenti di abitudine falliscono quando ci concentriamo sui risultati esterni senza modificare le credenze fondamentali su noi stessi. Ogni azione che compiamo è un voto per il tipo di persona che desideriamo essere.\n\nNel contesto professionale e patrimoniale, un investitore consapevole non si pone semplicemente l'obiettivo di risparmiare una certa somma, ma adotta l'identità di un custode patrimoniale disciplinato e lungimirante. Quando un individuo interiorizza questa identità, le decisioni di spesa impulsiva o di panico finanziario diventano incoerenti con la sua percezione di sé, rendendo la disciplina finanziaria automatica e naturale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s12468e5d005222ba",
+   "tipo": "idea",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "La liberazione dall'illusione di poter fare tutto",
+   "testo": "Oliver Burkeman ricorda che la vita media umana si aggredisce intorno alle quattromila settimane. Pretendere di ottimizzare ogni singolo momento per inserire più attività, email o impegni di lavoro è una trappola psicologica che genera solo ansia cronica. Il tempo non è una risorsa da conquistare e dominare, ma la condizione stessa dell'esistenza. Dobbiamo accettare il fatto radicale che molte cose importanti non verranno mai fatte e che dobbiamo scegliere consapevolmente a cosa dire di no.\n\nPer un professionista con grandi responsabilità patrimoniali e aziendali, questa consapevolezza sposta l'attenzione dalla quantità di compiti sbrigati alla qualità delle decisioni prese. Smettere di inseguire la produttività perfetta permette di concentrarsi sulle poche attività ad alto impatto strategico, accettando i limiti umani e liberando spazio mentale per la riflessione e la cura delle relazioni personali fondamentali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s2a158d520bf1a51b",
+   "tipo": "idea",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 5",
+   "titolo": "La filantropia come capitale sociale per i discendenti",
+   "testo": "Charles W. Collier dimostra che la filantropia strategica e condivisa non è un atto di semplice generosità, ma lo strumento più potente a disposizione di una famiglia facoltosa per unire le generazioni. Quando i membri della famiglia siedono insieme per decidere quali cause sostenere, non stanno solo allocando capitale esterno: stanno definendo la propria identità, i propri valori fondamentali e la visione del mondo che intendono tramandare. La generosità strutturata sposta l'attenzione dei giovani dall'accumulazione passiva alla responsabilità attiva, insegnando loro la governance, l'ascolto reciproco e la gestione collettiva del consenso.\n\nNel contesto odierno di un family office, integrare la filantropia nella pianificazione patrimoniale significa prevenire la dispersione del capitale umano. Spesso i giovani eredi soffrono di isolamento o di mancanza di uno scopo chiaro. Creare una fondazione di famiglia o un comitato di grantmaking gestito dai discendenti trasforma la ricchezza da potenziale fattore di isolamento a piattaforma di impatto. Diventa la palestra ideale in cui la nuova generazione sperimenta la leadership, la negoziazione e il rigore decisionale prima di ereditare la gestione del patrimonio economico principale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "safb273a98755871e",
+   "tipo": "schema",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Il percorso evolutivo dell'identità degli eredi",
+   "testo": "Collier traccia le tappe psicologiche attraverso cui un erede deve passare per sviluppare una sana relazione con il patrimonio familiare, passando dalla dipendenza alla piena autonomia di giudizio.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Consapevolezza iniziale del privilegio economico e del co",
+     "d": ""
+    },
+    {
+     "t": "2. Sperimentazione e ricerca di un'identità personale indipe",
+     "d": ""
+    },
+    {
+     "t": "3. Riconciliazione tra il proprio percorso professionale e i",
+     "d": ""
+    },
+    {
+     "t": "4. Assunzione di un ruolo attivo nella stewardship e nella g",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "se9b6010e4ba31377",
+   "tipo": "citazione",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "Il tempo è denaro",
+   "testo": "Questa celebre affermazione di Franklin non è una mera esaltazione del guadagno economico, ma un monito rigoroso sulla finanza personale più preziosa di tutte: il tempo. Per Franklin, sprecare le ore in attività inconcludenti o nella negligenza equivale a distruggere il capitale fondamentale che rende possibile ogni altra impresa umana. Applicare questo principio oggi significa proteggere la propria agenda con la stessa spietata disciplina con cui si tutela un portafoglio di investimenti dalle perdite di valore.",
+   "citazione": "Ricorda che il tempo è denaro.",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s64f2f4e34d16d668",
+   "tipo": "modello",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "Il registro delle virtù e il miglioramento continuo",
+   "testo": "Benjamin Franklin sviluppò un sistema rigoroso basato su tredici virtù morali e professionali, monitorate quotidianamente attraverso una tabella a griglia per eliminare metodicamente i difetti comportamentali. Questo modello si fonda sull'idea che il carattere non sia un tratto innato, ma un'infrastruttura che può essere costruita e ottimizzata iterativamente, correggendo un errore alla volta senza pretendere di cambiare tutto simultaneamente.\n\nIn un contesto professionale di alto livello o di leadership in un family office, questo modello si traduce in un audit personale periodico. Anziché affidarsi alla motivazione estemporanea, si definiscono tre o quattro comportamenti critici per la governance o la negoziazione e se ne traccia l'applicazione quotidiana. La consapevolezza sistematica trasforma le debolezze operative in punti di forza strutturati, migliorando la lucidità decisionale nei momenti di crisi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "scae43fd16b5f8ced",
+   "tipo": "idea",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 12",
+   "titolo": "Il fallimento dello sviluppo senza istituzioni stabili",
+   "testo": "Acemoglu e Robinson dimostrano che gli aiuti economici internazionali e i massicci flussi di capitale falliscono inevitabilmente quando vengono iniettati in contesti caratterizzati da istituzioni estrattive. Senza uno stato di diritto certo, tutela dei contratti e libero accesso ai mercati, il denaro finisce unicamente per rafforzare le élites al potere e alimentare la corruzione, anziché generare crescita diffusa o innovazione. La ricchezza duratura non nasce dalla disponibilità di risorse naturali o finanziarie, ma dalla qualità delle regole del gioco.\n\nQuesta lezione è fondamentale per chi gestisce investimenti globali o operazioni di venture capital in mercati emergenti. Valutare un'azienda o un territorio basandosi solo sui bilanci o sul rendimento finanziario a breve termine è un errore fatale se il contesto istituzionale è fragile. Senza garanzie giuridiche e diritti di proprietà difendibili, qualsiasi investimento è esposto al rischio di espropriazione, cambi normativi repentini o estorsione sistemica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "sbf0ed421e74ffbe2",
+   "tipo": "bias",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "Il complesso dell'impostore tra i nuovi ricchi",
+   "testo": "James Grubman analizza il profondo disagio psicologico vissuto da chi accumula ingenti patrimoni partendo da origini modeste, o da chi entra in una famiglia facoltosa tramite matrimonio. Spesso queste persone sviluppano un persistente senso di inadeguatezza, convincendosi di non meritare la propria posizione e temendo di essere smascherati come intrusi. Questo bias emotivo porta a comportamenti finanziari disfunzionali, come l'eccessiva prodigalità per comprare legittimazione o l'ansia cronica nella gestione del rischio.\n\nPer superare questo blocco, occorre riconoscere che l'integrazione patrimoniale richiede un percorso di acculturazione finanziaria e psicologica, non solo un bonifico. I professionisti che assistono i clienti dovrebbero validare la loro competenza sul campo e aiutarli a costruire una narrativa personale solida, svincolata dal giudizio degli eredi di antica data o dalla paura atavica della povertà.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s09d8a75d2ca24dd6",
+   "tipo": "idea",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 35",
+   "titolo": "Legge 35: Padroneggiare l'arte del tempismo perfetto",
+   "testo": "Robert Greene spiega che il potere richiede una gestione rigorosa del tempo: agire troppo presto significa svelare le proprie intenzioni e dare agli avversari il tempo di organizzarsi; agire troppo tardi significa perdere il vantaggio competitivo. Il tempismo non è fortuna, ma la capacità di leggere i flussi degli eventi, mascherare la propria fretta e muoversi con assoluta risolutezza solo quando il campo è favorevole e la controparte è vulnerabile o distratta.\n\nNel mondo degli affari, delle fusioni e delle ristrutturazioni patrimoniali, la fretta è la principale alleata degli errori costosi. Spesso i negoziatori cedono terreno perché temono di perdere l'affare o di subire pressioni psicologiche. Sviluppare il senso del tempismo significa saper attendere in silenzio, lasciando che siano gli altri a logorarsi nell'attesa, per poi chiudere l'accordo esattamente quando le condizioni massimizzano il proprio ritorno strategico.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
+  },
+  {
+   "id": "s0f3b1000687479cf",
+   "tipo": "domanda",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 39",
+   "titolo": "A chi stai delegando il controllo delle tue emozioni?",
+   "testo": "Nel trattare la gestione delle reazioni impulsive, Greene evidenzia come chiunque riesca a farti perdere la pazienza acquisisca immediatamente un potere di controllo su di te. Nel contesto della leadership e delle trattative patrimoniali complesse, quante volte cedi alla provocazione verbale o all'ansia indotta, finendo per rivelare i tuoi punti deboli e negoziare in posizione di debolezza?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T00:01:17.985399+00:00"
   }
  ]
 }
