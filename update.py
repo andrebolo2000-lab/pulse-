@@ -445,6 +445,11 @@ def parse_dur(v):
         return None
 
 
+SHORTS_FOUND = []
+SHORTS_KEEP_DAYS = 14
+SHORTS_MAX = 150
+
+
 def fetch_creator(args):
     c, cache = args
     url, err = resolve_feed(c, cache)
@@ -455,12 +460,20 @@ def fetch_creator(args):
         r = get(url)
         fp = feedparser.parse(r.content)
         out = []
+        nshort = 0
         for e in fp.entries[:15]:
             link = e.get("link", "")
-            if "/shorts/" in link:
-                continue
             tp = e.get("published_parsed") or e.get("updated_parsed")
             dt = datetime(*tp[:6], tzinfo=timezone.utc) if tp else None
+            if "/shorts/" in link:
+                vid = e.get("yt_videoid")
+                if vid and dt and NOW - dt <= timedelta(days=SHORTS_KEEP_DAYS) and nshort < 3:
+                    SHORTS_FOUND.append({"id": "y" + vid, "vid": vid, "creator": name, "cat": c["cat"], "lingua": c.get("lingua", "en"),
+                                         "title": clean(e.get("title"), 160), "time": dt.isoformat()})
+                    nshort += 1
+                continue
+            if len(out) >= 2:
+                continue
             if not dt or NOW - dt > timedelta(days=21):
                 continue
             kind = "video" if c.get("yt") else ("podcast" if c.get("podcast") else "articolo")
@@ -480,9 +493,7 @@ def fetch_creator(args):
             out.append({"creator": name, "cat": c["cat"], "lingua": c.get("lingua", "en"), "kind": kind, "title": clean(e.get("title"), 200),
                         "desc": desc, "url": link, "vid": vid, "audio": audio, "thumb": thumb, "durata": parse_dur(e.get("itunes_duration")),
                         "time": dt.isoformat()})
-            if len(out) >= 2:
-                break
-        return name, out, {"ok": True, "items": len(out)}
+        return name, out, {"ok": True, "items": len(out), "shorts": nshort}
     except Exception as ex:
         return name, [], {"ok": False, "error": str(ex)[:120]}
 
@@ -553,6 +564,11 @@ def run_cresci(feed, seen, cache):
     with ThreadPoolExecutor(max_workers=8) as ex:
         res = list(ex.map(fetch_creator, [(c, cache) for c in cfg.get("creator", [])]))
     status = {name: st for name, _, st in res}
+    old_s = {x["id"]: x for x in feed.get("shorts", []) if datetime.fromisoformat(x["time"]) > NOW - timedelta(days=SHORTS_KEEP_DAYS)}
+    for x in SHORTS_FOUND:
+        old_s.setdefault(x["id"], x)
+    feed["shorts"] = sorted(old_s.values(), key=lambda x: x["time"], reverse=True)[:SHORTS_MAX]
+    CRESCI_LOG.append(f"shorts: {len(feed['shorts'])}")
     items = [it for _, its, _ in res for it in its if "c" + h(it["url"]) not in seen]
     items.sort(key=lambda x: x["time"], reverse=True)
     cand = items[:40]
