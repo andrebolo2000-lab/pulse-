@@ -6371,13 +6371,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49997.35,
-   "ch": 0.21
+   "v": 49879.1,
+   "ch": -0.03
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6216.56,
-   "ch": 0.24
+   "v": 6201.81,
+   "ch": 0.0
   },
   {
    "n": "S&P 500",
@@ -6391,23 +6391,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.087,
-   "ch": 0.53
+   "v": 1.0871,
+   "ch": 0.54
   },
   {
    "n": "Oro $/oz",
-   "v": 3789.3,
-   "ch": 0.16
+   "v": 3782.8,
+   "ch": -0.01
   },
   {
    "n": "Petrolio Brent",
-   "v": 91.91,
-   "ch": 0.31
+   "v": 91.93,
+   "ch": 0.33
   },
   {
    "n": "Bitcoin $",
-   "v": 47374.21,
-   "ch": 2.08
+   "v": 47136.45,
+   "ch": 1.57
   },
   {
    "n": "T-Note 10a",
@@ -6415,19 +6415,19 @@
    "ch": -1.06
   }
  ],
- "updated": "2026-12-07T11:57:06.173578+00:00",
+ "updated": "2026-12-07T12:32:17.288128+00:00",
  "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -11884,6 +11884,136 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-07T10:01:14.497272+00:00"
+  },
+  {
+   "id": "sa46fb55eec3fca06",
+   "tipo": "idea",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 2",
+   "titolo": "La via negativa: migliorare sottraendo anziché aggiungere",
+   "testo": "Nel suo trattato sull'antifragilità, Nassim Nicholas Taleb insiste sul fatto che il progresso umano, medico ed economico derivi molto più da ciò che si evita che da ciò che si fa. La via negativa si fonda sul principio che rimuovere tossine, errori, debiti e rischi sistemici sia più efficace e meno soggetto a effetti collaterali rispetto all'aggiunta di nuove variabili o interventi complessi. Sottraendo le cause di fragilità, il sistema guadagna forza intrinseca senza bisogno di previsioni.\n\nNel contesto dei family office e della gestione di grandi patrimoni, questo si traduce nel bonificare i portafogli dalle esposizioni nascoste, eliminare prodotti finanziari opachi o leve eccessive, e ridurre la burocrazia decisionale. Invece di cercare il prossimo investimento miracoloso, l'eccellenza professionale consiste nel rimuovere sistematicamente i fattori che potrebbero causare una perdita catastrofica durante una crisi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T12:32:17.288128+00:00"
+  },
+  {
+   "id": "sd26a87aebe503ba8",
+   "tipo": "schema",
+   "libro": "Superforecasting",
+   "autore": "Philip Tetlock",
+   "tema": "decisioni",
+   "rif": "Capitolo 4",
+   "titolo": "Il processo per calibrare le probabilità nelle stime",
+   "testo": "Philip Tetlock dimostra che i superprevisori non possiedono doti divinatorie, ma applicano un metodo rigoroso e strutturato per correggere la propria visione del futuro, riducendo l'impatto delle convinzioni ideologiche e dei pregiudizi personali.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Esterno prima dell'interno",
+     "d": ""
+    },
+    {
+     "t": "2. Scomposizione in sub-problemi",
+     "d": ""
+    },
+    {
+     "t": "3. Aggiornamento continuo",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-07T12:32:17.288128+00:00"
+  },
+  {
+   "id": "s36bae0752727e8e9",
+   "tipo": "modello",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 5",
+   "titolo": "Il criterio estremo dell'investimento di tempo ed energia",
+   "testo": "Il modello dell'essenzialismo rifiuta l'idea che si possa ottenere il massimo risultato distribuendo le risorse su decine di opportunità diverse. Greg McKeown propone di adottare un filtro di selezione drastico: se un'opzione non rappresenta un'opportunità eccezionale, allora va scartata senza rimpianti. Questo permette di concentrare il proprio capitale cognitivo ed energetico esclusivamente su ciò che produce un valore sproporzionato.\n\nNella gestione di un patrimonio o nella guida di una struttura complessa, applicare questo modello significa smettere di dire sì a riunioni marginali, investimenti tattici minori o richieste di consulenza periferiche. La vera leadership patrimoniale richiede di proteggere ferocemente il proprio tempo per dedicarlo unicamente alle decisioni strutturali ad alto impatto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T12:32:17.288128+00:00"
+  },
+  {
+   "id": "sc3218b1085e46926",
+   "tipo": "idea",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera 1991",
+   "titolo": "La separazione tra oscillazione di mercato e valore reale",
+   "testo": "Warren Buffett insegna che la più grande fonte di errore per un investitore è confondere la volatilità delle quotazioni con il rischio economico sottostante di un'azienda. Il mercato azionario non è un giudice infallibile che valuta istantaneamente il valore intrinseco, ma un interlocutore lunatico che offre continuamente prezzi folli, sia al ribasso che al rialzo. Ignorare il rumore quotidiano delle borse è il requisito fondamentale per mantenere la lucidità strategica.\n\nPer un family office, questo principio trasforma radicalmente la governance degli investimenti: la performance non va misurata sulla base delle fluttuazioni trimestrali dei prezzi di mercato, ma sulla solidità dei flussi di cassa generati dagli asset nel lungo periodo, proteggendo il capitale dalla tentazione di liquidare nei momenti di panico ingiustificato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T12:32:17.288128+00:00"
+  },
+  {
+   "id": "s9380a236322cd76b",
+   "tipo": "bias",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 2",
+   "titolo": "La trappola del benchmarking competitivo ossessivo",
+   "testo": "Le aziende finiscono spesso per focalizzarsi interamente sui concorrenti esistenti, cercando di superarli marginalmente su costi o caratteristiche dei servizi. Questo comportamento genera mercati affollati e margini compressi, noti come oceani rossi. Il bias consiste nel credere che il successo commerciale dipenda unicamente dal battere i rivali all'interno dei confini stabiliti del settore, ignorando la possibilità di creare nuove domande.\n\nPer liberarsi da questo schema mentale, i professionisti del settore finanziario e patrimoniale devono smettere di fare il benchmarking continuo dei concorrenti tradizionali. La chiave è interrogarsi su quali servizi accessori, non ancora offerti da nessuno, i clienti facoltosi considerino veramente risolutivi, creando così uno spazio di mercato incontestato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T12:32:17.288128+00:00"
+  },
+  {
+   "id": "s00c3b22c10502521",
+   "tipo": "domanda",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 7",
+   "titolo": "Cosa trarrebbe vantaggio da un errore o da una crisi inaspettata?",
+   "testo": "Questa domanda ribalta il tradizionale approccio alla gestione del rischio, che si concentra unicamente sulla prevenzione dei danni. Taleb suggerisce che i sistemi veramente robusti non si limitano a sopravvivere agli shock, ma migliorano quando vengono esposti alla turbolenza, al disordine e agli errori.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T12:32:17.288128+00:00"
+  },
+  {
+   "id": "s000fd3044d446f3d",
+   "tipo": "bias",
+   "libro": "Superforecasting",
+   "autore": "Philip Tetlock",
+   "tema": "decisioni",
+   "rif": "Capitolo 6",
+   "titolo": "Il sovraccarico di coerenza nelle previsioni strategiche",
+   "testo": "La mente umana ricerca costantemente una narrazione lineare e priva di contraddizioni, premiando le opinioni che confermano la tesi iniziale e scartando i dati anomali. Nel campo delle analisi economiche e geopolitiche, questo bias spinge gli analisti a ignorare i segnali deboli che smentiscono le loro previsioni passate, pur di mantenere intatta la coerenza del proprio quadro interpretativo di fronte a clienti e colleghi.\n\nPer difendersi da questo errore di valutazione, è necessario istituzionalizzare il dissenso all'interno dei comitati di investimento, nominando regolarmente un avvocato del diavolo il cui compito esclusivo sia smontare le ipotesi su cui si fonda la tesi dominante, trattando il cambiamento d'opinione non come una debolezza, ma come un segno di intelligenza analitica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-07T12:32:17.288128+00:00"
+  },
+  {
+   "id": "s9575708192a4d016",
+   "tipo": "schema",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "Le tre fasi per passare dal rumore al focus essenziale",
+   "testo": "Il metodo di Greg McKeown non è una tecnica di gestione del tempo per fare più cose in meno tempo, ma un sistema rigoroso per discriminare il vitale dal banale attraverso un percorso sequenziale di pulizia mentale e operativa.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Esplorare e discernere",
+     "d": ""
+    },
+    {
+     "t": "2. Eliminare e filtrare",
+     "d": ""
+    },
+    {
+     "t": "3. Eseguire senza attriti",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-07T12:32:17.288128+00:00"
   }
  ],
  "shorts": [
