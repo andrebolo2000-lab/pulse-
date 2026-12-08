@@ -8196,23 +8196,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0872,
-   "ch": 0.47
+   "v": 1.0879,
+   "ch": 0.53
   },
   {
    "n": "Oro $/oz",
-   "v": 3807.8,
-   "ch": 0.61
+   "v": 3811.6,
+   "ch": 0.71
   },
   {
    "n": "Petrolio Brent",
-   "v": 89.77,
-   "ch": -0.13
+   "v": 89.56,
+   "ch": -0.37
   },
   {
    "n": "Bitcoin $",
-   "v": 47540.85,
-   "ch": 2.44
+   "v": 47639.13,
+   "ch": 0.5
   },
   {
    "n": "T-Note 10a",
@@ -8220,17 +8220,18 @@
    "ch": -0.36
   }
  ],
- "updated": "2026-12-08T06:01:13.075069+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-08T07:01:17.068779+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 679 (char 678))",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -15721,6 +15722,97 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-08T06:01:13.075069+00:00"
+  },
+  {
+   "id": "sed994329179d25cd",
+   "tipo": "idea",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 7",
+   "titolo": "La strategia di raposizionamento della concorrenza",
+   "testo": "Quando non puoi essere il primo nella mente del cliente, devi attaccare il posizionamento del leader esistente. Gli autori spiegano che non serve distruggere il concorrente, ma ridefinire la sua forza agli occhi del mercato per creare un nuovo angolo di attacco.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T07:01:17.068779+00:00"
+  },
+  {
+   "id": "s292d7171b8c2d9e9",
+   "tipo": "idea",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "La metrica della produttività nel lavoro cognitivo",
+   "testo": "Cal Newport sostiene che il vero output professionale non si misura ore su YouTube o in riunioni di allineamento, ma moltiplicando il tempo speso per l'intensità della concentrazione. L'errore comune dei professionisti di alto livello è confondere il movimento frenetico con il valore reale generato.\n\nNella gestione di un family office o di grandi patrimoni, dedicare due ore senza distrazioni a un'analisi strategica complessa produce un valore esponenzialmente superiore a intere giornate passate a smistare email o a risposte reattive. La difesa intransigente della propria attenzione è il vantaggio competitivo definitivo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T07:01:17.068779+00:00"
+  },
+  {
+   "id": "s0ffbd0061381ced3",
+   "tipo": "bias",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 4",
+   "titolo": "Il paradosso del valore psicologico percepito",
+   "testo": "Gli esseri umani non valutano beni e servizi attraverso una funzione puramente economica e razionale, ma aggiungono un coefficiente emotivo e di segnalazione sociale. Spesso si cerca di risolvere un problema di percezione investendo di più in logica e cifre, fallendo miseramente.\n\nSe un servizio di consulenza patrimoniale ha un costo elevato, la logica direbbe di giustificarlo solo con fogli di calcolo complessi. L'alchimia suggerisce invece di curare i dettagli intangibili, come l'architettura degli incontri o l'esclusività dell'accesso, perché riducono l'ansia del cliente molto più di una tabella Excel.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T07:01:17.068779+00:00"
+  },
+  {
+   "id": "sea2e384acf94b757",
+   "tipo": "idea",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 6",
+   "titolo": "Il potere della struttura narrativa d'azione",
+   "testo": "Le idee complesse non vengono ricordate grazie a elenchi puntati o definizioni astratte, ma attraverso narrazioni che simulano mentalmente un comportamento. I fratelli Heath dimostrano che una storia ben costruita agisce come un simulatore di volo per il cervello, preparando chi ascolta ad agire.\n\nNel proporre una complessa riorganizzazione societaria o un passaggio generazionale ai membri di una famiglia imprenditrice, raccontare una trama basata su una sfida superata funziona sempre meglio di qualsiasi slide tecnica. La narrazione supera le resistenze psicologiche e attiva l'empatia decisionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T07:01:17.068779+00:00"
+  },
+  {
+   "id": "s04488acf4da6576f",
+   "tipo": "domanda",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 1",
+   "titolo": "Qual è il vuoto esatto che occupi nella mente?",
+   "testo": "La mente del potenziale cliente è satura di messaggi e respinge tutto ciò che non si aggancia a categorie preesistenti. Se dovessi definire la tua unicità professionale con una sola parola o concetto distintivo, quale spazio lasceresti scoperto ai concorrenti?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T07:01:17.068779+00:00"
+  },
+  {
+   "id": "s55093873a8803af0",
+   "tipo": "idea",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il protocollo giornaliero di disconnessione totale",
+   "testo": "Per produrre valore profondo non basta concentrarsi, occorre saper staccare completamente la spina per rigenerare le riserve cognitive. Newport delinea un percorso strutturato per gestire il tempo libero e azzerare le micro-distrazioni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T07:01:17.068779+00:00"
+  },
+  {
+   "id": "sfd4529a045feade7",
+   "tipo": "idea",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 5",
+   "titolo": "La segnalazione costosa come prova di affidabilità",
+   "testo": "In natura e nei mercati, la credibilità di un messaggio non dipende da quanto è economico da pronunciare, ma da quanto costa a chi lo emette. Un segnale costoso e apparentemente irrazionale dimostra un impegno a lungo termine che rassicura la controparte.\n\nNel settore della gestione patrimoniale, investire in una sede di prestigio o in un servizio clienti impeccabile non è uno sfizio logico, ma un segnale di solidità. Chi non è disposto a sostenere costi di segnalazione non può pretendere la fiducia totale su patrimoni familiari rilevanti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T07:01:17.068779+00:00"
   }
  ],
  "shorts": [
