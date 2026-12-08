@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "3cda1bf2e024c97f",
+   "t": "fisco",
+   "time": "2026-12-08T21:02:55+00:00",
+   "tier": "testata",
+   "src": "Il Commercialista Telematico",
+   "url": "https://www.commercialistatelematico.com/articoli/2026/12/conguaglio-fiscale-unico-entro-quando-consegnare-la-cu-dei-precedenti-datori-di-lavoro.html",
+   "conferme": [
+    "Il Commercialista Telematico"
+   ],
+   "links": [
+    {
+     "s": "Il Commercialista Telematico",
+     "u": "https://www.commercialistatelematico.com/articoli/2026/12/conguaglio-fiscale-unico-entro-quando-consegnare-la-cu-dei-precedenti-datori-di-lavoro.html"
+    }
+   ],
+   "big": "12/01/2027",
+   "kick": "Conguaglio unico",
+   "title": "Conguaglio fiscale unico, entro quando consegnare la CU dei precedenti datori di lavoro?",
+   "punti": [
+    "Richiesta del conguaglio unico entro il 12 gennaio 2027 per i precedenti rapporti.",
+    "Possibile l'esonero dalla presentazione del modello 730 per i contribuenti interessati.",
+    "Applicazione delle regole del DPR n. 600/1973 per le ritenute fiscali e i redditi."
+   ],
+   "sunto": "Il Decreto del Presidente della Repubblica 29 settembre 1973, n. 600 impone ai sostituti d'imposta di effettuare entro il 28 febbraio dell'anno successivo il conguaglio tra le ritenute fiscali mensili e l'imposta complessiva a carico del dipendente. Lo stesso articolo permette al contribuente di chiedere che vengano considerati nel calcolo anche i redditi riconosciuti in precedenti rapporti di lavoro.\n\nIl dipendente che esercita questa facoltà nel rispetto delle scadenze può essere esonerato dall'obbligo di presentare il modello 730 o la dichiarazione dei redditi Persone Fisiche per l'anno di competenza. Per i redditi percepiti nel corso di precedenti rapporti di lavoro dipendente o assimilati, la richiesta va presentata entro il 12 gennaio 2027.",
+   "cosa": "Il Decreto del Presidente della Repubblica 29 settembre 1973, n. 600 impone ai sostituti d'imposta di effettuare entro il 28 febbraio dell'anno successivo il conguaglio tra le ritenute fiscali mensili e l'imposta complessiva a carico del dipendente. Lo stesso articolo permette al contribuente di chiedere che vengano considerati nel calcolo anche i redditi riconosciuti in precedenti rapporti di lav",
+   "perche": "",
+   "concetto": {
+    "termine": "Sostituto d'imposta Soggetto pubblico o privato ch",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Conguaglio fiscale unico, entro quando consegnare la CU dei precedenti datori di lavoro?",
+   "ai": true
+  },
+  {
    "id": "84aa66459f532202",
    "t": "macro",
    "time": "2026-12-08T20:52:19+00:00",
@@ -7965,42 +8001,6 @@
    "cap": "",
    "orig_title": "Doppia residenza e regole Ocse in pareggio: vale la cittadinanza",
    "ai": true
-  },
-  {
-   "id": "d941aa0462bce030",
-   "t": "mercati",
-   "time": "2026-12-06T22:01:21.071883+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/nikon-s-new-chipmaking-tools-to-feature-patterning-tech-from-us-company",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/business/tech/semiconductors/nikon-s-new-chipmaking-tools-to-feature-patterning-tech-from-us-company"
-    }
-   ],
-   "big": "Deca",
-   "kick": "Nuove attrezzature per chip",
-   "title": "Nikon adotta la tecnologia Deca per migliorare la produzione di chip AI",
-   "punti": [
-    "Nikon integrerà la tecnologia di patterning della statunitense Deca Technologies.",
-    "Il sistema permette di regolare i circuiti anche in caso di disallineamento.",
-    "L'obiettivo è aumentare prestazioni e resa produttiva dei semiconduttori."
-   ],
-   "sunto": "Nikon ha annunciato l'introduzione di nuove attrezzature per la produzione di semiconduttori che integreranno la tecnologia di patterning della società statunitense Deca Technologies. Questa partnership strategica permetterà di regolare più facilmente le connessioni dei circuiti tra i chip, superando eventuali problemi di disallineamento che si verificano durante il processo produttivo.\n\nLa tecnologia, basata su un sistema litografico digitale, è progettata specificamente per incrementare le prestazioni e la resa produttiva dei semiconduttori avanzati, componenti fondamentali per lo sviluppo e l'applicazione dell'intelligenza artificiale.",
-   "cosa": "Nikon ha annunciato l'introduzione di nuove attrezzature per la produzione di semiconduttori che integreranno la tecnologia di patterning della società statunitense Deca Technologies. Questa partnership strategica permetterà di regolare più facilmente le connessioni dei circuiti tra i chip, superando eventuali problemi di disallineamento che si verificano durante il processo produttivo.",
-   "perche": "",
-   "concetto": {
-    "termine": "Resa produttiva (yield) quota dei chip privi di di",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Nikon's new chipmaking tools to feature patterning tech from US company",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8322,7 +8322,7 @@
   },
   {
    "n": "S&P 500",
-   "v": 7256.96,
+   "v": 7257.08,
    "ch": 0.48
   },
   {
@@ -8332,23 +8332,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0867,
-   "ch": 0.42
+   "v": 1.0864,
+   "ch": 0.39
   },
   {
    "n": "Oro $/oz",
-   "v": 3790.4,
-   "ch": 0.15
+   "v": 3782.5,
+   "ch": -0.06
   },
   {
    "n": "Petrolio Brent",
-   "v": 90.71,
-   "ch": 0.91
+   "v": 90.72,
+   "ch": 0.92
   },
   {
    "n": "Bitcoin $",
-   "v": 47420.45,
-   "ch": 0.04
+   "v": 47321.65,
+   "ch": -0.17
   },
   {
    "n": "T-Note 10a",
@@ -8356,8 +8356,8 @@
    "ch": -0.0
   }
  ],
- "updated": "2026-12-08T21:01:18.511687+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-08T22:01:15.006406+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
@@ -8365,7 +8365,9 @@
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 1259 (char 1258))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
