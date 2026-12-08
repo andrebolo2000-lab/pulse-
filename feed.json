@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "e1f431bad3102a55",
+   "t": "macro",
+   "time": "2026-12-08T12:35:41+00:00",
+   "tier": "testata",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "conferme": [
+    "CNBC"
+   ],
+   "links": [
+    {
+     "s": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+    }
+   ],
+   "big": "25 bps",
+   "kick": "Previsioni tassi Federal Reserve",
+   "title": "Sondaggio CNBC sulla Fed: atteso un rialzo dei tassi e timori sull'inflazione",
+   "punti": [
+    "Il 72% degli intervistati teme un'inflazione non legata solo all'energia.",
+    "Previsto un rialzo dei tassi di 25 punti base alla riunione della Fed.",
+    "Il tasso dei fondi federali è stimato chiudere il 2027 intorno al 4,3%."
+   ],
+   "sunto": "Nonostante il calo dei prezzi petroliferi, i partecipanti al sondaggio CNBC prevedono che la Federal Reserve alzerà i tassi nella riunione di dicembre e probabilmente un'altra volta entro la primavera. Per la maggioranza degli esperti interpellati, l'inflazione rappresenta un problema strutturale che va oltre i semplici costi energetici, richiedendo una linea dura da parte del presidente della Fed.\n\nIn merito alle prospettive macroeconomiche, il panel evidenzia che la crescita dell'intelligenza artificiale contribuirà alla produttività a breve termine, mentre i rischi di recessione restano contenuti. Le attese di mercato indicano un tasso dei fondi federali al 4,3% alla fine del 2027, con possibili tagli successivi nel corso del 2028.",
+   "cosa": "Nonostante il calo dei prezzi petroliferi, i partecipanti al sondaggio CNBC prevedono che la Federal Reserve alzerà i tassi nella riunione di dicembre e probabilmente un'altra volta entro la primavera. Per la maggioranza degli esperti interpellati, l'inflazione rappresenta un problema strutturale che va oltre i semplici costi energetici, richiedendo una linea dura da parte del presidente della Fed",
+   "perche": "",
+   "concetto": {
+    "termine": "Bps (Basis Points) unitÃ di misura finanziaria uti",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "ai": true
+  },
+  {
    "id": "23343e40c87b082f",
    "t": "mercati",
    "time": "2026-12-08T11:25:21+00:00",
@@ -7905,36 +7941,6 @@
    "cap": "Unicredit tra l'integrazione tedesca e gli equilibri bancari sul mercato italiano.",
    "orig_title": "Unicredit vince in Germania, ma non abbandona l’idea Banco Bpm",
    "ai": true
-  },
-  {
-   "id": "63f49fe59a1b3fdc",
-   "t": "macro",
-   "time": "2026-12-05T20:09:01+00:00",
-   "tier": "testata",
-   "src": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html",
-   "conferme": [
-    "ANSA Economia"
-   ],
-   "links": [
-    {
-     "s": "ANSA Economia",
-     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html"
-    }
-   ],
-   "big": "UE",
-   "kick": "NEGOZIATO VALUTA DIGITALE",
-   "title": "Euro digitale: verso l'intesa UE con nodo accesso per i soggetti sanzionati",
-   "cosa": "In vista del negoziato finale del 9 dicembre, l'UE cerca un'intesa sull'euro digitale. Resta aperta la questione dell'accesso per i soggetti sottoposti a sanzioni e si ipotizza l'inserimento di una clausola di revisione.",
-   "perche": "La nascita dell'euro digitale impatterà la gestione della liquidità, i sistemi di pagamento e la compliance antiriciclaggio e sanzionatoria per gli intermediari e i grandi patrimoni.",
-   "concetto": {
-    "termine": "Euro digitale",
-    "spiegazione": "Forma elettronica di moneta emessa direttamente dalla banca centrale, destinata a cittadini e imprese come equivalente digitale del contante."
-   },
-   "impatto": "medio",
-   "cap": "Negoziati finali a Bruxelles per definire le regole dell'euro digitale.",
-   "orig_title": "Verso l'intesa Ue sull'euro digitale, resta il nodo dell'accesso per i sanzionati",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8246,13 +8252,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50116.32,
-   "ch": 0.71
+   "v": 49985.35,
+   "ch": 0.45
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6216.49,
-   "ch": 0.45
+   "v": 6204.07,
+   "ch": 0.25
   },
   {
    "n": "S&P 500",
@@ -8266,43 +8272,43 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.085,
-   "ch": 0.26
+   "v": 1.0855,
+   "ch": 0.31
   },
   {
    "n": "Oro $/oz",
-   "v": 3797.8,
-   "ch": 0.34
+   "v": 3794.4,
+   "ch": 0.25
   },
   {
    "n": "Petrolio Brent",
-   "v": 90.71,
-   "ch": 0.91
+   "v": 90.72,
+   "ch": 0.92
   },
   {
    "n": "Bitcoin $",
-   "v": 47525.05,
-   "ch": 0.26
+   "v": 47674.34,
+   "ch": 0.57
   },
   {
    "n": "T-Note 10a",
    "v": 5.0,
-   "ch": -0.36
+   "ch": -0.16
   }
  ],
- "updated": "2026-12-08T13:01:24.831347+00:00",
- "fonti_attive": 84,
+ "updated": "2026-12-08T14:01:14.815904+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 1195 (char 1194))",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8314,6 +8320,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c21479d137fb49535",
+   "cat": "leadership",
+   "kind": "podcast",
+   "creator": "HBR IdeaCast",
+   "lingua": "en",
+   "url": "https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on",
+   "vid": null,
+   "audio": "https://audio.hbr.org/ideacast/20261204094206_110180-TSMCFounderMorrisChangonBuildingaCompanytheWorldDependsOn.mp3",
+   "thumb": null,
+   "durata": "31 min",
+   "time": "2026-12-08T11:04:25+00:00",
+   "titolo": "Il fondatore di TSMC Morris Chang sulla costruzione di un'azienda globale vitale",
+   "orig": "TSMC Founder Morris Chang on Building a Company the World Depends On",
+   "idea": "Il fondatore Morris Chang svela i segreti e il modello di business unico di TSMC, leader mondiale nei semiconduttori.",
+   "sunto": "In questo episodio di HBR IdeaCast, Morris Chang, fondatore quasi centenario di Taiwan Semiconductor (TSMC), racconta la storia e la strategia dietro l'azienda considerata la più importante al mondo per la produzione di chip avanzati e intelligenza artificiale. Vengono analizzati il modello di business pioniere, le difficoltà superate in quarant'anni di attività e le sfide future per sopravvivere in un contesto geopolitico ed economico sempre più volatile e complesso.",
+   "fonte_sunto": "descrizione",
+   "livello": "avanzato"
+  },
   {
    "id": "c0deced105bc88fbf",
    "cat": "tech",
@@ -16401,6 +16426,136 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-08T12:01:26.360653+00:00"
+  },
+  {
+   "id": "s32d91b21cc782a43",
+   "tipo": "schema",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Le quattro forme di capitale familiare",
+   "testo": "James E. Hughes Jr. sostiene che una famiglia lungimirante non debba gestire solo il denaro, ma bilanciare quattro capitali interdipendenti per evitare il declino patrimoniale nel giro di poche generazioni.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Capitale finanziario",
+     "d": ""
+    },
+    {
+     "t": "Capitale umano",
+     "d": ""
+    },
+    {
+     "t": "Capitale intellettuale",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-08T14:01:14.815904+00:00"
+  },
+  {
+   "id": "s0a2d4fcb5d3277e4",
+   "tipo": "idea",
+   "libro": "Sapiens",
+   "autore": "Yuval Noah Harari",
+   "tema": "storia",
+   "rif": "Capitolo 3",
+   "titolo": "La finzione giuridica come base dell'economia",
+   "testo": "Harari spiega che le grandi corporazioni e il sistema finanziario globale non possiedono una realtà fisica tangibile, ma esistono esclusivamente grazie a una finzione legale condivisa. Una multinazionale non è una persona in carne ed ossa, eppure possiede immobili, contratti e capacità di agire legalmente grazie a un'invenzione giuridica accettata collettivamente.\n\nQuesta intuizione dimostra come, nel mondo degli affari e della finanza, la capacità di credere in costrutti astratti sia fondamentale per muovere capitali immensi. Comprendere che la ricchezza moderna poggia su accordi simbolici permette di navigare con maggiore lucidità la volatilità dei mercati e di sfruttare le strutture societarie internazionali con piena consapevolezza strategica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T14:01:14.815904+00:00"
+  },
+  {
+   "id": "s1e60cc06ee00e138",
+   "tipo": "schema",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 3",
+   "titolo": "Il principio della concretezza comunicativa",
+   "testo": "I fratelli Heath analizzano come le idee astratte falliscano spesso perché il cervello umano fatica a memorizzarle. Per rendere un concetto strategico indelebile nella mente di soci, eredi o clienti, bisogna ancorarlo a immagini sensoriali concrete.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Eliminare l'ambiguità",
+     "d": ""
+    },
+    {
+     "t": "Usare la scala umana",
+     "d": ""
+    },
+    {
+     "t": "Creare un'esperienza",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-08T14:01:14.815904+00:00"
+  },
+  {
+   "id": "s1c370253a4c2b6ff",
+   "tipo": "modello",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Parte prima",
+   "titolo": "Il modello di evoluzione della ricchezza",
+   "testo": "Charles W. Collier descrive il passaggio del patrimonio familiare attraverso tre stadi evolutivi distinti: la creazione della ricchezza attraverso l'imprenditoria, la preservazione dei beni tramite una prudente gestione finanziaria e, infine, la trasformazione del patrimonio in un generatore di valore sociale ed educativo per i discendenti.\n\nNel contesto dei family office, questo modello aiuta a diagnosticare lo stato di salute della dinastia. Se una famiglia si blocca nella fase di pura conservazione senza investire nello sviluppo del capitale umano dei giovani, il patrimonio diventa sterile e rischia la dispersione. La vera continuità richiede di accompagnare i membri più giovani verso una cittadinanza patrimoniale attiva.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T14:01:14.815904+00:00"
+  },
+  {
+   "id": "s69815178cd1b69c2",
+   "tipo": "bias",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Discorso sugli errori cognitivi",
+   "titolo": "Il bias della sovraconfidenza professionale",
+   "testo": "Charlie Munger mette in guardia contro la tendenza dei professionisti esperti a sovrastimare le proprie competenze al di fuori del loro ristretto campo di specializzazione. Chi ha ottenuto grandi successi in un settore tende a credere di possedere una saggezza infallibile applicabile a qualsiasi altro dominio della vita o degli investimenti.\n\nNel wealth management, questo errore cognitivo spinge spesso investitori sofisticati a compiere operazioni azzardate in mercati che non conoscono a fondo, confidando unicamente nel proprio intuito passato. Per difendersi è necessario adottare un rigoroso atteggiamento di umiltà intellettuale, ammettendo i propri confini di competenza e affidandosi a modelli multidisciplinari verificati.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T14:01:14.815904+00:00"
+  },
+  {
+   "id": "s56a69434c88bb710",
+   "tipo": "domanda",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "Il lavoro nobilita o sterilizza la famiglia?",
+   "testo": "Se l'obiettivo principale della ricchezza accumulata è quello di liberare i discendenti da ogni forma di sforzo o responsabilità lavorativa, stiamo davvero offrendo loro un privilegio o stiamo privando la loro vita di senso, resilienza e scopo?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T14:01:14.815904+00:00"
+  },
+  {
+   "id": "sf371a953841d97e0",
+   "tipo": "idea",
+   "libro": "Sapiens",
+   "autore": "Yuval Noah Harari",
+   "tema": "storia",
+   "rif": "Capitolo 16",
+   "titolo": "Il debito come scommessa sul futuro",
+   "testo": "Harari evidenzia che l'invenzione del credito ha rappresentato la vera cesura che ha reso possibile la crescita economica moderna. Fino ad allora le risorse erano considerate fisse e limitate; con il credito si è iniziato a considerare il futuro come una risorsa economica reale, anticipando beni non ancora prodotti sulla base della fiducia nella crescita futura.\n\nQuesto meccanismo spiega perché la fiducia sia il principale indicatore economico globale. Nelle strategie di investimento e nella gestione del debito aziendale o familiare, comprendere che ogni prestito si fonda sulla previsione ottimistica del domani permette di valutare correttamente i rischi sistemici e di evitare bolle speculative alimentate da eccessi di fiducia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T14:01:14.815904+00:00"
+  },
+  {
+   "id": "s17f72edc40e4a118",
+   "tipo": "modello",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Lezioni di worldly wisdom",
+   "titolo": "Il modello dei modelli mentali multipli",
+   "testo": "Munger sostiene che per comprendere la realtà economica e prendere decisioni d'investimento superiori non basta una sola disciplina accademica. Bisogna possedere una rete di modelli mentali tratti dalla fisica, dalla biologia, dalla psicologia, dalla matematica e dalla storia, utilizzandoli simultaneamente come in un reticolo.\n\nApplicare questo modello significa analizzare un'azienda o un portafoglio non solo attraverso i bilanci, ma verificando gli incentivi psicologici del management, i limiti biologici dei mercati e le leggi fisiche della termodinamica applicate alla complessità aziendale. Chi usa una sola chiave di lettura vedrà ogni problema come un chiodo da colpire con il martello.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-08T14:01:14.815904+00:00"
   }
  ],
  "shorts": [
