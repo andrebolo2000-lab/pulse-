@@ -8350,13 +8350,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50061.5,
+   "v": 50062.62,
    "ch": 0.6
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6197.88,
-   "ch": 0.39
+   "v": 6193.46,
+   "ch": 0.32
   },
   {
    "n": "S&P 500",
@@ -8370,23 +8370,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0868,
-   "ch": -0.03
+   "v": 1.0875,
+   "ch": 0.03
   },
   {
    "n": "Oro $/oz",
-   "v": 3801.4,
-   "ch": 0.11
+   "v": 3810.6,
+   "ch": 0.36
   },
   {
    "n": "Petrolio Brent",
-   "v": 90.58,
-   "ch": -0.19
+   "v": 90.62,
+   "ch": -0.14
   },
   {
    "n": "Bitcoin $",
-   "v": 48384.88,
-   "ch": 2.3
+   "v": 48512.69,
+   "ch": 2.57
   },
   {
    "n": "T-Note 10a",
@@ -8394,19 +8394,19 @@
    "ch": -0.0
   }
  ],
- "updated": "2026-12-09T09:01:21.489390+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-09T10:01:15.201877+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-latest: 503, riprovo",
-  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.8-flash",
-  "AI ok con gemini-3.8-flash"
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.7-flash",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-flash-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8418,6 +8418,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c3d96db5ad56242c5",
+   "cat": "marketing",
+   "kind": "articolo",
+   "creator": "Seth Godin",
+   "lingua": "en",
+   "url": "https://seths.blog/2026/12/sharing-the-trough/",
+   "vid": null,
+   "audio": null,
+   "thumb": null,
+   "durata": null,
+   "time": "2026-12-09T10:03:00+00:00",
+   "titolo": "Il ciclo dell'hype dell'AI e la corsa ai capitali",
+   "orig": "Sharing the trough",
+   "idea": "L'hype sull'AI è vitale per attrarre i trilioni di dollari necessari a sostenerne lo sviluppo.",
+   "sunto": "Seth Godin analizza le dinamiche del Gartner Hype Cycle applicate all'intelligenza artificiale, evidenziando come l'attuale ondata di entusiasmo presenti differenze sostanziali rispetto ai cicli tecnologici del passato.\n\nA differenza delle precedenti rivoluzioni tecnologiche, l'hype per l'AI risponde a un'urgenza finanziaria senza precedenti. Senza una narrazione iperbolica costante, le aziende del settore non potrebbero raccogliere e impiegare le migliaia di miliardi di dollari indispensabili per costruire, scalare e mantenere l'infrastruttura tecnologica sottostante.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
   {
    "id": "c969592303ad85104",
    "cat": "finanza",
@@ -18661,9 +18680,139 @@
     }
    ],
    "time": "2026-12-09T09:01:21.489390+00:00"
+  },
+  {
+   "id": "sb3ad176b87206f5a",
+   "tipo": "modello",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Giochi a somma positiva contro giochi a somma zero",
+   "testo": "Naval distingue rigorosamente tra la ricerca di status e la creazione di ricchezza. Lo status è per definizione un gioco a somma zero: per essere il numero uno, qualcun altro deve scendere di posizione. Genera politica, invidie gerarchiche e logoramento continuo, perché la risorsa contesa è intrinsecamente limitata.\n\nLa vera ricchezza economica, al contrario, si fonda su giochi a somma positiva: innovare, risolvere problemi complessi e produrre asset crea valore per tutti i partecipanti. In una governance familiare o in un comitato d'investimento, riconoscere la differenza permette di disinnescare lotte intestine fondate sul prestigio per concentrare il capitale umano sull'espansione della torta comune.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T10:01:15.201877+00:00"
+  },
+  {
+   "id": "sb952dc74175437ff",
+   "tipo": "schema",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 2",
+   "titolo": "I 4 modi per risolvere un problema senza cambiare il prodotto",
+   "testo": "Sutherland mostra che le organizzazioni cercano quasi sempre soluzioni fisiche costose a sfide che sono primariamente psicologiche. Spostando la percezione soggettiva invece della realtà oggettiva, si sbloccano risultati straordinari con un investimento minimo di capitale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Ridefinire il contesto di confronto e paragone interiore d'a",
+     "d": ""
+    },
+    {
+     "t": "Ridurre l'ansia dell'attesa comunicando visivamente l'avanza",
+     "d": ""
+    },
+    {
+     "t": "Introdurre un attrito strategico che aumenti la stima del va",
+     "d": ""
+    },
+    {
+     "t": "Aumentare la specificità dei dettagli comunicati apertamente",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-09T10:01:15.201877+00:00"
+  },
+  {
+   "id": "s62bd2db47d915c8a",
+   "tipo": "bias",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Parte 2, Capitolo 6",
+   "titolo": "L'illusione dei cluster e la trappola del grafico tecnico",
+   "testo": "L'analisi tecnica postula che le serie storiche dei prezzi racchiudano schemi predittivi affidabili. Malkiel smonta empiricamente questa credenza mostrando come sequenze di dati generate casualmente tramite il semplice lancio di una moneta creino figure identiche a quelle che i chartisti interpretano come 'testa e spalle' o supporti insuperabili.\n\nLa mente umana è un rilevatore compulsivo di regolarità, incapace di accettare il disordine statistico. Negli investimenti patrimoniali, credere di vedere schemi razionali nel rumore di breve periodo genera un sovrappiù di transazioni che distrugge valore in commissioni e imposte. L'antidoto sta nel considerare le oscillazioni immediate come un cammino puramente casuale, ancorandosi solo a fondamentali e orizzonti temporali estesi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T10:01:15.201877+00:00"
+  },
+  {
+   "id": "s707bf05c2b5370b9",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 23",
+   "titolo": "L'unico rimedio contro l'adulazione",
+   "testo": "Machiavelli affronta la vulnerabilità dei decisori al vertice, costantemente insidiati da adulatori compiacenti. Concedere a chiunque la libertà di parlare distrugge il rispetto verso il sovrano; punire la franchezza condanna invece all'isolamento informativo. Il leader deve istituire un consiglio ristretto, imponendo ai singoli di dire la verità senza sconti, ma solo quando interrogati.",
+   "citazione": "Perché non ci è altro modo a guardarsi da le adulazioni, se non che li uomini intendino che non ti offendino a dirti il vero; ma, quando ciascuno ti può dire il vero, ti manca la reverenzia.",
+   "passi": [],
+   "time": "2026-12-09T10:01:15.201877+00:00"
+  },
+  {
+   "id": "s9e9b1eb62d820266",
+   "tipo": "idea",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte 2",
+   "titolo": "L'iper-intenzione e il paradosso del successo forzato",
+   "testo": "Viktor Frankl dimostra come l'iper-intenzione sia una trappola comportamentale fatale: l'ossessione diretta verso un obiettivo psicologico rende di fatto irraggiungibile quell'obiettivo. La felicità, la serenità o il successo personale non tollerano di essere inseguiti frontalmente come bersagli; devono invece sgorgare espontaneamente come conseguenza collaterale e non voluta dell'essersi dedicati a un fine che trascende l'ego, o dell'essersi messi al servizio di un compito da compiere.\n\nNell'amministrazione di patrimoni complessi, l'iper-focalizzazione esclusiva sul ritorno numerico fine a se stesso insterilisce le motivazioni della famiglia e innesca tensioni distruttive. Quando il capitale è invece subordinato a un progetto d'impatto chiaramente condiviso — tutelare la solidità dell'impresa, finanziare l'indipendenza delle nuove generazioni o promuovere iniziative culturali — il rendimento finanziario cessa di essere un'ossessione e diventa lo strumento naturale di un proposito vivo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T10:01:15.201877+00:00"
+  },
+  {
+   "id": "s86c4a30b35154c07",
+   "tipo": "domanda",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Con chi stai costruendo fiducia da decenni?",
+   "testo": "Naval afferma che i massimi rendimenti dell'esistenza provengono dall'interesse composto, che non agisce solo sul capitale ma soprattutto sulle relazioni umane e sulla reputazione personale. Cambiare costantemente soci, referenti o consulenti significa resettare il contatore della credibilità a ogni operazione, perdendo il moltiplicatore insostituibile della fedeltà nel tempo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T10:01:15.201877+00:00"
+  },
+  {
+   "id": "s98e9e1437fec7e4e",
+   "tipo": "bias",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 3",
+   "titolo": "La fallacia della razionalità funzionale",
+   "testo": "La gestione d'impresa ortodossa presume ingenuamente che le persone scelgano beni e servizi per soddisfare bisogni puramente funzionali ed economici. Sutherland argomenta che il comportamento umano risponde invece a logiche evolutive recondite: rassicurazione emotiva, segnalazione di rango sociale, elusione del bias del rimpianto e riduzione del rischio reputazionale percepito.\n\nChi elabora strategie industriali guardando solo a metriche quantitative di costo o prestazione trascura i veri driver del mercato. Ad esempio, una medicina dal sapore gradevole viene inconsciamente ritenuta meno efficace di una dal sapore aspro, perché il corpo associa il rimedio potente al gusto amaro. Comprendere questa irrazionalità permette di non sacrificare margini su feature logiche irrilevanti per il decisore finale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T10:01:15.201877+00:00"
+  },
+  {
+   "id": "sd6adbd037ab7e395",
+   "tipo": "idea",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 19",
+   "titolo": "Evitare l'odio e il disprezzo per proteggere il patrimonio",
+   "testo": "Machiavelli definisce con rigore chirurgico ciò che distrugge un capo: scivolare nell'odio o nel disprezzo di chi è governato. Mentre il timore è uno strumento di governo perfettamente compatibile con la stabilità, l'odio sorge inesorabilmente nel momento in cui si toccano arbitrariamente i beni, le successioni e le ricchezze dei propri amministrati. Il disprezzo, ancora più rapido a generare ribellione, nasce invece dal mostrarsi incerto, indeciso, volubile e cedevole sotto la pressione contingente.\n\nPer un family office o per la guida di una dinastia imprenditoriale, questo principio fissa una regola inderogabile. La leadership non viene compromessa da decisioni rigorose e ferme, purché sostenute da coerenza inalterabile; viene invece polverizzata dall'ambiguità, dai patti infranti e dal mutare rotta a seconda dell'ultima voce ascoltata.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T10:01:15.201877+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yfRsvCfPG7sc",
+   "vid": "fRsvCfPG7sc",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "La NIGERIA può diventare un GIGANTE DEL PETROLIO?",
+   "time": "2026-12-09T09:39:54+00:00"
+  },
   {
    "id": "y3EgsWKDlHNk",
    "vid": "3EgsWKDlHNk",
