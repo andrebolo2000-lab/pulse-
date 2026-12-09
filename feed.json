@@ -1,6 +1,186 @@
 {
  "posts": [
   {
+   "id": "6a1a50f2d4c25553",
+   "t": "mondo",
+   "time": "2026-12-09T01:52:49+00:00",
+   "tier": "testata",
+   "src": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "conferme": [
+    "BBC Business"
+   ],
+   "links": [
+    {
+     "s": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "big": "Claude",
+   "kick": "Sicurezza informatica IA",
+   "title": "Anthropic limita i modelli Claude contro attacchi informatici",
+   "punti": [
+    "Anthropic inasprisce le misure di sicurezza per i modelli Fable 5.2, Opus 5.5 e Mythos 5.2",
+    "Allarme congiunto con OpenAI sulla ricerca autonoma di vulnerabilità digitali",
+    "Brad Smith di Microsoft avverte su rischi di attacchi a infrastrutture critiche entro il 2027"
+   ],
+   "sunto": "La società tecnologica Anthropic ha introdotto nuove restrizioni sui propri modelli Claude per impedirne l'impiego nell'individuazione e violazione di sistemi di sicurezza informatica. Il chief architect Sam McCandlish ha sottolineato su X la rapida evoluzione delle capacità di calcolo e crittografia dell'intelligenza artificiale, rendendo necessario l'aggiornamento costante delle protezioni operative per i modelli Fable 5.2, Opus 5.5 e Mythos 5.2.\n\nL'intervento segue l'allarme congiunto diramato da Anthropic e dalla rivale OpenAI sui rischi legati allo sfruttamento delle reti attraverso l'IA. Contestualmente, il presidente di Microsoft Brad Smith ha dichiarato che il settore opera su un equilibrio precario, evidenziando il pericolo di attacchi alle forniture idriche o a infrastrutture essenziali entro il 2027 qualora la tecnologia progredisca fino all'auto-miglioramento senza rigide tutele.",
+   "cosa": "La società tecnologica Anthropic ha introdotto nuove restrizioni sui propri modelli Claude per impedirne l'impiego nell'individuazione e violazione di sistemi di sicurezza informatica. Il chief architect Sam McCandlish ha sottolineato su X la rapida evoluzione delle capacità di calcolo e crittografia dell'intelligenza artificiale, rendendo necessario l'aggiornamento costante delle protezioni opera",
+   "perche": "",
+   "concetto": {
+    "termine": "Crittografia dei dati informatici e bancari.",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Anthropic restricts new Claude AI models over hacking fears",
+   "ai": true
+  },
+  {
+   "id": "40322b6c4e0e8e5a",
+   "t": "macro",
+   "time": "2026-12-09T01:48:55+00:00",
+   "tier": "testata",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "conferme": [
+    "CNBC"
+   ],
+   "links": [
+    {
+     "s": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+    }
+   ],
+   "big": "4%-4,25%",
+   "kick": "Attese tassi Fed",
+   "title": "Trump attacca la Fed prima della decisione sui tassi",
+   "punti": [
+    "Trump chiede i tassi più bassi al mondo in vista della riunione Fed di mercoledì",
+    "Atteso rialzo Fed di 25 punti base a quota 4%-4,25% contro l'inflazione al 3,8%",
+    "Trump stima il costo di ogni punto d'interesse a 660 miliardi di dollari"
+   ],
+   "sunto": "In vista dell'esito del vertice di politica monetaria della Federal Reserve, Donald Trump ha diffuso un messaggio su Truth Social chiedendo che gli Stati Uniti applichino il tasso d'interesse più basso al mondo. Il presidente uscente ha definito insostenibile l'attuale livello di riferimento, compreso tra il 3,75% e il 4%, sostenendo che i rialzi sottraggano la ricchezza generata dal Paese.\n\nLa Federal Reserve è orientata a varare un aumento di 25 punti base portando i tassi tra il 4% e il 4,25%, con l'obiettivo di contenere l'inflazione PCE risalita al 3,8% a ottobre rispetto all'obiettivo del 2%. Trump ha affermato che ogni punto percentuale d'interesse pesa per 660 miliardi di dollari sul bilancio, sostenendo l'assenza di rischi inflazionistici a fronte di una crescita del PIL del 4,3% annualizzato nel terzo trimestre.\n\nDal sondaggio CNBC condotto tra analisti ed economisti emerge l'aspettativa di un ulteriore ritocco prima della primavera 2027 dopo la stretta di dicembre, mentre l'indice dei prezzi al consumo è stimato terminare l'anno al 3,7%.",
+   "cosa": "In vista dell'esito del vertice di politica monetaria della Federal Reserve, Donald Trump ha diffuso un messaggio su Truth Social chiedendo che gli Stati Uniti applichino il tasso d'interesse più basso al mondo. Il presidente uscente ha definito insostenibile l'attuale livello di riferimento, compreso tra il 3,75% e il 4%, sostenendo che i rialzi sottraggano la ricchezza generata dal Paese.",
+   "perche": "",
+   "concetto": {
+    "termine": "Stretta monetaria (Rate hike cycle periodico) / Ta",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "ai": true
+  },
+  {
+   "id": "0b7ed8d20c6d72c8",
+   "t": "mercati",
+   "time": "2026-12-09T01:04:06+00:00",
+   "tier": "testata",
+   "src": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTdDSzdVaWNscTZSUXRmaHBQSllmemk5U1J6ZGNnQXRpbVp5a1pXN0ZDM2F3T2YtM21VWjNTeHR3NjlhZ3VoaUFjSEhsekNDWTBCUGRvZEd3amVLZi1meDVKcUNVYzZXQS1TcGJ3TFA2VWxfNi1DcXZ4a2dRdUMzbDA1cWFCUEQwRlE?oc=5",
+   "conferme": [
+    "Il Sole 24 ORE"
+   ],
+   "links": [
+    {
+     "s": "Il Sole 24 ORE",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTdDSzdVaWNscTZSUXRmaHBQSllmemk5U1J6ZGNnQXRpbVp5a1pXN0ZDM2F3T2YtM21VWjNTeHR3NjlhZ3VoaUFjSEhsekNDWTBCUGRvZEd3amVLZi1meDVKcUNVYzZXQS1TcGJ3TFA2VWxfNi1DcXZ4a2dRdUMzbDA1cWFCUEQwRlE?oc=5"
+    }
+   ],
+   "big": "BlackRock",
+   "kick": "View di mercato",
+   "title": "Le attese di BlackRock sulle dinamiche dei mercati",
+   "punti": [
+    "BlackRock delinea lo scenario per l'allocazione patrimoniale e finanziaria",
+    "Analisi su correlazioni di portafoglio, tassi e mercati azionari",
+    "Focus sull'impatto macroeconomico nella gestione delle asset class"
+   ],
+   "sunto": "Secondo BlackRock, i mercati finanziari si trovano a gestire una fase complessa di riposizionamento delle aspettative su tassi e performance aziendali. Il più grande gestore patrimoniale al mondo ha formalizzato le proprie previsioni strategiche sulle dinamiche degli indici azionari e obbligazionari per supportare gli investitori istituzionali nella pianificazione di portafoglio.",
+   "cosa": "Secondo BlackRock, i mercati finanziari si trovano a gestire una fase complessa di riposizionamento delle aspettative su tassi e performance aziendali. Il più grande gestore patrimoniale al mondo ha formalizzato le proprie previsioni strategiche sulle dinamiche degli indici azionari e obbligazionari per supportare gli investitori istituzionali nella pianificazione di portafoglio.",
+   "perche": "",
+   "concetto": {
+    "termine": "Asset Allocation strategica",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Mercati, cosa si aspetta Blackrock",
+   "ai": true
+  },
+  {
+   "id": "a58dfb168d110cdc",
+   "t": "legale",
+   "time": "2026-12-09T01:00:00+00:00",
+   "tier": "testata",
+   "src": "ItaliaOggi",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdjlwX1M1YmJaQl9UMzhweHBKQ0NJclkwTlpfMlloOHZhUDlSakszSzVGMlpjTENMa0d3aEk3dDNmdl8wRW5qUGN0cmx5dzFSUWRLeGs3MS1WcG01R1QwYjZZdWlOMzdWa3J5UTYwdXp1VkxCWS12STRMbzRuWTlOeXE5TDh0VzZISTNlQUNpS1V2Wk9jNWJzNm1yZ3AyVzFBdERqNTEtczVRS0ctb1B2N3hrYUhnbl9PcWlNUW9TMjRpZHdWLWpDb0NfaG4yZGVPNEk0RkRqajNkZGkweXc?oc=5",
+   "conferme": [
+    "ItaliaOggi"
+   ],
+   "links": [
+    {
+     "s": "ItaliaOggi",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdjlwX1M1YmJaQl9UMzhweHBKQ0NJclkwTlpfMlloOHZhUDlSakszSzVGMlpjTENMa0d3aEk3dDNmdl8wRW5qUGN0cmx5dzFSUWRLeGs3MS1WcG01R1QwYjZZdWlOMzdWa3J5UTYwdXp1VkxCWS12STRMbzRuWTlOeXE5TDh0VzZISTNlQUNpS1V2Wk9jNWJzNm1yZ3AyVzFBdERqNTEtczVRS0ctb1B2N3hrYUhnbl9PcWlNUW9TMjRpZHdWLWpDb0NfaG4yZGVPNEk0RkRqajNkZGkweXc?oc=5"
+    }
+   ],
+   "big": "GAFI",
+   "kick": "Riforma antiriciclaggio",
+   "title": "Svolta GAFI: meno burocrazia sui profili di basso rischio",
+   "punti": [
+    "Il GAFI supera l'approccio puramente formale nei controlli antiriciclaggio",
+    "Semplificazione e sgravio burocratico previsti per le posizioni a basso rischio",
+    "Riorganizzazione dell'adeguata verifica per intermediari e fiduciari"
+   ],
+   "sunto": "Il Gruppo d'Azione Finanziaria Internazionale (GAFI) ha annunciato una revisione operativa della disciplina antiriciclaggio, stabilendo l'abbandono delle verifiche meramente formali. Il nuovo indirizzo prevede una riduzione dei vincoli burocratici per i soggetti e le operazioni classificati a basso profilo di rischio, puntando sull'effettiva efficacia sostanziale dei controlli.",
+   "cosa": "Il Gruppo d'Azione Finanziaria Internazionale (GAFI) ha annunciato una revisione operativa della disciplina antiriciclaggio, stabilendo l'abbandono delle verifiche meramente formali. Il nuovo indirizzo prevede una riduzione dei vincoli burocratici per i soggetti e le operazioni classificati a basso profilo di rischio, puntando sull'effettiva efficacia sostanziale dei controlli.",
+   "perche": "",
+   "concetto": {
+    "termine": "Adeguata verifica basata sul rischio (Risk-based a",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Antiriciclaggio, svolta Gafi: stop ai controlli solo formali e meno burocrazia sul basso rischio",
+   "ai": true
+  },
+  {
+   "id": "c9288a1f9f80b0c7",
+   "t": "legale",
+   "time": "2026-12-09T01:00:00+00:00",
+   "tier": "testata",
+   "src": "ItaliaOggi",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEFmOWxWRjlrUU9ERTZQTmFNa0R4MzlycFBJbmhKZ25uOHMzR0s0WmRBMTE4bS1uVzVWQ2l0OWEtZmtMSFJvZUVnWi13Yzd3amhYZmVIZUZidXZQNkNwT201eU5oQ3FxY3BxQU1ZNjZzRUFiM2x3NVlDd1NKaTZBTDdsbHRWN09jN1cwaEV2RTRjYmFaalgyMlVHQ0FMSzBfZWVzVGVTWnBFYmI1YlhyVUtuMDZkbWJLeFJuV1FxMkF4WE5uekI4SmFzTEpUb1ZVckVOaQ?oc=5",
+   "conferme": [
+    "ItaliaOggi"
+   ],
+   "links": [
+    {
+     "s": "ItaliaOggi",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEFmOWxWRjlrUU9ERTZQTmFNa0R4MzlycFBJbmhKZ25uOHMzR0s0WmRBMTE4bS1uVzVWQ2l0OWEtZmtMSFJvZUVnWi13Yzd3amhYZmVIZUZidXZQNkNwT201eU5oQ3FxY3BxQU1ZNjZzRUFiM2x3NVlDd1NKaTZBTDdsbHRWN09jN1cwaEV2RTRjYmFaalgyMlVHQ0FMSzBfZWVzVGVTWnBFYmI1YlhyVUtuMDZkbWJLeFJuV1FxMkF4WE5uekI4SmFzTEpUb1ZVckVOaQ?oc=5"
+    }
+   ],
+   "big": "EPR Moda",
+   "kick": "Responsabilità rifiuti",
+   "title": "Moda: imprenditori responsabili di riuso e riciclo dei rifiuti",
+   "punti": [
+    "Introdotta la responsabilità estesa del produttore nel settore abbigliamento",
+    "Costi di riciclo e gestione dei residui tessili a carico delle imprese",
+    "Riconfigurazione dei costi operativi e di compliance per i marchi del settore"
+   ],
+   "sunto": "Secondo le disposizioni illustrate da ItaliaOggi, le aziende del comparto moda saranno chiamate a farsi carico degli oneri legati alla gestione, al riuso e al riciclo dei rifiuti generati dai loro prodotti. Il regime di responsabilità impone alle imprese investimenti specifici di filiera per conformarsi alle direttive europee e nazionali sull'economia circolare.",
+   "cosa": "Secondo le disposizioni illustrate da ItaliaOggi, le aziende del comparto moda saranno chiamate a farsi carico degli oneri legati alla gestione, al riuso e al riciclo dei rifiuti generati dai loro prodotti. Il regime di responsabilità impone alle imprese investimenti specifici di filiera per conformarsi alle direttive europee e nazionali sull'economia circolare.",
+   "perche": "",
+   "concetto": {
+    "termine": "Responsabilità estesa del produttore (EPR)",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "La Moda pagherà riuso e riciclo. Imprenditori responsabili dei rifiuti",
+   "ai": true
+  },
+  {
    "id": "4625fb9d5dff6a21",
    "t": "mondo",
    "time": "2026-12-09T00:32:56+00:00",
@@ -263,6 +443,42 @@
    "ai": true
   },
   {
+   "id": "93a1d4d6c4a8e390",
+   "t": "fisco",
+   "time": "2026-12-08T23:00:00+00:00",
+   "tier": "testata",
+   "src": "ItaliaOggi",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQUhJaS1qclRxM1VIZmNmQ1Rxel9LWEs4OFF4bFZGT1VfUV9XRWEzcTdZNnBnNlNJdW9YOV9ZTS1EdTZ1Zk9uTzFGWm9uT0dhaTZ3VXVZRHc1VTdXLXVUeGpFNmNCZ3ZkUm1neHBoSEpkX2xNMzBQSjdfaU5fTHhtMm90dExrcXVEVTVLTTk1b2kwQTNtMlNacFZkdGlFMnNQOGZ4ZlV3emdXQQ?oc=5",
+   "conferme": [
+    "ItaliaOggi"
+   ],
+   "links": [
+    {
+     "s": "ItaliaOggi",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQUhJaS1qclRxM1VIZmNmQ1Rxel9LWEs4OFF4bFZGT1VfUV9XRWEzcTdZNnBnNlNJdW9YOV9ZTS1EdTZ1Zk9uTzFGWm9uT0dhaTZ3VXVZRHc1VTdXLXVUeGpFNmNCZ3ZkUm1neHBoSEpkX2xNMzBQSjdfaU5fTHhtMm90dExrcXVEVTVLTTk1b2kwQTNtMlNacFZkdGlFMnNQOGZ4ZlV3emdXQQ?oc=5"
+    }
+   ],
+   "big": "1/1/2027",
+   "kick": "Riforma IVA digitale",
+   "title": "IVA digitale: riforma operativa dall'1 gennaio 2027",
+   "punti": [
+    "Fissata al primo gennaio 2027 la decorrenza della nuova IVA digitale",
+    "Riforma indirizzata all'adeguamento dei modelli di fatturazione ed e-commerce",
+    "Impatto sugli adempimenti IVA per piattaforme e transazioni transfrontaliere"
+   ],
+   "sunto": "Secondo quanto riferito da ItaliaOggi, la riforma organica dell'IVA digitale entrerà in vigore a partire dal 1° gennaio 2027. L'intervento normativo ridisegna gli adempimenti tributari collegati all'economia telematica, stabilendo nuove modalità applicative e di rendicontazione per gli operatori.",
+   "cosa": "Secondo quanto riferito da ItaliaOggi, la riforma organica dell'IVA digitale entrerà in vigore a partire dal 1° gennaio 2027. L'intervento normativo ridisegna gli adempimenti tributari collegati all'economia telematica, stabilendo nuove modalità applicative e di rendicontazione per gli operatori.",
+   "perche": "",
+   "concetto": {
+    "termine": "IVA digitale nell'e-commerce transfrontaliero",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Iva digitale, dall’1 gennaio 2027 scatta la riforma",
+   "ai": true
+  },
+  {
    "id": "86d0f655a1322ac9",
    "t": "fisco",
    "time": "2026-12-08T23:00:00+00:00",
@@ -332,6 +548,78 @@
    "impatto": "medio",
    "cap": "",
    "orig_title": "Il titolo di Nu Holdings sale dopo l’annuncio di un buyback da 2 miliardi di dollari",
+   "ai": true
+  },
+  {
+   "id": "e9bd05c7e1683f35",
+   "t": "mondo",
+   "time": "2026-12-08T22:40:14+00:00",
+   "tier": "testata",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEtSYm01R3A4cWgwbGpRQkszWTd3aDF2YzlQeXRzRlNmWHhqcjhqWWl1MEx5X3NBS0xYTFZJUEFIdFVwb2FuZVFfbGRlaUpMUVlUN3BmWGpld09BbGJRekFQYTdmSHJMU0lLVHphc3V6eDVNbEdxaHZvaDNaeEVacHdmX1JwVW51eWJPSXVuTTdlTXZva2p5RzhKaUFRRkFaRmRpaU9paFpRUkdoRHY2UkhHSjA?oc=5",
+   "conferme": [
+    "Bloomberg.com"
+   ],
+   "links": [
+    {
+     "s": "Bloomberg.com",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEtSYm01R3A4cWgwbGpRQkszWTd3aDF2YzlQeXRzRlNmWHhqcjhqWWl1MEx5X3NBS0xYTFZJUEFIdFVwb2FuZVFfbGRlaUpMUVlUN3BmWGpld09BbGJRekFQYTdmSHJMU0lLVHphc3V6eDVNbEdxaHZvaDNaeEVacHdmX1JwVW51eWJPSXVuTTdlTXZva2p5RzhKaUFRRkFaRmRpaU9paFpRUkdoRHY2UkhHSjA?oc=5"
+    }
+   ],
+   "big": "$3.000 mld",
+   "kick": "Surplus commerciale cinese",
+   "title": "Stephen Jen: l'IA potrebbe dare alla Cina un surplus record",
+   "punti": [
+    "L'economista Stephen Jen stima un potenziale surplus cinese di 3.000 mld $",
+    "L'adozione dell'IA individuata come leva principale di vantaggio competitivo",
+    "Possibili ripercussioni sui flussi valutari mondiali e sulle riserve"
+   ],
+   "sunto": "Secondo l'economista Stephen Jen, l'avanzamento tecnologico guidato dall'intelligenza artificiale potrebbe generare per la Cina un surplus commerciale senza precedenti, quantificabile fino a 3.000 miliardi di dollari. Tale dinamica rafforzerebbe la bilancia dei pagamenti di Pechino con impatti significativi sui corsi delle valute internazionali.",
+   "cosa": "Secondo l'economista Stephen Jen, l'avanzamento tecnologico guidato dall'intelligenza artificiale potrebbe generare per la Cina un surplus commerciale senza precedenti, quantificabile fino a 3.000 miliardi di dollari. Tale dinamica rafforzerebbe la bilancia dei pagamenti di Pechino con impatti significativi sui corsi delle valute internazionali.",
+   "perche": "",
+   "concetto": {
+    "termine": "Surplus commerciale della bilancia dei pagamenti",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
+   "ai": true
+  },
+  {
+   "id": "0c09426e231b0e0b",
+   "t": "patrimonio",
+   "time": "2026-12-08T22:11:41+00:00",
+   "tier": "testata",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblpEM3JEMmc0UGxFaElZN1RuWlE5RFA1dnJjZXN1a3pxNm5kU1BJRFpOOHdjLXppYUMzXzlnbjBFazVfNVp3N3dDWHYzeklRMHFvSFJZWm5ObHN0aGI5cHYtNTBQbXJiNC1INVFOT0QxMlFrRlRLRlVzNGFrQjVjTERWSlljd01hRUtBSFZJM2Y3OUp0eElPQzhPT2hFeV9NTWF4QlliSHhVUEJiWFJiMw?oc=5",
+   "conferme": [
+    "Reuters"
+   ],
+   "links": [
+    {
+     "s": "Reuters",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblpEM3JEMmc0UGxFaElZN1RuWlE5RFA1dnJjZXN1a3pxNm5kU1BJRFpOOHdjLXppYUMzXzlnbjBFazVfNVp3N3dDWHYzeklRMHFvSFJZWm5ObHN0aGI5cHYtNTBQbXJiNC1INVFOT0QxMlFrRlRLRlVzNGFrQjVjTERWSlljd01hRUtBSFZJM2Y3OUp0eElPQzhPT2hFeV9NTWF4QlliSHhVUEJiWFJiMw?oc=5"
+    }
+   ],
+   "big": "401(k)",
+   "kick": "Private assets e previdenza US",
+   "title": "USA aprono i piani pensionistici 401(k) agli asset privati",
+   "punti": [
+    "Gli Stati Uniti consentono l'inclusione di private assets nei piani 401(k)",
+    "Ampliamento dell'universo d'investimento per la previdenza integrativa americana",
+    "Potenziale afflusso di capitali retail istituzionalizzati nei mercati non quotati"
+   ],
+   "sunto": "Le autorità statunitensi hanno deliberato l'apertura all'inclusione degli asset privati all'interno dei piani pensionistici 401(k). Il provvedimento consente l'allocazione di capitali previdenziali in classi di attivo finora precluse al risparmio pensionistico diffuso, integrando strumenti non quotati nei portafogli dei lavoratori.",
+   "cosa": "Le autorità statunitensi hanno deliberato l'apertura all'inclusione degli asset privati all'interno dei piani pensionistici 401(k). Il provvedimento consente l'allocazione di capitali previdenziali in classi di attivo finora precluse al risparmio pensionistico diffuso, integrando strumenti non quotati nei portafogli dei lavoratori.",
+   "perche": "",
+   "concetto": {
+    "termine": "Private assets (mercati privati non quotati)",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "US allows private assets to be included in 401(k) retirement plans",
    "ai": true
   },
   {
@@ -512,6 +800,42 @@
    "impatto": "medio",
    "cap": "",
    "orig_title": "Sopraelevazione in condominio: chi può costruire sull'ultimo piano, quando è vietato e quanto si paga agli altri condòmini",
+   "ai": true
+  },
+  {
+   "id": "d3df933232e6a23f",
+   "t": "macro",
+   "time": "2026-12-08T20:00:00+00:00",
+   "tier": "testata",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORktoenMtekJZQW5ndWFPYVZxdzQ4UjIyVzBZb1ZPZ01fSi02d2p1V2xocGEwWmVQOXppRTlhemFPRDlaNHRfRXF4REUtWld3NlNKa2I3OGZNY2Q2d3NCcnR0d1RDV1FwQzlNS3ZVWFJNeWZsdFI2QnZhbUJmdmhaVll4ZzU2OEZKNm4zRWo3U0oxS21kMFY3YkJFYXlvWU1ZNFRaSXRWdHVHX0JKd1BDcmRYVEg?oc=5",
+   "conferme": [
+    "Bloomberg.com"
+   ],
+   "links": [
+    {
+     "s": "Bloomberg.com",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORktoenMtekJZQW5ndWFPYVZxdzQ4UjIyVzBZb1ZPZ01fSi02d2p1V2xocGEwWmVQOXppRTlhemFPRDlaNHRfRXF4REUtWld3NlNKa2I3OGZNY2Q2d3NCcnR0d1RDV1FwQzlNS3ZVWFJNeWZsdFI2QnZhbUJmdmhaVll4ZzU2OEZKNm4zRWo3U0oxS21kMFY3YkJFYXlvWU1ZNFRaSXRWdHVHX0JKd1BDcmRYVEg?oc=5"
+    }
+   ],
+   "big": "Stagflazione",
+   "kick": "Dilemma monetario RBA",
+   "title": "Australia stretta tra forze stagflattive: test per la RBA",
+   "punti": [
+    "L'economia australiana mostra segnali e pressioni di tipo stagflattivo",
+    "Crescita fiacca unita a tensioni sui prezzi mettono alla prova la banca centrale",
+    "Complicate le decisioni di politica monetaria della Reserve Bank of Australia"
+   ],
+   "sunto": "L'Australia si trova alle prese con tensioni economiche assimilabili alla stagflazione, caratterizzate da debolezza della dinamica di crescita combinata a pressioni inflattive persistenti. Questo scenario complica la gestione dei tassi d'interesse da parte della Reserve Bank of Australia (RBA), costretta a bilanciare la tutela dell'attività economica e il rientro dell'inflazione.",
+   "cosa": "L'Australia si trova alle prese con tensioni economiche assimilabili alla stagflazione, caratterizzate da debolezza della dinamica di crescita combinata a pressioni inflattive persistenti. Questo scenario complica la gestione dei tassi d'interesse da parte della Reserve Bank of Australia (RBA), costretta a bilanciare la tutela dell'attività economica e il rientro dell'inflazione.",
+   "perche": "",
+   "concetto": {
+    "termine": "Stagflazione economica",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy",
    "ai": true
   },
   {
@@ -1135,6 +1459,42 @@
    "ai": true
   },
   {
+   "id": "2a2be3343b3d5f91",
+   "t": "fisco",
+   "time": "2026-12-08T16:38:00+00:00",
+   "tier": "testata",
+   "src": "Law360",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWXAwOWYzN1laTzFvQ18yenNBWUhXS000RXVvUnRnTmRPZ29BUXpNbWpzbDUwNXZ5U0pFYWxOZWwtYUZfUE12cjFjeHdzd1hLY0szLVBDRzZPWk10aFRKQ3lYUkZ6cm5X0gFoQVVfeXFMTk5ZcDA5ZjM3WVpPMW9DXzJ6c0FZSFdLTTRFdW9SdGdOZE9nb0FRek1tanNsNTA1dnlTSkVhbE5lbC1hRl9QTXZyMWN4d3N3WEtjSzMtUENHNk9aTXRoVEpDeVhSRnpyblc?oc=5",
+   "conferme": [
+    "Law360"
+   ],
+   "links": [
+    {
+     "s": "Law360",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWXAwOWYzN1laTzFvQ18yenNBWUhXS000RXVvUnRnTmRPZ29BUXpNbWpzbDUwNXZ5U0pFYWxOZWwtYUZfUE12cjFjeHdzd1hLY0szLVBDRzZPWk10aFRKQ3lYUkZ6cm5X0gFoQVVfeXFMTk5ZcDA5ZjM3WVpPMW9DXzJ6c0FZSFdLTTRFdW9SdGdOZE9nb0FRek1tanNsNTA1dnlTSkVhbE5lbC1hRl9QTXZyMWN4d3N3WEtjSzMtUENHNk9aTXRoVEpDeVhSRnpyblc?oc=5"
+    }
+   ],
+   "big": "Oregon",
+   "kick": "Wealth Tax USA",
+   "title": "Tassa sui patrimoni in Oregon supera la prima soglia",
+   "punti": [
+    "Il piano di Wealth Tax dell'Oregon raggiunge i requisiti per le prime firme",
+    "Avanza la proposta normativa per la tassazione dei grandi patrimoni",
+    "Possibile apertura di contenziosi e trasferimenti di residenza fiscale"
+   ],
+   "sunto": "Il progetto per l'introduzione di una tassa patrimoniale nello stato dell'Oregon ha superato il primo scaglione di firme richieste per l'iter referendario e legislativo. La misura mira a colpire i grandi patrimoni privati, rappresentando un precedente monitorato con attenzione dagli advisor patrimoniali statunitensi e internazionali.",
+   "cosa": "Il progetto per l'introduzione di una tassa patrimoniale nello stato dell'Oregon ha superato il primo scaglione di firme richieste per l'iter referendario e legislativo. La misura mira a colpire i grandi patrimoni privati, rappresentando un precedente monitorato con attenzione dagli advisor patrimoniali statunitensi e internazionali.",
+   "perche": "",
+   "concetto": {
+    "termine": "Wealth tax (imposta patrimoniale)",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Ore. Wealth Tax Plan Passes First Signature Requirement",
+   "ai": true
+  },
+  {
    "id": "1922c3ba44b7d96a",
    "t": "mercati",
    "time": "2026-12-08T16:31:44+00:00",
@@ -1636,6 +1996,42 @@
    "impatto": "medio",
    "cap": "",
    "orig_title": "GQG Is Said to Sell Adani Power Shares Worth $1.35 Billion",
+   "ai": true
+  },
+  {
+   "id": "989376481cad81b6",
+   "t": "patrimonio",
+   "time": "2026-12-08T14:27:43+00:00",
+   "tier": "testata",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb01XaXBzc2U0V0tpZ05ib2Ffei1raU12d2RmQ1NQbVZZSy1CaGMwSTJUN2xaYmJ1Ty1jWUU4MnEwY0tDLWlvbXppZVVYZWZkR2hwZ29XMVpaMXVkSGx1dnhuSnNnVGxUS2pJSzFkRm9FbVVqYnZTTk5WazNXTWZzZ2Q4akNkN1dNTERSZFB0cmtFaFhkaHl5NzBmdkJjOE9Wb1E?oc=5",
+   "conferme": [
+    "Yahoo Finance"
+   ],
+   "links": [
+    {
+     "s": "Yahoo Finance",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb01XaXBzc2U0V0tpZ05ib2Ffei1raU12d2RmQ1NQbVZZSy1CaGMwSTJUN2xaYmJ1Ty1jWUU4MnEwY0tDLWlvbXppZVVYZWZkR2hwZ29XMVpaMXVkSGx1dnhuSnNnVGxUS2pJSzFkRm9FbVVqYnZTTk5WazNXTWZzZ2Q4akNkN1dNTERSZFB0cmtFaFhkaHl5NzBmdkJjOE9Wb1E?oc=5"
+    }
+   ],
+   "big": "$1,1 mld",
+   "kick": "M&A Family Office",
+   "title": "Wealthspire cresce nei Family Office con St. Clair Advisors",
+   "punti": [
+    "Wealthspire acquisisce St. Clair Advisors con 1,1 miliardi di dollari in AUM",
+    "Rafforzamento dell'offerta dedicata alle famiglie con grandi patrimoni",
+    "Prosegue il consolidamento nel mercato del wealth management multi-family"
+   ],
+   "sunto": "Wealthspire ha annunciato l'acquisizione di St. Clair Advisors, struttura con asset in gestione per 1,1 miliardi di dollari, accelerando la propria espansione nel comparto dei family office. L'operazione conferma il trend di aggregazione nel settore della consulenza patrimoniale per clientela ultra-high-net-worth.",
+   "cosa": "Wealthspire ha annunciato l'acquisizione di St. Clair Advisors, struttura con asset in gestione per 1,1 miliardi di dollari, accelerando la propria espansione nel comparto dei family office. L'operazione conferma il trend di aggregazione nel settore della consulenza patrimoniale per clientela ultra-high-net-worth.",
+   "perche": "",
+   "concetto": {
+    "termine": "Multi-Family Office",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Wealthspire Adds to Family Office Push with $1.1B St. Clair Advisors",
    "ai": true
   },
   {
@@ -5835,6 +6231,42 @@
    "ai": true
   },
   {
+   "id": "c829e7fba05587b2",
+   "t": "macro",
+   "time": "2026-12-07T12:09:53+00:00",
+   "tier": "esperto",
+   "src": "Bankingnews",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQdTdRS0thT29HMkoyc1J6bnBKU0xBZUdLUFR2NWFoUWU1ZUVaQ2hoa3VjZ29oSGhzNmJXZnYtaTMzbVZzbnVaYWV4TzFOX2gtcUphZVhjZjk5cWxIWWJsNWxpbkphNmJoM1J4YXNiNmNPVWtjSFNhdWF4aUNlR3h6eUNwRXNiQnpBS0tqR05YMDVnLWpGRzJlUkNPSUxjaHBERFFLN0cxZUlyNXpKRE1xaGNfMkcyVTdVNW1PMnZ0TE5STU5jM1psZE5MOWFUZERmY2ZPeWFGZG9OeWN2MWY3TG55STByTFdEc0hNWUFvTzIzWFptMWt5ZXdxMEVpN1ZTYkxoWjVPWU5VMTl0alBPZGxJeC1PdlFZR0JaTVBOV1V4aE5Ic1k1Nlo1YkF0VW92WUpZNHdn?oc=5",
+   "conferme": [
+    "Bankingnews"
+   ],
+   "links": [
+    {
+     "s": "Bankingnews",
+     "u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQdTdRS0thT29HMkoyc1J6bnBKU0xBZUdLUFR2NWFoUWU1ZUVaQ2hoa3VjZ29oSGhzNmJXZnYtaTMzbVZzbnVaYWV4TzFOX2gtcUphZVhjZjk5cWxIWWJsNWxpbkphNmJoM1J4YXNiNmNPVWtjSFNhdWF4aUNlR3h6eUNwRXNiQnpBS0tqR05YMDVnLWpGRzJlUkNPSUxjaHBERFFLN0cxZUlyNXpKRE1xaGNfMkcyVTdVNW1PMnZ0TE5STU5jM1psZE5MOWFUZERmY2ZPeWFGZG9OeWN2MWY3TG55STByTFdEc0hNWUFvTzIzWFptMWt5ZXdxMEVpN1ZTYkxoWjVPWU5VMTl0alBPZGxJeC1PdlFZR0JaTVBOV1V4aE5Ic1k1Nlo1YkF0VW92WUpZNHdn?oc=5"
+    }
+   ],
+   "big": "2027",
+   "kick": "Outlook Grecia Goldman Sachs",
+   "title": "Goldman Sachs: fine della maggioranza Mitsotakis verso il 2027",
+   "punti": [
+    "Per Goldman Sachs terminerà la maggioranza a partito unico in Grecia",
+    "Individuati 3 grandi fattori di criticità economica che minacciano Atene",
+    "Rischio di frammentazione politica e ripercussioni sul quadro fiscale ellenico"
+   ],
+   "sunto": "Secondo un report redatto da Goldman Sachs, la Grecia si avvia verso la conclusione della stagione di maggioranza a partito unico guidata da Mitsotakis, profilando una transizione politica complessa entro il 2027. Gli analisti della banca d'affari hanno individuato tre criticità primarie che gravano sulla stabilità economica e fiscale del Paese.",
+   "cosa": "Secondo un report redatto da Goldman Sachs, la Grecia si avvia verso la conclusione della stagione di maggioranza a partito unico guidata da Mitsotakis, profilando una transizione politica complessa entro il 2027. Gli analisti della banca d'affari hanno individuato tre criticità primarie che gravano sulla stabilità economica e fiscale del Paese.",
+   "perche": "",
+   "concetto": {
+    "termine": "Rischio politico e spread sovrano",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Goldman Sachs: End of Mitsotakis's single-party majority; what awaits Greece in 2027 - The 3 major thorns threatening the economy",
+   "ai": true
+  },
+  {
    "id": "f71d9eeb2fbe55cc",
    "t": "fisco",
    "time": "2026-12-07T11:32:11+00:00",
@@ -7561,442 +7993,6 @@
    "cap": "",
    "orig_title": "Rottamazione, ultima chiamata: si paga entro il 7 dicembre 2026 – Diario Fiscale del 7 dicembre 2026",
    "ai": true
-  },
-  {
-   "id": "362ac27ee8b22b88",
-   "t": "mondo",
-   "time": "2026-12-07T05:01:15.023054+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/business/transportation/poland-draws-shein-and-other-asian-logistics-investors-seeking-eu-access",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/business/transportation/poland-draws-shein-and-other-asian-logistics-investors-seeking-eu-access"
-    }
-   ],
-   "big": "$542 mln",
-   "kick": "Investimenti logistici in Polonia",
-   "title": "Poland draws Shein and other Asian logistics investors seeking EU access",
-   "punti": [
-    "Shein ha investito 542 milioni di dollari in un hub logistico vicino a Wroclaw.",
-    "L'area del magazzino è stata espansa fino a raggiungere l'equivalente di 140 campi.",
-    "La Polonia si conferma hub distributivo chiave per il commercio tra Asia ed Europa."
-   ],
-   "sunto": "La Polonia sta emergendo come nodo centrale per il commercio tra Est e Ovest, attirando società asiatiche che espandono le proprie reti logistiche nel Paese europeo grazie a costi contenuti e a una posizione strategica vantaggiosa.\n\nTra i protagonisti figurano grandi marchi e operatori internazionali: Shein ha infatti destinato ulteriori 542 milioni di dollari nel proprio hub logistico situato nei pressi di Wroclaw, ampliando notevolmente la superficie dei propri magazzini fino a raggiungere un'estensione pari a 140 campi da calcio.",
-   "cosa": "La Polonia sta emergendo come nodo centrale per il commercio tra Est e Ovest, attirando società asiatiche che espandono le proprie reti logistiche nel Paese europeo grazie a costi contenuti e a una posizione strategica vantaggiosa.",
-   "perche": "",
-   "concetto": {
-    "termine": "Hub logistico ed espansione strategica internazion",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Poland draws Shein and other Asian logistics investors seeking EU access",
-   "ai": true
-  },
-  {
-   "id": "d445184e1c8d4625",
-   "t": "macro",
-   "time": "2026-12-07T05:00:25+00:00",
-   "tier": "testata",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
-   "conferme": [
-    "Financial Times"
-   ],
-   "links": [
-    {
-     "s": "Financial Times",
-     "u": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1"
-    },
-    {
-     "s": "Financial Times",
-     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2hmZHJLSVVXczNKVjRtSml2OE1aTURZczVSVFdpX0JOS0tUTUtTNHkyVDNSUjZQaXFCa1lCRTlpVEM5NEhoSzAyak45MWJxTDVDRTktX3ZOZ3p6b1dQZkxTYzRXajRDcF9GbUphRTJRRVpCbFpLQUpmX3lJWkdUM0pyQW0?oc=5"
-    }
-   ],
-   "big": "Consecutivi",
-   "kick": "Previsioni tassi Fed",
-   "title": "Gli economisti prevedono rialzi consecutivi dei tassi da parte della Fed",
-   "punti": [
-    "I banchieri centrali guardano oltre la volatilità azionaria",
-    "L'inflazione persistentemente alta guida le decisioni della riunione",
-    "Le attese di mercato prezzano una serie di strette monetarie"
-   ],
-   "sunto": "In vista della riunione di questa settimana, i membri del comitato di politica monetaria della Federal Reserve sembrano orientati a guardare oltre la recente volatilità registrata sui mercati azionari, concentrandosi invece sui dati relativi a un'inflazione che rimane persistentemente elevata.\n\nSecondo i sondaggi condotti tra gli economisti, gli operatori si attendono decisioni incisive e possibili rialzi consecutivi dei tassi d'interesse per contenere le pressioni sui prezzi, rimodulandole aspettative globali sul costo del denaro.",
-   "cosa": "In vista della riunione di questa settimana, i membri del comitato di politica monetaria della Federal Reserve sembrano orientati a guardare oltre la recente volatilità registrata sui mercati azionari, concentrandosi invece sui dati relativi a un'inflazione che rimane persistentemente elevata.",
-   "perche": "",
-   "concetto": {
-    "termine": "Politica monetaria restrittiva. Insieme di interve",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Economists expect back-to-back rate hikes from Fed, FT poll shows",
-   "ai": true
-  },
-  {
-   "id": "5bfc5951f4e7aa11",
-   "t": "mercati",
-   "time": "2026-12-07T05:00:15+00:00",
-   "tier": "testata",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/4e725da6-c730-402a-bd89-bf7327fc5954?syn-25a6b1a6=1",
-   "conferme": [
-    "Financial Times"
-   ],
-   "links": [
-    {
-     "s": "Financial Times",
-     "u": "https://www.ft.com/content/4e725da6-c730-402a-bd89-bf7327fc5954?syn-25a6b1a6=1"
-    }
-   ],
-   "big": "Big Pharma",
-   "kick": "Capitale privato",
-   "title": "Come Blackstone è diventata la banca di riferimento per il settore farmaceutico",
-   "punti": [
-    "Grandi aziende farmaceutiche ricorrono al capitale privato",
-    "I fondi coprono i costi elevati dello sviluppo clinico",
-    "Cresce il ruolo dei private markets nel finanziamento industriale"
-   ],
-   "sunto": "Grandi colossi farmaceutici internazionali, da Pfizer a Johnson & Johnson, si rivolgono sempre più spesso al capitale privato e a operatori come Blackstone per sostenere e condividere i costi ingenti legati allo sviluppo clinico e alla ricerca.\n\nQuesta tendenza evidenzia una trasformazione strutturale nei finanziamenti industriali, dove i mercati privati assumono un ruolo chiave di supporto strategico per superare i vincoli di bilancio e le complessità tipiche della fase di sperimentazione dei farmaci.",
-   "cosa": "Grandi colossi farmaceutici internazionali, da Pfizer a Johnson & Johnson, si rivolgono sempre più spesso al capitale privato e a operatori come Blackstone per sostenere e condividere i costi ingenti legati allo sviluppo clinico e alla ricerca.",
-   "perche": "",
-   "concetto": {
-    "termine": "Sviluppo clinico e finanziamento privato. Il proce",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "How Blackstone became Big Pharma’s banker",
-   "ai": true
-  },
-  {
-   "id": "821688186b46ce5e",
-   "t": "fisco",
-   "time": "2026-12-07T05:00:00+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/recupero-minusvalenze-31-dicembre-zainetto-fiscale",
-   "conferme": [
-    "Informazione Fiscale"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/recupero-minusvalenze-31-dicembre-zainetto-fiscale"
-    }
-   ],
-   "big": "31 dic",
-   "kick": "Scadenza zainetto fiscale",
-   "title": "Recupero minusvalenze entro il 31 dicembre: come funziona lo zainetto fiscale",
-   "punti": [
-    "Le minusvalenze possono essere compensate entro quattro anni solari successivi.",
-    "Nel regime amministrato le perdite si compensano solo con i redditi diversi.",
-    "I dividendi o la vendita di ETF in guadagno non compensano le perdite pregresse."
-   ],
-   "sunto": "Con l'avvicinarsi della fine dell'anno, i risparmiatori verificano lo zainetto fiscale per compensare le minusvalenze prima della scadenza quadriennale. In Italia, le perdite generate sugli investimenti finanziari riducono le imposte sui guadagni futuri entro quattro anni, dopodichè il credito d'imposta si perde.\n\nNel regime del risparmio amministrato, il Fisco divide i proventi in categorie distinte. La regola impone che le minusvalenze siano compensate esclusivamente con i redditi diversi e mai con i redditi di capitale. Di conseguenza, incassare dividendi o vendere ETF in guadagno richiede comunque il pagamento dell'intera imposta del 26%, anche in presenza di perdite pregresse.",
-   "cosa": "Con l'avvicinarsi della fine dell'anno, i risparmiatori verificano lo zainetto fiscale per compensare le minusvalenze prima della scadenza quadriennale. In Italia, le perdite generate sugli investimenti finanziari riducono le imposte sui guadagni futuri entro quattro anni, dopodichè il credito d'imposta si perde.",
-   "perche": "",
-   "concetto": {
-    "termine": "Zainetto fiscale e compensazione minusvalenze (red",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Recupero minusvalenze entro il 31 dicembre: come funziona lo zainetto fiscale",
-   "ai": true
-  },
-  {
-   "id": "0fedb48ba41f0859",
-   "t": "macro",
-   "time": "2026-12-07T04:43:55+00:00",
-   "tier": "esperto",
-   "src": "bloomingbit",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsdmpvSm1jQnVNYjM0TU53N1dKVWZEU0s0dFk1TGF0MGlyZDhSTlI0dExQMlhfVXFGV3dSRzMwaXNvX09YeTNSYWc0OVhBLU5JQTExVg?oc=5",
-   "conferme": [
-    "bloomingbit"
-   ],
-   "links": [
-    {
-     "s": "bloomingbit",
-     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsdmpvSm1jQnVNYjM0TU53N1dKVWZEU0s0dFk1TGF0MGlyZDhSTlI0dExQMlhfVXFGV3dSRzMwaXNvX09YeTNSYWc0OVhBLU5JQTExVg?oc=5"
-    }
-   ],
-   "big": "4% - 5%",
-   "kick": "Prospettive tassi USA",
-   "title": "Per bloomingbit, le prospettive sui tassi USA si spaccano tra scenari sopra il 5% e sotto il 4%",
-   "punti": [
-    "Le previsioni sui tassi di interesse statunitensi per il prossimo anno divergono nettamente.",
-    "Gli analisti considerano possibili sia percorsi al di sopra del 5% che sotto il 4%.",
-    "L'incertezza sulla politica monetaria della Federal Reserve condiziona le strategie."
-   ],
-   "sunto": "Le attese sulla traiettoria futura dei tassi di interesse della Federal Reserve per l'anno prossimo si dividono in due direzioni estreme. Secondo le analisi di mercato, restano aperte sia ipotesi di tassi mantenuti saldamente sopra la soglia del 5%, sia scenari di rapido allentamento con discese al di sotto del 4%.\n\nQuesta marcata polarizzazione riflette la complessità del quadro macroeconomico statunitense, diviso tra pressioni inflazionistiche persistenti e segnali di rallentamento economico che obbligano gli investitori istituzionali e i gestori patrimoniali a mantenere un approccio flessibile e prudente nella gestione della liquidità.",
-   "cosa": "Le attese sulla traiettoria futura dei tassi di interesse della Federal Reserve per l'anno prossimo si dividono in due direzioni estreme. Secondo le analisi di mercato, restano aperte sia ipotesi di tassi mantenuti saldamente sopra la soglia del 5%, sia scenari di rapido allentamento con discese al di sotto del 4%.",
-   "perche": "",
-   "concetto": {
-    "termine": "Politica monetariareagisce alle fluttuazioni cicli",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "US Rate Outlook for Next Year Splits to Extremes, With Paths Above 5% and Below 4% Both in Play",
-   "ai": true
-  },
-  {
-   "id": "da05b35edfd13d93",
-   "t": "mercati",
-   "time": "2026-12-07T04:04:28+00:00",
-   "tier": "testata",
-   "src": "Euronews Business",
-   "url": "https://www.euronews.com/2026/12/07/us-stock-exchanges-take-major-step-toward-around-the-clock-trading",
-   "conferme": [
-    "Euronews Business"
-   ],
-   "links": [
-    {
-     "s": "Euronews Business",
-     "u": "https://www.euronews.com/2026/12/07/us-stock-exchanges-take-major-step-toward-around-the-clock-trading"
-    }
-   ],
-   "big": "23 ore",
-   "kick": "Nuove sessioni di trading notturno",
-   "title": "US stock exchanges take major step toward around-the-clock trading",
-   "punti": [
-    "Nasdaq e NYSE Arca avviano sessioni di trading notturno estese a 23 ore.",
-    "Le transazioni notturne si svolgono dalle 21:00 alle 04:00 ora della costa est.",
-    "La sessione regolare rimane di sei ore e mezzo senza variazioni sull'orario."
-   ],
-   "sunto": "I mercati azionari statunitensi entrano in una nuova fase operativa con il lancio di sessioni notturne da parte di Nasdaq e NYSE Arca, estendendo l'accesso alle azioni statunitensi a ventitré ore al giorno per cinque giorni a settimana.\n\nGli investitori possono così negoziare titoli quotati tra le 21:00 e le 04:00 ora della costa orientale degli Stati Uniti. L'orario della sessione regolare resta invariato, mantenendo l'apertura dalle 09:30 alle 16:00, orario in cui continuano a essere fissati i prezzi di chiusura ufficiali dei principali indici.",
-   "cosa": "I mercati azionari statunitensi entrano in una nuova fase operativa con il lancio di sessioni notturne da parte di Nasdaq e NYSE Arca, estendendo l'accesso alle azioni statunitensi a ventitré ore al giorno per cinque giorni a settimana.",
-   "perche": "",
-   "concetto": {
-    "termine": "Trading notturno o esteso (overnight trading): est",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "US stock exchanges take major step toward around-the-clock trading",
-   "ai": true
-  },
-  {
-   "id": "e22ccd5a7835d035",
-   "t": "patrimonio",
-   "time": "2026-12-07T04:01:20.662865+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/economy/central-asia-s-online-credit-boom-keeps-regulators-on-toes",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/economy/central-asia-s-online-credit-boom-keeps-regulators-on-toes"
-    }
-   ],
-   "big": "gennaio",
-   "kick": "Regolazione crediti",
-   "title": "Central Asia's online credit boom keeps regulators on toes",
-   "punti": [
-    "L'Uzbekistan sottoporrà i finanziamenti buy-now-pay-later alla vigilanza della banca centrale da gennaio.",
-    "IlKazakistan ha invece accantonato temporaneamente un tetto pianificato sul debito personale delle famiglie.",
-    "Si registrano crescenti sofferenze sui prestiti digitali e un elevato indebitamento dei consumatori."
-   ],
-   "sunto": "Il boom del credito online in Asia centrale continua a tenere in allerta le autorità di regolamentazione locali, alle prese con mercati caratterizzati da quadri normativi ancora instabili e da un'elevata diffusione di prestiti digitali tra i cittadini.\n\nIn Uzbekistan, a partire dal mese di gennaio, i finanziamenti di tipo buy-now-pay-later verranno posti sotto la diretta supervisione della banca centrale, soprattutto a causa dell'aumento dei crediti deteriorati registrati presso la principale banca digitale del Paese. Nel frattempo, nello stato vicino del Kazakistan, l'ipotesi di introdurre un tetto massimo al debito personale delle famiglie è stata accantonata, nonostante l'indebitamento complessivo dei nuclei familiari continui a crescere.",
-   "cosa": "Il boom del credito online in Asia centrale continua a tenere in allerta le autorità di regolamentazione locali, alle prese con mercati caratterizzati da quadri normativi ancora instabili e da un'elevata diffusione di prestiti digitali tra i cittadini.",
-   "perche": "",
-   "concetto": {
-    "termine": "Crediti deteriorati prestiti erogati da banche o i",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Central Asia's online credit boom keeps regulators on toes",
-   "ai": true
-  },
-  {
-   "id": "271b63ef5f819b77",
-   "t": "patrimonio",
-   "time": "2026-12-07T04:00:00+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/diritti-e-consumi/lavoro/2026/12/07/news/colf_e_badanti_scadenze_dicembre_gennaio_contributi_tredicesima-425776727/?rss",
-   "conferme": [
-    "Repubblica Economia"
-   ],
-   "links": [
-    {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/diritti-e-consumi/lavoro/2026/12/07/news/colf_e_badanti_scadenze_dicembre_gennaio_contributi_tredicesima-425776727/?rss"
-    }
-   ],
-   "big": "2.000 €",
-   "kick": "Servizi domestici",
-   "title": "Colf e badanti, le scadenze di Natale: dalla tredicesima all'Inps",
-   "punti": [
-    "Le famiglie devono affrontare le scadenze di dicembre e gennaio per tredicesime e contributi Inps.",
-    "Crescono i costi dei servizi domestici con spese superiori a 2.000 euro mensili per quasi il 30% delle famiglie.",
-    "Il settore offre specifiche agevolazioni fiscali per la gestione dei collaboratori domestici."
-   ],
-   "sunto": "Il periodo natalizio impone alle famiglie italiane la gestione degli adempimenti fiscali e contributivi legati ai lavoratori domestici, tra cui il pagamento della tredicesima mensilità e i versamenti previdenziali obbligatori all'Inps in scadenza tra dicembre e gennaio.\n\nContemporaneamente, i dati evidenziano un incremento complessivo dei costi di gestione per colf e badanti: quasi tre famiglie su dieci affrontano una spesa mensile superiore ai 2.000 euro per i servizi di assistenza domestica, un onere parzialmente mitigato dalle detrazioni e agevolazioni fiscali previste dall'ordinamento vigente.",
-   "cosa": "Il periodo natalizio impone alle famiglie italiane la gestione degli adempimenti fiscali e contributivi legati ai lavoratori domestici, tra cui il pagamento della tredicesima mensilità e i versamenti previdenziali obbligatori all'Inps in scadenza tra dicembre e gennaio.",
-   "perche": "",
-   "concetto": {
-    "termine": "Contributi previdenziali Inps tredicesima mensilit",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Colf e badanti, le scadenze di Natale: dalla tredicesima ai contributi Inps. Le novità in arrivo",
-   "ai": true
-  },
-  {
-   "id": "60fb29e5b7741939",
-   "t": "macro",
-   "time": "2026-12-07T04:00:00+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/2026/12/07/news/tredicesima_quando_arriva_quanto_vale-425776679/?rss",
-   "conferme": [
-    "Repubblica Economia"
-   ],
-   "links": [
-    {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/2026/12/07/news/tredicesima_quando_arriva_quanto_vale-425776679/?rss"
-    }
-   ],
-   "big": "47,8 mld €",
-   "kick": "Consumi e tredicesime",
-   "title": "Tredicesime da record, ma l’inflazione si mangia il guadagno",
-   "punti": [
-    "Confcommercio stima in 47,8 miliardi la quota di mensilità extra destinata ai consumi natalizi.",
-    "Il pagamento delle tredicesime avviene in questi giorni in base alle scadenze dei contratti nazionali.",
-    "L'impatto dell'inflazione erode parzialmente il potere d'acquisto nonostante l'importo record."
-   ],
-   "sunto": "Il sistema economico italiano registra volumi record per l'erogazione delle tredicesime mensilità, la cui quota destinata ai consumi e alle spese natalizie si attesta a 47,8 miliardi di euro secondo le stime diffuse da Confcommercio, raggiungendo i livelli più alti mai registrati.\n\nTuttavia, l'aumento della massa monetaria aggiuntiva si scontra con le pressioni inflazionistiche in corso, che tendono a erodere parzialmente il reale potere d'acquisto dei percettori. Le erogazioni avvengono in questi giorni con tempistiche differenziate in base ai singoli contratti collettivi nazionali di lavoro applicati nei vari settori produttivi.",
-   "cosa": "Il sistema economico italiano registra volumi record per l'erogazione delle tredicesime mensilità, la cui quota destinata ai consumi e alle spese natalizie si attesta a 47,8 miliardi di euro secondo le stime diffuse da Confcommercio, raggiungendo i livelli più alti mai registrati.",
-   "perche": "",
-   "concetto": {
-    "termine": "Potere d'acquisto inflazione deflatore consumi pri",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Tredicesime da record, ma l’inflazione si mangia il guadagno: quando arriva. Cautela sui regali",
-   "ai": true
-  },
-  {
-   "id": "455e36da6bff82ba",
-   "t": "mercati",
-   "time": "2026-12-07T03:22:43+00:00",
-   "tier": "testata",
-   "src": "Investing.com Italia",
-   "url": "https://it.investing.com/news/stock-market-news/le-azioni-kioxia-salgono-con-buyback-da-137-mld-e-quotazione-usa-3677752",
-   "conferme": [
-    "Investing.com Italia"
-   ],
-   "links": [
-    {
-     "s": "Investing.com Italia",
-     "u": "https://it.investing.com/news/stock-market-news/le-azioni-kioxia-salgono-con-buyback-da-137-mld-e-quotazione-usa-3677752"
-    }
-   ],
-   "big": "13,7 mld",
-   "kick": "Operazione Kioxia",
-   "title": "Le azioni Kioxia salgono con buyback da 13,7 mld e quotazione USA",
-   "punti": [
-    "Le azioni Kioxia registrano un forte rialzo sostenute da un maxi buyback da 13,7 miliardi.",
-    "L'operazione societaria si accompagna ai piani per la quotazione della società negli Stati Uniti.",
-    "Il mercato accoglie con favore le mosse finanziarie legate all'azienda asiatica."
-   ],
-   "sunto": "Il titolo Kioxia ha registrato una forte crescita spinto da importanti notizie societarie. In particolare, l'attenzione degli investitori si è concentrata sull'annuncio di un imponente piano di buyback dal valore di 13,7 miliardi e sui preparativi in corso per sbarcare sui mercati azionari statunitensi tramite una quotazione ufficiale negli USA.\n\nTali manovre segnalano una strategia di forte valorizzazione per l'azienda, attirando l'interesse degli operatori finanziari internazionali e riflettendosi positivamente sull'andamento delle azioni nelle sedute recenti.",
-   "cosa": "Il titolo Kioxia ha registrato una forte crescita spinto da importanti notizie societarie. In particolare, l'attenzione degli investitori si è concentrata sull'annuncio di un imponente piano di buyback dal valore di 13,7 miliardi e sui preparativi in corso per sbarcare sui mercati azionari statunitensi tramite una quotazione ufficiale negli USA.",
-   "perche": "",
-   "concetto": {
-    "termine": "Buyback programma attraverso il quale una società ",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Le azioni Kioxia salgono con buyback da 13,7 mld e quotazione USA",
-   "ai": true
-  },
-  {
-   "id": "2de5319b286e5e61",
-   "t": "mercati",
-   "time": "2026-12-07T02:59:44+00:00",
-   "tier": "esperto",
-   "src": "富途牛牛",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdm1NaXRkOGktZmltQnBjRllaRXprXzJ0enFEQ25McWRtT1V0dk5MM3V4NDFTdENCVXBTaENmWkY1MUpyNTl5ZkNJc2VOUm1IVHJsSjBIa1Ntd05BLWdoUmdzNE1jSjRfVFBfdlBpMFJWWUJjWF9UWGhBUGpMQm1OOWtpRGtOOVdNc2NRQy1reEhuQllKRGg5elFR?oc=5",
-   "conferme": [
-    "富途牛牛"
-   ],
-   "links": [
-    {
-     "s": "富途牛牛",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdm1NaXRkOGktZmltQnBjRllaRXprXzJ0enFEQ25McWRtT1V0dk5MM3V4NDFTdENCVXBTaENmWkY1MUpyNTl5ZkNJc2VOUm1IVHJsSjBIa1Ntd05BLWdoUmdzNE1jSjRfVFBfdlBpMFJWWUJjWF9UWGhBUGpMQm1OOWtpRGtOOVdNc2NRQy1reEhuQllKRGg5elFR?oc=5"
-    }
-   ],
-   "big": "2028",
-   "kick": "Previsioni Goldman Sachs",
-   "title": "Goldman Sachs avvisa sui rischi e sui ritorni dell'IA nel 2028",
-   "punti": [
-    "Goldman Sachs individua nel 2028 il possibile punto di svolta critico per l'intelligenza artificiale.",
-    "La crescita degli utili dell'indice S&P 500 mostra segnali di rallentamento complessivo.",
-    "La creazione di valore resta fortemente concentrata su un ristretto gruppo di giganti tech."
-   ],
-   "sunto": "Secondo le analisi diffuse da Goldman Sachs e attribuite dalla stampa finanziaria specializzata, l'anno 2028 potrebbe rappresentare il momento di svolta definitivo per la valutazione dei ritorni legati agli investimenti in intelligenza artificiale. La banca d'affari avvisa che la crescita degli utili delle aziende inserite nell'indice S&P 500 mostra segnali di graduale rallentamento.\n\nInoltre, l'analisi evidenzia che la spinta espansiva dei profitti aziendali continua a dipendere in modo eccessivo dalle performance finanziarie di un numero limitato di grandi giganti tecnologici, sollevando interrogativi sulla sostenibilità a lungo termine delle valutazioni azionarie del settore.",
-   "cosa": "Secondo le analisi diffuse da Goldman Sachs e attribuite dalla stampa finanziaria specializzata, l'anno 2028 potrebbe rappresentare il momento di svolta definitivo per la valutazione dei ritorni legati agli investimenti in intelligenza artificiale. La banca d'affari avvisa che la crescita degli utili delle aziende inserite nell'indice S&P 500 mostra segnali di graduale rallentamento.",
-   "perche": "",
-   "concetto": {
-    "termine": "Analisi di mercato utili aziendali S&P 500 concent",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Is 2028 the AI tipping point? Goldman Sachs warns of slowing S&P earnings, with growth still reliant on a few tech giants!",
-   "ai": true
-  },
-  {
-   "id": "0c168620a0592018",
-   "t": "macro",
-   "time": "2026-12-07T02:54:15+00:00",
-   "tier": "testata",
-   "src": "Investing.com Italia",
-   "url": "https://it.investing.com/news/economy-news/rba-di-dicembre-tassi-fermi-mentre-leconomia-rallenta-3677750",
-   "conferme": [
-    "Investing.com Italia"
-   ],
-   "links": [
-    {
-     "s": "Investing.com Italia",
-     "u": "https://it.investing.com/news/economy-news/rba-di-dicembre-tassi-fermi-mentre-leconomia-rallenta-3677750"
-    }
-   ],
-   "big": "fermi",
-   "kick": "Decisione RBA di dicembre",
-   "title": "RBA di dicembre: tassi fermi mentre l’economia rallenta",
-   "punti": [
-    "La Reserve Bank of Australia decide di mantenere i tassi fermi nella riunione di dicembre.",
-    "La scelta arriva in un contesto in cui l'economia nazionale mostra evidenti segni di rallentamento.",
-    "Gli osservatori monitorano le prossime mosse dell'istituto centrale australiano."
-   ],
-   "sunto": "La Reserve Bank of Australia ha confermato i tassi di interesse invariati nel corso della riunione del mese di dicembre. La decisione è maturata in un quadro macroeconomico caratterizzato da un generale rallentamento dell'attività economica nel Paese, spingendo l'istituto a mantenere una linea di cautela.\n\nGli operatori economici continuano a valutare i dati in arrivo per comprendere la futura traiettoria della politica monetaria australiana e le implicazioni per i mercati locali e globali.",
-   "cosa": "La Reserve Bank of Australia ha confermato i tassi di interesse invariati nel corso della riunione del mese di dicembre. La decisione è maturata in un quadro macroeconomico caratterizzato da un generale rallentamento dell'attività economica nel Paese, spingendo l'istituto a mantenere una linea di cautela.",
-   "perche": "",
-   "concetto": {
-    "termine": "Tassi fermi di politica monetaria sospesi o invari",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "RBA di dicembre: tassi fermi mentre l’economia rallenta",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8345,12 +8341,12 @@
   {
    "n": "FTSE MIB",
    "v": 49765.3,
-   "ch": -0.26
+   "ch": 0.0
   },
   {
    "n": "Euro Stoxx 50",
    "v": 6173.87,
-   "ch": -0.45
+   "ch": -0.23
   },
   {
    "n": "S&P 500",
@@ -8364,23 +8360,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0864,
-   "ch": -0.07
+   "v": 1.087,
+   "ch": -0.01
   },
   {
    "n": "Oro $/oz",
-   "v": 3792.3,
-   "ch": 0.2
+   "v": 3767.3,
+   "ch": -0.78
   },
   {
    "n": "Petrolio Brent",
-   "v": 90.58,
-   "ch": 0.77
+   "v": 90.79,
+   "ch": 0.04
   },
   {
    "n": "Bitcoin $",
-   "v": 47409.79,
-   "ch": 0.01
+   "v": 47685.04,
+   "ch": 0.59
   },
   {
    "n": "T-Note 10a",
@@ -8388,18 +8384,18 @@
    "ch": -0.0
   }
  ],
- "updated": "2026-12-09T01:01:14.891670+00:00",
+ "updated": "2026-12-09T02:01:14.459450+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
+  "gemini-3.8-flash: 503, riprovo",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: 503, riprovo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 9 column 6 (char 1155))",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 9 column 6 (char 1227))",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -17112,6 +17108,253 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-09T01:01:14.891670+00:00"
+  },
+  {
+   "id": "sa7461476a577de48",
+   "tipo": "idea",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "La rinuncia al controllo totale del tempo",
+   "testo": "Oliver Burkeman smonta l'idea che la gestione del tempo sia un problema di efficienza meccanica da risolvere con l'ennesimo metodo o applicazione. La radice dell'ansia contemporanea risiede nel tentativo inconscio di dominare il tempo, trattandolo come una risorsa infinita da ottimizzare anziché come una condizione esistenziale limitata. Quando pretendiamo di incastrare ogni attività in agende perfette, stiamo in realtà fuggendo dalla realtà della finitezza umana e dalla responsabilità di fare scelte radicali.\n\nNel contesto dei family office e della gestione di grandi patrimoni, questa ossessione si manifesta nella pretesa di pianificare ogni possibile scenario di mercato o successorio azzerando l'imprevisto. Accettare la limitatezza significa invece ammettere che non tutto può essere protetto, delegato o risolto simultaneamente. Il vero professionista eccellente non è colui che fa tutto più velocemente, ma chi sa tollerare il vuoto e l'incompletezza, focalizzandosi sulle poche cose che generano valore reale per i clienti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s07f0f8ca69699b94",
+   "tipo": "schema",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "Le tre fasi dell'assimilazione patrimoniale",
+   "testo": "James Grubman mappa il percorso psicologico attraverso cui i nuovi ricchi o i beneficiari di grandi eredità tentano di integrarsi in un mondo culturale radicalmente nuovo, affrontando lo shock identitario.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Negazione e mimetismo superficiale d'élite",
+     "d": ""
+    },
+    {
+     "t": "2. Crisi di inadeguatezza e sindrome dell'impostore",
+     "d": ""
+    },
+    {
+     "t": "3. Integrazione matura e ridefinizione dei propri valori",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s4f77a79507f623fd",
+   "tipo": "bias",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 3",
+   "titolo": "La trappola della reattività emotiva nei conflitti",
+   "testo": "Robert Greene evidenzia come la reazione istintiva a una provocazione o a un attacco competitivo sia il modo più rapido per consegnare il vantaggio all'avversario. Quando rispondiamo impulsivamente a un affronto di mercato o a una mossa aggressiva di un concorrente, stiamo agendo esattamente secondo lo schema che l'altra parte aveva previsto e preparato per noi.\n\nNel settore finanziario e nella consulenza di alto livello, questo bias si osserva quando i professionisti reagiscono emotivamente a una perdita di mandato o a una provocazione pubblica di un competitor, sprecando risorse preziose in contenziosi o campagne di risposta. La difesa consiste nel congelare la risposta immediata, spostando il piano del confronto su terreni dove l'avversario perde il vantaggio della velocità e della sorpresa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "sfb2480f0947143a0",
+   "tipo": "modello",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 5",
+   "titolo": "Il modello di capitalizzazione dei costi composti",
+   "testo": "John Bogle dimostra che nel lungo termine il rendimento di un portafoglio è inversamente proporzionale ai costi totali sostenuti per la sua gestione. Il modello si basa sulla constatazione matematica che le commissioni elevate, i costi di transazione e le inefficienze fiscali agiscono come un'emorragia costante che erode silenziosamente la base del capitale, impedendo la vera capitalizzazione composta.\n\nPer applicare questo modello a un patrimonio familiare, occorre abbandonare l'illusione che la complessità giustifichi costi di gestione attivi elevati. Sostituendo i prodotti costosi con indici di mercato a bassissimo costo, si restituisce al capitale la sua forza naturale di crescita, eliminando il conflitto di interessi strutturale tra l'investitore e gli intermediari finanziari.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "sead48edc3a2bbd02",
+   "tipo": "citazione",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 3",
+   "titolo": "La strategia suprema senza combattimento",
+   "testo": "Questa celebre massima di Sun Tzu ribalta la concezione comune secondo cui il valore di un leader si misura nella quantità di battaglie vinte. Sconfiggere il nemico combattendo significa comunque subire perdite e consumare risorse preziose; la vera maestria strategica consiste nel rendere la resistenza dell'avversario inutile o impossibile prima ancora che lo scontro abbia inizio.\n\nNella gestione patrimoniale e nella consulenza strategica, questa regola insegna che una trattativa complessa o una successione aziendale difficile vanno risolte a monte, strutturando il contesto in modo tale che le parti trovino naturale convergere sugli obiettivi comuni, neutralizzando i conflitti legali o di potere prima che degenerino in cause aperte.",
+   "citazione": "Sottomettere il nemico senza combattere è la massima eccellenza.",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "scc6f1c5a8dc8f182",
+   "tipo": "domanda",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 7",
+   "titolo": "Quali ambizioni irrealistiche stai proteggendo?",
+   "testo": "Oliver Burkeman sottolinea che spesso manteniamo vivi progetti, obiettivi ambiziosi e impegni professionali superflui non perché siano davvero importanti, ma perché rappresentano scudi emotivi contro la paura di fallire in ciò che conta davvero. Chiediti quali mete irrealistiche stai continuando a perseguire solo per poter dire di averci provato, sacrificando l'attenzione verso il presente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s98b54eca86cb6eac",
+   "tipo": "idea",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "rif": "Capitolo 6",
+   "titolo": "Il doppio legame culturale tra generazioni di ricchezza",
+   "testo": "James Grubman analizza la tensione psicologica che vivono gli eredi di prima o seconda generazione quando si trovano sospesi tra i valori originari della famiglia d'origine e lo stile di vita sofisticato del nuovo censo. Questo sradicamento culturale genera spesso sensi di colpa, comportamenti di autosabotaggio o la necessità di inventarsi crisi artificiali per giustificare la propria posizione privilegiata.\n\nPer chi gestisce grandi patrimoni familiari, comprendere questo meccanismo è fondamentale per andare oltre la semplice pianificazione fiscale o giuridica. I passaggi generazionali falliscono raramente per errori finanziari, ma quasi sempre per la mancata gestione del disagio identitario degli eredi, incapaci di trovare un significato personale nella gestione di ricchezze non guadagnate direttamente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s3682a3cf87962280",
+   "tipo": "schema",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 28",
+   "titolo": "Il protocollo di gestione della ritirata strategica",
+   "testo": "Robert Greene codifica il processo per abbandonare una posizione insostenibile senza perdere autorevolezza, risorse o controllo del campo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Riconoscimento tempestivo dell'esaurimento del vantaggio",
+     "d": ""
+    },
+    {
+     "t": "2. Copertura della ritirata con manovre di distrazione",
+     "d": ""
+    },
+    {
+     "t": "3. Riorganizzazione su un terreno favorevole e difendibile",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s6c7ed69e2196c586",
+   "tipo": "domanda",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte seconda",
+   "titolo": "Per quale futuro stai investendo il tuo presente?",
+   "testo": "Frankl nota che chi perde la speranza nel futuro crolla rapidamente nei campi. La sopravvivenza psicologica ed etica dipende dall'avere un compito da compiere domani. Nel governo del patrimonio e nella vita privata, questa prospettiva ribalta il focus: stai proteggendo i beni per inerzia o per tramandare una visione?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s44c90e3477bd756a",
+   "tipo": "bias",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 2",
+   "titolo": "Il mito distruttivo della competizione a tutti i costi",
+   "testo": "Peter Thiel evidenzia come le aziende siano spesso intrappolate nella falsa credenza che competere significhi eccellere. Spesso la rivalità estrema erode i profitti e trasforma le imprese in copie conformi, incapaci di generare valore reale. In ambito finanziario, questo errore si manifesta nell'inseguire i benchmark di mercato senza una tesi di investimento originale, finendo per pagare commissioni elevate per ottenere rendimenti mediocri.\n\nPer difendersi da questo bias, occorre smettere di confrontarsi con i competitor e concentrarsi su ciò che rende l'azienda o il portafoglio unici. La vera crescita esponenziale non deriva dal fare meglio ciò che fanno gli altri, ma dal creare un nuovo spazio di mercato in cui la concorrenza diventi irrilevante.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "sf934d1063fb273b3",
+   "tipo": "idea",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "La separazione dei compiti nelle relazioni professionali",
+   "testo": "Kishimi e Koga spiegano che la maggior parte dei conflitti interpersonali nasce dal confondere i propri compiti con quelli altrui. Ognuno è responsabile esclusivamente delle proprie decisioni e reazioni; pretendere di cambiare le aspettative o i giudizi degli altri è un'intrusione destinata al fallimento. Nel lavoro di consulenza o nella gestione di un team, comprendere questo principio elimina lo stress derivante dal voler compiacere ogni singolo stakeholder.\n\nQuando un cliente o un partner commerciale reagisce male a una scelta strategica, il professionista deve riconoscere che l'emozione altrui appartiene all'altro e non può esserne condizionato. Mantenere questa distinzione permette di negoziare con lucidità, focalizzandosi unicamente sulla qualità del proprio operato senza farsi paralizzare dal timore della disapprovazione.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s6a639e2b17818d3a",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Capitolo 1",
+   "titolo": "Le cose che dipendono da noi e quelle no",
+   "testo": "Epitteto divide nettamente la realtà in due categorie: ciò che è in nostro potere, come opinioni e desideri, e ciò che non lo è, come ricchezza e reputazione. Usare oggi questa massima significa smettere di sprecare energie mentali su variabili macroeconomiche imprevedibili, concentrandosi solo sulla disciplina esecutiva.",
+   "citazione": "Alcune cose sono in nostro potere e altre no.",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "sdf0fa152e9b61349",
+   "tipo": "modello",
+   "libro": "L'ostacolo è la via",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Prefazione",
+   "titolo": "Il modello in tre tempi della disciplina stoica",
+   "testo": "Ryan Holiday descrive un framework operativo fondato su tre pilastri: percezione oggettiva, azione coraggiosa e volontà ferrea. Questo modello permette di affrontare qualsiasi crisi trasformando il caos esterno in una leva per agire con metodo anziché subire gli eventi.\n\nApplicare questo schema durante una turbolenza finanziaria significa prima isolare i fatti dalle emozioni, poi pianificare la mossa successiva con freddezza e infine accettare l'esito resistendo alla pressione esterna.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s3be4769ffd7e5594",
+   "tipo": "idea",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte seconda",
+   "titolo": "Il significato tragico e la dignità nella sfortuna",
+   "testo": "Frankl affronta il concetto di 'ottimismo tragico', ovvero la capacità di mantenere la speranza e trovare un senso anche di fronte al dolore, alla colpa e alla morte. La sofferenza inevitabile non è un errore del sistema, ma un banco di prova in cui l'essere umano rivela la sua grandezza morale.\n\nNel contesto patrimoniale o aziendale, quando si subisce una perdita economica inevitabile per cause di forza maggiore, l'atteggiamento fa la differenza tra il risentimento sterile e la maturazione di una saggezza che proteggerà il futuro della famiglia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s297b3363e48fb263",
+   "tipo": "schema",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "La scala progressiva del vantaggio competitivo duraturo",
+   "testo": "Thiel delinea i passaggi fondamentali attraverso cui un'azienda solida costruisce una posizione dominante sul mercato, partendo dalla nicchia per poi espandersi senza temere rivali.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Dominare una nicchia minuscola come punto d'appoggio inizial",
+     "d": ""
+    },
+    {
+     "t": "Allargarsi a mercati leggermente più ampi sfruttando la base",
+     "d": ""
+    },
+    {
+     "t": "Scalare la struttura riducendo i costi marginali e creando b",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-09T02:01:14.459450+00:00"
+  },
+  {
+   "id": "s7d6b2ce6287d4295",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Capitolo 5",
+   "titolo": "La misura dell'uomo saggio secondo Epitteto",
+   "testo": "La riflessione di Epitteto ricorda che non sono gli eventi a turbare gli uomini, ma i giudizi che essi formulano su di essi. Nella gestione patrimoniale, questa massima è fondamentale: la perdita di valore di un asset non è un danno in sé, ma lo diventa se interpretata come fallimento personale.",
+   "citazione": "Gli uomini non sono turbati dalle cose, ma dai principi che essi formano sulle cose.",
+   "passi": [],
+   "time": "2026-12-09T02:01:14.459450+00:00"
   }
  ],
  "shorts": [
