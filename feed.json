@@ -8353,63 +8353,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50405.46,
-   "ch": 1.29
+   "v": 50524.12,
+   "ch": 1.53
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6216.52,
-   "ch": 0.69
+   "v": 6229.32,
+   "ch": 0.9
   },
   {
    "n": "S&P 500",
-   "v": 7277.07,
-   "ch": 0.28
+   "v": 7265.15,
+   "ch": 0.11
   },
   {
    "n": "Nasdaq",
-   "v": 24118.04,
-   "ch": 0.38
+   "v": 24115.94,
+   "ch": 0.37
   },
   {
    "n": "EUR/USD",
-   "v": 1.0884,
-   "ch": 0.12
+   "v": 1.0881,
+   "ch": 0.09
   },
   {
    "n": "Oro $/oz",
-   "v": 3817.7,
-   "ch": 0.54
+   "v": 3815.4,
+   "ch": 0.48
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.93,
-   "ch": -2.01
+   "v": 88.27,
+   "ch": -2.73
   },
   {
    "n": "Bitcoin $",
-   "v": 50606.47,
-   "ch": 7.0
+   "v": 50732.11,
+   "ch": 7.26
   },
   {
    "n": "T-Note 10a",
-   "v": 4.98,
-   "ch": -0.5
+   "v": 4.97,
+   "ch": -0.66
   }
  ],
- "updated": "2026-12-09T15:01:33.693119+00:00",
- "fonti_attive": 83,
+ "updated": "2026-12-09T16:01:18.264677+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
   "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8421,6 +8421,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c5d38b9da3ed93bd1",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "Paolo Coletti",
+   "lingua": "it",
+   "url": "https://www.youtube.com/watch?v=EDSvgSTu0-0",
+   "vid": "EDSvgSTu0-0",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/EDSvgSTu0-0/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-09T16:00:00+00:00",
+   "titolo": "Il tasso fisso con la surroga batte sempre il tasso variabile?",
+   "orig": "Il tasso fisso con la surroga batte sempre il tasso variabile?",
+   "idea": "Analisi di convenienza tra mutuo a tasso fisso e variabile, valutando l'opzione di surroga.",
+   "sunto": "Il relatore Paolo Coletti esamina la convenienza tra il mutuo a tasso fisso e il tasso variabile, con particolare attenzione alla possibilità di surroga. Sfatando il mito che il tasso fisso sia sempre la scelta migliore, l'analisi si basa su una simulazione Excel di lungo periodo, utilizzando dati storici e simulati per confrontare i due tipi di mutuo.\n\nIl tasso variabile offre un vantaggio iniziale grazie a tassi di mercato più bassi, ma comporta incertezza legata all'oscillazione dei tassi. Il tasso fisso, pur essendo inizialmente più alto, offre stabilità ma può risultare svantaggioso se i tassi di mercato scendono significativamente. La surroga permette di passare da un tasso all'altro, ma presenta limiti operativi e costi da valutare.\n\nLa simulazione mostra che il tasso fisso con surroga batte spesso il variabile nei primi anni, soprattutto quando i tassi di partenza sono favorevoli. Tuttavia, in periodi di tassi bassi e stabili, il variabile risulta più conveniente. I dati storici evidenziano che il tasso fisso tende a proteggere dai rincari, ma il variabile offre margini di risparmio nei periodi di discesa dei tassi.\n\nUn esempio pratico basato su un mutuo di 150.000 euro dimostra che la surroga è efficace se effettuata nei momenti di calo dei tassi, ma richiede attenzione alle condizioni bancarie e ai costi residui. Il relatore sottolinea che la scelta dipende dalle condizioni di mercato al momento della stipula e dalla propensione al rischio del mutuatario.\n\nIn conclusione, Coletti suggerisce che non esiste una regola assoluta, ma il tasso fisso è preferibile quando i tassi sono bassi e si prevede un rialzo, mentre il variabile è vantaggioso in contesti di tassi alti in discesa. La surroga rimane uno strumento utile per correggere la rotta, ma va gestita con consapevolezza.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "ca9e53f9f7455be19",
    "cat": "finanza",
