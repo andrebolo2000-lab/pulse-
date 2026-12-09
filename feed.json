@@ -8353,63 +8353,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50524.12,
-   "ch": 1.53
+   "v": 50452.52,
+   "ch": 1.38
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6229.32,
-   "ch": 0.9
+   "v": 6210.3,
+   "ch": 0.59
   },
   {
    "n": "S&P 500",
-   "v": 7265.15,
-   "ch": 0.11
+   "v": 7240.74,
+   "ch": -0.23
   },
   {
    "n": "Nasdaq",
-   "v": 24115.94,
-   "ch": 0.37
+   "v": 23985.14,
+   "ch": -0.17
   },
   {
    "n": "EUR/USD",
-   "v": 1.0881,
-   "ch": 0.09
+   "v": 1.0878,
+   "ch": 0.06
   },
   {
    "n": "Oro $/oz",
-   "v": 3815.4,
-   "ch": 0.48
+   "v": 3813.7,
+   "ch": 0.44
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.27,
-   "ch": -2.73
+   "v": 87.84,
+   "ch": -3.21
   },
   {
    "n": "Bitcoin $",
-   "v": 50732.11,
-   "ch": 7.26
+   "v": 50853.55,
+   "ch": 7.52
   },
   {
    "n": "T-Note 10a",
-   "v": 4.97,
-   "ch": -0.66
+   "v": 4.96,
+   "ch": -0.78
   }
  ],
- "updated": "2026-12-09T16:01:18.264677+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-09T17:01:28.667694+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
   "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
-  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -19089,6 +19089,15 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yOyC3KF8Q7AU",
+   "vid": "OyC3KF8Q7AU",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "State the facts and tell the truth.",
+   "time": "2026-12-09T16:24:41+00:00"
+  },
   {
    "id": "yEd-fFIf4p_k",
    "vid": "Ed-fFIf4p_k",
