@@ -8374,7 +8374,7 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50452.52,
+   "v": 50453.0,
    "ch": 1.38
   },
   {
@@ -8394,23 +8394,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0881,
-   "ch": 0.14
+   "v": 1.0861,
+   "ch": -0.05
   },
   {
    "n": "Oro $/oz",
-   "v": 3805.8,
-   "ch": 0.11
+   "v": 3789.6,
+   "ch": -0.32
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.05,
-   "ch": -1.84
+   "v": 87.9,
+   "ch": -2.01
   },
   {
    "n": "Bitcoin $",
-   "v": 48782.45,
-   "ch": -3.25
+   "v": 48299.62,
+   "ch": -4.21
   },
   {
    "n": "T-Note 10a",
@@ -8418,19 +8418,19 @@
    "ch": -1.34
   }
  ],
- "updated": "2026-12-10T07:01:16.742442+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-10T08:01:25.019748+00:00",
+ "fonti_attive": 83,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-latest: 503, riprovo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-flash-latest: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1175))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1175))",
+  "AI ok con gemini-3.8-flash"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -21006,6 +21006,144 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-10T07:01:16.742442+00:00"
+  },
+  {
+   "id": "s230e6d70b0860998",
+   "tipo": "schema",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Sezione III: Enhancing The Offer",
+   "titolo": "Il framework Trim & Stack per massimizzare la redditività",
+   "testo": "Nel costruire un'offerta, l'istinto spinge ad aggiungere costi operativi inutili. Hormozi propone di censurare i servizi ad alto attrito e cumulare solo elementi ad alto valore percepito ma a costo marginale nullo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura dei problemi specifici del cliente target per ogni",
+     "d": ""
+    },
+    {
+     "t": "Generazione analitica di molteplici soluzioni teoriche per c",
+     "d": ""
+    },
+    {
+     "t": "Filtro radicale: eliminare le soluzioni a basso impatto o co",
+     "d": ""
+    },
+    {
+     "t": "Aggregazione degli elementi residuali ad alta asimmetria tra",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-10T08:01:25.019748+00:00"
+  },
+  {
+   "id": "s4d5268018c7df346",
+   "tipo": "modello",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 3",
+   "titolo": "La compressione dell'intervallo temporale nel valore percepito",
+   "testo": "Il valore di un asset o di un servizio non dipende unicamente dalla portata del risultato finale, ma dal tempo necessario all'acquirente per registrare la prima vittoria tangibile. Nella formula del valore di Hormozi, il denominatore include l'intervallo temporale: più il tempo percepito per ottenere il beneficio si avvicina a zero, più il valore complessivo dell'offerta tende all'infinito, consentendo pricing inaccessibili alla concorrenza ordinaria.\n\nNelle operazioni di M&A o nella strutturazione di veicoli d'investimento, questo principio si applica riducendo l'attrito dei primi cento giorni. Invece di promettere rendimenti composti a cinque anni come unico parametro, un gestore o un advisor di successo isola e consegna un risultato operativo immediato nelle prime due settimane, azzerando il rischio percepito e blindando la fedeltà del cliente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T08:01:25.019748+00:00"
+  },
+  {
+   "id": "sabc1e1da1e28fa65",
+   "tipo": "modello",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 5",
+   "titolo": "Il contratto di Ulisse per disinnescare la deriva emotiva",
+   "testo": "Annie Duke illustra come la lucidità analitica svanisca quando un esito negativo attiva la risposta di attacco o fuga, fenomeno noto nel poker come 'tilt'. Per evitare che le perdite momentanee guidino le decisioni successive, l'autore propone i contratti d'impegno preventivi, o contratti di Ulisse: vincoli operativi concordati in uno stato emotivo neutro che scattano automaticamente quando si verificano specifiche condizioni avverse.\n\nNel contesto dei patrimoni familiari o degli investimenti in private equity, questo modello impone di stabilire ex ante le soglie esatte di stop-loss, i criteri inderogabili di uscita da un'operazione e le clausole di veto. Quando un'acquisizione vira verso il dissesto, il decisore non deve valutare sul momento se continuare a versare liquidità, ma eseguire freddamente il protocollo concordato a mente fredda, eludendo la fallacia dell'orgoglio personale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T08:01:25.019748+00:00"
+  },
+  {
+   "id": "sd60bac201d037a4a",
+   "tipo": "bias",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 3",
+   "titolo": "La trappola dell'autoassoluzione nell'analisi degli esiti",
+   "testo": "L'autoassoluzione o self-serving bias spinge chi decide ad attribuire i successi alla propria competenza strategica e i fallimenti alla sfortuna o a fattori esogeni imprevedibili. Annie Duke evidenzia come questa tendenza impedisca di apprendere dall'esperienza reale, distorcendo l'aggiornamento probabilistico del nostro modello del mondo.\n\nNel family office questo bias emerge regolarmente quando un investimento andato a segno viene celebrato come frutto di visione straordinaria, mentre una perdita rilevante viene sbrigativamente imputata alla volatilità geopolitica o alla condotta della banca centrale. Per neutralizzare questa distorsione occorre esigere registri decisionali scritti in cui le premesse analitiche e i rischi identificati prima della scelta siano sigillati e confrontabili con la realtà ex post.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T08:01:25.019748+00:00"
+  },
+  {
+   "id": "s03680cddb53ae815",
+   "tipo": "domanda",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Parte I",
+   "titolo": "Stiamo finanziando l'audacia personale o sussidiando l'inerzia?",
+   "testo": "Hughes avverte che le strutture fiduciarie progettate solo per proteggere il capitale finanziario finiscono spesso per trasformare i discendenti in consumatori passivi di rendita, spegnendo l'ambizione individuale e distruggendo il capitale intellettuale della famiglia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T08:01:25.019748+00:00"
+  },
+  {
+   "id": "s94892a21a94feaac",
+   "tipo": "schema",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Parte II",
+   "titolo": "La costituzione familiare come architettura di governo",
+   "testo": "Per preservare il patrimonio lungo molteplici generazioni, Hughes delinea un percorso formale per redigere una costituzione che non sia un rigido testo legale, ma un patto sociale condiviso tra tutti i rami della dinastia.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Assemblea plenaria per definire la missione e i valori irrin",
+     "d": ""
+    },
+    {
+     "t": "Separazione formale tra la gestione dell'impresa, il patrimo",
+     "d": ""
+    },
+    {
+     "t": "Istituzione di canali periodici di rendicontazione e ascolto",
+     "d": ""
+    },
+    {
+     "t": "Creazione di un fondo interno dedicato allo sviluppo dell'im",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-10T08:01:25.019748+00:00"
+  },
+  {
+   "id": "se8c2eb65b0feca9c",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Parte II: Euristica e bias",
+   "titolo": "La regressione verso la media confusa con la causalità",
+   "testo": "Kahneman osserva che gli esseri umani pretendono spiegazioni causali per fenomeni che sono pura oscillazione statistica. Quando un gestore o una controllata ottengono performance eccezionali, il Sistema 1 elabora una narrazione di superiorità gestionale; tuttavia, le prestazioni straordinarie tendono naturalmente a riallinearsi alla media statistica nel ciclo successivo per puro effetto probabilistico.\n\nNegli asset manager questa svista porta a remunerare strapagando i fondi che hanno sovraperformato nell'ultimo triennio, proprio nel momento in cui la regressione statistica ne ridimensionerà i rendimenti. Difendersi richiede di non confondere la varianza fortunata con la competenza duratura, analizzando campioni ampi di dati e isolando il contributo effettivo dell'abilità manageriale rispetto al beta di mercato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T08:01:25.019748+00:00"
+  },
+  {
+   "id": "s84c28a54d6bb1291",
+   "tipo": "idea",
+   "libro": "L'ostacolo è la via",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Parte I: Percezione",
+   "titolo": "La virtù stoica dell'apatheia applicata alle catastrofi negoziali",
+   "testo": "Ryan Holiday recupera la nozione stoica di apatheia, intesa non come indifferenza o atarassia passiva, ma come la sistematica eliminazione dell'emotività distruttiva di fronte alle avversità. L'autore cita leader e strateghi che, di fronte a rovesci finanziari o tradimenti personali, scelgono deliberatamente di rifiutare il lamento, neutralizzando il panico attraverso un'adesione rigorosa ai fatti crudi privi di coloritura melodrammatica.\n\nIn una complessa trattativa di M&A o in una crisi di liquidità imprevista, la maggior parte degli attori disperde energie in attribuzioni di colpa, ansia retrospettiva o rabbia verso la controparte. Il professionista preparato isola immediatamente ciò che è accaduto dalla propria reazione viscerale: tratta il tradimento o la rottura dell'accordo non come un'ingiustizia personale, ma come un semplice mutamento del terreno tattico da sfruttare a proprio favore.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T08:01:25.019748+00:00"
   }
  ],
  "shorts": [
