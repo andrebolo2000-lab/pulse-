@@ -8360,59 +8360,59 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50042.44,
-   "ch": -0.81
+   "v": 49787.82,
+   "ch": -1.32
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6153.78,
-   "ch": -0.91
+   "v": 6120.96,
+   "ch": -1.44
   },
   {
    "n": "S&P 500",
-   "v": 7125.31,
-   "ch": -1.83
+   "v": 7121.0,
+   "ch": -1.89
   },
   {
    "n": "Nasdaq",
-   "v": 23628.9,
-   "ch": -1.81
+   "v": 23624.97,
+   "ch": -1.82
   },
   {
    "n": "EUR/USD",
-   "v": 1.0798,
-   "ch": -0.63
+   "v": 1.0806,
+   "ch": -0.55
   },
   {
    "n": "Oro $/oz",
-   "v": 3763.6,
-   "ch": -1.0
+   "v": 3757.9,
+   "ch": -1.15
   },
   {
    "n": "Petrolio Brent",
-   "v": 89.42,
-   "ch": -0.31
+   "v": 89.75,
+   "ch": 0.06
   },
   {
    "n": "Bitcoin $",
-   "v": 47230.81,
-   "ch": -6.33
+   "v": 47605.21,
+   "ch": -5.58
   },
   {
    "n": "T-Note 10a",
-   "v": 4.95,
-   "ch": 0.2
+   "v": 4.92,
+   "ch": -0.36
   }
  ],
- "updated": "2026-12-10T16:01:27.754958+00:00",
- "fonti_attive": 84,
+ "updated": "2026-12-10T17:01:21.029321+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: 503, riprovo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "AI ok con gemini-flash-lite-latest",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
@@ -8428,6 +8428,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c5f8296ec24f97100",
+   "cat": "mondo",
+   "kind": "video",
+   "creator": "Caspian Report",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=3f2Oi4Dsi-k",
+   "vid": "3f2Oi4Dsi-k",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/3f2Oi4Dsi-k/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-10T16:07:12+00:00",
+   "titolo": "Perché gli Stati Uniti non sanno più costruire navi",
+   "orig": "Why America can’t build ships anymore",
+   "idea": "Gli Stati Uniti possiedono una flotta formidabile ma soffrono di una crisi cronica nella capacità di costruzione e riparazione navale.",
+   "sunto": "La Marina degli Stati Uniti pianifica un programma di navi da guerra ambizioso e costoso, stimato in 275 miliardi di dollari per 15 nuove navi, ma i cantieri navali americani faticano già a rispettare le commesse esistenti. Per soddisfare le richieste del Pentagono, la produzione annuale di grandi navi dovrebbe più che raddoppiare entro il 2035, un incremento del 119%. Al contrario, la Cina domina la costruzione navale commerciale globale, superando la metà della produzione mondiale, mentre la quota statunitense è scesa sotto l'1%. Questa supremazia industriale cinese si riflette anche nel potenziale militare, permettendo a Pechino di espandere rapidamente la propria flotta.\n\nIl declino dell'industria navale statunitense affonda le radici negli anni '70 e '80, quando la concorrenza asiatica e la fine dei sussidi federali per la cantieristica spinsero le compagnie commerciali americane ad ordinare navi all'estero. La fine della Guerra Fredda ha poi accelerato il collasso del settore, portando alla chiusura di cantieri e alla perdita di decine di migliaia di posti di lavoro qualificati. Oggi, la filiera dipende da un numero ristretto di fornitori unici per componenti critici, rendendo l'intera industria vulnerabile a colli di bottiglia e punti unici di fallimento.\n\nI cantieri americani lottano anche con i sottomarini della classe Virginia e i sommergibili balistici della classe Columbia, accumulando ritardi significativi e costi elevati. Programmi come le fregate della classe Constellation hanno subito battute d'arresto simili, con riduzioni e cancellazioni prima ancora che le navi venissero consegnate. Durante la Seconda Guerra Mondiale, gli Stati Uniti potevano contare su un'economia di guerra mobilitata e cantieri efficienti, ma oggi la situazione pacifica e la mancanza di pressione immediata aggravano i problemi strutturali.\n\nIn uno scenario di conflitto prolungato, specialmente nel Pacifico e su Taiwan, la Marina statunitense affronterebbe enormi difficoltà nel riparare le navi danneggiate a causa della distanza dalle strutture di riparazione e della vulnerabilità delle catene di approvvigionamento. La ricerca RAND del 2026 evidenzia che la mancanza di capacità di riparazione rapida e la dipendenza da alleati incerti mettono a rischio la proiezione di potenza americana. Studi del GAO confermano che i ritardi di manutenzione hanno già sottratto migliaia di giorni operativi alla flotta di sottomarini d'attacco.\n\nPer mitigare queste vulnerabilità, Washington sta cercando di cooperare più strettamente con alleati come Giappone e Corea del Sud per",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c868e2d5e4659d61d",
    "cat": "psicologia",
@@ -8738,6 +8758,25 @@
    "sunto": "In questo episodio di HBR IdeaCast, Morris Chang, fondatore quasi centenario di Taiwan Semiconductor (TSMC), racconta la storia e la strategia dietro l'azienda considerata la più importante al mondo per la produzione di chip avanzati e intelligenza artificiale. Vengono analizzati il modello di business pioniere, le difficoltà superate in quarant'anni di attività e le sfide future per sopravvivere in un contesto geopolitico ed economico sempre più volatile e complesso.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
+  },
+  {
+   "id": "c2c804f5c546df77f",
+   "cat": "leadership",
+   "kind": "podcast",
+   "creator": "The Knowledge Project",
+   "lingua": "en",
+   "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+   "vid": null,
+   "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI6992586694.mp3",
+   "thumb": "https://megaphone-images.spotifycdn.com/podcasts/5fd2e0de-f1e7-11f1-8b1f-9ba3752c9eed/image/0681a5d242c284ec2474ad140f277b60.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "durata": "76 min",
+   "time": "2026-12-08T11:00:00+00:00",
+   "titolo": "Costruire l'Apple Store con Steve Jobs: Lezioni di Ron Johnson",
+   "orig": "Building the Apple Store with Steve Jobs | Ron Johnson",
+   "idea": "La storia dietro la nascita dei negozi Apple e la visione radicale di Steve Jobs sul retail.",
+   "sunto": "Ron Johnson racconta la nascita dei celebri Apple Store, ideati insieme a Steve Jobs quando la gamma di prodotti dell'azienda si riduceva a soli quattro articoli. Vengono esplorati i criteri di scelta delle location, il design focalizzato sull'esperienza cliente ispirato agli hotel a cinque stelle, e il confronto tra la gestione di grandi cataloghi e l'approccio minimalista. Si discute anche della leadership di Steve Jobs e della gestione di team ad alte prestazioni.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
   },
   {
    "id": "c0deced105bc88fbf",
@@ -9204,18 +9243,14 @@
    "url": "https://colossus.com/episode/built-to-keep-changing/",
    "vid": null,
    "audio": "https://traffic.megaphone.fm/CLS4793797903.mp3",
-   "thumb": "https://megaphone-images.spotifycdn.com/podcasts/41d5cf3e-eed5-11f1-987a-0b9344915f4e/image/68618914df581749da12c463d96b4f74.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "thumb": "https://megaphone-images.spotifycdn.com/podcasts/41d5cf3e-eed5-11f1-987a-0b9344915f4e/image/68618914df581749da12c463d96b4f74.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "durata": "106 min",
    "time": "2026-12-03T13:00:00+00:00",
-   "titolo": "Michael Dell: reinventare l'azienda attraverso ogni ciclo tecnologico",
+   "titolo": "Michael Dell: Reinventare l'azienda attraverso ogni ciclo tecnologico",
    "orig": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
-   "idea": "Come guidare la trasformazione aziendale continua sfruttando l'era dell'intelligenza artificiale.",
-   "punti": [
-    "Strategie per navigare molteplici cicli tecnologici mantenendo la leadership di mercato.",
-    "L'approccio di Dell nell'integrare l'intelligenza artificiale in ogni processo interno.",
-    "Come anticipare i concorrenti trasformando la propria azienda nel competitor più economico e veloce."
-   ],
-   "perche": "Offre una prospettiva di alto livello sulla gestione d'impresa e sull'adozione strategica dell'AI da parte di un leader storico del settore tech.",
+   "idea": "Come guidare l'innovazione continua e l'adozione dell'intelligenza artificiale in un gigante tecnologico.",
+   "sunto": "Michael Dell ripercorre la sua straordinaria carriera imprenditoriale, dai primi anni fino alla trasformazione di Dell in un pilastro dell'infrastruttura per l'intelligenza artificiale e partner di SpaceX. Vengono analizzati i complessi passaggi finanziari per riportare l'azienda privata e l'attuale riprogettazione dei processi aziendali tramite l'AI, riducendo drasticamente i tempi di sviluppo software. Un'analisi lucida sulla leadership e sulla resilienza strategica.",
+   "fonte_sunto": "descrizione",
    "livello": "avanzato"
   },
   {
@@ -9242,29 +9277,6 @@
    "livello": "intermedio"
   },
   {
-   "id": "c2c804f5c546df77f",
-   "cat": "crescita",
-   "kind": "articolo",
-   "creator": "Farnam Street",
-   "lingua": "en",
-   "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
-   "vid": null,
-   "audio": null,
-   "thumb": null,
-   "durata": null,
-   "time": "2026-12-03T10:55:00+00:00",
-   "titolo": "Ron Johnson: costruire gli Apple Store insieme a Steve Jobs",
-   "orig": "Ron Johnson: Building the Apple Store with Steve Jobs",
-   "idea": "La filosofia di design e retail che ha portato alla nascita e al successo globale dei negozi Apple.",
-   "punti": [
-    "Il confronto iniziale tra la vasta offerta della grande distribuzione e la focalizzazione estrema di Apple.",
-    "Il metodo di lavoro e le riunioni periodiche tra Steve Jobs e Ron Johnson per plasmare l'esperienza retail.",
-    "Le basi strategiche per ripensare completamente l'esperienza del cliente nel settore fisico."
-   ],
-   "perche": "Una lezione magistrale di strategia di brand, focalizzazione e visione commerciale direttamente dalla voce di chi ha fatto la storia del retail moderno.",
-   "livello": "intermedio"
-  },
-  {
    "id": "cd44d16bcfbe490ac",
    "cat": "finanza",
    "kind": "podcast",
@@ -9276,15 +9288,11 @@
    "thumb": null,
    "durata": "60 min",
    "time": "2026-12-03T09:00:00+00:00",
-   "titolo": "Dentro il sistema difettoso della ricerca accademica finanziaria",
+   "titolo": "Dentro il sistema difettoso della pubblicazione accademica",
    "orig": "Inside the Broken System of Academia (Jonathan Berk and Matt Ringgenberg) | #438",
-   "idea": "Un'analisi critica dei problemi dell'editoria accademica e delle metriche di valutazione della ricerca.",
-   "punti": [
-    "L'evoluzione storica del sistema tradizionale di pubblicazione e revisione paritaria nelle riviste accademiche.",
-    "Come gli incentivi errati nella ricerca possono compromettere la trasparenza e la qualità del lavoro scientifico.",
-    "Nuove piattaforme e iniziative volte a rendere la ricerca accademica più accessibile e collaborativa."
-   ],
-   "perche": "Offre uno sguardo critico e approfondito sulle dinamiche istituzionali e sulla produzione della conoscenza nel settore economico e finanziario.",
+   "idea": "Critica delle dinamiche editoriali e di peer review nel mondo accademico e proposte di rinnovamento.",
+   "sunto": "I professori di finanza Jonathan Berk e Matt Ringgenberg discutono i limiti strutturali e le distorsioni economiche del sistema di pubblicazione accademica tradizionale. Viene analizzato come il processo di revisione anonima e la pressione a pubblicare in riviste prestigiose possano soffocare l'innovazione. Vengono inoltre presentate soluzioni alternative basate su piattaforme aperte e trasparenti per favorire il dibattito scientifico e la collaborazione.",
+   "fonte_sunto": "descrizione",
    "livello": "avanzato"
   },
   {
@@ -21856,6 +21864,33 @@
   }
  ],
  "shorts": [
+  {
+   "id": "ygMIxDRWCl-U",
+   "vid": "gMIxDRWCl-U",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "reel medallion fund lungo",
+   "time": "2026-12-10T17:00:36+00:00"
+  },
+  {
+   "id": "y8w9zAusqd84",
+   "vid": "8w9zAusqd84",
+   "creator": "The Bull (Riccardo Spada)",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Farsi ascoltare costa tanto",
+   "time": "2026-12-10T16:25:12+00:00"
+  },
+  {
+   "id": "yMCW41p7-6jU",
+   "vid": "MCW41p7-6jU",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "You can start a local business with almost no dollars out of pocket.",
+   "time": "2026-12-10T16:24:31+00:00"
+  },
   {
    "id": "yxEVvk4rn6P0",
    "vid": "xEVvk4rn6P0",
