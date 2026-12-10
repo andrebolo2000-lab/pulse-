@@ -8360,13 +8360,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50114.02,
-   "ch": -0.67
+   "v": 50058.78,
+   "ch": -0.78
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6171.0,
-   "ch": -0.63
+   "v": 6161.35,
+   "ch": -0.79
   },
   {
    "n": "S&P 500",
@@ -8380,43 +8380,43 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0861,
-   "ch": -0.05
+   "v": 1.0831,
+   "ch": -0.32
   },
   {
    "n": "Oro $/oz",
-   "v": 3805.2,
-   "ch": 0.09
+   "v": 3806.9,
+   "ch": 0.13
   },
   {
    "n": "Petrolio Brent",
-   "v": 90.2,
-   "ch": 0.56
+   "v": 90.4,
+   "ch": 0.78
   },
   {
    "n": "Bitcoin $",
-   "v": 48418.99,
-   "ch": -3.97
+   "v": 48215.1,
+   "ch": -4.37
   },
   {
    "n": "T-Note 10a",
    "v": 4.94,
-   "ch": -1.34
+   "ch": 0.12
   }
  ],
- "updated": "2026-12-10T13:01:21.069145+00:00",
+ "updated": "2026-12-10T14:01:23.390039+00:00",
  "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest"
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8428,6 +8428,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c868e2d5e4659d61d",
+   "cat": "psicologia",
+   "kind": "video",
+   "creator": "Huberman Lab",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=XViYVrtQgYo",
+   "vid": "XViYVrtQgYo",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/XViYVrtQgYo/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-10T13:00:18+00:00",
+   "titolo": "La scienza della meditazione: neuroscienze e pratiche efficaci",
+   "orig": "Essentials: The Science of Meditation & Effective Meditation Practices",
+   "idea": "L'episodio esplora la scienza della meditazione, spiegando come influisce sul cervello e sul corpo per migliorare salute e performance.",
+   "sunto": "Il professor Andrew Huberman introduce l'episodio di \"Huberman Lab Essentials\" dedicato alla meditazione, spiegando come essa modifichi il cervello e il corpo e come l'efficacia dipenda dalla scelta della pratica corretta. Huberman esamina le basi biologiche e le aree cerebrali attivate durante la meditazione, descrivendo l'importanza di adattare le pratiche agli obiettivi individuali. La meditazione non è un'attività monolitica e gli studi scientifici dimostrano i benefici multipli legati a una pratica regolare, un tempo sottovalutati dalla scienza occidentale rispetto ad altre culture.\n\nHuberman approfondisce le aree cerebrali chiave coinvolte nella meditazione, come la corteccia prefrontale dorsolaterale sinistra, l'insula e la corteccia cingolata anteriore. Queste aree lavorano insieme per interpretare i segnali corporei, come il battito cardiaco e la respirazione. Spiega come la meditazione sposti la percezione dall'esterocettività (stimoli esterni) all'interocettività (sensazioni interne), alterando l'attività neurale e migliorando la consapevolezza e la gestione dello stress.\n\nNel contesto scientifico, Huberman cita studi importanti, inclusi quelli sul \"Default Mode Network\" e ricerche condotte su migliaia di adulti che dimostrano come la mente errante sia associata a una minore felicità rispetto alla focalizzazione sul momento presente. Evidenzia che la meditazione e la consapevolezza sono tra i predittori più forti di benessere, migliorando la concentrazione e riducendo lo stress e l'ansia.\n\nVengono descritte diverse tecniche di meditazione e respirazione, come lo yoga nidra e la non-sleep deep rest (NSDR), che aiutano a ripristinare i livelli di dopamina e a ridurre il cortisolo. Huberman spiega come variare la durata e il tipo di respirazione (ispirazioni ed espirazioni) influisca sullo stato di allerta o di calma del sistema nervoso, offrendo strumenti pratici per modulare la propria fisiologia.\n\nIn conclusione, Huberman consiglia di scegliere pratiche di meditazione basate sulla costanza e sulla capacità di intercettare i propri bisogni corporei e mentali. Suggerisce di iniziare con sessioni brevi, come tre minuti, e di aumentare gradualmente il tempo per massimizzare i benefici sul sonno, sull'umore e sulla performance cognitiva, integrando la meditazione nella routine quotidiana in modo sostenibile.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "cd7d9b5efc8f029b2",
    "cat": "finanza",
@@ -21712,6 +21732,127 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-10T13:01:21.069145+00:00"
+  },
+  {
+   "id": "scaeb3ac02635afdb",
+   "tipo": "bias",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "La fallacia dell'ottimismo irrealistico nelle stime",
+   "testo": "Thaler e Sunstein analizzano come le persone tendano a sovrastimare sistematicamente la probabilità di eventi favorevoli per il proprio futuro, sottovalutando i rischi reali. Questo bias cognitivo induce a ignorare scenari di ribasso nei mercati finanziari o a pianificare transizioni patrimoniali e successorie senza considerare imprevisti macroeconomici o fiscali, confidando in una sorta di immunità personale.\n\nPer difendersi da questa distorsione nei family office e nella gestione dei patrimoni, è necessario introdurre processi di pianificazione basati su stress test rigorosi e sull'analisi dei peggiori scenari storici possibili. L'adozione sistematica di un comitato consultivo indipendente, incaricato di smontare le ipotesi troppo ottimistiche del promotore o del cliente, garantisce una visione più oggettiva e protegge il capitale dai rischi non calcolati.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T14:01:23.390039+00:00"
+  },
+  {
+   "id": "s30016474c8e27546",
+   "tipo": "idea",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 12",
+   "titolo": "La strategia dell'alleanza trasversale nelle crisi",
+   "testo": "Robert Greene spiega che durante i conflitti complessi o le crisi di mercato prolungate, tentare di difendere ogni posizione in solitudine conduce inevitabilmente alla sconfitta. La strategia vincente richiede di individuare attori terzi i cui interessi momentaneamente coincidono con i nostri, stringendo alleanze tattiche anche con soggetti tradizionalmente considerati concorrenti o distanti. L'obiettivo non è fondere le visioni, ma creare un fronte comune temporaneo per assorbire l'urto della crisi e ridistribuire il peso dello scontro.\n\nNel contesto della gestione di grandi patrimoni o di operazioni straordinarie aziendali, questo principio si traduce nella capacità di fare rete con altri investitori o famiglie per affrontare contenziosi complessi, negoziare con le autorità regolatorie o stabilizzare un settore in difficoltà. Creare un cartello di interessi allinea le forze e impedisce che i singoli attori vengano isolati e logorati da controparti più grandi o aggressive.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T14:01:23.390039+00:00"
+  },
+  {
+   "id": "s4c3f402d064db375",
+   "tipo": "modello",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello adleriano dell'obiettivo relazionale",
+   "testo": "Il modello proposto da Adler e rielaborato dai dialoghi del libro capovolge la prospettiva causale: le relazioni non servono a validare il nostro valore attraverso l'approvazione altrui, ma a trovare un contributo attivo alla comunità. Questo significa che ogni decisione professionale o patrimoniale non deve essere guidata dal timore di deludere le aspettative della famiglia d'origine, dei soci o dei mercati, ma dalla chiarezza del proprio obiettivo esistenziale e professionale.\n\nApplicare questo modello significa smettere di giustificare le proprie scelte di investimento o di governance aziendale con il passato o con il volere di terzi. Quando ci si assume la piena responsabilità del proprio punto di vista, le trattative diventano trasparenti e libere da ricatti emotivi, permettendo di focalizzarsi unicamente sulla bontà tecnica e strategica delle decisioni economiche intraprese.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T14:01:23.390039+00:00"
+  },
+  {
+   "id": "s7c9f837e548ad59a",
+   "tipo": "domanda",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte Prima",
+   "titolo": "Cosa rimane quando svaniscono i successi materiali?",
+   "testo": "Frankl osserva nei campi di concentramento che gli uomini capaci di resistere non erano quelli dotati di maggiori risorse fisiche, ma coloro che mantenevano viva una connessione profonda con un compito da compiere o con una persona da amare. Quando il patrimonio, la carriera o lo status sociale vacillano, qual è l'ultimo bastione di senso che impedisce il collasso della motivazione e guida la tua resilienza?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T14:01:23.390039+00:00"
+  },
+  {
+   "id": "s1aa546ac9ee760b0",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 110",
+   "titolo": "La prudenza e la fallacia del giudizio storico",
+   "testo": "Guicciardini ammonisce come sia un errore grave governare il presente applicando rigidamente le regole del passato, poiché ogni situazione storica possiede combinazioni uniche e irripetibili di particolari che sfuggono alle categorie generali.\n\nNel governo dei patrimoni e nelle strategie d'investimento, questa citazione smaschera l'illusione di chi crede che i cicli economici passati si ripetano in modo identico. La vera prudenza non consiste nell'applicare formule fisse tratte dai manuali, ma nel coltivare la capacità di osservare la realtà concreta dei fatti presenti, adattando tempestivamente la strategia alle sfumature specifiche del momento.",
+   "citazione": "Gli uomini che governano si ingannano spesso con gli esempi passati, perché giudicano che le cose simili abbiano il medesimo fine; il che spesse volte fallisce, perché le circostanze variano.",
+   "passi": [],
+   "time": "2026-12-10T14:01:23.390039+00:00"
+  },
+  {
+   "id": "s8b19d3f71efac1d4",
+   "tipo": "schema",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo di progettazione dei default",
+   "testo": "Un framework operativo tratto da Thaler e Sunstein per costruire architetture delle scelte che orientano i comportamenti senza limitare la libertà individuale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Mappatura dei punti di scelta critica nel processo decisi",
+     "d": ""
+    },
+    {
+     "t": "2. Analisi dell'inerzia comportamentale per identificare qua",
+     "d": ""
+    },
+    {
+     "t": "3. Impostazione del default ottimale che favorisca il beness",
+     "d": ""
+    },
+    {
+     "t": "4. Semplificazione della procedura di recesso per chi deside",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-10T14:01:23.390039+00:00"
+  },
+  {
+   "id": "s5a48a0e2b654017f",
+   "tipo": "modello",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 18",
+   "titolo": "Il modello di logoramento del concorrente forte",
+   "testo": "Robert Greene descrive come un attore più piccolo o svantaggiato non debba mai scontrarsi frontalmente con un gigante del mercato o un competitore dominante. La via d'uscita consiste nel logorare l'avversario attraverso piccoli colpi mirati, sfruttando la sua stessa burocrazia, la sua lentezza decisionale e la sua incapacità di muoversi agilmente sui mercati di nicchia o complessi.\n\nQuesto modello si applica nella competizione aziendale quando una struttura patrimoniale snella e indipendente affronta grandi gruppi finanziari o conglomerati. Invece di competere sui volumi o sulla forza bruta dei capitali, ci si muove sulla velocità di esecuzione e sull'innovazione sartoriale, costringendo il colosso a sprecare risorse enormi per difendere posizioni marginali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T14:01:23.390039+00:00"
+  },
+  {
+   "id": "s24283eb5a985df9d",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 6",
+   "titolo": "Il valore della discrezione nel gestire le informazioni",
+   "testo": "Guicciardini sottolinea quanto la segretezza e la misurata comunicazione siano essenziali per chi detiene il potere o gestisce affari complessi, poiché rivelare troppo presto le proprie intenzioni offre ai concorrenti il tempo di neutralizzarle.\n\nNel contesto della gestione patrimoniale e delle trattative riservate tra famiglie o fondi, questa massima ricorda l'importanza della discrezione assoluta. La strategia economica perde efficacia se sbandierata prematuramente; custodire le informazioni e rivelarle solo quando la mossa è pronta garantisce il massimo vantaggio competitivo ed evita interferenze esterne indesiderate.",
+   "citazione": "Chi sa tacere e dissimulare le cose che non vuole si sappiano, è savio; e chi sa coprire i disegni suoi con le parole, comanda quasi a gli altri.",
+   "passi": [],
+   "time": "2026-12-10T14:01:23.390039+00:00"
   }
  ],
  "shorts": [
