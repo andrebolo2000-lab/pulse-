@@ -8360,63 +8360,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50058.78,
-   "ch": -0.78
+   "v": 50287.37,
+   "ch": -0.33
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6161.35,
-   "ch": -0.79
+   "v": 6186.58,
+   "ch": -0.38
   },
   {
    "n": "S&P 500",
-   "v": 7258.07,
-   "ch": 0.01
+   "v": 7192.62,
+   "ch": -0.9
   },
   {
    "n": "Nasdaq",
-   "v": 24063.38,
-   "ch": 0.16
+   "v": 23959.03,
+   "ch": -0.43
   },
   {
    "n": "EUR/USD",
-   "v": 1.0831,
-   "ch": -0.32
+   "v": 1.0796,
+   "ch": -0.64
   },
   {
    "n": "Oro $/oz",
-   "v": 3806.9,
-   "ch": 0.13
+   "v": 3799.1,
+   "ch": -0.07
   },
   {
    "n": "Petrolio Brent",
-   "v": 90.4,
-   "ch": 0.78
+   "v": 90.71,
+   "ch": 1.13
   },
   {
    "n": "Bitcoin $",
-   "v": 48215.1,
-   "ch": -4.37
+   "v": 47518.67,
+   "ch": -5.75
   },
   {
    "n": "T-Note 10a",
-   "v": 4.94,
-   "ch": 0.12
+   "v": 4.98,
+   "ch": 0.93
   }
  ],
- "updated": "2026-12-10T14:01:23.390039+00:00",
+ "updated": "2026-12-10T15:01:20.666360+00:00",
  "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: 503, riprovo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -21856,6 +21856,15 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yxEVvk4rn6P0",
+   "vid": "xEVvk4rn6P0",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "The New Boss Who Asked to Start Over | A Bit of Optimism Podcast",
+   "time": "2026-12-10T14:03:10+00:00"
+  },
   {
    "id": "yY86FiiAvwqY",
    "vid": "Y86FiiAvwqY",
