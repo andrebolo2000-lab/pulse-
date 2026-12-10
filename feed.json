@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "8a478a17021c0f17",
+   "t": "legale",
+   "time": "2026-12-10T04:10:52+00:00",
+   "tier": "testata",
+   "src": "Il Sole 24 Ore",
+   "url": "https://www.ilsole24ore.com/art/sfratto-anche-chi-non-paga-spese-condominiali-AJEi7dgC",
+   "conferme": [
+    "Il Sole 24 Ore"
+   ],
+   "links": [
+    {
+     "s": "Il Sole 24 Ore",
+     "u": "https://www.ilsole24ore.com/art/sfratto-anche-chi-non-paga-spese-condominiali-AJEi7dgC"
+    }
+   ],
+   "big": "2 mensilità",
+   "kick": "Sgomberi e spese condominiali",
+   "title": "Sfratto esteso anche a chi non paga le spese condominiali",
+   "punti": [
+    "In arrivo al Senato il ddl in materia di sgomberi e affitti",
+    "L'intimazione di sfratto si applica anche agli oneri accessori",
+    "L'arretrato totale delle spese deve superare due mensilità"
+   ],
+   "sunto": "Una novità in arrivo dal Senato, discussa in commissione Giustizia, interviene sul procedimento di sfratto per tutelare i proprietari di immobili. Il disegno di legge stabilisce che l'intimazione di sfratto potrà essere inviata non solo per il mancato pagamento del canone, ma anche per l'arretrato relativo alle spese condominiali.\n\nLa misura, inserita tramite un emendamento sostenuto dalle forze di maggioranza, prevede tuttavia una soglia: l'arretrato sugli oneri accessori dovrà arrivare a pesare almeno due mensilità di canone di affitto per poter far scattare la contestazione formale e il successivo iter legale.",
+   "cosa": "Una novità in arrivo dal Senato, discussa in commissione Giustizia, interviene sul procedimento di sfratto per tutelare i proprietari di immobili. Il disegno di legge stabilisce che l'intimazione di sfratto potrà essere inviata non solo per il mancato pagamento del canone, ma anche per l'arretrato relativo alle spese condominiali.",
+   "perche": "",
+   "concetto": {
+    "termine": "Intimazione di sfratto e oneri accessori nel Codic",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Sfratto anche per chi non paga le spese condominiali",
+   "ai": true
+  },
+  {
    "id": "f998983991a48767",
    "t": "mercati",
    "time": "2026-12-10T03:36:08+00:00",
@@ -7955,42 +7991,6 @@
    "cap": "",
    "orig_title": "Plastica riciclata, domanda debole per costi energetici e import extra-Ue",
    "ai": true
-  },
-  {
-   "id": "a6a09c0d18826b72",
-   "t": "legale",
-   "time": "2026-12-08T04:04:14+00:00",
-   "tier": "testata",
-   "src": "Il Sole 24 Ore",
-   "url": "https://www.ilsole24ore.com/art/antiriciclaggio-commissione-ue-aggiorna-lista-paesi-ad-alto-rischio-AJX7gteC",
-   "conferme": [
-    "Il Sole 24 Ore"
-   ],
-   "links": [
-    {
-     "s": "Il Sole 24 Ore",
-     "u": "https://www.ilsole24ore.com/art/antiriciclaggio-commissione-ue-aggiorna-lista-paesi-ad-alto-rischio-AJX7gteC"
-    }
-   ],
-   "big": "3 Paesi",
-   "kick": "Nuovi ingressi nella lista Ue",
-   "title": "Antiriciclaggio, la Commissione Ue aggiorna la lista dei Paesi ad alto rischio",
-   "punti": [
-    "Iraq, Kuwait e Papua Nuova Guinea entrano nella lista Ue delle giurisdizioni a rischio.",
-    "Escono dall'elenco Algeria, Costa d'Avorio, Repubblica democratica del Congo e Namibia.",
-    "Il Principato di Monaco viene rimosso dopo l'uscita dalla grey list del Gafi."
-   ],
-   "sunto": "La Commissione europea ha aggiornato l'elenco delle giurisdizioni considerate ad alto rischio a causa di carenze strategiche nei regimi di contrasto al riciclaggio e al finanziamento del terrorismo. Nella lista antiriciclaggio entrano ufficialmente Iraq, Kuwait e Papua Nuova Guinea. Contestualmente, vengono rimosse diverse nazioni che hanno compiuto progressi significativi.\n\nTra i Paesi che escono dall'elenco figurano Algeria, Costa d'Avorio, Repubblica democratica del Congo, Namibia e il Principato di Monaco. Quest'ultimo era stato recentemente depennato anche dalla grey list del Gruppo di azione finanziaria internazionale. Restano invece altre situazioni particolari, come quella della Bulgaria, che pur essendo uscita dalla lista Gafi non figura ancora tra le giurisdizioni rimosse dalla Commissione europea.",
-   "cosa": "La Commissione europea ha aggiornato l'elenco delle giurisdizioni considerate ad alto rischio a causa di carenze strategiche nei regimi di contrasto al riciclaggio e al finanziamento del terrorismo. Nella lista antiriciclaggio entrano ufficialmente Iraq, Kuwait e Papua Nuova Guinea. Contestualmente, vengono rimosse diverse nazioni che hanno compiuto progressi significativi.",
-   "perche": "",
-   "concetto": {
-    "termine": "Antiriciclaggio (AML/KYC - Anti-Money Laundering /",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Antiriciclaggio, la Commissione Ue aggiorna la lista dei Paesi ad alto rischio",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8394,23 +8394,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0885,
-   "ch": 0.17
+   "v": 1.0881,
+   "ch": 0.14
   },
   {
    "n": "Oro $/oz",
-   "v": 3800.5,
-   "ch": -0.03
+   "v": 3824.0,
+   "ch": 0.71
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.83,
-   "ch": -2.08
+   "v": 87.93,
+   "ch": -3.11
   },
   {
    "n": "Bitcoin $",
-   "v": 48867.27,
-   "ch": 3.32
+   "v": 48766.78,
+   "ch": 3.11
   },
   {
    "n": "T-Note 10a",
@@ -8418,7 +8418,7 @@
    "ch": -1.34
   }
  ],
- "updated": "2026-12-10T04:01:14.000560+00:00",
+ "updated": "2026-12-10T05:01:20.063902+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
@@ -8427,9 +8427,9 @@
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1133))",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -20623,6 +20623,127 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-10T04:01:14.000560+00:00"
+  },
+  {
+   "id": "sd4a939cbf3aa786d",
+   "tipo": "idea",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 6",
+   "titolo": "Il costo nascosto dell'eccesso di opzioni",
+   "testo": "Thaler e Sunstein dimostrano che quando il numero di scelte disponibili supera una soglia critica, gli individui non provano più benessere ma subiscono una paralisi decisionale. Spesso, di fronte a un catalogo sterminato di fondi di investimento o di opzioni previdenziali, i clienti non scelgono affatto o ripiegano sull'opzione di default per pura sfinimento cognitivo. L'illusione della libertà totale attraverso cataloghi infiniti produce in realtà insicurezza e pessimi risultati.\n\nNella gestione dei patrimoni familiari, questo principio impone di curare l'architettura dell'offerta riducendo la complessità visibile. Quando si presenta una strategia di allocazione a un comitato investimenti o a una famiglia, strutturare tre opzioni ben curate (difensiva, equilibrata, dinamica) ottiene tassi di conversione ed esecuzione enormemente superiori rispetto all'apertura di un ventaglio illimitato di possibilità tecniche. Meno opzioni ragionate battono sempre la libertà caotica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T05:01:20.063902+00:00"
+  },
+  {
+   "id": "sa83da94b8b210a7c",
+   "tipo": "schema",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 2",
+   "titolo": "Il protocollo in quattro passi per la trattativa",
+   "testo": "Fisher e Ury scompongono la negoziazione complessa in un metodo sequenziale che sposta il focus dalle schermaglie emotive alla creazione di valore strutturale. Questo framework impedisce alle parti di arenarsi sulle posizioni di partenza.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Diagnosi iniziale dello scenario emotivo e sostanziale de",
+     "d": ""
+    },
+    {
+     "t": "2. Analisi profonda degli interessi sottostanti. Scavare sot",
+     "d": ""
+    },
+    {
+     "t": "3. Generazione di opzioni a vantaggio reciproco. Creare un a",
+     "d": ""
+    },
+    {
+     "t": "4. Uso sistemico di criteri oggettivi esterni. Ancorare l'ac",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-10T05:01:20.063902+00:00"
+  },
+  {
+   "id": "sa06f7b2d8b0998e5",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "La forza di un'intuizione solitaria",
+   "testo": "Questa affermazione di Emerson mette in guardia contro la tentazione costante di cedere al consenso della maggioranza. Nella vita professionale e nella gestione di investimenti contrarian, la capacità di sostenere una tesi corretta ma isolata è ciò che separa il vero stratega dal semplice esecutore di mode passeggere.\n\nNel lavoro patrimoniale, i momenti di crisi generano il panico collettivo. Rimanere fedeli alla propria analisi fondamentale quando tutti vendono richiede quella profonda convinzione interiore che Emerson descrive come l'unica fonte di vera autorità e successo duraturo nel tempo.",
+   "citazione": "Accetta il luogo che il divino ha trovato per te, la compagnia dei tuoi contemporanei, la connessione degli eventi.",
+   "passi": [],
+   "time": "2026-12-10T05:01:20.063902+00:00"
+  },
+  {
+   "id": "s48875747cbf9a7de",
+   "tipo": "bias",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 3",
+   "titolo": "Il bias della delega morale e dello scaricabarile",
+   "testo": "Willink e Babin identificano un errore psicologico devastante nelle organizzazioni: la tendenza automatica dei leader a dare la colpa dei fallimenti operativi a fattori esterni, alle condizioni di mercato, alla sfortuna o all'incompetenza dei sottoposti. Chi cade in questo bias abdica al proprio ruolo di guida e si pone in una posizione di impotenza permanente, incapace di correggere la rotta.\n\nNel contesto dei servizi finanziari o nella guida di un'azienda familiare, se una strategia di investimento fallisce o un progetto si arena, il leader non deve cercare alibi tecnici. Assumersi la responsabilità totale significa analizzare ogni singolo dettaglio del processo decisionale per capire dove la comunicazione, la supervisione o la pianificazione siano state imperfette. Solo accettando la colpa totale si ottiene il potere totale di rimediare.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T05:01:20.063902+00:00"
+  },
+  {
+   "id": "s6ccbe2b28beeaa47",
+   "tipo": "modello",
+   "libro": "L'ostacolo è la via",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Introduzione",
+   "titolo": "Il modello stoico di percezione e azione",
+   "testo": "Holiday illustra un modello operativo in tre tempi: prima la percezione lucida e spoglia da ogni dramma emotivo; seconda l'azione decisa e mirata contro il problema; terza la volontà ferrea di sopportare ciò che non si può modificare. Questo ciclo trasforma gli eventi avversi in carburante per la crescita.\n\nDavanti a una turbolenza macroeconomica o a un contenzioso legale complesso che blocca i beni di famiglia, il professionista non deve perdere lucidità in lamentele sterili. Il modello richiede di isolare i fatti oggettivi, identificare immediatamente la mossa operativa successiva anche se piccola, e mantenere la rotta senza farsi travolgere dall'ansia del risultato immediato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T05:01:20.063902+00:00"
+  },
+  {
+   "id": "s9d70615149fd129b",
+   "tipo": "modello",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 12",
+   "titolo": "Il modello RECAP per le scelte complesse",
+   "testo": "Il modello RECAP (Record, Evaluate, Compare Alternative Prices) serve a rendere trasparenti e comprensibili i costi nascosti e le reali implicazioni di contratti complessi, finanziamenti o prodotti di investimento strutturati, aiutando il cliente a vedere oltre la superficie.\n\nNella consulenza patrimoniale di alto livello, applicare questo modello significa smontare un prodotto finanziario opaco mostrando nero su bianco i costi di transazione, le commissioni di gestione e le performance storiche nette rispetto a un benchmark trasparente. Trasformare l'opacità in dati comparabili elimina le asimmetrie informative e guida la famiglia verso decisioni basate sul valore reale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T05:01:20.063902+00:00"
+  },
+  {
+   "id": "sbdf8206abda288a3",
+   "tipo": "idea",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 1",
+   "titolo": "La negoziazione basata sui meriti puri",
+   "testo": "Fisher e Ury spiegano che la trattativa tradizionale basata sulla durezza o sulla morbidezza fallisce sempre: la prima distrugge le relazioni, la seconda sacrifica i risultati. L'alternativa è la negoziazione fondata sui principi, in cui si affronta il merito della questione con fermezza sui criteri e totale rispetto per le persone coinvolte.\n\nQuando si negozia il passaggio generazionale di un'azienda di famiglia o la divisione di un grande patrimonio immobiliare tra eredi, le posizioni rigide creano faide decennali. Adottare il negoziato basato sui meriti significa cercare standard di equità oggettivi, perizie terze e criteri di mercato, eliminando la percezione di favoritismi e salvaguardando al contempo i legami familiari e la continuità del business.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T05:01:20.063902+00:00"
+  },
+  {
+   "id": "sb0336e28a1fe2b36",
+   "tipo": "idea",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 7",
+   "titolo": "Decentralizzare il comando per vincere il caos",
+   "testo": "Gli autori dimostrano che in situazioni di forte stress operativo e di pressione estrema, il leader non può controllare ogni singolo dettaglio e micro-gestire ogni mossa del team. La soluzione è la decentralizzazione del comando: ogni collaboratore deve comprendere perfettamente la missione strategica generale e possedere l'autorità di agire in autonomia per adattarsi alle mutevoli condizioni sul campo.\n\nAll'interno di un family office o di una struttura di wealth management, la micro-gestione del fondatore paralizza i collaboratori e crea dipendenza totale. Stabilire confini chiari di intenti, linee guida valoriali inequivocabili e dare piena autonomia operativa ai singoli professionisti sui tavoli di trattativa genera velocità, reattività e un senso di appartenenza radicale ai risultati del gruppo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-10T05:01:20.063902+00:00"
   }
  ],
  "shorts": [
