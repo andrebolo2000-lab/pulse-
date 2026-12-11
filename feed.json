@@ -8387,23 +8387,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0765,
-   "ch": -0.93
+   "v": 1.0771,
+   "ch": -1.11
   },
   {
    "n": "Oro $/oz",
-   "v": 3705.4,
-   "ch": -2.54
+   "v": 3686.2,
+   "ch": -3.04
   },
   {
    "n": "Petrolio Brent",
-   "v": 89.59,
-   "ch": -0.12
+   "v": 89.35,
+   "ch": -0.39
   },
   {
    "n": "Bitcoin $",
-   "v": 46893.02,
-   "ch": -7.0
+   "v": 46848.28,
+   "ch": -7.08
   },
   {
    "n": "T-Note 10a",
@@ -8411,16 +8411,17 @@
    "ch": -0.16
   }
  ],
- "updated": "2026-12-10T23:01:23.087186+00:00",
+ "updated": "2026-12-11T00:01:24.069602+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 965))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 978))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 978))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 978))",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -21906,6 +21907,188 @@
    "citazione": "Chi sa tacere e dissimulare le cose che non vuole si sappiano, è savio; e chi sa coprire i disegni suoi con le parole, comanda quasi a gli altri.",
    "passi": [],
    "time": "2026-12-10T14:01:23.390039+00:00"
+  },
+  {
+   "id": "s7b312372fdc84e14",
+   "tipo": "modello",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "La rivalutazione degli ostacoli come carburante",
+   "testo": "Chi possiede una mentalità di crescita non vede la difficoltà come un segnale di incompetenza o come un blocco definitivo, ma come l'unità di misura fondamentale dell'apprendimento. Quando un investimento fallisce o una trattativa complessa si arena, il cervello orientato alla crescita sposta immediatamente l'attenzione dal risultato immediato al processo di acquisizione di nuove competenze.\n\nNel contesto dei family office e della gestione patrimoniale, applicare questo modello significa smettere di proteggere la reputazione aziendale da ogni minima sbavatura e iniziare a trattare le inefficienze operative come dati preziosi per affinare i processi decisionali. L'errore non delegittima il professionista, ma costituisce il test più severo per misurare la robustezza della sua strategia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "sb7ec15a2af47b649",
+   "tipo": "schema",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Sezione Ricchezza",
+   "titolo": "Le quattro leve della scalabilità economica",
+   "testo": "Naval Ravikant individua nella leva il fattore discriminante tra chi lavora per vivere e chi genera ricchezza slegata dal tempo impiegato. Ecco i quattro vettori fondamentali per moltiplicare i risultati.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Lavoro altrui d'ufficio e gestione del team diretto",
+     "d": ""
+    },
+    {
+     "t": "Capitale finanziario e allocazione strategica delle risorse",
+     "d": ""
+    },
+    {
+     "t": "Codice informatico e software replicabili a costo zero",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "s0b86f3704cebbb9e",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 25",
+   "titolo": "La fortuna come fiume in piena",
+   "testo": "Machiavelli paragona la fortuna a uno di quei fiumi rovinosi che, quando s'irano, allagano i piani e abbattono alberi ed edifici. La grandezza del principe saggio consiste nel costruire ripari e argini durante i periodi di bonaccia, così che, quando la piena arriva, le acque siano incanalate o almeno la loro furia non sia del tutto incontrollata. Nella gestione dei patrimoni complessi, questa metafora descrive perfettamente la necessità di costruire strutture di protezione e liquidità strategica prima che si scatenino le crisi di mercato.",
+   "citazione": "Io giudico bene questo che la fortuna sia arbitra della metà delle azioni nostre, ma che etiam lei ne lasci governare l'altra metà, o presso, da noi.",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "s783d70f81eb27622",
+   "tipo": "idea",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "La profondità cognitiva come vantaggio competitivo",
+   "testo": "Nel mercato attuale, la capacità di eseguire lavori cognitivi complessi e privi di distrazioni sta diventando una merce estremamente rara, e per questa ragione economicamente molto premiata. La maggioranza dei professionisti opera in uno stato di frammentazione perenne, saltando tra email, riunioni e chat, producendo un volume di lavoro superficiale che chiunque può replicare facilmente.\n\nChi invece sviluppa la capacità di entrare in stati di concentrazione profonda per ore riesce a risolvere problemi complessi, strutturare operazioni finanziarie sofisticate e apprendere nuove discipline a una velocità inarrivabile per i concorrenti. La profondità non è una preferenza estetica o un lusso, ma l'unico vero motore di valore economico netto nell'economia della conoscenza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "s38bfaa7870bf8c82",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Parte Seconda",
+   "titolo": "L'illusione di validità nei mercati finanziari",
+   "testo": "L'illusione di validità descrive la nostra tendenza a nutrire una fiducia soggettiva immotivata nella qualità delle nostre previsioni, specialmente quando le informazioni su cui ci basiamo formano una storia coerente e priva di contraddizioni interne. Il cervello umano adora la coerenza narrativa e tende a ignorare i segnali di incertezza e casualità che smentiscono le nostre analisi.\n\nNel settore degli investimenti e della gestione patrimoniale, questo bias spinge analisti e gestori a sovrastimare la propria capacità di prevedere i movimenti di breve termine dei mercati solo perché la loro tesi teorica appare elegante e ben argomentata. Per difendersi occorre sottoporre costantemente le proprie tesi a rigorosi stress test basati sui dati storici e sulla falsificabilità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "saba766322cccdb88",
+   "tipo": "idea",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 15",
+   "titolo": "L'arte di non essere costantemente buono",
+   "testo": "Machiavelli osserva che un governante che desideri mantenere il potere in un mondo complesso non può seguire ciecamente precetti morali astratti in ogni circostanza. Poiché gli uomini non sono universalmente buoni e tendono a venir meno alla parola data quando conviene loro, chi detiene la responsabilità suprema deve conoscere la tecnica per entrare nel male all'occorrenza, spinto dalla necessità di preservare lo Stato.\n\nApplicato alle trattative straordinarie e alla protezione dei grandi patrimoni familiari, questo principio ricorda che la naivety etica o il sentimentalismo nelle decisioni strategiche espongono l'intero gruppo a perdite catastrofiche. La vera responsabilità richiede di saper bilanciare la rettitudine di fondo con il pragmatismo spietato quando la sopravvivenza o la stabilità sono in gioco.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "s737264d8f331b38f",
+   "tipo": "bias",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 2",
+   "titolo": "La riluttanza ad ammettere il dubbio decisionale",
+   "testo": "Annie Duke spiega come la società consideri erroneamente il dire 'non lo so' o 'ho dei dubbi' come un segno di debolezza o incompetenza. Nei contesti professionali e finanziari, invece, esprimere incertezza è il primo indicatore di una mente calibrata, capace di valutare correttamente le probabilità anziché rifugiarsi in false certezze. Riconoscere il dubbio permette di aggiornare le proprie credenze in base ai nuovi dati.\n\nPer applicare questo principio nella gestione di un patrimonio o nella guida di un'azienda, bisogna premiare i collaboratori e i gestori non per la sicurezza con cui fanno previsioni, ma per la qualità e l'onestà con cui mappano i diversi scenari di rischio. Chi si mostra sempre sicuro di sé sta quasi certamente ignorando la complessità del mercato e le variabili nascoste.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "seade4840add8bf16",
+   "tipo": "modello",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 7",
+   "titolo": "Il modello di valutazione basato sul valore attuale",
+   "testo": "Burton Malkiel ricorda che il valore fondamentale di qualsiasi attività finanziaria, che si tratti di un'azione o di un intero portafoglio immobiliare, è dato unicamente dai flussi di cassa futuri attesi, scontati a un tasso di interesse adeguato al rischio. Qualsiasi prezzo pagato al di sopra di questo valore intrinseco si fonda sulla speranza di trovare un acquirente futuro disposto a pagare di più, entrando nel regno della speculazione pura.\n\nQuesto modello deve guidare ogni scelta di investimento a lungo termine, evitando di farsi sedurre dalle mode tecnologiche o dalle valutazioni stellari prive di utili sottostanti. Quando si analizza un'azienda per il family office, la domanda centrale non è quanto il mercato la apprezzi oggi, ma quanta liquidità distribuirà ai soci nei prossimi dieci anni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "s17b2c833701b39d6",
+   "tipo": "idea",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera agli azionisti 1989",
+   "titolo": "La gestione fiscale come componente del rendimento",
+   "testo": "Warren Buffett sottolinea ripetutamente come la tassazione rappresenti uno dei costi occulti più pesanti per il rendimento a lungo termine di un investitore. Muovere continuamente il capitale da un'idea all'altra genera plusvalenze realizzate che azzerano la potenza dell'interesse composto, regalando allo Stato una fetta importante di un capitale che avrebbe potuto continuare a lavorare.\n\nNella pianificazione patrimoniale avanzata, la scelta di mantenere un portafoglio a bassa rotazione non è solo una strategia di investimento prudente, ma una formidabile leva di efficienza fiscale. Differire il pagamento delle tasse permette al capitale lordo di continuare a generare valore, superando nel lungo periodo qualsiasi performance ottenuta tramite il trading attivo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "sf785e5868218f76f",
+   "tipo": "idea",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Sezione Ricchezza",
+   "titolo": "I quattro fattori della leva economica moderna",
+   "testo": "Naval Ravikant spiega che la ricchezza moderna richiede l'uso combinato di quattro leve fondamentali per dis accoppiare i risultati dal tempo dedicato. Senza leva, ogni sforzo rimane limitato alle ore della giornata.\n\nEcco le quattro leve descritte da Naval per scalare il proprio impatto economico:",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "s0945c008ddc4c515",
+   "tipo": "modello",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 4",
+   "titolo": "La capitalizzazione dei dividendi e della crescita reale",
+   "testo": "John Bogle dimostra che nel lungo termine il rendimento del mercato azionario è guidato da due soli fattori reali: il rendimento da dividendo iniziale e la crescita degli utili aziendali. Qualsiasi variazione legata alla speculazione o alle fluttuazioni del multiplo prezzo-utili tende a tendere verso lo zero in un orizzonte temporale esteso, riducendosi a puro rumore di fondo.\n\nQuesto modello ricorda agli investitori di concentrarsi sui fondamentali economici delle aziende piuttosto che sulle previsioni macroeconomiche o sui cicli borsistici. Un portafoglio costruito su indici globali a bassissimo costo cattura esattamente la crescita reale dell'economia mondiale, senza bisogno di prevedere quale settore supererà gli altri.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "s519ba072bee13d90",
+   "tipo": "domanda",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 1",
+   "titolo": "Sto valutando la bontà della scelta o il favore della sorte?",
+   "testo": "Quando un investimento o una decisione strategica porta a un risultato eccellente, ci lasciamo immediatamente sedurre dal bias del risultato, convincendoci di aver agito con perfezione. Questa domanda d'oro ti costringe a fermarti per analizzare il processo logico seguito, verificando se il successo sia derivato da un metodo solido o da una semplice botta di fortuna che non si ripeterà.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
+  },
+  {
+   "id": "sdf7b14dc24e801ef",
+   "tipo": "bias",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 3",
+   "titolo": "La fallacia della profezia che si autoavvera nei trend",
+   "testo": "Malkiel analizza come molti investitori si precipitino ad acquistare determinati asset semplicemente perché il prezzo sta salendo vertiginosamente, creando una domanda artificiale che alimenta ulteriormente il rialzo. Questo meccanismo genera bolle speculative cicliche in cui la convinzione collettiva sostituisce completamente il valore economico reale, fino al momento inevitabile del crollo.\n\nPer difendersi da questo inganno cognitivo, bisogna mantenere una rigida disciplina di allocazione degli asset e non inseguire mai il mercato negli ultimi metri della sua corsa. Quando tutti parlano entusiasticamente di un investimento al tavolino del bar o sui giornali generalisti, il rischio di trovarsi di fronte a una bolla speculativa alimentata dalla psicologia delle folle è massimo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T00:01:24.069602+00:00"
   }
  ],
  "shorts": [
