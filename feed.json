@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "da2468097e688c64",
+   "t": "mercati",
+   "time": "2026-12-11T09:12:42+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-tonfo-delleuropa-con-la-pressione-sui-tecnologici-milano-28_a168e8ee-12ea-4ce8-ab19-9ea0f114be1e.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-tonfo-delleuropa-con-la-pressione-sui-tecnologici-milano-28_a168e8ee-12ea-4ce8-ab19-9ea0f114be1e.html"
+    }
+   ],
+   "big": "-2,8%",
+   "kick": "Tonfo delle Borse europee",
+   "title": "Crollo delle Borse europee e di Milano: pesa l'avversione al rischio globale",
+   "punti": [
+    "Milano cede il 2,8% e Francoforte perde il 2,3% sui listini europei.",
+    "Le vendite colpiscono in particolare i titoli tecnologici e dei semiconduttori.",
+    "Lo spread Btp-Bund si allarga a 104 punti con il rendimento al 4,16%."
+   ],
+   "sunto": "Pesante ondata di vendite sui mercati azionari europei, spinti ai livelli più bassi delle ultime due settimane a causa delle crescenti difficoltà di finanziamento legate alle infrastrutture per l'intelligenza artificiale. L'ondata di avversione al rischio, partita da New York e passata per l'Asia, ha colpito duramente i colossi della tecnologia e dei semiconduttori in Europa.\n\nNel dettaglio, Francoforte lascia sul terreno il 2,3%, Milano chiude in calo del 2,8%, mentre Parigi e Madrid cedono l'1,8% e Londra l'1,6%. In calo anche petrolio, gas, euro e bitcoin. Sul fronte obbligazionario, lo spread tra Btp e Bund si allarga a 104 punti base, con il rendimento del decennale italiano che sale al 4,16 per cento.",
+   "cosa": "Pesante ondata di vendite sui mercati azionari europei, spinti ai livelli più bassi delle ultime due settimane a causa delle crescenti difficoltà di finanziamento legate alle infrastrutture per l'intelligenza artificiale. L'ondata di avversione al rischio, partita da New York e passata per l'Asia, ha colpito duramente i colossi della tecnologia e dei semiconduttori in Europa.",
+   "perche": "",
+   "concetto": {
+    "termine": "Spread Btp-Bund economico finanziario Borsa Italia",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Borsa: tonfo dell'Europa con la pressione sui tecnologici, Milano -2,8%",
+   "ai": true
+  },
+  {
    "id": "e8b2b3ae2902a5f4",
    "t": "macro",
    "time": "2026-12-11T09:00:24+00:00",
@@ -7936,46 +7972,6 @@
    "cap": "",
    "orig_title": "Ecobonus 2027, così la Manovra penalizza anche i cantieri già aperti",
    "ai": true
-  },
-  {
-   "id": "dd673ee0f78ef41b",
-   "t": "mondo",
-   "time": "2026-12-09T10:14:24+00:00",
-   "tier": "testata",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
-   "conferme": [
-    "Financial Times"
-   ],
-   "links": [
-    {
-     "s": "Financial Times",
-     "u": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1"
-    },
-    {
-     "s": "Financial Times",
-     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2N2YUd4M1NyODdrUFNCai1ySkZCaE9KU1ZWNDRWM3hZNThGYXVrRGtSV1VNOGh2SE1jMzhyUG1mWEpDZjZzejZqMEtibmxZVTRGMmNjXzJLZkE0dGY1Q2kwRWF4NmRJSzR4N1lScGs5MG9yaGZaeGJ4VElPSnRMUm9uaWc?oc=5"
-    }
-   ],
-   "big": "HK",
-   "kick": "Tax cuts Hong Kong",
-   "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
-   "punti": [
-    "Hong Kong ha approvato nuove e significative riduzioni fiscali dedicate ai gestori di fondi.",
-    "Le esenzioni mirano a rendere il regime fiscale della città tra i più competitivi a livello globale.",
-    "La misura punta ad attrarre nuovi capitali e operatori finanziari nel centro asiatico."
-   ],
-   "sunto": "Il governo di Hong Kong ha approvato un pacchetto di tagli fiscali definiti di portata epocale per il settore della gestione patrimoniale e dei fondi di investimento.\n\nLe nuove esenzioni fiscali posizionano il sistema di prelievo della città asiatica tra i più bassi e competitivi a livello globale. L'iniziativa strategica ha l'obiettivo dichiarato di rafforzare l'attrattività di Hong Kong come hub finanziario internazionale, incentivando i gestori globali di asset ad allocare risorse e stabilire strutture operative nella regione amministrativa speciale.",
-   "cosa": "Il governo di Hong Kong ha approvato un pacchetto di tagli fiscali definiti di portata epocale per il settore della gestione patrimoniale e dei fondi di investimento.",
-   "perche": "",
-   "concetto": {
-    "termine": "Hub finanziario:",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8359,13 +8355,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48579.59,
-   "ch": -2.43
+   "v": 48437.51,
+   "ch": -2.71
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5982.91,
-   "ch": -2.26
+   "v": 5971.45,
+   "ch": -2.44
   },
   {
    "n": "S&P 500",
@@ -8379,23 +8375,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0839,
-   "ch": -0.49
+   "v": 1.0845,
+   "ch": -0.43
   },
   {
    "n": "Oro $/oz",
-   "v": 3733.9,
-   "ch": -0.32
+   "v": 3751.6,
+   "ch": 0.15
   },
   {
    "n": "Petrolio Brent",
-   "v": 84.43,
-   "ch": -6.38
+   "v": 84.28,
+   "ch": -6.54
   },
   {
    "n": "Bitcoin $",
-   "v": 46371.54,
-   "ch": -1.08
+   "v": 46910.52,
+   "ch": 0.07
   },
   {
    "n": "T-Note 10a",
@@ -8403,17 +8399,19 @@
    "ch": -0.16
   }
  ],
- "updated": "2026-12-11T09:01:22.220911+00:00",
+ "updated": "2026-12-11T10:01:15.964764+00:00",
  "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.8-flash: 503, riprovo",
-  "AI ok con gemini-3.8-flash",
-  "gemini-3.8-flash: 503, riprovo",
-  "AI ok con gemini-3.8-flash",
-  "AI ok con gemini-3.8-flash"
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8425,6 +8423,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "cf9934d70892d58c3",
+   "cat": "marketing",
+   "kind": "articolo",
+   "creator": "Seth Godin",
+   "lingua": "en",
+   "url": "https://seths.blog/2026/12/wants-and-needs-2/",
+   "vid": null,
+   "audio": null,
+   "thumb": null,
+   "durata": null,
+   "time": "2026-12-11T10:03:00+00:00",
+   "titolo": "Bisogni e desideri: distinguere la sopravvivenza dalle ambizioni",
+   "orig": "Wants and needs",
+   "idea": "I bisogni biologici non sono negoziabili, mentre i desideri sociali guidano le nostre ambizioni e consumi.",
+   "sunto": "L'articolo analizza la linea di demarcazione tra i bisogni fondamentali per la sopravvivenza, come l'aria, l'acqua, il cibo, la salute e un riparo, e i desideri dettati da dinamiche sociali, come l'esigenza di impressionare il vicinato. Vengono presentati lungo uno spettro continuo dove i primi derivano direttamente dal sistema nervoso autonomo e sono indiscutibili, mentre i secondi rappresentano proiezioni psicologiche e relazionali complesse.\n\nQuesta distinzione risulta particolarmente rilevante nella gestione delle risorse personali e familiari, aiutando a separare le priorità essenziali dalle spese voluttuarie guidate dallo status symbol o dalle pressioni esterne.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
   {
    "id": "cc801ffde0c4527a4",
    "cat": "finanza",
@@ -23800,9 +23817,139 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-11T09:01:22.220911+00:00"
+  },
+  {
+   "id": "sa37d2716eed91d2c",
+   "tipo": "schema",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "La governance dei beni intangibili di famiglia",
+   "testo": "Charles W. Collier evidenzia che la vera ricchezza non risiede solo nei conti titoli o nel real estate, ma nella trasmissione strutturata del capitale umano e sociale. Per evitare che la terza generazione sperperi il patrimonio, occorre adottare un processo formale di allineamento valoriale che preceda ogni distribuzione finanziaria.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Censimento dei valori storici della dinastia fondatrice e",
+     "d": ""
+    },
+    {
+     "t": "2. Creazione di spazi di dialogo strutturato in cui la secon",
+     "d": ""
+    },
+    {
+     "t": "3. Definizione di un consiglio di famiglia con regole di ing",
+     "d": ""
+    },
+    {
+     "t": "4. Valutazione periodica del grado di coesione interna e del",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-11T10:01:15.964764+00:00"
+  },
+  {
+   "id": "s1ecfc9fa7814573c",
+   "tipo": "bias",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il miraggio della produttività basata sulla reattività",
+   "testo": "Nel mondo del wealth management e della gestione aziendale complessa, esiste un errore di fondo: confondere il rispondere prontamente a ogni email o messaggio con l'essere strategicamente produttivi. Questo comportamento crea un ciclo di dopamina che gratifica l'ego ma azzera la capacità di elaborare analisi finanziarie complesse o strategie di lungo periodo. L'illusione di lavorare intensamente copre la realtà di una totale assenza di profondità cognitiva.\n\nPer difendersi da questo bias, occorre istituire barriere invalicabili nei momenti chiave della giornata, bloccando periodi di due o tre ore totalmente offline. Nel lavoro con i grandi patrimoni, la qualità delle decisioni dipende direttamente dalla capacità di isolarsi dal rumore di fondo dei mercati e delle emergenze quotidiane, concentrandosi esclusivamente sulle variabili strutturali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T10:01:15.964764+00:00"
+  },
+  {
+   "id": "s9947a61fa331533f",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Saggio I",
+   "titolo": "L'invidia è ignoranza, l'imitazione è un suicidio",
+   "testo": "Ralph Waldo Emerson ammonisce che ogni tentativo di copiare le strategie altrui, in campo professionale o personale, rappresenta la negazione del proprio potenziale unico. Nel contesto degli investimenti e della direzione aziendale, inseguire il consenso della maggioranza o replicare ciecamente le mosse dei concorrenti porta inevitabilmente alla mediocrità.",
+   "citazione": "L'invidia è ignoranza, l'imitazione è un suicidio; deve accettarsi nel bene e nel male come sua parte.",
+   "passi": [],
+   "time": "2026-12-11T10:01:15.964764+00:00"
+  },
+  {
+   "id": "sa47648e843f12508",
+   "tipo": "modello",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "Il ciclo di reazione al fallimento strategico",
+   "testo": "Carol Dweck dimostra che la differenza tra leader di successo e leader mediocri risiede nel modello con cui interpretano gli errori. Chi possiede una mentalità fissa vive il fallimento di un investimento o di un'acquisizione come una sentenza definitiva sulla propria intelligenza, innescando meccanismi di negazione, ricerca di capri espiatori o totale immobilismo futuro. Il modello della crescita impone invece di considerare l'errore come un dato grezzo da analizzare senza filtri emotivi.\n\nApplicare questo modello a una trattativa fallita o a un portafoglio in perdita significa dissezionare metodicamente le variabili che non hanno funzionato, separando la responsabilità personale dalle contingenze di mercato. Invece di proteggere la propria reputazione dichiarandosi infallibili, il professionista ad alto livello usa l'insuccesso per aggiornare i propri algoritmi decisionali, trasformando la crisi in un vantaggio competitivo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T10:01:15.964764+00:00"
+  },
+  {
+   "id": "s9e7d0c32033a8360",
+   "tipo": "idea",
+   "libro": "Range",
+   "autore": "David Epstein",
+   "tema": "crescita",
+   "rif": "Capitolo 5",
+   "titolo": "Il potere della transdisciplinarità nei mercati volatili",
+   "testo": "David Epstein dimostra che nei contesti complessi, imprevedibili e caratterizzati da informazioni incomplete, iper-specializzarsi troppo presto costituisce un grave limite cognitivo. Chi si isola nel proprio orticello disciplinare sviluppa una pericolosa cecità di fronte ai cambiamenti sistemici, interpretando qualsiasi segnale esterno attraverso un unico schema mentale preconfezionato. Al contrario, i generalisti con un'ampia gamma di interessi e competenze riescono a collegare domini apparentemente distanti tra loro, individuando correlazioni nascoste che sfuggono agli esperti di settore.\n\nNel governo dei patrimoni complessi o nella direzione di grandi organizzazioni, questa capacità di spaziare tra economia, storia, psicologia e tecnologia permette di anticipare i cigni neri e di cogliere opportunità di investimento che richiedono una visione olistica. Integrare letture ed esperienze lontane dal proprio core business non è un lusso intellettuale, ma un requisito fondamentale per mantenere il vantaggio strategico.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T10:01:15.964764+00:00"
+  },
+  {
+   "id": "sb7a91de226b5f5d7",
+   "tipo": "domanda",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 6",
+   "titolo": "Stai preparando i tuoi figli a gestire il peso del privilegio?",
+   "testo": "Charles W. Collier pone l'accento sul fatto che trasferire grandi capitali senza fornire ai discendenti gli strumenti emotivi e intellettuali per gestirli equivale a consegnare un'arma carica a un minore. Quali responsabilità concrete stiamo assegnando oggi ai nostri eredi per far sì che sviluppino un'autentica autonomia finanziaria e morale?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T10:01:15.964764+00:00"
+  },
+  {
+   "id": "sbba6061912ad0e67",
+   "tipo": "modello",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello ritmico per la sostenibilità del lavoro profondo",
+   "testo": "Cal Newport riconosce che adottare uno stile di vita totalmente monastico o ascetico è impossibile per chi ricopre ruoli di vertice, gestisce clienti istituzionali o coordina famiglie imprenditoriali. Per rendere la concentrazione profonda una pratica quotidiana senza bloccare le attività operative, propone il modello ritmico: consiste nel trasformare il lavoro profondo in un'abitudine fissa, inserendo slot orari rigorosi e immutabili all'interno della routine giornaliera.\n\nPer applicare questo modello, si sceglie una fascia oraria specifica, ad esempio dalle 7:00 alle 9:00 del mattino, in cui dedicarsi esclusivamente a dossier complessi, pianificazione strategica o scrittura analitica, prima che si accendano i canali di comunicazione. La regolarità del ritmo batte l'intensità occasionale, permettendo di accumulare centinaia di ore di vero valore cognitivo all'anno senza sacrificare le relazioni o la gestione corrente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T10:01:15.964764+00:00"
+  },
+  {
+   "id": "s52b385db069906ce",
+   "tipo": "idea",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Saggio II",
+   "titolo": "La forza di un'idea che sfida il consenso comune",
+   "testo": "Ralph Waldo Emerson sostiene che il momento più alto della maturità intellettuale si raggiunge quando si smette di cercare l'approvazione della folla e si ha il coraggio di seguire la propria bussola interiore, anche a costo di apparire incompresi o eccentrici. Nella gestione di investimenti patrimoniali rilevanti, le decisioni che generano valore straordinario sono quasi sempre contrarian, cioè prese contro il sentiment prevalente del mercato e dei salotti buoni.\n\nLa vera indipendenza economica e intellettuale richiede di accettare l'isolamento temporaneo come naturale conseguenza di una visione lungimirante. Chi dipende dal giudizio altrui per sentirsi sicuro finirà sempre per scodinzolare dietro alle mode del momento, perdendo il controllo del proprio destino professionale e finanziario.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-11T10:01:15.964764+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "y0ORayE3n4-4",
+   "vid": "0ORayE3n4-4",
+   "creator": "Rick DuFer",
+   "cat": "psicologia",
+   "lingua": "it",
+   "title": "La Storia della Filosofia parla proprio di TE e delle TUE SCELTE #rickdufer #storiadellafilosofia",
+   "time": "2026-12-11T09:15:57+00:00"
+  },
   {
    "id": "yXqowJLTkHwk",
    "vid": "XqowJLTkHwk",
@@ -24441,15 +24588,6 @@
    "lingua": "en",
    "title": "OPINIONS ARE CONCEPTS. IF THEY ARE STRONGLY LINKED TO YOUR EGO, YOU WILL BE EASILY OFFENDED.",
    "time": "2026-11-27T14:00:10+00:00"
-  },
-  {
-   "id": "y9EO0-551HWk",
-   "vid": "9EO0-551HWk",
-   "creator": "Rick DuFer",
-   "cat": "psicologia",
-   "lingua": "it",
-   "title": "ULTIME ORE e poi questo libro PER TUTTI sarà PER NESSUNO! #rickdufer #dailycogito",
-   "time": "2026-11-27T09:55:11+00:00"
   }
  ]
 }
