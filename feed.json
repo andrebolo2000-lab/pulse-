@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "bb8faa8079bb1e87",
+   "t": "mercati",
+   "time": "2026-12-11T02:32:32.931658+00:00",
+   "tier": "testata",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
+   "conferme": [
+    "Nikkei Asia"
+   ],
+   "links": [
+    {
+     "s": "Nikkei Asia",
+     "u": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns"
+    }
+   ],
+   "big": "Sell-off",
+   "kick": "Borse asiatiche in flessione",
+   "title": "Borse asiatiche in flessione su timori Fed e frenata data center AI",
+   "punti": [
+    "Azioni legate all'AI in forte calo a Tokyo e Seul dopo la chiusura negativa di Wall Street",
+    "Pesa lo stop temporaneo di Nscale alla costruzione di un data center in West Virginia",
+    "Mercati allarmati dalle aspettative di ulteriori rialzi dei tassi da parte della Fed"
+   ],
+   "sunto": "I mercati azionari asiatici, in particolare i listini di Giappone e Corea del Sud, hanno registrato una forte ondata di vendite con pesanti ribassi nei titoli del comparto tecnologico e dei semiconduttori collegati all'intelligenza artificiale.\n\nA innescare le vendite concorrono due elementi: da un lato la flessione dei titoli tecnologici a Wall Street dovuta alle attese di una politica monetaria restrittiva della Federal Reserve, dall'altro le crescenti perplessita operative sulla sostenibilita dello sviluppo infrastrutturale.\n\nIn particolare, la decisione del fornitore britannico di neocloud Nscale di interrompere temporaneamente i lavori per un impianto in West Virginia ha alimentato dubbi diffusi sulla redditivita immediata e sulla continuita degli investimenti nell'hardware per l'AI.",
+   "cosa": "I mercati azionari asiatici, in particolare i listini di Giappone e Corea del Sud, hanno registrato una forte ondata di vendite con pesanti ribassi nei titoli del comparto tecnologico e dei semiconduttori collegati all'intelligenza artificiale.",
+   "perche": "",
+   "concetto": {
+    "termine": "Sell-off tecnologico e politica monetaria hawkish ",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Asian stocks, currencies fall amid Fed hawkishness, AI concerns",
+   "ai": true
+  },
+  {
    "id": "20f569c902bdb584",
    "t": "macro",
    "time": "2026-12-11T02:01:14.336956+00:00",
@@ -7953,42 +7989,6 @@
    "cap": "",
    "orig_title": "Samsung acquisisce Modexus Solutions per $14,5 miliardi nel settore AI cooling",
    "ai": true
-  },
-  {
-   "id": "67caa3918686c8f9",
-   "t": "mercati",
-   "time": "2026-12-08T23:17:38+00:00",
-   "tier": "esperto",
-   "src": "JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSlhqbk5JNm1melNvSkRESVBxbEgxd0RTUzVhY0dVeWpGdHFGVTVhVjFKcE04OWFWdk45UHVFVWpwaEplNUtvOUVhM2k1UkMxMzgyZDBBd2wwcFRXeTkxUUJwSHNHek93NmFSNXh6M0RYUy1SSUdZa0RWbHpQX2lKcWk2M2NaSXNQdDhYeHZiazNfby1FTEZjQmlKbWY2Zw?oc=5",
-   "conferme": [
-    "JournalArta"
-   ],
-   "links": [
-    {
-     "s": "JournalArta",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSlhqbk5JNm1melNvSkRESVBxbEgxd0RTUzVhY0dVeWpGdHFGVTVhVjFKcE04OWFWdk45UHVFVWpwaEplNUtvOUVhM2k1UkMxMzgyZDBBd2wwcFRXeTkxUUJwSHNHek93NmFSNXh6M0RYUy1SSUdZa0RWbHpQX2lKcWk2M2NaSXNQdDhYeHZiazNfby1FTEZjQmlKbWY2Zw?oc=5"
-    }
-   ],
-   "big": "$555 Mld",
-   "kick": "Afflussi netti in ETF a novembre",
-   "title": "Secondo BlackRock la raccolta di ETF raggiunge 555 miliardi di dollari fino a novembre",
-   "punti": [
-    "Secondo i dati comunicati da BlackRock gli ETF hanno registrato 555 miliardi di afflussi",
-    "I flussi positivi coprono l'intero andamento annuale fino al mese di novembre",
-    "La domanda di strumenti indicizzati riflette il consolidamento delle strategie passive"
-   ],
-   "sunto": "Secondo quanto reso noto da BlackRock, il comparto degli exchange-traded fund ha registrato afflussi netti complessivi pari a 555 miliardi di dollari da inizio anno fino al termine di novembre. Il dato evidenzia la costante preferenza accordata dagli investitori istituzionali e privati a veicoli d'investimento liquidi e a basso costo per l'allocazione del capitale sui mercati internazionali.",
-   "cosa": "Secondo quanto reso noto da BlackRock, il comparto degli exchange-traded fund ha registrato afflussi netti complessivi pari a 555 miliardi di dollari da inizio anno fino al termine di novembre. Il dato evidenzia la costante preferenza accordata dagli investitori istituzionali e privati a veicoli d'investimento liquidi e a basso costo per l'allocazione del capitale sui mercati internazionali.",
-   "perche": "",
-   "concetto": {
-    "termine": "ETF (Exchange Traded Fund): fondo o Sicav a gestio",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "BlackRock Reports $555 Billion ETF Inflows Through November",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8373,12 +8373,12 @@
   {
    "n": "FTSE MIB",
    "v": 49787.82,
-   "ch": 0.05
+   "ch": -1.32
   },
   {
    "n": "Euro Stoxx 50",
    "v": 6120.96,
-   "ch": -0.86
+   "ch": -1.44
   },
   {
    "n": "S&P 500",
@@ -8392,23 +8392,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0779,
-   "ch": -1.04
+   "v": 1.0777,
+   "ch": -1.06
   },
   {
    "n": "Oro $/oz",
-   "v": 3679.8,
-   "ch": -3.21
+   "v": 3675.0,
+   "ch": -3.34
   },
   {
    "n": "Petrolio Brent",
-   "v": 89.04,
-   "ch": -0.74
+   "v": 88.73,
+   "ch": -1.08
   },
   {
    "n": "Bitcoin $",
-   "v": 46976.21,
-   "ch": -6.83
+   "v": 46964.41,
+   "ch": -6.85
   },
   {
    "n": "T-Note 10a",
@@ -8416,19 +8416,19 @@
    "ch": -0.16
   }
  ],
- "updated": "2026-12-11T02:01:14.336956+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-11T02:32:32.931658+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1398))",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest"
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 8 column 22 (char 379))",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
