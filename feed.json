@@ -1,6 +1,114 @@
 {
  "posts": [
   {
+   "id": "569f924ae073f1e5",
+   "t": "mondo",
+   "time": "2026-12-11T21:49:15+00:00",
+   "tier": "testata",
+   "src": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "conferme": [
+    "BBC Business"
+   ],
+   "links": [
+    {
+     "s": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "big": "$1",
+   "kick": "Stipendio CEO",
+   "title": "Nvidia sotto inchiesta: audizione parlamentare per Jensen Huang e taglio del compenso",
+   "punti": [
+    "Il CEO di Nvidia Jensen Huang ha ammesso gravi errori di giudizio in materia di sicurezza",
+    "Nel mirino dei procuratori USA il transito illecito di chip avanzati verso il mercato cinese",
+    "Compenso di Huang ridotto a 1 dollaro e azienda esposta a potenziali sanzioni governative"
+   ],
+   "sunto": "Il CEO di Nvidia, Jensen Huang, è stato sottoposto a una dura audizione al Congresso degli Stati Uniti in merito a falle nei protocolli di sicurezza nazionale. Huang ha ammesso errori di valutazione legati a una relazione riservata con una dirigente tecnologica sospettata di spionaggio, lasciando dispositivi aziendali non custoditi.\n\nParallelamente, le autorità inquirenti americane contestano l'arrivo illecito di chip avanzati per l'intelligenza artificiale in Cina in violazione delle restrizioni alle esportazioni. A seguito della vicenda, Nvidia ha deliberato la riduzione dello stipendio base del CEO a 1 dollaro e ha avvertito il mercato circa possibili multe federali e procedimenti sanzionatori.",
+   "cosa": "Il CEO di Nvidia, Jensen Huang, è stato sottoposto a una dura audizione al Congresso degli Stati Uniti in merito a falle nei protocolli di sicurezza nazionale. Huang ha ammesso errori di valutazione legati a una relazione riservata con una dirigente tecnologica sospettata di spionaggio, lasciando dispositivi aziendali non custoditi.",
+   "perche": "",
+   "concetto": {
+    "termine": "Clearance di sicurezza governativa (autorizzazione",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "ai": true
+  },
+  {
+   "id": "16aab0f403ec3c59",
+   "t": "macro",
+   "time": "2026-12-11T21:41:00+00:00",
+   "tier": "testata",
+   "src": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+   "conferme": [
+    "MarketWatch"
+   ],
+   "links": [
+    {
+     "s": "MarketWatch",
+     "u": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
+    }
+   ],
+   "big": "< Sett.",
+   "kick": "Rendimento 10y UST",
+   "title": "Treasury decennale: il rendimento scende sotto i minimi di settembre",
+   "punti": [
+    "Rapido calo dei rendimenti del Treasury decennale USA durante il mese di dicembre",
+    "I tassi sul benchmark decennale scendono sotto i livelli di inizio ciclo restrittivo",
+    "Il mercato obbligazionario prezza il picco definitivo dei tassi della Federal Reserve"
+   ],
+   "sunto": "Il rendimento del titolo di Stato decennale statunitense è sceso bruscamente a dicembre, collocandosi su valori inferiori rispetto a quelli registrati a settembre, periodo in cui la Federal Reserve avviò il suo ciclo di rialzo dei tassi d'interesse.\n\nQuesto movimento della curva dei rendimenti riflette un'oscillazione degli operatori tra timori di rallentamento economico e sollievo per il raffreddamento dei prezzi, rafforzando l'ipotesi che i rendimenti obbligazionari abbiano ormai toccato il loro massimo ciclico.",
+   "cosa": "Il rendimento del titolo di Stato decennale statunitense è sceso bruscamente a dicembre, collocandosi su valori inferiori rispetto a quelli registrati a settembre, periodo in cui la Federal Reserve avviò il suo ciclo di rialzo dei tassi d'interesse.",
+   "perche": "",
+   "concetto": {
+    "termine": "Benchmark decennale del Tesoro (titolo governativo",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "ai": true
+  },
+  {
+   "id": "e8e0c96d4ee7a7d3",
+   "t": "legale",
+   "time": "2026-12-11T21:22:27+00:00",
+   "tier": "testata",
+   "src": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "conferme": [
+    "BBC Business"
+   ],
+   "links": [
+    {
+     "s": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "big": "500.000",
+   "kick": "Passeggeri coinvolti",
+   "title": "Cybersecurity: violazione dati presso Ryanair e attacchi a piattaforme finanziarie",
+   "punti": [
+    "Violati i dati anagrafici di 500.000 passeggeri Ryanair tramite il fornitore APEXX",
+    "Coinvolti anche Gumtree, Changi (1,7 milioni di utenti) e la piattaforma Hargreaves Lansdown",
+    "I dati di pagamento non risultano compromessi ma cresce il rischio di frodi mirate"
+   ],
+   "sunto": "Una sequenza di gravi violazioni informatiche ha colpito primarie aziende globali. Ryanair ha confermato che una compromissione presso il fornitore terzo di pagamenti APEXX ha esposto i dati personali di circa mezzo milione di clienti, pur precisando che gli estremi delle carte di credito non sono stati sottratti.\n\nL'ondata di attacchi informatici ha impattato simultaneamente la piattaforma di annunci Gumtree, l'aeroporto Changi di Singapore con 1,7 milioni di utenti violati, Nestlé e il broker di investimenti Hargreaves Lansdown. Quest'ultimo episodio desta particolare preoccupazione per la potenziale esposizione dei profili di clientela private ad alto patrimonio a campagne mirate di frode.",
+   "cosa": "Una sequenza di gravi violazioni informatiche ha colpito primarie aziende globali. Ryanair ha confermato che una compromissione presso il fornitore terzo di pagamenti APEXX ha esposto i dati personali di circa mezzo milione di clienti, pur precisando che gli estremi delle carte di credito non sono stati sottratti.",
+   "perche": "",
+   "concetto": {
+    "termine": "Data breach da fornitore terzo (violazione di sicu",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Ryanair reports data breach, affecting half a million passengers",
+   "ai": true
+  },
+  {
    "id": "7afa642dc37d4f37",
    "t": "fisco",
    "time": "2026-12-11T20:32:44+00:00",
@@ -34,6 +142,78 @@
    "impatto": "alto",
    "cap": "",
    "orig_title": "Manovra 2027: stop allo spalma-crediti Superbonus e proroga per i condoni edilizi",
+   "ai": true
+  },
+  {
+   "id": "56df3a82b6e6baf1",
+   "t": "mercati",
+   "time": "2026-12-11T20:23:49+00:00",
+   "tier": "testata",
+   "src": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1NaQlYwbWhLWmdtaEhCbDR3NURPZ0N0WjJ0Xzk5aGNtOXRtX256SXdRcXpPaThzMmtiNEVQTURqSzY5M01OQUJDTEF4QzRqQUo2Y2JBQlNKY3NwbGtKVHV2RHJQQ3VwcjVoR3Rjanprb3dlMlZmdWRmakZTbzF3bkw1NUY?oc=5",
+   "conferme": [
+    "Financial Times"
+   ],
+   "links": [
+    {
+     "s": "Financial Times",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1NaQlYwbWhLWmdtaEhCbDR3NURPZ0N0WjJ0Xzk5aGNtOXRtX256SXdRcXpPaThzMmtiNEVQTURqSzY5M01OQUJDTEF4QzRqQUo2Y2JBQlNKY3NwbGtKVHV2RHJQQ3VwcjVoR3Rjanprb3dlMlZmdWRmakZTbzF3bkw1NUY?oc=5"
+    }
+   ],
+   "big": "$3,5 mld",
+   "kick": "Valore dell'accordo",
+   "title": "Diritti streaming: Netflix investe 3,5 miliardi di dollari sui Mondiali negli USA",
+   "punti": [
+    "Accordo del valore di almeno 3,5 miliardi di dollari siglato da Netflix per la World Cup",
+    "Il colosso streaming ottiene l'esclusiva per la trasmissione delle partite negli USA",
+    "Confermata l'accelerazione degli operatori digitali nei grandi eventi sportivi in diretta"
+   ],
+   "sunto": "Netflix ha concluso un'intesa dal controvalore minimo stimato in 3,5 miliardi di dollari per assicurarsi i diritti di trasmissione in streaming della Coppa del Mondo di calcio per il mercato statunitense.\n\nL'operazione riflette una netta transizione del settore media e intrattenimento, dove le grandi piattaforme digitali sottraggono quote ai broadcaster tradizionali, impegnando importanti risorse liquide nell'acquisizione di eventi sportivi di massimo rilievo per fidelizzare la base abbonati.",
+   "cosa": "Netflix ha concluso un'intesa dal controvalore minimo stimato in 3,5 miliardi di dollari per assicurarsi i diritti di trasmissione in streaming della Coppa del Mondo di calcio per il mercato statunitense.",
+   "perche": "",
+   "concetto": {
+    "termine": "Diritti di trasmissione esclusivi (concessione con",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
+   "ai": true
+  },
+  {
+   "id": "951b9adda37860d4",
+   "t": "macro",
+   "time": "2026-12-11T20:19:12+00:00",
+   "tier": "testata",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2xQbnFUdS0tUHRtM0ZKTU1jOEdjV0cwTy1lV0xqQ0I1U0xVa3pqSXR0MEZhUXpGUXVDNkYzaVcwNE5ZNEs1Q1FMMEIxRWM4M182a0ZUa1dybmJzSS1zODg2V21ZNGZYb1o2U3pTS0c0eGh0Q3VFTnRLbWo5azZUMnRaQndYUDlCWlJpR201U2t2Q0hnc2NaVjdsLUZ5ZHVrVjAtUjJ0R0dSUUlaU0dHYkZXNWtmUQ?oc=5",
+   "conferme": [
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "s": "Bloomberg",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2xQbnFUdS0tUHRtM0ZKTU1jOEdjV0cwTy1lV0xqQ0I1U0xVa3pqSXR0MEZhUXpGUXVDNkYzaVcwNE5ZNEs1Q1FMMEIxRWM4M182a0ZUa1dybmJzSS1zODg2V21ZNGZYb1o2U3pTS0c0eGh0Q3VFTnRLbWo5azZUMnRaQndYUDlCWlJpR201U2t2Q0hnc2NaVjdsLUZ5ZHVrVjAtUjJ0R0dSUUlaU0dHYkZXNWtmUQ?oc=5"
+    }
+   ],
+   "big": "Acquisti",
+   "kick": "Reserve Management",
+   "title": "Federal Reserve: al via gli acquisti per la gestione delle riserve bancarie",
+   "punti": [
+    "La Fed avvia operazioni di acquisto per il reserve management per la prima volta da agosto",
+    "L'intervento punta a garantire un adeguato livello di liquidità nel sistema interbancario",
+    "Operazione fondamentale per stabilizzare le riserve e il mercato monetario a breve"
+   ],
+   "sunto": "La Federal Reserve ha intrapreso acquisti dedicati alla gestione delle riserve per la prima volta dallo scorso agosto. L'operazione mira a gestire la dimensione e la composizione dell'attivo della banca centrale, assicurando una fornitura sufficiente di riserve nel circuito bancario.\n\nTali manovre tecniche sul mercato monetario sono calibrate per prevenire tensioni sui tassi a breve termine e mantenere il controllo operativo sul corridoio dei tassi di riferimento stabiliti dal comitato di politica monetaria.",
+   "cosa": "La Federal Reserve ha intrapreso acquisti dedicati alla gestione delle riserve per la prima volta dallo scorso agosto. L'operazione mira a gestire la dimensione e la composizione dell'attivo della banca centrale, assicurando una fornitura sufficiente di riserve nel circuito bancario.",
+   "perche": "",
+   "concetto": {
+    "termine": "Reserve Management Purchases (interventi di acquis",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Fed Starts Reserve Management Buying for First Time Since August",
    "ai": true
   },
   {
@@ -253,6 +433,42 @@
    "ai": true
   },
   {
+   "id": "52c620ea541c839d",
+   "t": "mercati",
+   "time": "2026-12-11T19:25:34+00:00",
+   "tier": "testata",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2lhb296bTB3dnBmbTdaMWZCYS0zMnczcUVaNXRpMG01Y1VaN1Jfc1VybzVhMnhNTG15TW5hWDBWMXVyb1l6TjVWYkhrdWtXZjh3SGVwdHBYTDNtX0VBRXlzeTVnSzZvT0R4U3JydmV2anFlVmpIcDAydTg1NGIwN0FTMWQ1NnNIODJidHUxMkQxOGtoUUJ5VEU5OVlBQjVqVm1hMzNmN1lncDUtSmNIQw?oc=5",
+   "conferme": [
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "s": "Bloomberg",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2lhb296bTB3dnBmbTdaMWZCYS0zMnczcUVaNXRpMG01Y1VaN1Jfc1VybzVhMnhNTG15TW5hWDBWMXVyb1l6TjVWYkhrdWtXZjh3SGVwdHBYTDNtX0VBRXlzeTVnSzZvT0R4U3JydmV2anFlVmpIcDAydTg1NGIwN0FTMWQ1NnNIODJidHUxMkQxOGtoUUJ5VEU5OVlBQjVqVm1hMzNmN1lncDUtSmNIQw?oc=5"
+    }
+   ],
+   "big": "Short",
+   "kick": "Posizioni ribassiste",
+   "title": "Private Equity sotto pressione: Chanos dichiara posizioni corte su molteplici operatori",
+   "punti": [
+    "Il noto investitore ribassista Jim Chanos ha aperto posizioni short su molte società di PE",
+    "Le valutazioni degli asset non quotati sono messe in discussione per l'impatto dei tassi alti",
+    "Monito rilevante per l'asset allocation dei family office esposti verso i mercati privati"
+   ],
+   "sunto": "Il noto gestore ribassista Jim Chanos ha reso noto di aver strutturato consistenti posizioni corte contro diverse società operanti nel settore del private equity. La scommessa segnala scetticismo verso la resilienza dei modelli di business e dei bilanci delle case d'investimento quotate.\n\nAl centro delle perplessità degli analisti vi sono i tassi di interesse elevati, che incrementano l'onere del debito delle società in portafoglio e rendono più complesse le uscite remunerative attraverso cessioni o quotazioni in borsa.",
+   "cosa": "Il noto gestore ribassista Jim Chanos ha reso noto di aver strutturato consistenti posizioni corte contro diverse società operanti nel settore del private equity. La scommessa segnala scetticismo verso la resilienza dei modelli di business e dei bilanci delle case d'investimento quotate.",
+   "perche": "",
+   "concetto": {
+    "termine": "Vendita allo scoperto (short selling: operazione f",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Jim Chanos Says He’s Short ‘A Lot of’ Private Equity Companies",
+   "ai": true
+  },
+  {
    "id": "e0a3b22a5791fb8f",
    "t": "macro",
    "time": "2026-12-11T19:04:50+00:00",
@@ -430,6 +646,42 @@
    "impatto": "medio",
    "cap": "",
    "orig_title": "Consultazione sulle disposizioni della Banca d'Italia per l'attuazione della nuova disciplina delle succursali di banche di Stato terzo",
+   "ai": true
+  },
+  {
+   "id": "1a14977cb0789953",
+   "t": "fisco",
+   "time": "2026-12-11T18:33:11+00:00",
+   "tier": "testata",
+   "src": "Fiscomania",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZSVRSUW1ON3psdHlwY0JWc01kMmZkWXhPWXZTdWNKQnVoN002N2ZudVpwM1lCaHlGczlnblJYbHVPdFlKWmRnV3ZuT3JVNmlPLUJ2MmItMzdPTERtM1hpLWc4WS1BQQ?oc=5",
+   "conferme": [
+    "Fiscomania"
+   ],
+   "links": [
+    {
+     "s": "Fiscomania",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZSVRSUW1ON3psdHlwY0JWc01kMmZkWXhPWXZTdWNKQnVoN002N2ZudVpwM1lCaHlGczlnblJYbHVPdFlKWmRnV3ZuT3JVNmlPLUJ2MmItMzdPTERtM1hpLWc4WS1BQQ?oc=5"
+    }
+   ],
+   "big": "200 kW",
+   "kick": "Soglia esenzione",
+   "title": "Superbollo auto: la soglia sale a 200 kW nella Manovra di Bilancio 2027",
+   "punti": [
+    "La Legge di Bilancio innalza a 200 kW la soglia di applicazione del superbollo auto nel 2027",
+    "La modifica alla normativa comporta un risparmio fiscale calcolato fino a 300 euro",
+    "Intervento rilevante per la gestione delle flotte e del patrimonio automobilistico privato"
+   ],
+   "sunto": "Nel testo della Legge di Bilancio per il 2027 è stato inserito un intervento sulla disciplina del superbollo automobilistico. La modifica prevede l'innalzamento della soglia di potenza oltre la quale scatta l'addizionale erariale sulla tassa automobilistica, portandola a 200 kW.\n\nLa revisione dei parametri dell'imposta permetterà ai possessori di veicoli di fascia intermedia di beneficiare di una riduzione del carico fiscale, con risparmi stimati fino a 300 euro per autovettura, ridisegnando l'impatto fiscale sulle vetture di alta gamma.",
+   "cosa": "Nel testo della Legge di Bilancio per il 2027 è stato inserito un intervento sulla disciplina del superbollo automobilistico. La modifica prevede l'innalzamento della soglia di potenza oltre la quale scatta l'addizionale erariale sulla tassa automobilistica, portandola a 200 kW.",
+   "perche": "",
+   "concetto": {
+    "termine": "Superbollo erariale sui veicoli ad alte prestazion",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Superbollo auto 2027: la soglia sale a 200 kW nella Legge di Bilancio, risparmio fino a 300 euro",
    "ai": true
   },
   {
@@ -685,6 +937,42 @@
    "ai": true
   },
   {
+   "id": "454ff90f14a8d980",
+   "t": "mondo",
+   "time": "2026-12-11T16:58:04+00:00",
+   "tier": "testata",
+   "src": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2p2Vi03YmtmSkM2U0V5RGV0ZmU2NVVJQ1lMTzV1R3NNVVlrV041NC1XUGFKMjJyUTdPSFZkdVBpMmNfSS1hUlhmU1o1NXRxR1JFdlRfUW9GaHdCaUxRWUZnd0JyOE1BNWY0eWU2amZma3pzSk14RTI0NG5OVS03MXRLQWU?oc=5",
+   "conferme": [
+    "Financial Times"
+   ],
+   "links": [
+    {
+     "s": "Financial Times",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2p2Vi03YmtmSkM2U0V5RGV0ZmU2NVVJQ1lMTzV1R3NNVVlrV041NC1XUGFKMjJyUTdPSFZkdVBpMmNfSS1hUlhmU1o1NXRxR1JFdlRfUW9GaHdCaUxRWUZnd0JyOE1BNWY0eWU2amZma3pzSk14RTI0NG5OVS03MXRLQWU?oc=5"
+    }
+   ],
+   "big": "$411 mld",
+   "kick": "Budget difesa",
+   "title": "Giappone: piano di spesa militare da 411 miliardi di dollari in cinque anni",
+   "punti": [
+    "Il Giappone incrementerà il budget della difesa nazionale fino a 411 miliardi di dollari",
+    "Il piano quinquennale di riarmo trasforma il tradizionale profilo strategico di Tokyo",
+    "Forte ripercussione geopolitica sugli equilibri dell'area Indo-Pacifica e sulle catene di fornitura"
+   ],
+   "sunto": "Tokyo prepara un imponente piano di potenziamento militare con l'obiettivo di elevare la spesa della difesa a 411 miliardi di dollari nell'arco di un quinquennio. La decisione segna una svolta storica nella politica di sicurezza nazionale del Paese asiatico.\n\nL'incremento degli stanziamenti per la sicurezza riflette le crescenti tensioni geopolitiche regionali e comporterà commesse pluriennali rilevanti per l'industria tecnologica e della difesa, ridefinendo le allocazioni di spesa pubblica a medio termine.",
+   "cosa": "Tokyo prepara un imponente piano di potenziamento militare con l'obiettivo di elevare la spesa della difesa a 411 miliardi di dollari nell'arco di un quinquennio. La decisione segna una svolta storica nella politica di sicurezza nazionale del Paese asiatico.",
+   "perche": "",
+   "concetto": {
+    "termine": "Spesa per la difesa a carattere pluriennale (progr",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Sanae Takaichi to lift Japan’s defence spending to $411bn over five years",
+   "ai": true
+  },
+  {
    "id": "bb9be5b32716ba13",
    "t": "patrimonio",
    "time": "2026-12-11T16:51:00+00:00",
@@ -829,6 +1117,46 @@
    "ai": true
   },
   {
+   "id": "329884bf4a178baf",
+   "t": "legale",
+   "time": "2026-12-11T15:38:34+00:00",
+   "tier": "testata",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
+   "conferme": [
+    "Financial Times"
+   ],
+   "links": [
+    {
+     "s": "Financial Times",
+     "u": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1"
+    },
+    {
+     "s": "Financial Times",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONFBxM3pPSklMN3BXeENSTTczbDNucXBzTE9PUUlUTjRZamFPVE5tRmI0YzlFMlhQU0xvbW04OHN0X1c1ZmpKMnVaYzZNTXVTRTZTcGZFX1VXek1rMUVYWThIRUtJWE5QWE9NRS1MRmtVa1A5N0o5bHViUklYQWhkektkVlQ?oc=5"
+    }
+   ],
+   "big": "Audit BDO",
+   "kick": "Indagine contabile",
+   "title": "Regolamentazione contabile UK: inchiesta su BDO per i bilanci del Manchester City",
+   "punti": [
+    "Il regolatore contabile britannico ha avviato un'indagine formale sulla società BDO",
+    "Sotto esame le attività di revisione e quattro persone coinvolte nei bilanci del Manchester City",
+    "Focus specifico sulle strutture di finanziamento societario e sulla trasparenza contabile"
+   ],
+   "sunto": "L'autorità di vigilanza contabile del Regno Unito ha aperto un'indagine formale sull'attività di revisione condotta dalla società BDO per il Manchester City Football Club. Il procedimento coinvolge sia lo studio di revisione sia quattro professionisti responsabili della certificazione dei conti.\n\nL'indagine si concentra sulla correttezza e sulla trasparenza delle modalità di finanziamento del club, sollevando interrogativi sulla conformità agli standard contabili e sui potenziali profili di responsabilità per i revisori indipendenti.",
+   "cosa": "L'autorità di vigilanza contabile del Regno Unito ha aperto un'indagine formale sull'attività di revisione condotta dalla società BDO per il Manchester City Football Club. Il procedimento coinvolge sia lo studio di revisione sia quattro professionisti responsabili della certificazione dei conti.",
+   "perche": "",
+   "concetto": {
+    "termine": "Audit oversight regolamentare (vigilanza esercitat",
+    "spiegazione": ""
+   },
+   "impatto": "basso",
+   "cap": "",
+   "orig_title": "UK accounting regulator probes BDO’s audit of Man City",
+   "ai": true
+  },
+  {
    "id": "f9a0bc1cfce385c4",
    "t": "macro",
    "time": "2026-12-11T15:01:58+00:00",
@@ -898,6 +1226,78 @@
    "impatto": "alto",
    "cap": "",
    "orig_title": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk",
+   "ai": true
+  },
+  {
+   "id": "22087b4ec8545093",
+   "t": "patrimonio",
+   "time": "2026-12-11T14:31:11+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/da-oggi-le-richieste-per-il-bonus-colonnine-tempo-fino-al-31-gennaio_c76c578d-8963-43d3-83d3-142671f475e9.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/11/da-oggi-le-richieste-per-il-bonus-colonnine-tempo-fino-al-31-gennaio_c76c578d-8963-43d3-83d3-142671f475e9.html"
+    }
+   ],
+   "big": "80%",
+   "kick": "Aliquota contributo",
+   "title": "Transizione energetica: aprono le richieste per il bonus colonnine di ricarica",
+   "punti": [
+    "Aperta la finestra per richiedere il contributo statale dell'80% per colonnine di ricarica",
+    "Scadenza per la presentazione delle domande fissata al 31 gennaio per le infrastrutture EV",
+    "Agevolazione rilevante per la valorizzazione di immobili residenziali di pregio e uffici"
+   ],
+   "sunto": "Ha preso ufficialmente il via la procedura per l'accesso ai contributi pubblici destinati all'installazione di infrastrutture per la ricarica dei veicoli elettrici. L'incentivo copre fino all'80% delle spese sostenute per l'acquisto e la posa in opera dei sistemi di alimentazione.\n\nI soggetti interessati hanno tempo fino al 31 gennaio per inoltrare la richiesta. Il provvedimento rappresenta un'opportunità di efficientamento e ammodernamento per i patrimoni immobiliari residenziali e per i parchi veicolari aziendali.",
+   "cosa": "Ha preso ufficialmente il via la procedura per l'accesso ai contributi pubblici destinati all'installazione di infrastrutture per la ricarica dei veicoli elettrici. L'incentivo copre fino all'80% delle spese sostenute per l'acquisto e la posa in opera dei sistemi di alimentazione.",
+   "perche": "",
+   "concetto": {
+    "termine": "Contributo in conto capitale per efficientamento (",
+    "spiegazione": ""
+   },
+   "impatto": "basso",
+   "cap": "",
+   "orig_title": "Da oggi le richieste per il bonus colonnine, tempo fino al 31 gennaio",
+   "ai": true
+  },
+  {
+   "id": "166b87c861c38d55",
+   "t": "patrimonio",
+   "time": "2026-12-11T14:30:18+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/la-famiglia-della-lego-sale-al-100-di-merlin-proprietaria-di-legoland-e-del-london_2f2b4906-eee1-4bf5-aaf8-18e07ea30c0c.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/11/la-famiglia-della-lego-sale-al-100-di-merlin-proprietaria-di-legoland-e-del-london_2f2b4906-eee1-4bf5-aaf8-18e07ea30c0c.html"
+    }
+   ],
+   "big": "100%",
+   "kick": "Quota di controllo",
+   "title": "Family business: la famiglia proprietaria di Lego rileva il 100% di Merlin Entertainments",
+   "punti": [
+    "La famiglia proprietaria di Lego sale al controllo totale del 100% di Merlin Entertainments",
+    "Completata l'uscita dell'operatore di private equity Blackstone e degli altri soci minoritari",
+    "Il gruppo consolida asset strategici globali come i parchi Legoland e la ruota London Eye"
+   ],
+   "sunto": "La holding familiare che controlla il colosso dei mattoncini Lego ha perfezionato l'acquisizione dell'intero capitale sociale di Merlin Entertainments, salendo al 100% della proprietà. L'operazione segna l'uscita definitiva dei soci finanziari, fra cui il fondo di private equity Blackstone.\n\nCon questa mossa, il family office industriale rafforza il presidio diretto a lungo termine su attrazioni internazionali chiave, includendo nella proprietà esclusiva i parchi a tema Legoland e l'iconica attrazione londinese London Eye.",
+   "cosa": "La holding familiare che controlla il colosso dei mattoncini Lego ha perfezionato l'acquisizione dell'intero capitale sociale di Merlin Entertainments, salendo al 100% della proprietà. L'operazione segna l'uscita definitiva dei soci finanziari, fra cui il fondo di private equity Blackstone.",
+   "perche": "",
+   "concetto": {
+    "termine": "Buyout di partecipazioni da private equity da part",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "La famiglia della Lego sale al 100% di Merlin, proprietaria di Legoland e del London Eye",
    "ai": true
   },
   {
@@ -3375,6 +3775,42 @@
    "impatto": "medio",
    "cap": "",
    "orig_title": "The AI capability gap: Why national readiness is not enough",
+   "ai": true
+  },
+  {
+   "id": "d3fcaf69129bca2e",
+   "t": "macro",
+   "time": "2026-12-10T23:47:18+00:00",
+   "tier": "testata",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRlY1gwUkQzTDBtWVpaNDVXRW00bENMRTRnM1k4c2pKUjI5N2hkS3BuMWdsdzZ5anBBVEExclhpVDRLYmV2THpMUUR5RElfeHQ5YUwxdXI5eGl6dHFUTTdOMVkxX2ZJLVlZbkVGa215N1VJbEVKZmI0d01GRGJWUmRGWEZvTE9mNVFzQ0sxT0J3dzNOM3RXYy04Ny14Vk5yLTRiSWV5c3FsLTA0TUxfeEFyY0k?oc=5",
+   "conferme": [
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "s": "Bloomberg",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRlY1gwUkQzTDBtWVpaNDVXRW00bENMRTRnM1k4c2pKUjI5N2hkS3BuMWdsdzZ5anBBVEExclhpVDRLYmV2THpMUUR5RElfeHQ5YUwxdXI5eGl6dHFUTTdOMVkxX2ZJLVlZbkVGa215N1VJbEVKZmI0d01GRGJWUmRGWEZvTE9mNVFzQ0sxT0J3dzNOM3RXYy04Ny14Vk5yLTRiSWV5c3FsLTA0TUxfeEFyY0k?oc=5"
+    }
+   ],
+   "big": "$8,5 mld",
+   "kick": "Tagli di spesa",
+   "title": "Australia: varata una manovra da 8,5 miliardi di tagli di bilancio contro l'inflazione",
+   "punti": [
+    "Il governo australiano vara tagli alla spesa pubblica per 8,5 miliardi di dollari",
+    "La misura restrittiva è finalizzata ad accelerare il rientro delle pressioni inflazionistiche",
+    "Politica fiscale allineata alla stretta monetaria per raffreddare la domanda interna"
+   ],
+   "sunto": "Il governo federale australiano ha annunciato un piano di tagli alla spesa pubblica dell'ordine di 8,5 miliardi di dollari. L'intervento di consolidamento fiscale ha l'obiettivo esplicito di frenare la spinta della domanda interna e supportare gli sforzi contro il carovita.\n\nLa manovra riflette l'esigenza di sincronizzare la gestione delle finanze pubbliche con le misure di restrizione monetaria, evitando che la spesa statale mantenga elevata l'inflazione sottostante e costringa la banca centrale a mantenere i tassi elevati più a lungo.",
+   "cosa": "Il governo federale australiano ha annunciato un piano di tagli alla spesa pubblica dell'ordine di 8,5 miliardi di dollari. L'intervento di consolidamento fiscale ha l'obiettivo esplicito di frenare la spinta della domanda interna e supportare gli sforzi contro il carovita.",
+   "perche": "",
+   "concetto": {
+    "termine": "Consolidamento fiscale restrittivo (manovra di bil",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Australia Unveils $8.5 Billion in Budget Cuts to Fight Inflation",
    "ai": true
   },
   {
@@ -7545,438 +7981,6 @@
    "cap": "",
    "orig_title": "More teetotallers, more trade wars - the woes facing California's wine industry",
    "ai": true
-  },
-  {
-   "id": "403c3cffe99cdd08",
-   "t": "macro",
-   "time": "2026-12-10T00:00:00+00:00",
-   "tier": "esperto",
-   "src": "CEPR VoxEU",
-   "url": "https://cepr.org/voxeu/columns/pricing-climate-risks-european-sovereign-credit-ratings-and-borrowing-costs",
-   "conferme": [
-    "CEPR VoxEU"
-   ],
-   "links": [
-    {
-     "s": "CEPR VoxEU",
-     "u": "https://cepr.org/voxeu/columns/pricing-climate-risks-european-sovereign-credit-ratings-and-borrowing-costs"
-    }
-   ],
-   "big": "Spread",
-   "kick": "Rischio climatico e debito",
-   "title": "Secondo CEPR VoxEU, i fattori climatici incidono sui rating sovrani europei",
-   "punti": [
-    "I costi di indebitamento sovrano in Europa sono cresciuti dopo le spinte inflattive.",
-    "L'attenzione si sposta verso i driver strutturali e non tradizionali dei rendimenti.",
-    "I rischi fisici e di transizione climatica influenzano i giudizi di affidabilità creditizia."
-   ],
-   "sunto": "Secondo un'analisi pubblicata da CEPR VoxEU, i costi di indebitamento per gli Stati europei hanno registrato un incremento significativo in seguito alle fiammate inflazionistiche post-pandemia e al successivo inasprimento della politica monetaria. Con i bilanci pubblici sotto pressione per l'onere del servizio del debito, l'attenzione degli analisti si sta orientando verso i determinanti strutturali di lungo termine dei rendimenti.\n\nMentre le analisi di sostenibilità del debito continuano a essere dominate dai tradizionali rapporti debito/PIL e dalle aspettative di crescita, la ricerca evidenza come i rischi non tradizionali — nello specifico i rischi fisici e di transizione legati al cambiamento climatico — stiano assumendo un peso rilevante nella valutazione del merito creditizio sovrano e nei costi di finanziamento dei governi europei.",
-   "cosa": "Secondo un'analisi pubblicata da CEPR VoxEU, i costi di indebitamento per gli Stati europei hanno registrato un incremento significativo in seguito alle fiammate inflazionistiche post-pandemia e al successivo inasprimento della politica monetaria. Con i bilanci pubblici sotto pressione per l'onere del servizio del debito, l'attenzione degli analisti si sta orientando verso i determinanti struttura",
-   "perche": "",
-   "concetto": {
-    "termine": "Rischio di transizione (Transition Risk). Si rifer",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Pricing climate risks in European sovereign credit ratings and borrowing costs",
-   "ai": true
-  },
-  {
-   "id": "03c40ca27dd473c2",
-   "t": "macro",
-   "time": "2026-12-10T00:00:00+00:00",
-   "tier": "esperto",
-   "src": "CEPR VoxEU",
-   "url": "https://cepr.org/voxeu/columns/us-economys-changing-vulnerability-oil-shocks",
-   "conferme": [
-    "CEPR VoxEU"
-   ],
-   "links": [
-    {
-     "s": "CEPR VoxEU",
-     "u": "https://cepr.org/voxeu/columns/us-economys-changing-vulnerability-oil-shocks"
-    }
-   ],
-   "big": "5 decadi",
-   "kick": "Shock petroliferi USA",
-   "title": "Per CEPR VoxEU, l'economia statunitense è meno vulnerabile agli shock petroliferi",
-   "punti": [
-    "Gli shock del prezzo del petrolio storicamente generavano costi e frenavano l'attività.",
-    "La produzione interna di greggio negli Stati Uniti è aumentata nel tempo.",
-    "L'associazione tra rincari del petrolio, inflazione e occupazione si è attenuata."
-   ],
-   "sunto": "Secondo un approfondimento economico di CEPR VoxEU, la vulnerabilità dell'economia statunitense di fronte agli shock dei prezzi del petrolio ha subito una progressiva riduzione nel corso degli ultimi cinquant'anni. Storicamente, i rincari energetici causavano un aumento immediato dei costi di produzione e una contrazione dell'attività economica reale.\n\nTuttavia, grazie all'incremento della produzione interna di petrolio e alla diminuzione dell'intensità energetica complessiva dell'attività economica, la correlazione statistica tra l'aumento del prezzo del petrolio, la spinta inflazionistica e la crescita dell'occupazione si è notevolmente indebolita, modificando la dinamica di trasmissione degli shock energetici sul ciclo macroeconomico.",
-   "cosa": "Secondo un approfondimento economico di CEPR VoxEU, la vulnerabilità dell'economia statunitense di fronte agli shock dei prezzi del petrolio ha subito una progressiva riduzione nel corso degli ultimi cinquant'anni. Storicamente, i rincari energetici causavano un aumento immediato dei costi di produzione e una contrazione dell'attività economica reale.",
-   "perche": "",
-   "concetto": {
-    "termine": "Intensità energetica (Energy Intensity). È un indi",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "The US economy’s changing vulnerability to oil shocks",
-   "ai": true
-  },
-  {
-   "id": "490ba9cc4ec90140",
-   "t": "mercati",
-   "time": "2026-12-09T23:57:00+00:00",
-   "tier": "testata",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZWtJU29jUC10T0lQRzBuZlRzRFRNVERad2dIZlBZOEdZbjd4RzNsUkMzdzNHRGNDVllnWjJlRjBXU255N2d3TGRUVmhoMzlTOE9DZFdKbVk4MTJDTkFudmxxSm1UZUtJend6ZTQ3REJDb0Y0d1ktZWdNam55TERiTWRwVkk5V3ZpeHV5MHZJM2NZSTBRc0VHTVdOV1FDUmJIdGp0d09HSFlxNjlxcmxmeno0b01qNU9hUDNDRzMxTTZTWVJXdTN6OW9tdVlROU5LSG5yRGJicTVuSWVEUEdnNko0Ym1lVWJqbGFr?oc=5",
-   "conferme": [
-    "TradingView"
-   ],
-   "links": [
-    {
-     "s": "TradingView",
-     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZWtJU29jUC10T0lQRzBuZlRzRFRNVERad2dIZlBZOEdZbjd4RzNsUkMzdzNHRGNDVllnWjJlRjBXU255N2d3TGRUVmhoMzlTOE9DZFdKbVk4MTJDTkFudmxxSm1UZUtJend6ZTQ3REJDb0Y0d1ktZWdNam55TERiTWRwVkk5V3ZpeHV5MHZJM2NZSTBRc0VHTVdOV1FDUmJIdGp0d09HSFlxNjlxcmxmeno0b01qNU9hUDNDRzMxTTZTWVJXdTN6OW9tdVlROU5LSG5yRGJicTVuSWVEUEdnNko0Ym1lVWJqbGFr?oc=5"
-    }
-   ],
-   "big": "Pictet",
-   "kick": "Strategia obbligazionaria globale",
-   "title": "Pictet Wealth Management overweight sui bond giapponesi dopo oltre dieci anni",
-   "punti": [
-    "Pictet Wealth Management adotta una posizione overweight sui titoli di Stato giapponesi.",
-    "La decisione rappresenta una svolta strategica assunta per la prima volta in oltre un decennio.",
-    "Il cambio di asset allocation riflette nuove prospettive macroeconomiche sul Giappone."
-   ],
-   "sunto": "Pictet Wealth Management ha modificato la propria strategia d'investimento assumendo una posizione di sovrappeso sui bond giapponesi per la prima volta in almeno dieci anni. La mossa segnala un cambiamento significativo nella valutazione delle prospettive del mercato obbligazionario del Giappone da parte di uno dei principali attori del private wealth management internazionale.",
-   "cosa": "Pictet Wealth Management ha modificato la propria strategia d'investimento assumendo una posizione di sovrappeso sui bond giapponesi per la prima volta in almeno dieci anni. La mossa segnala un cambiamento significativo nella valutazione delle prospettive del mercato obbligazionario del Giappone da parte di uno dei principali attori del private wealth management internazionale.",
-   "perche": "",
-   "concetto": {
-    "termine": "Overweight Posizione di portafoglio in cui un inve",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Pictet Wealth Management Turns Overweight on Japan Bonds for First Time in at Least a Decade",
-   "ai": true
-  },
-  {
-   "id": "271ec1382e110f70",
-   "t": "mercati",
-   "time": "2026-12-09T23:02:12+00:00",
-   "tier": "esperto",
-   "src": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVFFPeGlWczhiVEdFNVZucWQ5Q0RRekpLOEhVNlB1U3U4MEhsblp6WFh0Y29CeXJ4MVRIQjM3RlNFZzJXUjFNM3hQOEoxQ1ZRdllaRFV4Nl96VTBlNlp3cDhmLURmODQ3cWk4eHdpdi0ycVo3SVB5YjNDeFNHUWtzVTE0bTZQbGdkOFRGdEs2T1laQQ?oc=5",
-   "conferme": [
-    "Moomoo"
-   ],
-   "links": [
-    {
-     "s": "Moomoo",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVFFPeGlWczhiVEdFNVZucWQ5Q0RRekpLOEhVNlB1U3U4MEhsblp6WFh0Y29CeXJ4MVRIQjM3RlNFZzJXUjFNM3hQOEoxQ1ZRdllaRFV4Nl96VTBlNlp3cDhmLURmODQ3cWk4eHdpdi0ycVo3SVB5YjNDeFNHUWtzVTE0bTZQbGdkOFRGdEs2T1laQQ?oc=5"
-    }
-   ],
-   "big": "2 o 3",
-   "kick": "Previsioni tassi JPMorgan AM",
-   "title": "Per JPMorgan Asset Management, Wall Street ha sottostimato i futuri rialzi dei tassi della Fed",
-   "punti": [
-    "JPMorgan Asset Management interpreta il dot plot della Fed prevedendo due o tre rialzi",
-    "La stima supera le attese del mercato che ipotizzava una stabilizzazione immediata del costo del denaro",
-    "L'analisi evidenzia una discrepanza tra la guidance della banca centrale e il sentiment di Wall Street"
-   ],
-   "sunto": "Secondo JPMorgan Asset Management, Wall Street ha interpretato in modo errato il dot plot della Fed. Lontano dal prevedere una pausa o un taglio imminente dei tassi, l'analisi dei documenti della banca centrale suggerisce che il prossimo anno vedrà non uno o due, bensì due o tre ulteriori incrementi del costo del denaro.\n\nGli esperti della casa di gestione sottolineano che il mercato continua a sottovalutare la risolutezza del Board nel riportare stabilmente l'inflazione verso i target programmatici, confermando uno scenario di tassi alti più a lungo e potenziali correzioni nei portafogli obbligazionari ed azionari esposti alla duration.",
-   "cosa": "Secondo JPMorgan Asset Management, Wall Street ha interpretato in modo errato il dot plot della Fed. Lontano dal prevedere una pausa o un taglio imminente dei tassi, l'analisi dei documenti della banca centrale suggerisce che il prossimo anno vedrà non uno o due, bensì due o tre ulteriori incrementi del costo del denaro.",
-   "perche": "",
-   "concetto": {
-    "termine": "Dot plotIl grafico pubblicato periodicamente dalla",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "“Next year will see not one or two rate hikes, but two or three” – JPMorgan Asset Management’s interpretation of the Fed’s dot plot: Wall Street got it all wrong",
-   "ai": true
-  },
-  {
-   "id": "2a408b34dd4b0ae1",
-   "t": "macro",
-   "time": "2026-12-09T22:59:12+00:00",
-   "tier": "testata",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "conferme": [
-    "CNBC"
-   ],
-   "links": [
-    {
-     "s": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
-    }
-   ],
-   "big": "0,25%",
-   "kick": "Rialzo tassi Fed",
-   "title": "Federal Reserve alza i tassi di un quarto di punto sotto la guida di Kevin Warsh",
-   "punti": [
-    "Il FOMC ha votato all'unanimità per un rialzo dei tassi di un quarto di punto percentuale",
-    "Il presidente della Fed Kevin Warsh ha minimizzato le turbolenze e il calo dei mercati azionari",
-    "L'obiettivo rimane stringere le condizioni finanziarie per allineare domanda e offerta"
-   ],
-   "sunto": "Il Federal Open Market Committee ha votato all'unanimità per aumentare i tassi di interesse di un quarto di punto percentuale, segnando la seconda stretta sotto la guida del presidente Kevin Warsh. Nonostante le turbolenze registrate sui mercati azionari e le pressioni insolitamente dirette del presidente Donald Trump per ottenere un taglio del costo del denaro, Warsh ha scelto di non deviare dalla sua linea di politica monetaria.\n\nIl presidente della Fed ha ribadito che la priorità è restringere le condizioni finanziarie, valutando parametri come obbligazioni, materie prime e cambi per frenare la domanda e adeguarla a un'offerta considerata ancora vincolata. La stretta precedente ha già reso più difficile l'accesso al credito per le imprese più deboli, e la banca centrale intende proseguire su questa strada per raffreddare l'economia indipendentemente dalla reazione di Wall Street.",
-   "cosa": "Il Federal Open Market Committee ha votato all'unanimità per aumentare i tassi di interesse di un quarto di punto percentuale, segnando la seconda stretta sotto la guida del presidente Kevin Warsh. Nonostante le turbolenze registrate sui mercati azionari e le pressioni insolitamente dirette del presidente Donald Trump per ottenere un taglio del costo del denaro, Warsh ha scelto di non deviare dall",
-   "perche": "",
-   "concetto": {
-    "termine": "Condizioni finanziariechiave della trasmissione de",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "ai": true
-  },
-  {
-   "id": "7cd768f9859ac2d5",
-   "t": "mercati",
-   "time": "2026-12-09T22:55:04+00:00",
-   "tier": "testata",
-   "src": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "conferme": [
-    "BBC Business"
-   ],
-   "links": [
-    {
-     "s": "BBC Business",
-     "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "big": "189 mln $",
-   "kick": "Riepilogo finanziario Nvidia",
-   "title": "Nvidia taglia lo stipendio del CEO a 1 dollaro e avverte per possibili multe e indagini",
-   "punti": [
-    "Il CEO Jensen Huang ha visto il suo stipendio ridotto a 1 dollaro simbolico senza bonus.",
-    "Huang ha perso 189 milioni di dollari di bonus non maturati in seguito a vicende personali.",
-    "La società avverte di possibili multe per violazione delle restrizioni all'export."
-   ],
-   "sunto": "Nvidia ha pubblicato una comunicazione finanziaria in cui emerge il taglio dello stipendio del CEO Jensen Huang a un solo dollaro all'anno, senza bonus fino al 2028, dopo essere stato reinsediato alla guida del colosso dei chip. Con le dimissioni precedenti, legate a vicende personali tra cui una relazione con una persona sospettata di spionaggio per la Cina, Huang ha perso 189 milioni di dollari di bonus non maturati.\n\nLa documentazione evidenzia inoltre che Nvidia è sotto scorno per le vendite verso la Singapore Megaspeed e sta rivedendo alcune consegne di prodotti a Taiwan, rischiando multe consistenti e la revisione dei bilanci passati per potenziali violazioni delle leggi sulle esportazioni degli Stati Uniti.",
-   "cosa": "Nvidia ha pubblicato una comunicazione finanziaria in cui emerge il taglio dello stipendio del CEO Jensen Huang a un solo dollaro all'anno, senza bonus fino al 2028, dopo essere stato reinsediato alla guida del colosso dei chip. Con le dimissioni precedenti, legate a vicende personali tra cui una relazione con una persona sospettata di spionaggio per la Cina, Huang ha perso 189 milioni di dollari ",
-   "perche": "",
-   "concetto": {
-    "termine": "Restrizioni all'export: limitazioni normative impo",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-   "ai": true
-  },
-  {
-   "id": "4c3d55a7b0f15e9b",
-   "t": "macro",
-   "time": "2026-12-09T22:37:46+00:00",
-   "tier": "testata",
-   "src": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html",
-   "conferme": [
-    "ANSA Economia"
-   ],
-   "links": [
-    {
-     "s": "ANSA Economia",
-     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html"
-    }
-   ],
-   "big": "4-4,25%",
-   "kick": "Decisione Federal Reserve",
-   "title": "La Fed alza i tassi all'unanimità. Dura reazione di Trump: vuole distruggere l'economia",
-   "punti": [
-    "La Federal Reserve ha alzato i tassi d'interesse all'unanimità dello 0,25%.",
-    "Il costo del denaro negli Stati Uniti sale così nella forchetta tra il 4% e il 4,25%.",
-    "Per il 2027 si profilano all'orizzonte almeno altri due interventi al rialzo."
-   ],
-   "sunto": "La Federal Reserve ha deciso all'unanimità di alzare i tassi d'interesse dello 0,25%, portando il costo del denaro nella forchetta compresa tra il 4% e il 4,25%. La mossa, in linea con le attese degli analisti, risponde a un'inflazione che continua a preoccupare e a correre.\n\nLa decisione ha scatenato la reazione furiosa del presidente Donald Trump, che ha accusato la banca centrale di fare di tutto per distruggere quella che potrebbe essere la più grande economia nella storia americana. Dal fronte delle previsioni, il Fomc stima per il 2027 almeno altri due interventi al rialzo, il doppio rispetto alle stime precedenti.",
-   "cosa": "La Federal Reserve ha deciso all'unanimità di alzare i tassi d'interesse dello 0,25%, portando il costo del denaro nella forchetta compresa tra il 4% e il 4,25%. La mossa, in linea con le attese degli analisti, risponde a un'inflazione che continua a preoccupare e a correre.",
-   "perche": "",
-   "concetto": {
-    "termine": "Fomc (Federal Open Market Committee): l'organo del",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "La Fed rialza i tassi. La furia di Trump: 'Vuole distruggere l'economia'",
-   "ai": true
-  },
-  {
-   "id": "9fc10d4984664ad2",
-   "t": "macro",
-   "time": "2026-12-09T22:34:30+00:00",
-   "tier": "testata",
-   "src": "Chase Bank",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUl81M1lGckxfMXRsdENPNWt3bFo1U25CUDVsRk1teEptc0toamU1Y0U2cXF5RUxuUzM2d1Z4dzJITmRGc2pYTklKNHhKc25BSF8xMjFHZ3VoWGZBZ2lqcDRTZlVkUzFBZnAxTkdqX2lmdGlNU3gtaUJrSDFjVzhvY1hueGluUkJyYlpRTFF5UTM4T1djN2thX2lhRVdtanZheldnbGhoZTZHLWo4T0JMRnFvMXJpNW82TE1LV20yNFFHaGhRdWJiT3I0aw?oc=5",
-   "conferme": [
-    "Chase Bank"
-   ],
-   "links": [
-    {
-     "s": "Chase Bank",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUl81M1lGckxfMXRsdENPNWt3bFo1U25CUDVsRk1teEptc0toamU1Y0U2cXF5RUxuUzM2d1Z4dzJITmRGc2pYTklKNHhKc25BSF8xMjFHZ3VoWGZBZ2lqcDRTZlVkUzFBZnAxTkdqX2lmdGlNU3gtaUJrSDFjVzhvY1hueGluUkJyYlpRTFF5UTM4T1djN2thX2lhRVdtanZheldnbGhoZTZHLWo4T0JMRnFvMXJpNW82TE1LV20yNFFHaGhRdWJiT3I0aw?oc=5"
-    }
-   ],
-   "big": "25 bps",
-   "kick": "Riunione Fed di dicembre",
-   "title": "La Federal Reserve alza i tassi di 25 punti base e proietta nuovi incrementi nel 2027",
-   "punti": [
-    "La Federal Reserve ha alzato i tassi di 25 punti base nel meeting di dicembre.",
-    "Il comitato prevede due o più rialzi dei tassi nel corso del 2027.",
-    "Warsh ha dichiarato che la banca centrale si trova sulla strada giusta."
-   ],
-   "sunto": "Durante la riunione di dicembre, la Federal Reserve ha deciso un incremento dei tassi di interesse pari a 25 punti base. Le nuove proiezioni rilasciate dall'istituto centrale indicano la possibilità di almeno due ulteriori strette monetarie nel corso del 2027, segnalando una linea orientata al controllo dell'inflazione.\n\nCommentando le mosse della banca centrale, Warsh ha espresso otturismo affermando che l'istituzione si trova sulla strada giusta per gestire la congiuntura economica attuale.",
-   "cosa": "Durante la riunione di dicembre, la Federal Reserve ha deciso un incremento dei tassi di interesse pari a 25 punti base. Le nuove proiezioni rilasciate dall'istituto centrale indicano la possibilità di almeno due ulteriori strette monetarie nel corso del 2027, segnalando una linea orientata al controllo dell'inflazione.",
-   "perche": "",
-   "concetto": {
-    "termine": "Tassi di interesse di riferimento percentuali base",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Fed raises rates 25 basis points at December meeting, projects two or more hikes in 2027. Warsh says ‘we’re on the right track’",
-   "ai": true
-  },
-  {
-   "id": "00fc809302208a33",
-   "t": "macro",
-   "time": "2026-12-09T22:10:57+00:00",
-   "tier": "testata",
-   "src": "CNBC Finance",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "conferme": [
-    "CNBC Finance"
-   ],
-   "links": [
-    {
-     "s": "CNBC Finance",
-     "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
-    }
-   ],
-   "big": "2 inter.",
-   "kick": "Conferenza stampa Fed",
-   "title": "I cinque punti chiave della decisione sui tassi e della conferenza del presidente Warsh",
-   "punti": [
-    "La Fed ha sorpreso con un messaggio hawkish che preannuncia due nuovi rialzi nel 2027.",
-    "Il presidente Kevin Warsh ha confermato l'indipendenza della banca dalle pressioni politiche.",
-    "L'inflazione resta l'obiettivo numero uno da combattere per tutelare il benessere generale."
-   ],
-   "sunto": "La Federal Reserve ha confermato il rialzo dei tassi di un quarto di punto percentuale, accompagnandolo con indicazioni precise fornite dal presidente Kevin Warsh. Tra le novità principali spicca il tono restrittivo, con l'apertura a due ulteriori rialzi nel corso del 2027, mossa che ha colto parzialmente di sorpresa gli operatori a fronte di recenti segnali di rallentamento del mercato del lavoro.\n\nLa riunione è stata segnata da tensioni politiche dopo indiscrezioni su pressioni arrivate alla governance per tagliare i tassi. Warsh ha ribadito che le opinioni dell'amministrazione non turbano l'indipendenza dell'istituto, sottolineando che l'inflazione continua a rappresentare il pericolo più gravoso e regressivo per il potere d'acquisto dei cittadini.",
-   "cosa": "La Federal Reserve ha confermato il rialzo dei tassi di un quarto di punto percentuale, accompagnandolo con indicazioni precise fornite dal presidente Kevin Warsh. Tra le novità principali spicca il tono restrittivo, con l'apertura a due ulteriori rialzi nel corso del 2027, mossa che ha colto parzialmente di sorpresa gli operatori a fronte di recenti segnali di rallentamento del mercato del lavoro",
-   "perche": "",
-   "concetto": {
-    "termine": "Politica monetaria restrittiva (Hawkish): un orien",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "ai": true
-  },
-  {
-   "id": "e8baef6f57bf0a5a",
-   "t": "fisco",
-   "time": "2026-12-09T21:51:17+00:00",
-   "tier": "testata",
-   "src": "Il Sole 24 ORE",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTk5sNE1Ca0JxeV9LVHc1RG1LZmNDTm5CclhJS1V4R0NDMUVvNU5YRWNLRVJOQ29xUkxoMEJWLThiS0lUR2UxMVNxMXY4bHRteDduOGFHdTZxUnpqLWhsa0RXSFpzS2MtYnRSbVVhZjlDTGV2SGZnZXpITm85ZXVDR0ZfcTdxY1RZVmdRTm92dmZLOGtyOWI1YWsxNlBWeTZ5LTVQYWlhdXhPSlgtTnA0?oc=5",
-   "conferme": [
-    "Il Sole 24 ORE"
-   ],
-   "links": [
-    {
-     "s": "Il Sole 24 ORE",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTk5sNE1Ca0JxeV9LVHc1RG1LZmNDTm5CclhJS1V4R0NDMUVvNU5YRWNLRVJOQ29xUkxoMEJWLThiS0lUR2UxMVNxMXY4bHRteDduOGFHdTZxUnpqLWhsa0RXSFpzS2MtYnRSbVVhZjlDTGV2SGZnZXpITm85ZXVDR0ZfcTdxY1RZVmdRTm92dmZLOGtyOWI1YWsxNlBWeTZ5LTVQYWlhdXhPSlgtTnA0?oc=5"
-    }
-   ],
-   "big": "2.000",
-   "kick": "Imu precompilata",
-   "title": "Partenza dell'Imu precompilata in duemila Comuni italiani a partire dal saldo 2027",
-   "punti": [
-    "Il nuovo sistema dell'Imu precompilata debutta ufficialmente in Italia.",
-    "La misura interesserà circa duemila Comuni italiani a partire dalla scadenza del saldo.",
-    "La novità punta a semplificare gli adempimenti fiscali legati al possesso immobiliare."
-   ],
-   "sunto": "Arriva una novità rilevante per i contribuenti italiani sul fronte della fiscalità immobiliare, con l'avvio del sistema dell'Imu precompilata. Il modello di semplificazione debutterà operativamente in circa duemila Comuni italiani in occasione del versamento del saldo d'imposta previsto per il 2027. L'iniziativa mira a ridurre il contenzioso e ad agevolare i proprietari di immobili nel calcolo e nel pagamento dei tributi locali, mettendo a disposizione dati precaricati direttamente dall'amministrazione finanziaria.",
-   "cosa": "Arriva una novità rilevante per i contribuenti italiani sul fronte della fiscalità immobiliare, con l'avvio del sistema dell'Imu precompilata. Il modello di semplificazione debutterà operativamente in circa duemila Comuni italiani in occasione del versamento del saldo d'imposta previsto per il 2027. L'iniziativa mira a ridurre il contenzioso e ad agevolare i proprietari di immobili nel calcolo e n",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Casa, così l’Imu diventa precompilata: partenza in 2mila Comuni dal saldo 2027",
-   "ai": true
-  },
-  {
-   "id": "cb7d80155ed4433e",
-   "t": "macro",
-   "time": "2026-12-09T21:38:45+00:00",
-   "tier": "testata",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "conferme": [
-    "CNBC"
-   ],
-   "links": [
-    {
-     "s": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
-    }
-   ],
-   "big": "-0,1%",
-   "kick": "Inflazione USA",
-   "title": "Attesa per l'indice dei prezzi al consumo USA: previsto calo generale grazie all'energia",
-   "punti": [
-    "Il dato mensile del CPI di novembre atteso in calo dello 0,1% per il ribasso dell'energia.",
-    "L'inflazione core mensile è invece stimata in rialzo dello 0,3% secondo il consensus.",
-    "I dati annuali stimati al 3,7% per il titolo e al 2,9% per la componente core."
-   ],
-   "sunto": "Gli investitori guardano con attenzione alla pubblicazione del dato mensile sull'indice dei prezzi al consumo negli Stati Uniti, che dovrebbe evidenziare un calo generale dello 0,1% trainato soprattutto dalla flessione dei costi energetici e della benzina. Si tratterebbe della prima lettura mensile negativa da giugno. Nonostante questo sollievo temporaneo, l'inflazione core che esclude alimentari ed energia resta sotto pressione con un incremento previsto dello 0,3%. Su base annua, le stime indicano un'inflazione complessiva al 3,7% e una componente core al 2,9%, valori ancora distanti dall'obiettivo programmatico del 2% fissato dalla Federal Reserve. Il rapporto arriva all'indomani della decisione della banca centrale di alzare ulteriormente il costo del denaro e di preannunciare una linea dura per tutto il prossimo anno.",
-   "cosa": "Gli investitori guardano con attenzione alla pubblicazione del dato mensile sull'indice dei prezzi al consumo negli Stati Uniti, che dovrebbe evidenziare un calo generale dello 0,1% trainato soprattutto dalla flessione dei costi energetici e della benzina. Si tratterebbe della prima lettura mensile negativa da giugno. Nonostante questo sollievo temporaneo, l'inflazione core che esclude alimentari ",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "ai": true
-  },
-  {
-   "id": "1724b988b0ff69b7",
-   "t": "macro",
-   "time": "2026-12-09T21:02:37+00:00",
-   "tier": "testata",
-   "src": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "conferme": [
-    "BBC Business"
-   ],
-   "links": [
-    {
-     "s": "BBC Business",
-     "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "big": "4-4,25%",
-   "kick": "Tasso Fed",
-   "title": "Federal Reserve alza i tassi tra il 4% e il 4,25% e fissa nuovi aumenti per il 2027",
-   "punti": [
-    "La Federal Reserve ha alzato i tassi di interesse portandoli nella fascia tra il 4% e il 4,25%.",
-    "Il presidente Kevin Warsh ha confermato che l'inflazione al 3,8% richiede ulteriori strette.",
-    "Otto membri del FOMC prevedono tassi fino al 4,75%-5% per frenare la corsa dei prezzi."
-   ],
-   "sunto": "La Federal Reserve ha deciso un nuovo incremento dei tassi di interesse portandoli tra il 4% e il 4,25%, nonostante le forti pressioni contrarie arrivate dal presidente Donald Trump che ha definito la mossa dannosa per l'economia. Il presidente della Fed Kevin Warsh ha difeso la scelta unanime del comitato sottolineando che l'inflazione si attesta ancora al 3,8%, quasi il doppio del target ufficiale del 2%. L'economia statunitense continua a mostrare segnali di forte resilienza e piena occupazione, ma la banca centrale ritiene indispensabile agire con decisione. La maggior parte dei membri del comitato di politica monetaria stima che saranno necessari altri due o tre aumenti nel corso del prossimo anno per riportare stabilmente i prezzi sotto controllo, con picchi attesi fino al 5%.",
-   "cosa": "La Federal Reserve ha deciso un nuovo incremento dei tassi di interesse portandoli tra il 4% e il 4,25%, nonostante le forti pressioni contrarie arrivate dal presidente Donald Trump che ha definito la mossa dannosa per l'economia. Il presidente della Fed Kevin Warsh ha difeso la scelta unanime del comitato sottolineando che l'inflazione si attesta ancora al 3,8%, quasi il doppio del target ufficia",
-   "perche": "",
-   "concetto": {
-    "termine": "",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8380,23 +8384,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0785,
-   "ch": -0.98
+   "v": 1.0789,
+   "ch": -0.95
   },
   {
    "n": "Oro $/oz",
-   "v": 3741.8,
-   "ch": -0.11
+   "v": 3750.7,
+   "ch": 0.13
   },
   {
    "n": "Petrolio Brent",
-   "v": 82.89,
-   "ch": -8.08
+   "v": 82.74,
+   "ch": -8.25
   },
   {
    "n": "Bitcoin $",
-   "v": 46553.34,
-   "ch": -0.69
+   "v": 46682.01,
+   "ch": -0.42
   },
   {
    "n": "T-Note 10a",
@@ -8404,16 +8408,15 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-11T21:01:18.826304+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-11T21:54:05.077599+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite"
+  "AI ok con gemini-flash-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
