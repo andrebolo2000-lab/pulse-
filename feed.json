@@ -8361,59 +8361,59 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48937.7,
-   "ch": -1.71
+   "v": 49001.88,
+   "ch": -1.58
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6028.42,
-   "ch": -1.51
+   "v": 6042.9,
+   "ch": -1.28
   },
   {
    "n": "S&P 500",
-   "v": 7046.67,
-   "ch": 0.0
+   "v": 7084.0,
+   "ch": 0.53
   },
   {
    "n": "Nasdaq",
-   "v": 23379.68,
-   "ch": 0.19
+   "v": 23540.83,
+   "ch": 0.88
   },
   {
    "n": "EUR/USD",
-   "v": 1.0792,
-   "ch": -0.92
+   "v": 1.0789,
+   "ch": -0.95
   },
   {
    "n": "Oro $/oz",
-   "v": 3708.1,
-   "ch": -1.01
+   "v": 3721.0,
+   "ch": -0.66
   },
   {
    "n": "Petrolio Brent",
-   "v": 82.23,
-   "ch": -8.82
+   "v": 83.28,
+   "ch": -7.65
   },
   {
    "n": "Bitcoin $",
-   "v": 45882.68,
-   "ch": -2.12
+   "v": 46601.46,
+   "ch": -0.59
   },
   {
    "n": "T-Note 10a",
-   "v": 4.88,
-   "ch": -1.01
+   "v": 4.87,
+   "ch": -1.14
   }
  ],
- "updated": "2026-12-11T15:01:24.178681+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-11T16:01:17.233141+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
