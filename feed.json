@@ -8355,13 +8355,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48437.51,
-   "ch": -2.71
+   "v": 48831.56,
+   "ch": -1.92
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5971.45,
-   "ch": -2.44
+   "v": 6013.5,
+   "ch": -1.76
   },
   {
    "n": "S&P 500",
@@ -8375,23 +8375,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0845,
-   "ch": -0.43
+   "v": 1.0837,
+   "ch": -0.51
   },
   {
    "n": "Oro $/oz",
-   "v": 3751.6,
-   "ch": 0.15
+   "v": 3752.7,
+   "ch": 0.18
   },
   {
    "n": "Petrolio Brent",
-   "v": 84.28,
-   "ch": -6.54
+   "v": 83.27,
+   "ch": -7.66
   },
   {
    "n": "Bitcoin $",
-   "v": 46910.52,
-   "ch": 0.07
+   "v": 46761.67,
+   "ch": -0.25
   },
   {
    "n": "T-Note 10a",
@@ -8399,19 +8399,19 @@
    "ch": -0.16
   }
  ],
- "updated": "2026-12-11T10:01:15.964764+00:00",
+ "updated": "2026-12-11T11:01:21.360309+00:00",
  "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: 503, riprovo",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite"
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8423,6 +8423,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c55abf45838181cbf",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "The Compound",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=IArSNbAXrVU",
+   "vid": "IArSNbAXrVU",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/IArSNbAXrVU/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-11T11:00:29+00:00",
+   "titolo": "Prospettive di mercato al 2027: l'analisi di Tom Lee",
+   "orig": "Tom Lee says \"This is it.\" | TCAF 272",
+   "idea": "Tom Lee illustra il suo outlook ottimista per i mercati azionari verso il 2027.",
+   "sunto": "Nel corso della puntata di 'The Compound & Friends', Tom Lee discute approfonditamente le sue previsioni di mercato per il 2027, incentrate sul tema dell'espansione dei rapporti prezzo-utili (PE) e su una riduzione della volatilità estrema. Lee argomenta che il contesto economico attuale condivide molte similitudini con periodi di transizione passati, come il 2019 e il 2023, in cui i timori generali sul mercato si sono rivelati infondati. A supporto della sua tesi, egli analizza l'andamento dei multipli azionari, sottolineando che l'indice S&P 500 viene scambiato a valutazioni storicamente interessanti rispetto ad aziende stabili come Walmart, e che una maggiore prevedibilità degli utili giustifica multipli più elevati per i giganti tecnologici e le aziende leader.\n\nLa discussione si sposta poi sui fattori macroeconomici che influenzano i tassi di interesse e l'inflazione, con Lee che esprime scetticismo riguardo alle aspettative di tassi alti a lungo termine. Sostiene che la politica monetaria della Federal Reserve potrebbe subire una svolta nel prossimo futuro, riducendo la pressione sui mercati. Vengono inoltre analizzati i dati storici sulla volatilità, come il VIX e gli indici di sentiment degli investitori, evidenziando come i recenti picchi di paura e ribasso rappresentino spesso segnali di esaurimento dei venditori, aprendo la strada a fasi di recupero duraturo.\n\nUn'ampia parte del dibattito si concentra sul ruolo dei cambiamenti demografici, del passaggio dai mercati obbligazionari a quelli azionari e sull'impatto crescente dell'intelligenza artificiale. Lee evidenzia come l'aumento della ricchezza ereditata e la crescente partecipazione ai mercati azionari da parte di investitori globali, inclusi quelli asiatici, stiano fornendo un solido supporto strutturale alla domanda di titoli statunitensi, mitigando i rischi sistemici derivanti da potenziali shock tecnologici o geopolitici.\n\nNella seconda parte, i partecipanti partecipano a un gioco interattivo in cui selezionano diverse asset class per comporre un portafoglio ideale in vista del 2027. Vengono analizzate opzioni come le small cap, i mercati emergenti, le criptovalute, l'oro e le obbligazioni a breve termine. Ciascun membro del panel difende le proprie scelte strategiche in base alle rispettive tesi di investimento, offrendo diverse prospettive sulla gestione del rischio e sulle opportunità di rendimento.\n\nIn conclusione, Tom Lee ribadisce che, nonostante le incertezze persistenti e i timori legati all'adozione dell'intelligenza artificiale e alla politica monetaria, la direzione a lungo",
+   "fonte_sunto": "video",
+   "livello": "avanzato",
+   "video_try": 1
+  },
   {
    "id": "cf9934d70892d58c3",
    "cat": "marketing",
