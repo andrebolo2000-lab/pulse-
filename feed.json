@@ -8361,63 +8361,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48926.38,
-   "ch": -1.73
+   "v": 48937.7,
+   "ch": -1.71
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6015.86,
-   "ch": -1.72
+   "v": 6028.42,
+   "ch": -1.51
   },
   {
    "n": "S&P 500",
-   "v": 7046.57,
-   "ch": -2.91
+   "v": 7046.67,
+   "ch": 0.0
   },
   {
    "n": "Nasdaq",
-   "v": 23334.34,
-   "ch": -3.03
+   "v": 23379.68,
+   "ch": 0.19
   },
   {
    "n": "EUR/USD",
-   "v": 1.0808,
-   "ch": -0.77
+   "v": 1.0792,
+   "ch": -0.92
   },
   {
    "n": "Oro $/oz",
-   "v": 3745.6,
-   "ch": -0.01
+   "v": 3708.1,
+   "ch": -1.01
   },
   {
    "n": "Petrolio Brent",
-   "v": 83.53,
-   "ch": -7.37
+   "v": 82.23,
+   "ch": -8.82
   },
   {
    "n": "Bitcoin $",
-   "v": 46466.18,
-   "ch": -0.88
+   "v": 45882.68,
+   "ch": -2.12
   },
   {
    "n": "T-Note 10a",
-   "v": 4.89,
-   "ch": -0.69
+   "v": 4.88,
+   "ch": -1.01
   }
  ],
- "updated": "2026-12-11T14:01:13.298360+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-11T15:01:24.178681+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -24341,6 +24341,24 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yHPZ45M8pm_k",
+   "vid": "HPZ45M8pm_k",
+   "creator": "The Bull (Riccardo Spada)",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "La vera eredità di Warren Buffett",
+   "time": "2026-12-11T14:14:06+00:00"
+  },
+  {
+   "id": "yEU9ZfM0kzf0",
+   "vid": "EU9ZfM0kzf0",
+   "creator": "Mr. RIP",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Un collega speciale",
+   "time": "2026-12-11T14:00:03+00:00"
+  },
   {
    "id": "yTIN-WQKEoPg",
    "vid": "TIN-WQKEoPg",
