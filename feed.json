@@ -8388,8 +8388,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 47882.14,
-   "ch": 2.03
+   "v": 47865.15,
+   "ch": 1.99
   },
   {
    "n": "T-Note 10a",
@@ -8397,14 +8397,19 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-12T17:01:23.040833+00:00",
- "fonti_attive": 84,
+ "updated": "2026-12-12T18:01:21.534888+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: 503, riprovo",
-  "AI ok con gemini-3.8-flash"
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9713,26 +9718,6 @@
    "video_try": 1,
    "sunto": "Il relatore Paolo Coletti esamina la convenienza tra l'acquisto di una casa con mutuo e la permanenza in affitto, sottolineando che la decisione dipende principalmente dallo stile di vita dell'individuo. Per chi si sposta frequentemente, l'affitto risulta più vantaggioso a causa delle elevate frizioni e costi legati alla compravendita immobiliare in Italia, tra cui imposte, spese notarili e difficoltà di trovare acquirenti. Al contrario, per chi ha una vita stabile, il Coletti propone di analizzare la questione tramite un foglio Excel dettagliato che confronta i due scenari.\n\nNel modello Excel, vengono considerati 48 parametri distinti per simulare i costi e i benefici finanziari di entrambe le opzioni. Per il proprietario, si calcolano il prezzo d'acquisto, le imposte di registro, l'IVA, i costi notarili, le provvigioni dell'agenzia, le spese di ristrutturazione, i tassi e la durata del mutuo, oltre alle spese di manutenzione e polizze assicurative. Per l'inquilino, si considerano il canone di locazione iniziale, la sua rivalutazione, il deposito cauzionale e i costi associati a eventuali traslochi.\n\nColetti spiega che il patrimonio netto nel tempo viene tracciato attraverso formule matematiche finanziarie, confrontando il capitale accumulato dall'inquilino tramite investimenti in ETF e il valore dell'immobile posseduto dal proprietario al netto del debito residuo del mutuo. I dati mostrano che, ipotizzando una rivalutazione dell'immobile del 2% annuo e un rendimento degli investimenti del 7%, le curve del patrimonio netto tra proprietario e inquilino tendono a convergere, con il proprietario che spesso recupera lo svantaggio iniziale dopo circa 10-15 anni.\n\nVengono analizzati diversi scenari e parametri di sensibilità, come il tasso d'interesse del mutuo, fissato al 3,5%, e l'inflazione al 2%. Coletti evidenzia come variazioni nel canone di affitto o nel tasso di mutuo possano alterare significativamente il punto di pareggio tra le due opzioni. Ad esempio, un canone d'affitto elevato riduce il vantaggio dell'inquilino, mentre un mutuo a tassi bassi favorisce il proprietario.\n\nIn conclusione, Coletti afferma che non esiste una risposta assoluta e universale, ma che i dati tendono a favorire l'acquisto della casa a lungo termine, a patto di rimanere nell'immobile per un periodo sufficiente ad ammortizzare i costi iniziali. Consiglia agli spettatori di scaricare e personalizzare il foglio Excel messo a disposizione per effettuare simulazioni basate sulle proprie specifiche esigenze finanziarie.",
    "fonte_sunto": "video"
-  },
-  {
-   "id": "c4f455c09b5c53fb7",
-   "cat": "finanza",
-   "kind": "video",
-   "creator": "Patrick Boyle",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=bUG55deqDXE",
-   "vid": "bUG55deqDXE",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/bUG55deqDXE/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-11-28T17:32:50+00:00",
-   "titolo": "Nvidia, Jensen Huang e la protezione politica dei mercati",
-   "orig": "\"We May Have Just Nationalized Nvidia\"",
-   "idea": "Il ritorno di Jensen Huang in Nvidia grazie all'intervento presidenziale solleva interrogativi sulla governance.",
-   "sunto": "Il video analizza le dimissioni e il successivo reintegro di Jensen Huang alla guida di Nvidia, avvenuto dopo pressioni dirette del presidente degli Stati Uniti e interventi di esponenti politici e investitori. Vengono esaminati i vari articoli di stampa (Financial Times, Bloomberg, Reuters, Wall Street Journal) che documentano la sequenza degli eventi, la caduta e il successivo forte rialzo del titolo azionario Nvidia, che ha guadagnato circa il 31% in un giorno.\n\nVengono messi in luce i dati finanziari e di mercato legati a Nvidia, tra cui il crollo del valore delle azioni durante le accuse e la ripresa record dopo la sua ricomparsa. Si evidenziano anche i parallelismi con altri casi storici di interventi governativi su grandi aziende, come il salvataggio di General Motors nel 2009 e le pressioni su Intel, citando studi economici e accademici sulla relazione tra potere politico e governance d'impresa.\n\nIl relatore discute l'impatto delle relazioni politiche sul mercato azionario, citando studi come quello di Raymond Fisman sull'Indonesia e la ricerca di Maria Correia sulla correlazione tra contributi politici e sanzioni SEC. Vengono analizzate le critiche mosse da think tank come il Cato Institute e da vari senatori americani riguardo alla palese interferenza governativa nella gestione di una grande public company.\n\nViene inoltre presentato lo sponsor del video, Incogni, un servizio di rimozione dati personali dai database dei broker, offrendo ai telespettatori un codice sconto e dettagli sulla tutela della privacy online, collegandolo alla necessità di protezione delle informazioni personali in un contesto di crescenti tensioni geopolitiche e di mercato.\n\nIn conclusione, il video riflette su come il caso Nvidia dimostri l'importanza crescente delle connessioni politiche per la stabilità aziendale, mettendo in discussione i tradizionali confini tra il libero mercato e gli interventi dei governi. Nonostante le critiche sulla governance, il reintegro di Huang viene visto come un elemento chiave per mantenere il dominio di Nvidia nell'intelligenza artificiale.",
-   "fonte_sunto": "video",
-   "livello": "avanzato",
-   "video_try": 1
   }
  ],
  "scorri": [
@@ -25591,6 +25576,15 @@
   }
  ],
  "shorts": [
+  {
+   "id": "y8aW5UUI5mwI",
+   "vid": "8aW5UUI5mwI",
+   "creator": "The Compound",
+   "cat": "finanza",
+   "lingua": "en",
+   "title": "Companies Spend More on Office Snacks Than AI",
+   "time": "2026-12-12T17:08:58+00:00"
+  },
   {
    "id": "yC_GgioFRGqs",
    "vid": "C_GgioFRGqs",
