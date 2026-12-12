@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "98cb6111c4a513d4",
+   "t": "mondo",
+   "time": "2026-12-12T00:01:19.963515+00:00",
+   "tier": "testata",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
+   "conferme": [
+    "Nikkei Asia"
+   ],
+   "links": [
+    {
+     "s": "Nikkei Asia",
+     "u": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
+    }
+   ],
+   "big": "Dazi USA",
+   "kick": "Sicurezza nazionale",
+   "title": "USA: indagine di sicurezza nazionale sulle importazioni di batterie da Cina e Asia",
+   "punti": [
+    "Dipartimento del Commercio USA avvia un'indagine sulle batterie e sui relativi componenti",
+    "L'inchiesta punta a verificare l'impatto sulla sicurezza per data center e droni strategici",
+    "L'iniziativa minaccia l'applicazione di nuove tariffe sui produttori cinesi e asiatici"
+   ],
+   "sunto": "Il Dipartimento del Commercio degli Stati Uniti ha annunciato l'avvio formale di un'indagine volta a verificare l'impatto sulla sicurezza nazionale derivante dall'importazione di batterie e della relativa componentistica. L'iniziativa rappresenta un segnale esplicito di allerta verso i produttori della Cina e degli altri fornitori dell'area asiatica.\n\nIl procedimento d'indagine potrebbe sfociare nell'introduzione di nuovi dazi commerciali su tecnologie considerate critiche, impiegate sia nelle infrastrutture di calcolo e nei data center sia nella produzione di droni. Al centro dell'attenzione vi sono in particolare le linee automatizzate per gli ioni di litio, settore in cui l'industria asiatica detiene quote di mercato predominanti.",
+   "cosa": "Il Dipartimento del Commercio degli Stati Uniti ha annunciato l'avvio formale di un'indagine volta a verificare l'impatto sulla sicurezza nazionale derivante dall'importazione di batterie e della relativa componentistica. L'iniziativa rappresenta un segnale esplicito di allerta verso i produttori della Cina e degli altri fornitori dell'area asiatica.",
+   "perche": "",
+   "concetto": {
+    "termine": "Dazi doganali di sicurezza nazionale (Section 232/",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "US battery probe poses new tariff threat for China and Asian suppliers",
+   "ai": true
+  },
+  {
    "id": "459344c43bac4ce1",
    "t": "patrimonio",
    "time": "2026-12-11T22:37:16+00:00",
@@ -7941,42 +7977,6 @@
    "cap": "",
    "orig_title": "L’Autorità Monetaria di Hong Kong alza il tasso base al 4,50%",
    "ai": true
-  },
-  {
-   "id": "9a1196861da383e6",
-   "t": "mondo",
-   "time": "2026-12-10T03:01:16.525181+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/business/automobiles/auto-suppliers-flock-to-india-as-last-hope-after-souring-on-chinese-market",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/business/automobiles/auto-suppliers-flock-to-india-as-last-hope-after-souring-on-chinese-market"
-    }
-   ],
-   "big": "India",
-   "kick": "Delocalizzazione Automotive",
-   "title": "I fornitori di auto abbandonano la Cina e puntano con decisione sull'India",
-   "punti": [
-    "Cresce il sentiment di uscita dalla Cina tra i produttori di componenti.",
-    "La transizione accelerata verso i veicoli elettrici in Cina spinge i fornitori alla fuga.",
-    "L'India emerge come ultima roccaforte per la manifattura tradizionale."
-   ],
-   "sunto": "I fornitori di componenti per auto, messi sotto pressione dalla rapida transizione della Cina verso i veicoli elettrici, stanno spostando la produzione e gli investimenti in India. Il sentimento di abbandono del mercato cinese sta guadagnando terreno.\n\nUn analista ha definito l'India come l'ultimo rifugio per i produttori di parti non cinesi, i quali cercano di sottrarsi all'intensa concorrenza locale e di competere in un ambiente più favorevole.",
-   "cosa": "I fornitori di componenti per auto, messi sotto pressione dalla rapida transizione della Cina verso i veicoli elettrici, stanno spostando la produzione e gli investimenti in India. Il sentimento di abbandono del mercato cinese sta guadagnando terreno.",
-   "perche": "",
-   "concetto": {
-    "termine": "Supply chain, la catena di approvvigionamento che ",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Auto suppliers flock to India as last hope after souring on Chinese market",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8395,8 +8395,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46746.78,
-   "ch": -0.28
+   "v": 47216.98,
+   "ch": 0.73
   },
   {
    "n": "T-Note 10a",
@@ -8404,16 +8404,17 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-11T23:01:22.757903+00:00",
+ "updated": "2026-12-12T00:01:19.963515+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.7-flash",
+  "AI ok con gemini-3.7-flash",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -24504,6 +24505,261 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-11T18:01:18.354949+00:00"
+  },
+  {
+   "id": "se58e79d9bac7b909",
+   "tipo": "idea",
+   "libro": "Partire dal perché",
+   "autore": "Simon Sinek",
+   "tema": "leadership",
+   "rif": "Capitolo 9",
+   "titolo": "Il test del sedano: filtrare le opportunità per coerenza",
+   "testo": "Simon Sinek racconta la metafora del carrello della spesa: se diversi esperti ti consigliano di comprare biscotti, cioccolato, sedano e latte di soia perché ciascuno è ottimo a modo proprio, finisci per spendere denaro e riempire il carrello alla rinfusa, senza una logica chiara. Ma se il tuo scopo primario è seguire una dieta crudista e disintossicante, l'unico acquisto razionale e coerente fin dal primo istante è il sedano. Sapere esattamente 'perché' agisci elimina alla radice il dubbio e riduce l'ansia da scelta.\n\nNelle decisioni di un family office o di un'impresa familiare, arrivano continuamente proposte d'investimento o joint venture presentate come imperdibili da consulenti e intermediari. Senza una tesi strategica definita e radicata nei valori statutari, il portafoglio diventa una collezione eterogenea di opportunismi slegati. Applicare il test del sedano significa rifiutare operazioni pur profittevoli ma prive di allineamento con la missione intergenerazionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s7105c6c84afd2adf",
+   "tipo": "schema",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 7",
+   "titolo": "La mappa per trasformare ogni ostacolo in valore",
+   "testo": "Hormozi illustra come generare componenti d'offerta irresistibili non partendo da idee astratte, ma censendo in modo chirurgico ogni singola frizione percepita dal cliente ideale prima, durante e dopo l'acquisto.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura esaustiva degli attriti personali e operativi del ",
+     "d": ""
+    },
+    {
+     "t": "Inversione in soluzioni specifiche: per ogni ostacolo identi",
+     "d": ""
+    },
+    {
+     "t": "Scelta del formato di erogazione: definire se la soluzione d",
+     "d": ""
+    },
+    {
+     "t": "Filtro di redditività asimmetrica: selezionare solo le soluz",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s0149504e8226c07b",
+   "tipo": "schema",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 6",
+   "titolo": "Save More Tomorrow: l'architettura del risparmio progressivo",
+   "testo": "Sviluppato da Richard Thaler e Shlomo Benartzi, questo protocollo sfrutta l'avversione alle perdite e l'inerzia per moltiplicare i tassi di accantonamento previdenziale senza generare senso di privazione immediata.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Impegno preventivo: invitare i partecipanti a decidere l'aum",
+     "d": ""
+    },
+    {
+     "t": "Sincronizzazione con gli incrementi salariali: destinare aut",
+     "d": ""
+    },
+    {
+     "t": "Inerzia come alleata: mantenere il programma attivo di defau",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "sc484162a33ee6e67",
+   "tipo": "bias",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 1",
+   "titolo": "L'euristica dell'ancoraggio e l'aggiustamento insufficiente",
+   "testo": "Thaler e Sunstein spiegano che quando le persone devono effettuare una stima numerica complessa, tendono ad agganciarsi a un valore iniziale casuale o contingente, effettuando successivamente solo micro-aggiustamenti insufficienti a raggiungere un dato realistico. Nel testo si citano esperimenti in cui persino numeri generati da ruote della fortuna condizionano le valutazioni di diplomatici o esperti di finanza.\n\nNelle valutazioni aziendali per fusioni o acquisizioni, il prezzo di offerta iniziale o la prima stima fornita dall'advisor polarizza l'intero comitato d'investimento. Per difendersi da questo vizio cognitivo, occorre imporre valutazioni indipendenti alla cieca, eliminando dai report preliminari qualsiasi riferimento al prezzo richiesto dal venditore o ai multipli delle ultime transazioni di mercato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "sc32a3ffb6aca8d4d",
+   "tipo": "idea",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Quarta notte",
+   "titolo": "Il sentimento di comunità: superare il narcisismo dell'io",
+   "testo": "Secondo la psicologia adleriana discussa nel dialogo, chi è ossessionato dal giudizio degli altri e dall'ansia di approvazione non è umile, bensì concentrato egoisticamente su se stesso. L'alternativa non è l'isolamento cinico, ma il 'sentimento di comunità': percepire se stessi non come il centro dell'universo attorno a cui gli altri ruotano, bensì come parte di un ordine relazionale più ampio a cui contribuire senza esigere ricompense emotive o reverenza.\n\nNel contesto del passaggio generazionale nei grandi patrimoni, questo principio segna il confine tra il fondatore accentratore e il custode responsabile del patrimonio. Chi governa per alimentare la propria centralità pretende costante gratitudine e blocca il passaggio generazionale; chi abbraccia il sentimento di comunità orienta ogni decisione alla continuità del sistema famiglia-impresa, accettando la propria sostituibilità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s62bddc18cec6d983",
+   "tipo": "domanda",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Terza notte",
+   "titolo": "Riconoscimento o contributo: chi stai servendo davvero?",
+   "testo": "La psicologia di Adler dimostra che cercare il consenso dei propri interlocutori trasforma ogni relazione in una prestazione d'ansia volta ad assecondare aspettative esterne anziché perseguire l'utilità reale.\n\nNelle tue trattative strategiche, stai difendendo una posizione per proteggere la tua reputazione agli occhi dei pari, o per generare un impatto duraturo sul futuro della tua organizzazione?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "sd6af0dddb9b0775a",
+   "tipo": "modello",
+   "libro": "The Great Mental Models",
+   "autore": "Shane Parrish",
+   "tema": "decisioni",
+   "rif": "Capitolo 6",
+   "titolo": "Il rasoio di Hanlon: distinguere incompetenza e dolo",
+   "testo": "Il rasoio di Hanlon prescrive di non attribuire mai a malizia o cospirazione ciò che può essere adeguatamente spiegato da semplice incompetenza, distrazione o attrito operativo. Nel volume di Parrish viene illustrato come l'essere umano sia predisposto a cercare intenzioni malevole e trame coordinate dietro a ogni contrattempo, consumando una quantità spropositata di energia mentale nel proteggersi da nemici immaginari invece di risolvere il collo di bottiglia reale.\n\nQuando una banca depositaria ritarda una liquidazione o un partner commerciale non rispetta una scadenza contrattuale, la prima reazione istintiva è ipotizzare una manovra speculativa o una mancanza di rispetto. Applicare il rasoio di Hanlon significa assumere come ipotesi base un difetto nei protocolli interni della controparte, riducendo l'escalation emotiva e conducendo la verifica su basi puramente procedurali e oggettive.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s7b782f58757231b9",
+   "tipo": "idea",
+   "libro": "The Great Mental Models",
+   "autore": "Shane Parrish",
+   "tema": "decisioni",
+   "rif": "Capitolo 4",
+   "titolo": "La teoria dell'inversione: gestire i rischi proteggendo il ribasso",
+   "testo": "Parrish riprende la massima del matematico Carl Jacobi, 'inverte, sempre inverte', per spiegare che i problemi complessi non si affrontano cercando la genialità, ma evitando sistematicamente la stupidità. Invece di concentrarsi su come vincere una partita o raggiungere un rendimento record, l'inversione impone di domandarsi con freddezza metodologica quali siano tutte le condizioni certe che causerebbero il fallimento disastroso del piano, per poi adoperarsi a neutralizzarle una per una.\n\nNella gestione di grandi patrimoni familiari, invertire il processo significa non chiedersi 'come raddoppiare il capitale nei prossimi tre anni', ma 'quali scenari distruggerebbero il patrimonio in modo irreversibile'. Individuando elementi come la concentrazione di liquidità in un singolo intermediario, la litigiosità tra rami ereditari o l'illiquidità in fasi di stress creditizio, la strategia si sposta dall'inseguire l'ottimizzazione alla costruzione di una robusta invulnerabilità sistemica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s07836a40ad9e98cc",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 110",
+   "titolo": "La prudenza non è mai troppa quando il futuro è oscuro",
+   "testo": "Guicciardini ammonisce che gli uomini prudenti non si affidano mai ciecamente alla fortuna, nemmeno quando tutto sembra procedere per il verso giusto. Nel contesto della gestione patrimoniale e delle trattative complesse, significa non scambiare una fase di mercato favorevole per una competenza infallibile. Ogni decisione strategica deve contemplare lo scenario peggiore.",
+   "citazione": "Gli uomini prudenti non commettono mai l'errore di credere che la fortuna possa durare in eterno e perciò si preparano sempre alle avversità anche nei momenti di maggiore prosperità.",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s5121bc1b017695a6",
+   "tipo": "idea",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "La forza insospettata dell'atteggiamento interiore",
+   "testo": "Frankl sostiene che anche nelle circostanze più disperate, dove ogni libertà esterna è negata, rimane all'individuo l'ultima delle libertà umane: scegliere il proprio atteggiamento di fronte a un dato insieme di circostanze. Non è l'ambiente a determinare interamente l'uomo, ma la sua risposta alla prova.\n\nNel mondo del business e degli investimenti, questo principio si traduce nella gestione delle crisi di mercato o aziendali. Quando una perdita o un evento avverso sfuggono al nostro controllo, l'unico fattore differenziante tra il fallimento e la crescita a lungo termine diventa la qualità della risposta emotiva e strategica del leader.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s89e650c77c5dea61",
+   "tipo": "schema",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "Il percorso di trasformazione della ricchezza familiare",
+   "testo": "Hughes delinea un processo in quattro fasi per accompagnare la famiglia imprenditoriale dalla mera conservazione del capitale finanziario alla fioritura del capitale umano e sociale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Consapevolezza del capitale umano dei singoli membri della f",
+     "d": ""
+    },
+    {
+     "t": "Condivisione della visione e dei valori fondanti del patrimo",
+     "d": ""
+    },
+    {
+     "t": "Creazione di una governance inclusiva per la gestione delle ",
+     "d": ""
+    },
+    {
+     "t": "Investimento attivo in progetti filantropici e sociali condi",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "sda73c214ef761b37",
+   "tipo": "bias",
+   "libro": "Le armi della persuasione",
+   "autore": "Robert Cialdini",
+   "tema": "psicologia",
+   "rif": "Capitolo 4",
+   "titolo": "Il pilota automatico della riprova sociale nelle decisioni",
+   "testo": "Quando siamo incerti su quale decisione prendere, tendiamo a guardare cosa fanno gli altri per determinare il comportamento corretto. Questo meccanismo di economia mentale diventa un pericoloso bias cognitivo nei mercati finanziari e nelle trattative aziendali, dove la bolla speculativa o la frenesia collettiva spingono a imitare ciecamente la massa.\n\nPer difendersi da questo automatismo, è necessario separare i dati oggettivi della situazione dalle opinioni della folla. Prima di deliberare su un investimento complesso, chiediti se la tua convinzione deriva da un'analisi fondamentale o semplicemente dal fatto che molti altri stanno facendo la stessa scelta.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s223470dcb45ca80c",
+   "tipo": "modello",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Sezione Ricchezza",
+   "titolo": "Il modello della responsabilità illimitata per generare leva",
+   "testo": "Naval Ravikant sostiene che la responsabilità personale è il prezzo da pagare per ottenere equity e leva finanziaria. Le persone che evitano il rischio e la responsabilità lavorano sempre per qualcun altro. Assumersi rischi specifici sotto il proprio nome permette di catturare l'upside economico associato al successo.\n\nNell'imprenditoria e nella gestione di un family office, questo modello richiede di smettere di delegare la responsabilità ultima delle decisioni strategiche. Esporsi in prima persona, accettando il rischio reputazionale e finanziario, è l'unico modo per attrarre i migliori talenti e i partner giusti per scalare il capitale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s34db94e5fb332c55",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 6",
+   "titolo": "Il pericolo di confondere la teoria con la realtà",
+   "testo": "Guicciardini osserva quanto sia vano governare gli affari umani basandosi unicamente su regole generali scritte nei libri, senza considerare la varietà dei casi particolari e dei contesti. Un monito sempre attuale per chi gestisce patrimoni complessi affidandosi a modelli teorici standardizzati senza adattarli alle specificità della famiglia e del mercato.",
+   "citazione": "È un grande errore governare le cose presenti con gli esempi del passato, perché i tempi mutano e le cose variano nella loro essenza.",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s92dddc60bd1ab6e6",
+   "tipo": "domanda",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Stai preparando i tuoi eredi alla ricchezza o alla povertà?",
+   "testo": "Hughes stimola una riflessione radicale: un patrimonio finanziario non protetto da un solido capitale umano trasforma i discendenti in consumatori passivi anziché in custodi attivi. Stai dedicando lo stesso rigore alla crescita personale dei giovani eredi che riservi alla gestione della holding di famiglia?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
+  },
+  {
+   "id": "s57eab63b49e3aafb",
+   "tipo": "idea",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Sezione Conoscenza",
+   "titolo": "La specificità irriproducibile delle competenze personali",
+   "testo": "La tesi centrale di Naval è che le competenze veramente remunerative nel lungo periodo non possono essere insegnate a scuola, poiché sono il risultato della tua unicità personale, delle tue passioni naturali e delle tue peculiarità caratteriali. Chi cerca di diventare il migliore in qualcosa che altri possono imparare facilmente sarà sempre sostituibile.\n\nNel contesto professionale odierno, investire su se stessi non significa accumulare diplomi generalisti, ma identificare quella combinazione di interessi e abilità innate che ti rende unico. Quando operi in quell'intersezione, la concorrenza svanisce e puoi imporre i tuoi termini nel mercato degli investimenti o della consulenza strategica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T00:01:19.963515+00:00"
   }
  ],
  "shorts": [
