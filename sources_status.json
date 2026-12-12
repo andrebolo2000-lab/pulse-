@@ -1,23 +1,25 @@
 {
- "updated": "2026-12-12T00:01:19.963515+00:00",
+ "updated": "2026-12-12T01:01:13.351256+00:00",
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.7-flash",
-  "AI ok con gemini-3.7-flash",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: JSON non valido (Unterminated string starting at: line 1 column 1103 (char 1102))",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_log": [
-  "shorts: 79",
-  "creator ok 47/48, contenuti nuovi 0",
-  "cresci: 0 nuovi, 62 totali"
+  "shorts: 80",
+  "creator ok 47/48, contenuti nuovi 1",
+  "cresci: 1 nuovi, 63 totali"
  ],
  "scorri_log": [
-  "scorri: +8 card (oggi 8)",
-  "scorri: +8 card (oggi 16)",
-  "scorri totale: 957"
+  "scorri: +6 card (oggi 22)",
+  "scorri: +7 card (oggi 29)",
+  "scorri totale: 970"
  ],
  "creators": {
   "Ben Felix": {
@@ -265,19 +267,19 @@
    "ok": true,
    "items": 3,
    "entries": 15,
-   "ms": 627
+   "ms": 752
   },
   "bce_blog": {
    "ok": true,
    "items": 0,
    "entries": 15,
-   "ms": 623
+   "ms": 749
   },
   "fed": {
    "ok": true,
    "items": 4,
    "entries": 20,
-   "ms": 114
+   "ms": 102
   },
   "imf": {
    "ok": false,
@@ -287,61 +289,61 @@
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 2937
+   "ms": 2844
   },
   "gu": {
    "ok": true,
    "items": 14,
    "entries": 15,
-   "ms": 3809
+   "ms": 3208
   },
   "ansa": {
    "ok": true,
    "items": 40,
    "entries": 54,
-   "ms": 1240
+   "ms": 1645
   },
   "sole_eco": {
    "ok": true,
    "items": 12,
    "entries": 12,
-   "ms": 886
+   "ms": 962
   },
   "sole_fin": {
    "ok": true,
    "items": 5,
    "entries": 9,
-   "ms": 897
+   "ms": 563
   },
   "sole_norme": {
    "ok": true,
    "items": 7,
    "entries": 7,
-   "ms": 878
+   "ms": 470
   },
   "corriere": {
    "ok": true,
    "items": 0,
    "entries": 23,
-   "ms": 997
+   "ms": 1109
   },
   "repubblica": {
    "ok": true,
    "items": 25,
    "entries": 25,
-   "ms": 546
+   "ms": 558
   },
   "ilpost": {
    "ok": true,
    "items": 3,
    "entries": 10,
-   "ms": 207
+   "ms": 243
   },
   "infofiscale": {
    "ok": true,
-   "items": 10,
+   "items": 9,
    "entries": 26,
-   "ms": 1522
+   "ms": 1220
   },
   "wewealth": {
    "ok": false,
@@ -351,49 +353,49 @@
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 2147
+   "ms": 2162
   },
   "ft_econ": {
    "ok": true,
    "items": 17,
    "entries": 25,
-   "ms": 391
+   "ms": 387
   },
   "ft_mkt": {
    "ok": true,
    "items": 22,
    "entries": 25,
-   "ms": 460
+   "ms": 657
   },
   "economist": {
    "ok": true,
    "items": 0,
    "entries": 300,
-   "ms": 190
+   "ms": 164
   },
   "wsj_mkt": {
    "ok": true,
    "items": 25,
    "entries": 61,
-   "ms": 52
+   "ms": 105
   },
   "marketwatch": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 58
+   "ms": 103
   },
   "cnbc_econ": {
    "ok": true,
-   "items": 5,
+   "items": 4,
    "entries": 30,
-   "ms": 483
+   "ms": 101
   },
   "bbc": {
    "ok": true,
-   "items": 20,
+   "items": 18,
    "entries": 54,
-   "ms": 72
+   "ms": 151
   },
   "guardian": {
    "ok": false,
@@ -403,85 +405,85 @@
    "ok": true,
    "items": 5,
    "entries": 20,
-   "ms": 136
+   "ms": 132
   },
   "boe": {
    "ok": true,
    "items": 2,
    "entries": 50,
-   "ms": 214
+   "ms": 793
   },
   "nyfed": {
    "ok": true,
    "items": 1,
    "entries": 100,
-   "ms": 711
+   "ms": 988
   },
   "bis": {
    "ok": true,
    "items": 0,
    "entries": 5,
-   "ms": 530
+   "ms": 1629
   },
   "eu_comm": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 828
+   "ms": 720
   },
   "consob": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1904
+   "ms": 1747
   },
   "esma": {
    "ok": true,
    "items": 6,
    "entries": 10,
-   "ms": 574
+   "ms": 457
   },
   "morningstar": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 2180
+   "ms": 2216
   },
   "bluerating": {
    "ok": true,
    "items": 30,
    "entries": 30,
-   "ms": 279
+   "ms": 316
   },
   "commtelematico": {
    "ok": true,
    "items": 6,
    "entries": 10,
-   "ms": 4908
+   "ms": 3742
   },
   "wealthbriefing": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 2230
+   "ms": 2477
   },
   "cnbc_fin": {
    "ok": true,
    "items": 4,
    "entries": 30,
-   "ms": 106
+   "ms": 133
   },
   "investing_it": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 181
+   "ms": 261
   },
   "politico_eu": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 273
+   "ms": 347
   },
   "euronews": {
    "ok": false,
@@ -491,37 +493,35 @@
    "ok": true,
    "items": 6,
    "entries": 50,
-   "ms": 75
+   "ms": 105
   },
   "schroders": {
-   "ok": true,
-   "items": 0,
-   "entries": 0,
-   "ms": 1038
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.schroders.com/en-gb/uk/intermediary/insights/rss/"
   },
   "ark": {
    "ok": true,
    "items": 0,
    "entries": 10,
-   "ms": 885
+   "ms": 826
   },
   "lavoce": {
    "ok": true,
    "items": 8,
    "entries": 10,
-   "ms": 1840
+   "ms": 1902
   },
   "ocpi": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 946
+   "ms": 1047
   },
   "phastidio": {
    "ok": true,
    "items": 2,
    "entries": 10,
-   "ms": 129
+   "ms": 223
   },
   "bruegel": {
    "ok": false,
@@ -529,21 +529,21 @@
   },
   "cepr": {
    "ok": true,
-   "items": 7,
+   "items": 9,
    "entries": 50,
-   "ms": 127
+   "ms": 84
   },
   "piie": {
    "ok": true,
    "items": 7,
    "entries": 10,
-   "ms": 143
+   "ms": 275
   },
   "brookings": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 541
+   "ms": 945
   },
   "ispi": {
    "ok": false,
@@ -561,25 +561,25 @@
    "ok": true,
    "items": 2,
    "entries": 20,
-   "ms": 650
+   "ms": 476
   },
   "apricitas": {
    "ok": true,
    "items": 0,
    "entries": 20,
-   "ms": 598
+   "ms": 653
   },
   "overshoot": {
    "ok": true,
    "items": 0,
    "entries": 20,
-   "ms": 401
+   "ms": 442
   },
   "calcrisk": {
    "ok": true,
    "items": 0,
    "entries": 25,
-   "ms": 510
+   "ms": 824
   },
   "klement": {
    "ok": false,
@@ -593,187 +593,187 @@
    "ok": true,
    "items": 15,
    "entries": 15,
-   "ms": 190
+   "ms": 175
   },
   "gn_succ": {
    "ok": true,
-   "items": 20,
-   "entries": 68,
-   "ms": 689
+   "items": 19,
+   "entries": 67,
+   "ms": 434
   },
   "gn_trust": {
    "ok": true,
-   "items": 30,
-   "entries": 62,
-   "ms": 606
+   "items": 28,
+   "entries": 60,
+   "ms": 25058
   },
   "gn_fisco": {
    "ok": true,
-   "items": 10,
+   "items": 9,
    "entries": 29,
-   "ms": 322
+   "ms": 312
   },
   "gn_manovra": {
    "ok": true,
-   "items": 33,
+   "items": 32,
    "entries": 59,
-   "ms": 443
+   "ms": 388
   },
   "gn_reuters": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 466
+   "ms": 532
   },
   "gn_bloomberg": {
    "ok": true,
    "items": 39,
    "entries": 100,
-   "ms": 518
+   "ms": 473
   },
   "gn_wealth": {
    "ok": true,
    "items": 19,
-   "entries": 52,
-   "ms": 509
+   "entries": 51,
+   "ms": 440
   },
   "gn_bdi": {
    "ok": true,
    "items": 40,
-   "entries": 43,
-   "ms": 353
+   "entries": 42,
+   "ms": 393
   },
   "gn_mef": {
    "ok": true,
-   "items": 22,
-   "entries": 31,
-   "ms": 378
+   "items": 21,
+   "entries": 30,
+   "ms": 385
   },
   "gn_consob": {
    "ok": true,
    "items": 21,
    "entries": 40,
-   "ms": 8659
+   "ms": 8585
   },
   "gn_ft": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 497
+   "ms": 453
   },
   "gn_sole": {
    "ok": true,
    "items": 37,
    "entries": 100,
-   "ms": 512
+   "ms": 598
   },
   "gn_famoffice": {
    "ok": true,
    "items": 26,
    "entries": 100,
-   "ms": 8828
+   "ms": 452
   },
   "gn_holding": {
    "ok": true,
    "items": 0,
    "entries": 3,
-   "ms": 355
+   "ms": 303
   },
   "gn_crs": {
    "ok": true,
    "items": 5,
    "entries": 9,
-   "ms": 268
+   "ms": 272
   },
   "gn_immobili": {
    "ok": true,
-   "items": 24,
+   "items": 23,
    "entries": 54,
-   "ms": 8840
+   "ms": 426
   },
   "gn_blackrock": {
    "ok": true,
    "items": 40,
-   "entries": 46,
-   "ms": 365
+   "entries": 47,
+   "ms": 351
   },
   "gn_gs": {
    "ok": true,
-   "items": 38,
-   "entries": 38,
-   "ms": 380
+   "items": 37,
+   "entries": 37,
+   "ms": 283
   },
   "gn_jpm": {
    "ok": true,
    "items": 32,
    "entries": 32,
-   "ms": 336
+   "ms": 311
   },
   "gn_ms": {
    "ok": true,
    "items": 40,
    "entries": 61,
-   "ms": 380
+   "ms": 363
   },
   "gn_pimco": {
    "ok": true,
    "items": 37,
-   "entries": 49,
-   "ms": 357
+   "entries": 48,
+   "ms": 340
   },
   "gn_ubs": {
    "ok": true,
    "items": 19,
    "entries": 27,
-   "ms": 308
+   "ms": 261
   },
   "gn_amundi": {
    "ok": true,
    "items": 1,
    "entries": 1,
-   "ms": 265
+   "ms": 234
   },
   "gn_bofa": {
    "ok": true,
    "items": 39,
-   "entries": 44,
-   "ms": 779
+   "entries": 45,
+   "ms": 354
   },
   "elerian": {
    "ok": true,
    "items": 20,
    "entries": 20,
-   "ms": 288
+   "ms": 265
   },
   "gn_ufficiali": {
    "ok": true,
    "items": 33,
    "entries": 100,
-   "ms": 602
+   "ms": 487
   },
   "gn_bce_fmi": {
    "ok": true,
    "items": 33,
-   "entries": 66,
-   "ms": 335
+   "entries": 76,
+   "ms": 283
   },
   "gn_it_fin": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 494
+   "ms": 466
   },
   "gn_it_legal": {
    "ok": true,
    "items": 23,
    "entries": 100,
-   "ms": 572
+   "ms": 540
   },
   "gn_wealth_int": {
    "ok": true,
-   "items": 12,
+   "items": 10,
    "entries": 65,
-   "ms": 410
+   "ms": 283
   },
   "r_combo": {
    "ok": false,
