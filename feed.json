@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "e261edc1674f107b",
+   "t": "patrimonio",
+   "time": "2026-12-12T09:29:00+00:00",
+   "tier": "testata",
+   "src": "Money.it",
+   "url": "https://www.money.it/miliardari-l-italia-ne-ha-piu-della-media-mondiale-ma-6-su-10-hanno-ereditato-la-loro-fortuna",
+   "conferme": [
+    "Money.it"
+   ],
+   "links": [
+    {
+     "s": "Money.it",
+     "u": "https://www.money.it/miliardari-l-italia-ne-ha-piu-della-media-mondiale-ma-6-su-10-hanno-ereditato-la-loro-fortuna"
+    }
+   ],
+   "big": "75",
+   "kick": "Miliardari in Italia",
+   "title": "Miliardari in Italia: patrimonio ereditato per 6 su 10 secondo UBS",
+   "punti": [
+    "In Italia vivono 75 miliardari, oltre tre volte la media mondiale in rapporto agli abitanti.",
+    "Sei miliardari su dieci in Italia devono la propria ricchezza a un passaggio ereditario.",
+    "I patrimoni individuali risultano mediamente più piccoli rispetto ai colleghi mondiali."
+   ],
+   "sunto": "Secondo un'analisi di UBS, in Italia risiedono 75 miliardari, oltre il triplo della media mondiale in rapporto agli abitanti del Paese. Tuttavia, i singoli patrimoni risultano mediamente più piccoli rispetto a quelli dei loro omologhi internazionali. Inoltre, ben sei miliardari su dieci hanno ereditato le proprie fortune anziché costruirle autonomamente, confermando le dinamiche di concentrazione della ricchezza sintetizzate dall'indice di Gini.",
+   "cosa": "Secondo un'analisi di UBS, in Italia risiedono 75 miliardari, oltre il triplo della media mondiale in rapporto agli abitanti del Paese. Tuttavia, i singoli patrimoni risultano mediamente più piccoli rispetto a quelli dei loro omologhi internazionali. Inoltre, ben sei miliardari su dieci hanno ereditato le proprie fortune anziché costruirle autonomamente, confermando le dinamiche di concentrazione ",
+   "perche": "",
+   "concetto": {
+    "termine": "Indice di Gini sul patrimonio corporativo ed eredi",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Miliardari, l'Italia ne ha più della media mondiale ma 6 su 10 hanno ereditato la loro fortuna",
+   "ai": true
+  },
+  {
    "id": "208df878bfa957a6",
    "t": "mercati",
    "time": "2026-12-12T09:01:10.550484+00:00",
@@ -7935,42 +7971,6 @@
    "cap": "",
    "orig_title": "In Italia pressione fiscale al 43,1%, quarta tra i Paesi Ocse",
    "ai": true
-  },
-  {
-   "id": "93d89e8f5a4acfba",
-   "t": "mondo",
-   "time": "2026-12-10T11:33:28+00:00",
-   "tier": "testata",
-   "src": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/via-libera-finale-ue-al-rinvio-di-due-anni-della-stretta-sul-metano_d22579c5-ce76-4381-9850-514a023d1dcf.html",
-   "conferme": [
-    "ANSA Economia"
-   ],
-   "links": [
-    {
-     "s": "ANSA Economia",
-     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/10/via-libera-finale-ue-al-rinvio-di-due-anni-della-stretta-sul-metano_d22579c5-ce76-4381-9850-514a023d1dcf.html"
-    }
-   ],
-   "big": "2029",
-   "kick": "Regolamento Metano Ue",
-   "title": "Via libera definitivo dell'Ue al rinvio di due anni della stretta sul metano",
-   "punti": [
-    "Obblighi di monitoraggio sulle importazioni posticipati a gennaio 2029",
-    "Rendicontazione sull'intensità di metano applicabile dal 5 agosto 2030",
-    "La Commissione Ue riesaminerà l'effettiva attuazione entro gennaio 2028"
-   ],
-   "sunto": "Via libera finale dal Consiglio Ue al rinvio di due anni dei vincoli alle importazioni del regolamento sul metano, che, altrimenti, sarebbero scattati da gennaio. Il regolamento sarà ora pubblicato nella Gazzetta ufficiale Ue, prima di entrare in vigore entro la fine dell'anno. L’Unione europea ha deciso di spostare al gennaio 2029 l’entrata in vigore degli obblighi di monitoraggio, rendicontazione e verifica per gli importatori di gas naturale, petrolio greggio e carbone, per evitare fughe di metano. La rendicontazione sull’intensità di metano sia per gli importatori che per i produttori dell’Ue si applicherà, invece, dal 5 agosto 2030 (anziché il 5 agosto 2028). Entro gennaio 2028, la Commissione Ue è vincolata a riesaminare l'effettiva attuazione del regolamento sul metano.",
-   "cosa": "Via libera finale dal Consiglio Ue al rinvio di due anni dei vincoli alle importazioni del regolamento sul metano, che, altrimenti, sarebbero scattati da gennaio. Il regolamento sarà ora pubblicato nella Gazzetta ufficiale Ue, prima di entrare in vigore entro la fine dell'anno. L’Unione europea ha deciso di spostare al gennaio 2029 l’entrata in vigore degli obblighi di monitoraggio, rendicontazion",
-   "perche": "",
-   "concetto": {
-    "termine": "Regolamento sul metanopunteggiata dall'energia e d",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Via libera finale Ue al rinvio di due anni della stretta sul metano",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8389,8 +8389,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 47592.25,
-   "ch": 1.41
+   "v": 47661.66,
+   "ch": 1.56
   },
   {
    "n": "T-Note 10a",
@@ -8398,12 +8398,13 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-12T09:01:10.550484+00:00",
+ "updated": "2026-12-12T10:01:11.106588+00:00",
  "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
+  "AI ok con gemini-3.8-flash",
   "AI ok con gemini-3.8-flash",
   "AI ok con gemini-3.8-flash"
  ],
@@ -9722,127 +9723,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sc958de2ede5a012f",
-   "tipo": "idea",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 2",
-   "titolo": "La tirannia del primo nella mente",
-   "testo": "Il principio cardine di Ries e Trout dimostra che è immensamente più facile entrare nella mente dei clienti per primi che cercare di convincerli che il proprio prodotto sia migliore di quello di un pioniere già consolidato. La leadership di mercato appartiene quasi sempre a chi ha occupato per primo lo spazio concettuale, rendendo ogni tentativo successivo di imitazione una strategia costosa e spesso fallimentare.\n\nNel settore della consulenza patrimoniale, chi arriva per primo a definire un nuovo standard di servizio specialistico acquisisce una credibilità quasi inattaccabile. Chi insegue offrendo servizi simili ma con prezzi marginalmente migliori spreca risorse nel tentativo di ribaltare una percezione già radicata nella mente del cliente.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T18:01:16.536860+00:00"
-  },
-  {
-   "id": "s812dac62c0e9fe1d",
-   "tipo": "bias",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "La trappola della pianificazione fiscale esclusiva",
-   "testo": "Molti consulenti patrimoniali e famiglie facoltose commettono l'errore di concentrare tutti gli sforzi sulla mitigazione della pressione fiscale attraverso trust complessi e holding, trascurando completamente la governance relazionale. Questo bias porta a credere che preservare il capitale legale e finanziario sia sufficiente per garantire la longevità della dinastia, ignorando che la mancanza di una visione condivisa tra gli eredi è la causa principale della dissoluzione dei patrimoni entro la terza generazione.\n\nPer difendersi da questo errore di prospettiva, i family office devono integrare i commercialisti e i fiscalisti con esperti di dinamiche familiari e psicologia della ricchezza. La struttura legale deve essere al servizio della coesione e dell'educazione finanziaria della famiglia, non viceversa. Un buon piano successorio tutela il patrimonio dalle tasse, ma solo un solido capitale umano protegge il patrimonio dalla famiglia stessa.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T19:01:13.411521+00:00"
-  },
-  {
-   "id": "s15b5fef9cb2ab1f8",
-   "tipo": "modello",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 4",
-   "titolo": "Il quadro dei quattro azzeramenti strategici",
-   "testo": "Il modello dello 'Sposta-Valore' spinge a superare la logica del trade-off tra valore e costo, interrogandosi simultaneamente su quattro leve fondamentali per uscire dalla concorrenza spietata dei mercati saturi. Invece di cercare di battere i rivali sulle loro stesse metriche, l'azienda ridisegna i confini del mercato eliminando e riducendo gli elementi dati per scontati dal settore, mentre eleva e crea fattori di utilità inediti per i clienti.\n\nNel settore della gestione patrimoniale e dei servizi per HNWI, questo modello si applica smettendo di competere sui rendimenti di fondo standard o sulle commissioni al ribasso. Si possono eliminare la burocrazia cartacea ridondante e la complessità inutile, ridurre i costi di struttura tradizionali, elevare la personalizzazione sartoriale del servizio e creare un'offerta integrata di educazione alla ricchezza per i figli dei clienti, intercettando un bisogno inespresso e creando un monopolio temporaneo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T19:01:13.411521+00:00"
-  },
-  {
-   "id": "s0457e03fd9044d95",
-   "tipo": "citazione",
-   "libro": "Ricordi",
-   "autore": "Francesco Guicciardini",
-   "tema": "potere",
-   "rif": "Ricordo 114",
-   "titolo": "La discrezione e l'arte del tempismo politico",
-   "testo": "Guicciardini riflette sulla natura mutevole delle vicende umane e sulla totale impossibilità di applicare regole fisse alla politica o agli affari. La 'discrezione' non è machiavellismo cinico, ma la capacità tutta rinascimentale di discernere le singole circostanze senza farsi accecare dalle categorie generali.\n\nOggi questo ammonimento ci invita a diffidare dei modelli previsionali troppo rigidi nei mercati finanziari o nelle trattative societarie complesse. La realtà economica e aziendale è fatta di sfumature uniche: chi pretende di applicare ricette standardizzate a contesti in continua evoluzione è destinato a fallire. La vera competenza risiede nell'adattare continuamente la propria strategia al mutare del vento.",
-   "citazione": "E' grandissima imprudenza governarsi con gli exempli passati, se non vi è similitudine e proporzione.",
-   "passi": [],
-   "time": "2026-12-06T19:01:13.411521+00:00"
-  },
-  {
-   "id": "sebb33da00b30aaef",
-   "tipo": "citazione",
-   "libro": "Fiducia in se stessi",
-   "autore": "Ralph Waldo Emerson",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il coraggio di ripudiare la coerenza sterile",
-   "testo": "Emerson scuote il lettore invitandolo a liberarsi dal giudizio altrui e dalla tirannia della coerenza a tutti i costi. Spesso gli individui continuano a difendere decisioni o posizioni passate solo per paura di ammettere un cambiamento di prospettiva, bloccando la propria evoluzione intellettuale e professionale.\n\nNel mondo degli investimenti e della leadership imprenditoriale, questo principio è vitale. Molti investitori perdono capitali enormi ostinandosi a mantenere una posizione errata per non smentire un'analisi fatta in passato. Riconoscere apertamente di aver cambiato idea di fronte a nuovi dati non è debolezza, ma il segno distintivo dei grandi decisori e dei pensatori indipendenti.",
-   "citazione": "A foolish consistency is the hobgoblin of little minds.",
-   "passi": [],
-   "time": "2026-12-06T19:01:13.411521+00:00"
-  },
-  {
-   "id": "s29f8e4548aa088d5",
-   "tipo": "citazione",
-   "libro": "Pensieri (A se stesso)",
-   "autore": "Marco Aurelio",
-   "tema": "stoicismo",
-   "rif": "Libro IV",
-   "titolo": "La cittadella interiore contro il rumore esterno",
-   "testo": "Marco Aurelio ricorda costantemente a se stesso che gli eventi esterni non hanno alcun potere diretto sulla nostra mente; il disagio nasce esclusivamente dal giudizio che diamo su di essi. Ritirarsi nella propria interiorità significa trovare uno spazio di assoluta lucidità immune dalle pressioni, dalle critiche e dalle avversità del mondo.\n\nPer un professionista esposto a responsabilità elevate, mercati volatili e trattative stressanti, questa pratica stoica è uno strumento di performance insostituibile. Quando un affare salta o la volatilità dei mercati azzera i guadagni a breve termine, la capacità di separare i fatti oggettivi dalla propria reazione emotiva evita decisioni impulsive e distruttive.",
-   "citazione": "Nessun ritiro è più tranquillo né meno travagliato di quello che l'uomo trova nella propria anima.",
-   "passi": [],
-   "time": "2026-12-06T19:01:13.411521+00:00"
-  },
-  {
-   "id": "s64b24bc6ea754b4e",
-   "tipo": "schema",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 4",
-   "titolo": "Il framework delle quattro azioni",
-   "testo": "Un processo analitico fondamentale tratto dal libro per rompere il compromesso tra valore e costo e tracciare una nuova curva del valore lontana dai concorrenti.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Eliminare fattori dati per scontati nel settore che non gene",
-     "d": ""
-    },
-    {
-     "t": "Ridurre drasticamente gli standard di servizio o di prodotto",
-     "d": ""
-    },
-    {
-     "t": "Elevare le caratteristiche chiave dell'offerta molto al di s",
-     "d": ""
-    },
-    {
-     "t": "Creare fattori di utilità e servizi completamente nuovi che ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-06T19:01:13.411521+00:00"
-  },
-  {
-   "id": "s91fa3ba90b008a84",
-   "tipo": "domanda",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 3",
-   "titolo": "Stiamo preparando gli eredi o stiamo solo proteggendo i beni?",
-   "testo": "Questa domanda sorge spontanea analizzando l'errore comune dei fondatori di grandi patrimoni, i quali delegano la continuità familiare esclusivamente ad avvocati e istituti finanziari. Se i discendenti non vengono coinvolti precocemente nella gestione dei valori e delle responsabilità, il capitale si dissolverà rapidamente, indipendentemente dalla solidità del trust.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T19:01:13.411521+00:00"
-  },
   {
    "id": "s34f1c23155387afd",
    "tipo": "idea",
@@ -25583,9 +25463,122 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-12T09:01:10.550484+00:00"
+  },
+  {
+   "id": "sc1d93996f2dd5d78",
+   "tipo": "citazione",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 3",
+   "titolo": "Delibera a lungo prima di accordare la tua fiducia",
+   "testo": "Seneca ammonisce Lucilio sul doppio errore: fidarsi di tutti indistintamente per ingenuità o non fidarsi di nessuno per cinismo sterile. Nel contesto patrimoniale o nelle partnership strategiche, la due diligence relazionale richiede tempo e rigore preventivo. Tuttavia, una volta convalidata l'integrità della controparte, il dubbio sistematico paralizza: occorre concedere trasparenza assoluta per massimizzare la velocità decisionale.",
+   "citazione": "Rifletti a lungo prima di stringere amicizia; una volta decisa, accogli l'amico con tutto il cuore e parla con lui con la stessa franchezza con cui parli a te stesso.",
+   "passi": [],
+   "time": "2026-12-12T10:01:11.106588+00:00"
+  },
+  {
+   "id": "sd56672f4bceaa741",
+   "tipo": "idea",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 5",
+   "titolo": "La volatilità non è rischio: il vero pericolo è la perdita",
+   "testo": "Marks contesta la teoria finanziaria accademica che equipara il rischio alla volatilità o alla deviazione standard delle quotazioni. Per chi investe con orizzonte strategico, le oscillazioni di prezzo di breve termine non distruggono valore; il vero rischio da quantificare e mitigare è la perdita definitiva del capitale investito, causata da insolvenza strutturale, deterioramento irrecuperabile del modello di business o liquidazione forzata nel momento peggiore del ciclo.\n\nNella gestione di grandi patrimoni o partecipazioni dirette, confondere volatilità e rischio reale induce a vendere asset solidi durante i crolli di mercato scambiando oscillazioni temporanee per disastri. La corretta postura dell'allocatore non consiste nell'evitare le fluttuazioni, ma nel verificare che la struttura patrimoniale regga l'illiquidità temporanea senza mai essere costretti a vendere al minimo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T10:01:11.106588+00:00"
+  },
+  {
+   "id": "sefafd987c9f6e138",
+   "tipo": "modello",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "L'euristica del bivio: se sei indeciso, la risposta è no",
+   "testo": "Naval propone una regola euristica per le scelte binarie irreversibili: se davanti a un'opportunità di investimento, a un'acquisizione o a un'assunzione chiave ti ritrovi a dover bilanciare pro e contro senza un entusiasmo netto, la risposta razionale deve essere negativa. La mente moderna tende a razionalizzare i compromessi sprecando tempo ed energie cognitive su decisioni mediocri.\n\nNel contesto professionale e di allocazione del capitale, questo modello mentale protegge dalla tentazione dell'accomodamento. I ritorni asimmetrici derivano da convinzioni ad altissima confidenza. Rifiutare rapidamente tutto ciò che non suscita una certezza assoluta preserva liquidità, tempo e attenzione per le rare iniziative capaci di generare impatti trasformativi nel lungo periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T10:01:11.106588+00:00"
+  },
+  {
+   "id": "s10e9f9411fce9c2c",
+   "tipo": "idea",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "",
+   "titolo": "L'illusione del viaggio come fuga dalla povertà dell'animo",
+   "testo": "Emerson attacca duramente il mito del viaggio inteso come panacea per l'insoddisfazione interiore, definendolo un paradiso per stolti. Spostarsi geograficamente alla ricerca di novità o di sollievo non risolve l'incapacità di generare valore a partire dalla propria realtà: l'uomo porta sempre con sé il proprio fardello di insicurezze e vacuità, scoprendo che la bellezza esteriore dei luoghi non colma il vuoto di un pensiero sterile e dipendente.\n\nPer un leader o un gestore, questo principio smaschera la fuga costante verso nuovi progetti, nuovi mercati o nuove riconfigurazioni societarie quando le criticità risiedono nell'architettura fondamentale o nella chiarezza strategica interna. Cambiare scenario operativo senza aver prima dominato i propri fondamentali trasforma l'espansione in una costosa distrazione dai veri nodi irrisolti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T10:01:11.106588+00:00"
+  },
+  {
+   "id": "sce974fe61ecb15c5",
+   "tipo": "idea",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 10 Rubinetti e comandi verso l'",
+   "titolo": "I quattro passi per guidare verso l'alto la catena di comando",
+   "testo": "Quando i vertici aziendali non concedono risorse o bocciano una proposta strategica, la leadership estrema impone di non colpevolizzare il consiglio, ma di riprogettare la comunicazione dal basso verso l'alto con metodo e lucidità tattica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T10:01:11.106588+00:00"
+  },
+  {
+   "id": "sed9eeb698757a9db",
+   "tipo": "bias",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 8",
+   "titolo": "L'illusione dell'estrapolazione lineare del ciclo recente",
+   "testo": "Il bias dell'estrapolazione consiste nel proiettare all'infinito il trend economico o finanziario più recente: se i mercati crescono da anni, si dà per scontata l'espansione perpetua; se crollano, si ipotizza il collasso totale. Marks sottolinea come gli investitori dimentichino la natura pendolare e ciclica dell'economia, confondendo una fase eccezionale ma temporanea con una nuova normalità strutturale.\n\nPer difendersi da questo errore cognitivo durante le decisioni di allocazione, occorre ricordare che le dinamiche economiche sono autocorrettive: i prezzi elevati generano eccesso di capitale e minori rendimenti futuri, mentre le crisi creano i presupposti della ripresa. Anziché scommettere sul prolungamento indefinito della traiettoria attuale, il professionista deve verificare la sostenibilità dei multipli rispetto alle medie storiche.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T10:01:11.106588+00:00"
+  },
+  {
+   "id": "s5a383a47ae4fe33e",
+   "tipo": "domanda",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Stai giocando per accumulare ricchezza o per difendere uno status?",
+   "testo": "Naval distingue nettamente i giochi di status, che sono a somma zero e richiedono di sminuire gli altri per primeggiare nelle gerarchie sociali, dai giochi di ricchezza, che generano risorse e valore a somma positiva senza bisogno del plauso altrui. Nel tuo posizionamento strategico, quante ore dedichi a impressionare i pari anziché a costruire asset indipendenti e duraturi?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-12T10:01:11.106588+00:00"
+  },
+  {
+   "id": "sba6a3b1e91502acb",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "",
+   "titolo": "Nulla può darti pace se non il trionfo dei tuoi principi",
+   "testo": "Nel finale del suo saggio, Emerson riassume l'indipendenza etica come unico saldo ancoraggio dell'esistenza. Nessun successo esteriore, bene materiale o riconoscimento sociale può garantire stabilità interiore se si tradisce la propria scala valoriale. Per chi governa patrimoni complessi, questo monito serve a non farsi sedurre da scorciatoie tattiche o compromessi reputazionali che minano la serenità a lungo termine.",
+   "citazione": "Niente può darti la pace se non te stesso. Niente può darti la pace se non il trionfo dei tuoi principi.",
+   "passi": [],
+   "time": "2026-12-12T10:01:11.106588+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yvLYUxnZI3LY",
+   "vid": "vLYUxnZI3LY",
+   "creator": "Rick DuFer",
+   "cat": "psicologia",
+   "lingua": "it",
+   "title": "IL RITORNO DELLE MONOGRAFIE?!? #rickdufer #filosofia",
+   "time": "2026-12-12T09:27:56+00:00"
+  },
   {
    "id": "yC-xzzL6n3_I",
    "vid": "C-xzzL6n3_I",
