@@ -8383,8 +8383,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 47906.22,
-   "ch": 2.08
+   "v": 48120.83,
+   "ch": 2.54
   },
   {
    "n": "T-Note 10a",
@@ -8392,15 +8392,19 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-12T14:01:16.180176+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-12T15:01:16.136385+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "AI ok con gemini-3.8-flash",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.7-flash"
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 889 (char 888))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 887 (char 886))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 887 (char 886))",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9196,18 +9200,13 @@
    "thumb": "https://i.ytimg.com/vi/7mD_ZMv9TZQ/hqdefault.jpg",
    "durata": null,
    "time": "2026-12-05T11:52:53+00:00",
-   "titolo": "Warren Buffett ha battuto il mercato per fortuna o per abilità?",
-   "orig": "Economists Said Warren Buffett Was Just Lucky",
-   "idea": "Il successo di Buffett non fu fortuna, ma strategia di qualità, leva assicurativa a costo zero e capitale permanente.",
-   "punti": [
-    "Il confronto tra l'ipotesi economica della pura fortuna e le reali strategie di investimento di Buffett.",
-    "Dagli albori con le 'cigar butt' di Graham fino alla nascita della moderna Berkshire Hathaway."
-   ],
-   "perche": "Approfondisce con rigore finanziario il dibattito tra gestione attiva, alpha sostenibile ed efficienza dei mercati.",
+   "titolo": "Come gli economisti hanno finalmente decifrato Warren Buffett",
+   "orig": "How Economists Finally Cracked Warren Buffett",
+   "idea": "Warren Buffett batte il mercato grazie a tre fattori: qualità aziendale, leva finanziaria economica e tasse differite.",
+   "sunto": "Il video di Patrick Boyle analizza come gli economisti abbiano decodificato il successo di Warren Buffett, superando l'idea iniziale che fosse solo un colpo di fortuna degno di un lancio di monete. Per cinquant'anni la finanza accademica ha respinto la sua performance eccezionale come un'anomalia statistica, paragonandolo a un vincitore seriale di lotterie. Solo successivamente, studi rigorosi come quello pubblicato da AQR ('Buffett's Alpha') hanno dimostrato che il suo successo poggia su basi scientifiche e replicabili, ma non accessibili a tutti.\n\nIl primo pilastro analizzato è la leva finanziaria, che nel caso di Berkshire Hathaway non deriva da prestiti bancari costosi, bensì dal float assicurativo. Raccogliendo premi assicurativi prima di pagare i sinistri, Buffett ha ottenuto una forma di finanziamento a costo quasi zero o addirittura negativo in molti anni. Questo capitale è stato investito in azioni ed entità solide, permettendo di ottenere rendimenti superiori con un costo del capitale notevolmente inferiore rispetto al resto del mercato e ai concorrenti.\n\nIl secondo pilastro è l'approccio alla qualità aziendale, ereditato da Benjamin Graham e perfezionato da Charlie Munger. Buffett ha puntato su aziende stabili, redditizie, con bassi livelli di debito e forti vantaggi competitivi come Coca-Cola e See's Candies. Contrariamente ai modelli accademici che associano maggiore rischio a maggiori rendimenti (il CAPM e i titoli ad alto beta), Buffett ha dimostrato che i titoli a basso beta e di alta qualità sovraperformano nel lungo periodo se acquistati a prezzi equi.\n\nIl terzo pilastro riguarda la gestione fiscale e l'efficienza dei costi di transazione. Berkshire Hathaway ha beneficiato di vantaggi fiscali strutturali, come il differimento delle tasse sulle plusvalenze derivanti dal mantenere le posizioni per lunghi periodi e la gestione efficiente dei dividendi tramite partecipazioni in società multinazionali. Questo ha permesso di reinvestire il capitale senza subire continue decurtazioni fiscali annuali, un lusso che i fondi di investimento tradizionali non possono permettersi a causa del turnover elevato e delle commissioni.\n\nIn conclusione, Buffett non ha impiegato strategie occulte ma ha applicato una filosofia di investimento a lungo termine basata su poche decisioni cruciali, sulla pazienza nei periodi di crisi (evitando il panic selling) e sull'ammissione pubblica degli errori. Secondo Boyle, sebbene sia impossibile copiare interamente la struttura societaria o la reputazione di Buffett, i singoli investitori possono trarre insegnamenti",
+   "fonte_sunto": "video",
    "livello": "avanzato",
-   "video_try": 1,
-   "sunto": "Per decenni gli economisti hanno sostenuto che l'efficienza dei mercati rendesse teoricamente impossibile il record di investimenti di Warren Buffett, liquidandolo come una semplice anomalia statistica, paragonabile a una sequenza fortunata di lanci di moneta. Patrick Boyle ricorda come Buffett abbia replicato indicando gli investitori della scuola di Benjamin Graham che battevano regolarmente il mercato, mentre molti degli stessi accademici scettici acquistavano privatamente azioni Berkshire Hathaway.\n\nAnalisi quantitative recenti, in particolare lo studio «Buffett's Alpha» condotto da AQR, hanno spiegato l'eccezionale indice di Sharpe di Berkshire (0,79 tra il 1976 e il 2017). I suoi rendimenti derivano dall'esposizione a titoli a basso beta e a fattori di alta qualità — aziende redditizie, a bassa leva finanziaria e stabili. Su spinta del socio Charlie Munger, Buffett ha abbandonato la strategia iniziale dei «mozziconi di sigaro» a basso costo per comprare aziende straordinarie a prezzi equi, arrivando a successi epocali come See's Candies e Apple.\n\nIl vero moltiplicatore delle performance è stata una leva finanziaria media di circa 1,6 volte, alimentata non da debiti bancari revocabili, ma dal «float» delle compagnie assicurative del gruppo. Questa liquidità, salita da 39 milioni nel 1970 a 176 miliardi nel 2025, ha avuto un costo inferiore di oltre tre punti percentuali rispetto ai titoli di Stato USA, risultando gratuita o a tasso negativo per oltre il 60% degli anni. A questo si sono sommati l'enorme risparmio fiscale derivante dal differimento delle plusvalenze e l'uso spregiudicato di derivati venduti a lungo termine.\n\nBoyle distingue ciò che i comuni risparmiatori non possono imitare — la struttura a capitale permanente immune da riscatti e il potere negoziale che portò banche come Goldman Sachs nel 2008 e Bank of America nel 2011 a concedergli condizioni vantaggiose pur di ottenere il suo avallo — da ciò che è replicabile: investire in società solide, operare pochissime scelte d'investimento ponderate e mantenere i titoli a lungo termine. Significativamente, per i non professionisti, lo stesso Buffett ha sempre indicato come strategia ideale l'accumulo passivo in fondi indicizzati a basso costo sull'S&P 500.",
-   "fonte_sunto": "video"
+   "video_try": 1
   },
   {
    "id": "c47f7bfec03789ed0",
