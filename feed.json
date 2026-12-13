@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "c3c19639fefeca78",
+   "t": "mondo",
+   "time": "2026-12-12T23:21:34+00:00",
+   "tier": "testata",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
+   "conferme": [
+    "Financial Times"
+   ],
+   "links": [
+    {
+     "s": "Financial Times",
+     "u": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1"
+    }
+   ],
+   "big": "95%",
+   "kick": "Dazi tagliati o azzerati",
+   "title": "Canada e India: accordo per tagliare o azzerare il 95% delle tariffe doganali",
+   "punti": [
+    "Accordo commerciale bilaterale firmato tra Canada e India",
+    "Previsto il taglio o l'azzeramento per il 95% delle tariffe doganali",
+    "Intesa siglata a conclusione della visita ufficiale di Narendra Modi"
+   ],
+   "sunto": "Canada e India hanno formalizzato un'intesa commerciale di rilievo che prevede l'abbattimento o la completa cancellazione di circa il 95% dei dazi doganali applicati agli scambi tra le due nazioni. Il trattato giunge a valle della visita istituzionale del premier indiano Narendra Modi, segnando un importante cambio di passo nei rapporti diplomatici ed economici bilaterali.",
+   "cosa": "Canada e India hanno formalizzato un'intesa commerciale di rilievo che prevede l'abbattimento o la completa cancellazione di circa il 95% dei dazi doganali applicati agli scambi tra le due nazioni. Il trattato giunge a valle della visita istituzionale del premier indiano Narendra Modi, segnando un importante cambio di passo nei rapporti diplomatici ed economici bilaterali.",
+   "perche": "",
+   "concetto": {
+    "termine": "Tariffe doganali bilaterali e dazi all'importazion",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Canada and India sign deal to cut or lower 95% of tariffs",
+   "ai": true
+  },
+  {
    "id": "cd60b268c64dc2fd",
    "t": "mercati",
    "time": "2026-12-12T23:00:35+00:00",
@@ -7932,42 +7968,6 @@
    "cap": "",
    "orig_title": "Compensi amministratori SpA: nomina e nuove regole 2026 dopo il D. Lgs. n. 47/2026",
    "ai": true
-  },
-  {
-   "id": "abd0e23724d17111",
-   "t": "legale",
-   "time": "2026-12-11T05:03:23+00:00",
-   "tier": "testata",
-   "src": "Il Commercialista Telematico",
-   "url": "https://www.commercialistatelematico.com/articoli/2026/12/favor-rei-sanzioni-tributarie-applicazione-ufficio.html",
-   "conferme": [
-    "Il Commercialista Telematico"
-   ],
-   "links": [
-    {
-     "s": "Il Commercialista Telematico",
-     "u": "https://www.commercialistatelematico.com/articoli/2026/12/favor-rei-sanzioni-tributarie-applicazione-ufficio.html"
-    }
-   ],
-   "big": "D'ufficio",
-   "kick": "Principio del favor rei",
-   "title": "Sanzioni tributarie e favor rei: la Cassazione conferma l'applicazione d'ufficio",
-   "punti": [
-    "La Cassazione n. 28512/2026 conferma l'applicazione d'ufficio del trattamento più favorevole.",
-    "Il principio del favor rei nel diritto tributario tutela il contribuente per atti non definitivi.",
-    "Il giudice deve considerare le sanzioni miti sopravvenute anche senza una specifica richiesta."
-   ],
-   "sunto": "La Corte di Cassazione, con la pronuncia n. 28512 del 5 novembre 2026, ha ribadito l'applicazione d'ufficio del trattamento sanzionatorio più favorevole introdotto nel 2015 nei giudizi ancora pendenti, richiamando il principio del favor rei nel diritto tributario.\n\nIl principio, disciplinato dall'art. 3 del D.Lgs. 472/1997, garantisce che le norme sanzionatorie più miti sopravvenute si applichino al contribuente fintanto che il provvedimento non sia divenuto definitivo, distinguendo tra l'abolizione totale della violazione e la semplice riduzione dell'entità della sanzione.",
-   "cosa": "La Corte di Cassazione, con la pronuncia n. 28512 del 5 novembre 2026, ha ribadito l'applicazione d'ufficio del trattamento sanzionatorio più favorevole introdotto nel 2015 nei giudizi ancora pendenti, richiamando il principio del favor rei nel diritto tributario.",
-   "perche": "",
-   "concetto": {
-    "termine": "Favor rei:",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Sanzioni tributarie: il favor rei si applica d’ufficio",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8386,8 +8386,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 47744.37,
-   "ch": 1.73
+   "v": 47657.26,
+   "ch": 1.55
   },
   {
    "n": "T-Note 10a",
@@ -8395,19 +8395,19 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-12T23:01:25.865046+00:00",
- "fonti_attive": 84,
+ "updated": "2026-12-13T00:01:18.650598+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: JSON non valido (Expecting ',' delimiter: line 1002 column 4 (char 77755))",
-  "gemini-3.8-flash: JSON non valido (Expecting ',' delimiter: line 1156 column 4 (char 87982))",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: JSON non valido (Unterminated string starting at: line 16 column 20 (char 872))",
+  "gemini-flash-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 906))",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 1156 column 4 (char 87982))",
-  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 1156 column 4 (char 87986))",
-  "AI ok con gemini-flash-lite-latest"
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9719,218 +9719,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s3762254ebb9d4c88",
-   "tipo": "modello",
-   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
-   "autore": "Warren Buffett",
-   "tema": "investimenti",
-   "rif": "Lettera agli azionisti 1996",
-   "titolo": "Il circolo di competenza e il margine di sicurezza",
-   "testo": "Warren Buffett ripete costantemente che non è necessario capire ogni settore industriale esistente per avere successo negli investimenti; l'importante è conoscere con assoluta precisione i confini del proprio circolo di competenza e operare rigorosamente al suo interno, ignorando tutto il resto.\n\nQuesto modello mentale è fondamentale per qualsiasi decisore patrimoniale o imprenditore. Quando si valutano acquisizioni societarie, investimenti alternativi o complessi strumenti finanziari, la regola aurea consiste nel calcolare sempre un margine di sicurezza tale da assorbire errori di stima o eventi avversi inattesi. Dire 'questo è fuori dalla mia comprensione' è il segno distintivo della massima competenza e tutela la ricchezza familiare nel lungo periodo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "scde46e51f5ab01e0",
-   "tipo": "idea",
-   "libro": "Thinking in Bets",
-   "autore": "Annie Duke",
-   "tema": "decisioni",
-   "rif": "Capitolo 1",
-   "titolo": "Separare la qualità della decisione dall'esito",
-   "testo": "Annie Duke spiega che tendiamo a giudicare la bontà di una decisione basandoci esclusivamente sul risultato ottenuto, un errore cognitivo chiamato resulting. Nel poker come negli investimenti, un'ottima scelta strategica può portare a una perdita a causa della cattiva sorte, esattamente come una decisione scellerata può essere baciata dalla fortuna. Confondere la qualità del processo decisionale con l'esito casuale porta a correggere ciò che era giusto o a ripetere errori pericolosi.\n\nNel governo dei patrimoni e nelle trattative complesse, questa distinzione è fondamentale per evitare panico o euforia ingiustificati. Quando un investimento a basso rischio fallisce per un cigno nero, non significa che l'analisi fosse errata. Valutare rigorosamente il metodo e le informazioni disponibili al momento della scelta, indipendentemente dal profitto o dalla perdita finale, permette di costruire un vantaggio statistico reale nel lungo termine.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "s2830f69a8cd44c0b",
-   "tipo": "schema",
-   "libro": "Thinking in Bets",
-   "autore": "Annie Duke",
-   "tema": "decisioni",
-   "rif": "Capitolo 3",
-   "titolo": "Il framework per sconfiggere il risultato",
-   "testo": "Un processo in quattro passi tratto dal libro per analizzare una scelta critica liberandosi dal senno di poi e valutando la qualità oggettiva della strategia adottata.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Analisi delle informazioni a disposizione prima dell'evento ",
-     "d": ""
-    },
-    {
-     "t": "Mappatura esplicita delle probabilità e dei possibili scenar",
-     "d": ""
-    },
-    {
-     "t": "Separazione formale tra l'esito finanziario e il metodo impi",
-     "d": ""
-    },
-    {
-     "t": "Aggiornamento continuo delle credenze in base ai dati reali",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "see4ecbf873e64217",
-   "tipo": "citazione",
-   "libro": "La brevità della vita",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Capitolo 1",
-   "titolo": "Il tempo non manca, siamo noi a perderlo",
-   "testo": "Seneca osserva che gli uomini si lamentano continuamente della brevità dell'esistenza, ma in realtà ricevono una quantità di tempo più che sufficiente per compiere grandi cose, se solo venisse amministrata con rigore. Sprechiamo anni in futilità, liti e distrazioni, accorgendoci del valore del tempo solo quando è irrimediabilmente svanito.\n\nPer un professionista o un investitore, questo monito vale più di qualsiasi manuale di productiviy moderna. Gestire il proprio tempo e la propria attenzione con la stessa spietata disciplina riservata al capitale finanziario è l'unico modo per non ridursi a vivere per gli altri, dimenticandosi dei propri obiettivi autentici.",
-   "citazione": "Non abbiamo poco tempo, ma ne perdiamo molto.",
-   "passi": [],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "s92977520ce59fae5",
-   "tipo": "idea",
-   "libro": "La brevità della vita",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Capitolo 7",
-   "titolo": "La tirannia delle occupazioni futili",
-   "testo": "Secondo Seneca, la maggior parte delle persone sperpera la propria vita in occupazioni futili e nelle richieste altrui, inseguendo ricchezze o cariche pubbliche che non portano alcuna reale tranquillità interiore. L'uomo saggio custodisce il proprio tempo come il bene più prezioso, sottraendolo alle distrazioni della folla e alle urgenze inventate dagli altri.\n\nNel contesto dei patrimoni familiari e della leadership aziendale, questo significa saper dire no a riunioni inutili, investimenti di vanità e impegni sociali vuoti. Proteggere lo spazio mentale permette di mantenere la lucidità necessaria per prendere decisioni strategiche di grande impatto, evitando il logorio di una vita vissuta in costante reattività.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "s6dd8110cf36c315a",
-   "tipo": "modello",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 2",
-   "titolo": "La logica batte la psicologia (ma la psicologia vince)",
-   "testo": "Rory Sutherland spiega che i problemi umani non si risolvono quasi mai con la sola logica economica, perché le persone non agiscono in modo perfettamente razionale. L'alchimia economica consiste nell'usare la percezione e il valore psicologico per trasformare un difetto in un pregio, ottenendo risultati enormi con sforzi minimi.\n\nNel posizionamento di un servizio di wealth management o nel lancio di un nuovo fondo, aggiungere complessità razionale spesso fallisce. Modificare la percezione del rischio, il prestigio o la rassicurazione emotiva attraverso dettagli apparentemente irrazionali genera un valore molto superiore rispetto al semplice ribasso delle commissioni o alla dimostrazione matematica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "s3ddbf648a186131f",
-   "tipo": "bias",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "Capitolo 1",
-   "titolo": "La trappola della falsa empatia professionale",
-   "testo": "Kim Scott identifica nella 'empatia rovinosa' uno dei peggiori errori di leadership: evitare di dire la verità scomoda a un collaboratore per non ferirne i sentimenti, danneggiando in realtà sia la sua crescita che i risultati dell'azienda. Questo atteggiamento nasce dalla paura del conflitto immediato e si traduce in un danno sistemico a lungo termine.\n\nNei team di alto livello e nei passaggi generazionali d'azienda, la critica diretta e rispettosa è un obbligo morale. Dire chiaramente ciò che non funziona, offrendo supporto immediato, è l'unico modo per costruire fiducia autentica e impedire che piccoli errori di valutazione si trasformino in fallimenti catastrofici.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "s58c5cd6a0cd76899",
-   "tipo": "idea",
-   "libro": "Extreme Ownership",
-   "autore": "Jocko Willink e Leif Babin",
-   "tema": "leadership",
-   "rif": "Capitolo 1",
-   "titolo": "La responsabilità totale del leader",
-   "testo": "Jocko Willink e Leif Babin insegnano che un leader non deve mai cercare scuse, colpevolizzare i collaboratori o le circostanze esterne quando qualcosa fallisce. L'ownership estrema richiede di accettare la piena responsabilità di ogni esito, sia nei successi che nelle sconfitte più dure, correggendo la propria condotta prima di pretendere cambiamenti dagli altri.\n\nNella gestione di investimenti complessi o di crisi aziendali, scaricare la colpa sui mercati, sui regolatori o sui partner è una scorciatoia mentale che distrugge l'autorità. Solo assumendosi la totale responsabilità del portafoglio e del team si acquisisce il potere reale di ribaltare qualsiasi situazione critica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "s658d7629350c9172",
-   "tipo": "domanda",
-   "libro": "Extreme Ownership",
-   "autore": "Jocko Willink e Leif Babin",
-   "tema": "leadership",
-   "rif": "Capitolo 2",
-   "titolo": "Di chi è davvero la colpa del fallimento?",
-   "testo": "Quando un progetto strategico fallisce o un obiettivo di rendimento viene mancato, qual è la prima scusa che cerchi all'esterno? Se non parti assumendoti la totale responsabilità del risultato, stai abdicando al tuo ruolo di guida.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T20:01:18.166946+00:00"
-  },
-  {
-   "id": "sc6cdca19eb36dca4",
-   "tipo": "idea",
-   "libro": "Il piccolo libro dell'investimento",
-   "autore": "John C. Bogle",
-   "tema": "investimenti",
-   "rif": "Capitolo 4",
-   "titolo": "La diversificazione estrema elimina il rischio di stock picking",
-   "testo": "John C. Bogle spiega che cercare di individuare le poche azioni destinate a sovraperformare il mercato equivale a cercare un ago in un pagliaio, con l'aggravante che il pagliaio è l'intero mercato. Invece di correre il rischio di puntare sul titolo sbagliato, la soluzione logica consiste nell'acquistare l'intero pagliaio. La diversificazione globale azzerare il rischio specifico d'impresa, lasciando intatto solo il rischio di mercato complessivo.\n\nNel lavoro di un family office o nella gestione di grandi patrimoni familiari, questo principio si traduce nell'abbandono delle scommesse su singoli settori o aziende a favore di ETF azionari globali con migliaia di titoli sottostanti. Questo approccio protegge il capitale ereditario dalle crisi aziendali impreviste e garantisce una crescita in linea con l'economia mondiale, riducendo drasticamente la necessità di monitoraggio continuo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T21:01:14.783869+00:00"
-  },
-  {
-   "id": "sbd9eafd86189e8f7",
-   "tipo": "idea",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "",
-   "titolo": "Il framework SUCCESs per comunicare idee complesse",
-   "testo": "Chip e Dan Heath analizzano perché alcune idee sopravvivono e si diffondono mentre altre svaniscono. Hanno codificato sei tratti chiave che rendono un concetto memorabile e capace di generare azione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T21:01:14.783869+00:00"
-  },
-  {
-   "id": "sde17ea25432c5f45",
-   "tipo": "modello",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 1",
-   "titolo": "Il modello alchemico: risolvere problemi logici con la psicologia",
-   "testo": "Rory Sutherland sostiene che la logica pura fallisce spesso perché gli esseri umani non agiscono secondo calcoli razionali ottimali, ma guidati da percezioni, status e scorciatoie mentali. L'alchimia economica consiste nel trasformare il valore psicologico in valore reale, modificando il contesto di un'offerta o di un servizio senza alterarne la sostanza materiale.\n\nNel contesto commerciale e professionale, questo significa smettere di competere solo sui costi o sulle caratteristiche tecniche. Ad esempio, invece di abbassare il prezzo di un servizio di consulenza patrimoniale, si può aumentare la percezione di esclusività e cura introducendo rituali di benvenuto o report visivi raffinati, ottenendo una maggiore soddisfazione del cliente e una marginalità più elevata.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T21:01:14.783869+00:00"
-  },
-  {
-   "id": "s1031cc6fe3d0405a",
-   "tipo": "idea",
-   "libro": "Le 48 leggi del potere",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Legge 4",
-   "titolo": "Legge 4: di' sempre meno del necessario",
-   "testo": "Robert Greene spiega che la tendenza a parlare troppo e a riempire isilenzi è una debolezza che espone alle mosse altrui. Chi usa molte parole rischia inevitabilmente di dire qualcosa di sciocco, di rivelare le proprie intenzioni o di sembrare meno autorevole. Il silenzio e la parsimonia verbale creano un alone di mistero e proiettano un senso di controllo assoluto che disorienta gli interlocutori. Nelle trattative complesse o nei consigli di amministrazione, chi padroneggia questa legge ascolta attentamente gli altri senza scoprire le proprie carte in anticipo. Lasciare spazi vuoti nella conversazione costringe la controparte a riempirli, spesso rivelando informazioni preziose, debolezze o concessioni inaspettate che possono essere utilizzate a proprio vantaggio negoziale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T21:01:14.783869+00:00"
-  },
-  {
-   "id": "se350d295ed758b4f",
-   "tipo": "citazione",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo 8",
-   "titolo": "La crudeltà ben usaata e la necessità del potere",
-   "testo": "Niccolò Machiavelli analizza la natura del potere con estremo realismo, sganciandosi da ogni idealismo morale per concentrarsi su ciò che funziona nella gestione dello Stato.",
-   "citazione": "Gli uomini si offendono o per paura o per odio.",
-   "passi": [],
-   "time": "2026-12-06T21:01:14.783869+00:00"
-  },
-  {
-   "id": "sdf96486ef7d72056",
-   "tipo": "bias",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 3",
-   "titolo": "La maledizione della conoscenza aziendale",
-   "testo": "La maledizione della conoscenza è il bias cognitivo per cui, una volta che sappiamo qualcosa, ci risulta quasi impossibile immaginare cosa si provi a non saperla. Questo impedisce ai leader di comunicare efficacemente con clienti o dipendenti, usando un linguaggio troppo tecnico o astratto.\n\nNel settore finanziario e nella gestione patrimoniale, questo errore si manifesta quando i professionisti spiegano strategie complesse usando termini tecnici senza accorgersi che l'interlocutore è confuso. Per difendersi, occorre tradurre i concetti in esempi visivi e concreti, verificando sempre la comprensione reale dall'altra parte.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T21:01:14.783869+00:00"
-  },
   {
    "id": "sca46b901e6bcbb9a",
    "tipo": "domanda",
@@ -25571,6 +25359,227 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-12T14:01:16.180176+00:00"
+  },
+  {
+   "id": "s37f2d0fa43123e03",
+   "tipo": "idea",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 9: Enhancing the Offer (Bonuses",
+   "titolo": "Il metodo per strutturare i bonus ad alto valore",
+   "testo": "Secondo Alex Hormozi, aggiungere bonus mirati anziché tagliare il prezzo è la strategia più efficace per raddoppiare il valore percepito senza intaccare i margini. Un buon bonus deve risolvere un problema specifico derivante dall'offerta principale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s737504ec9984f150",
+   "tipo": "modello",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 6: Escape",
+   "titolo": "Il budget del tempo non negoziabile",
+   "testo": "Greg McKeown spiega che l'essenzialista non gestisce semplicemente l'agenda, ma protegge attivamente uno spazio vuoto per pensare, esplorare e concentrarsi. Senza questo margine di manovra protetto, ogni giorno viene fagocitato dalle urgenze altrui.\n\nNella gestione patrimoniale e professionale, significa blindare blocchi di tempo giornalieri o settimanali dedicati esclusivamente alla strategia a lungo termine, rifiutando ogni riunione che non superi il filtro della massima priorità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s69e8adf981b19373",
+   "tipo": "citazione",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro IV",
+   "titolo": "La quiete interiore come opera d'arte",
+   "testo": "Marco Aurelio ci ricorda che la mente umana è l'unico vero rifugio che non può esserci sottratto da nessuna turbolenza esterna. Usare questa massima oggi significa smettere di reagire emotivamente alla volatilità dei mercati o alle pressioni sociali, ritrovando lucidità nel distacco.",
+   "citazione": "Gli uomini cercano rifugi per se stessi, campagne, lidi marini e montagne... ma tutto ciò è del tutto infantile, poiché puoi ritirarti in te stesso in qualsiasi momento.",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "sd249276b9f540632",
+   "tipo": "idea",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Il capitale intellettuale come protezione del patrimonio",
+   "testo": "James E. Hughes Jr. sostiene che la conservazione multigenerazionale della ricchezza fallisce quando ci si concentra unicamente sugli strumenti finanziari e legali, tralasciando il capitale intellettuale degli eredi.\n\nQuesto principio si traduce nella creazione di percorsi formativi su misura per i giovani membri della famiglia, affinché acquisiscano la competenza, la curiosità e la maturità necessarie per essere proprietari consapevoli e non semplici beneficiari passivi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s5faf9e04a894a2ee",
+   "tipo": "bias",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "La trappola del riconoscimento altrui",
+   "testo": "Ichiro Kishimi spiega che la ricerca costante di lodi e approvazione ci rende prigionieri delle aspettative degli altri, costringendoci a vivere una vita non nostra. Cerchiamo la convalida esterna per colmare un senso di inadeguatezza interiore.\n\nNel contesto professionale e finanziario, questo bias spinge a compiere scelte d'investimento o di carriera orientate al prestigio sociale anziché al proprio reale benessere o alla propria strategia a lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s757f2d8ff7847215",
+   "tipo": "idea",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 2: Choose a Grand Market",
+   "titolo": "Il potere dei mercati affamati e in forte crescita",
+   "testo": "Hormozi dimostra che anche l'offerta perfetta fallirà se proposta a un mercato morente o inesistente. Scegliere la nicchia giusta con un'altissima capacità di spesa e un problema urgente elimina la necessità di tecniche di vendita aggressive.\n\nApplicare questo concetto significa concentrare le proprie energie imprenditoriali o di investimento solo su settori strutturalmente guidati da megatrend secolari in forte espansione, dove la domanda supera ampiamente l'offerta.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "sdd26bda1d5d6db13",
+   "tipo": "schema",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 20: Edit",
+   "titolo": "Il protocollo di revisione e scarto delle attività",
+   "testo": "Un metodo rigoroso per fare pulizia periodica tra impegni, progetti e collaborazioni in corso, eliminando il superfluo per liberare risorse vitali.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Audit del portafoglio impegni kpi e progetti attivi",
+     "d": ""
+    },
+    {
+     "t": "Eliminazione spietata delle attività a basso ritorno",
+     "d": ""
+    },
+    {
+     "t": "Reinvestimento delle risorse liberate sulle priorità assolut",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "sc6e9c1ad5961d968",
+   "tipo": "citazione",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro II",
+   "titolo": "La brevità del tempo e l'urgenza dell'opera",
+   "testo": "Il filosofo stoico ci sprona a trattare ogni giorno come se fosse l'ultimo, eliminando le distrazioni futili e dedicandoci esclusivamente a ciò che ha un valore duraturo.\n\nIn un contesto di gestione patrimoniale e di leadership, questa riflessione ci invita a pianificare con rigore la successione e a dare priorità alla costruzione di un'eredità significativa oggi stesso.",
+   "citazione": "Fai ogni cosa della tua vita come se fosse l'ultima.",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "sa0f81a4c2d9c600f",
+   "tipo": "modello",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Legge 3",
+   "titolo": "La legge della diminuzione della frizione nei processi decisionali",
+   "testo": "James Clear dimostra che la chiave per adottare comportamenti complessi non è la motivazione intrinseca, ma la riduzione sistematica della resistenza ambientale. Quando vogliamo inserire una nuova abitudine strategica nella nostra routine professionale o di gestione patrimoniale, dobbiamo agire sull'architettura fisica e digitale dello spazio di lavoro per rendere l'azione desiderata immediata e priva di ostacoli logistici.\n\nNella gestione di un family office, questo significa pre-strutturare i flussi informativi e i report di investimento in modo che l'analisi preventiva richieda zero passaggi intermedi. Se per prendere una decisione finanziaria importante dobbiamo raccogliere dati da dieci fonti diverse, la frizione genererà procrastinazione. Ridurre la frizione significa automatizzare i segnali visivi e preparare il terreno operativo la sera prima.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s8b987f671105eed9",
+   "tipo": "schema",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 4",
+   "titolo": "Il framework della credibilità per idee complesse",
+   "testo": "Quando si presentano strategie di investimento articolate a clienti ad alto patrimonio, la pura autorità formale non basta a vincere lo scetticismo. Chip e Dan Heath spiegano come costruire una credibilità interna ed esterna che renda l'idea inattaccabile.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Dettagli anti-stereotipo l'uso di dati specifici e paradossa",
+     "d": ""
+    },
+    {
+     "t": "Statistiche umane tradurre i grandi volumi finanziari e i ma",
+     "d": ""
+    },
+    {
+     "t": "Il test di Frank Sinatra applicare la regola per cui se una ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s333fc9534239854b",
+   "tipo": "bias",
+   "libro": "Le armi della persuasione",
+   "autore": "Robert Cialdini",
+   "tema": "psicologia",
+   "rif": "",
+   "titolo": "La trappola della validazione sociale nelle crisi di mercato",
+   "testo": "Robert Cialdini analizza come il principio della riprova sociale si intensifichi drammaticamente durante i momenti di forte incertezza economica. Quando gli investitori non sanno quale direzione prendere, tendono a osservare il comportamento della massa, interpretando l'agitazione altrui come un segnale oggettivo di pericolo imminente. Questo innesca vendite di panico del tutto ingiustificate rispetto ai fondamentali.\n\nPer difendersi da questo automatismo cognitivo, il professionista patrimoniale deve isolare i propri processi decisionali dal rumore emotivo della folla, affidandosi esclusivamente a regole di asset allocation predeterminate e testate a freddo. Riconoscere che la paura collettiva è un contagio psicologico e non un'analisi razionale è il primo passo per proteggere i portafogli.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s2e348474dbe8517c",
+   "tipo": "domanda",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Capitolo 3",
+   "titolo": "Quali argomenti stai imponendo ignorando le passioni altrui?",
+   "testo": "Dale Carnegie insiste sul fatto che l'unico modo al mondo per influenzare il prossimo è parlare di ciò che l'altro vuole e mostrargli come ottenerlo. Quando cerchi di persuadere un partner o un erede patrimoniale, parti dai tuoi obiettivi di rendimento o ascolti le sue reali motivazioni profonde?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s8875c7a898c1cefa",
+   "tipo": "idea",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Il costo invisibile della transizione di classe nei patrimoni familiari",
+   "testo": "James Grubman esplora le dinamiche psicologiche profonde vissute da chi attraversa i confini socio-economici, passando da una generazione di modeste origini alla gestione di grandi ricchezze. Questo spostamento non è solo una questione di numeri sul conto, ma una vera e propria migrazione culturale che genera disorientamento, senso di colpa e la costante percezione di non appartenere al proprio ambiente attuale.\n\nNel contesto dei family office, comprendere questo vissuto è fondamentale per assistere i fondatori e gli eredi nella governance patrimoniale. Spesso i conflitti sulle strategie di investimento o sulla filantropia nascono da questo divario identitario: ignorare la dimensione emotiva della ricchezza significa fallire nella pianificazione di lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s0cbaa89e90c0b817",
+   "tipo": "modello",
+   "libro": "Le armi della persuasione",
+   "autore": "Robert Cialdini",
+   "tema": "psicologia",
+   "rif": "Capitolo 6",
+   "titolo": "Il principio del contrasto percettivo nelle trattative patrimoniali",
+   "testo": "Robert Cialdini evidenza come la nostra percezione della realtà sia profondamente influenzata dall'ordine con cui ci vengono presentate le opzioni. Mostrare prima un'opportunità complessa, rischiosa o molto costosa fa sì che la seconda opzione, pur essendo economicamente rilevante, appaia improvvisamente ragionevole e sicura.\n\nNell'ambito delle negoziazioni sui grandi patrimoni o nella strutturazione di complessi passaggi generazionali, questo modello permette di guidare l'attenzione del cliente senza forzature. Presentare sempre le alternative più estese o onerose consente di dare la giusta prospettiva al valore della soluzione principale che si intende raccomandare.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
+  },
+  {
+   "id": "s7d11f6ee9d8e3a0f",
+   "tipo": "idea",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 5",
+   "titolo": "Il potere della struttura narrativa d'azione per guidare il cambiamento",
+   "testo": "Chip e Dan Heath dimostrano che le informazioni presentate sotto forma di storia superano qualsiasi argomentazione analitica astratta perché attivano i neuroni specchio, mettendo l'ascoltatore direttamente nella condizione di agire. Una narrazione efficace non intrattiene, ma simula un percorso di risoluzione dei problemi che prepara la mente a superare gli ostacoli reali.\n\nQuando si tratta di guidare una famiglia imprenditoriale verso la diversificazione degli investimenti o la stesura di un patto di famiglia, la teoria economica non basta. Raccontare casi reali di successo o di fallimento strutturato attraverso una trama narrativa coerente permette di superare le resistenze emotive e di allineare gli eredi sulle decisioni critiche.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T00:01:18.650598+00:00"
   }
  ],
  "shorts": [
