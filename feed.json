@@ -8386,8 +8386,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 47961.77,
-   "ch": 2.2
+   "v": 47939.9,
+   "ch": 2.15
   },
   {
    "n": "T-Note 10a",
@@ -8395,16 +8395,17 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-13T03:01:12.006622+00:00",
+ "updated": "2026-12-13T04:01:11.904549+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1221))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1221))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1221))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1220))",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -9718,261 +9719,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sfbc112f96ba6c9ce",
-   "tipo": "idea",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il valore strategico del pensiero laterale nei contesti illimitati",
-   "testo": "David Epstein contesta il dogma della specializzazione precoce, dimostrando che i problemi più complessi del mondo moderno richiedono un approccio basato sulla varietà di esperienze. Chi sviluppa un ampio spettro di competenze in campi diversi possiede una flessibilità cognitiva superiore, utile per connettere domini apparentemente distanti e trovare soluzioni innovative dove gli specialisti vedono solo vicoli ciechi.\n\nNel settore degli investimenti e della gestione patrimoniale, questo si traduce nella capacità di leggere i trend macroeconomici integrando storia, psicologia, tecnologia e geopolitica. Un professionista con un ampio spettro di interessi sa anticipare i cambiamenti strutturali di un mercato molto meglio di chi osserva la realtà attraverso un unico prisma specialistico e autoreferenziale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "se5153d634c85bfbc",
-   "tipo": "bias",
-   "libro": "Nudge",
-   "autore": "Richard Thaler e Cass Sunstein",
-   "tema": "psicologia",
-   "rif": "Capitolo 4",
-   "titolo": "La trappola dello status quo e l'inerzia decisionale",
-   "testo": "Richard Thaler e Cass Sunstein analizzano la tendenza sistematica degli individui a mantenere la situazione attuale semplicemente perché richiede il minor sforzo cognitivo. Di fronte a decisioni complesse, come la pianificazione successoria o la diversificazione di un portafoglio di investimenti, le persone tendono a non fare nulla, accettando opzioni di default che spesso non tutelano i loro interessi di lungo termine.\n\nPer proteggere i clienti da questo errore, i consulenti e i gestori devono progettare un'architettura delle scelte trasparente che renda la decisione ottimale il percorso più semplice da seguire, senza tuttavia limitare la libertà individuale. Disegnare un processo decisionale fluido significa rimuovere gli osticoli psicologici che frenano i cambiamenti strategici necessari.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s91ca0120471aecdc",
-   "tipo": "modello",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Modello 3",
-   "titolo": "Il rasoio di Occam nella selezione delle informazioni",
-   "testo": "Shane Parrish illustra come il principio di economia esplicativa debba essere utilizzato per eliminare la complessità superflua nei processi decisionali. Spesso, quando si analizzano investimenti o scenari di rischio aziendale, si tende a preferire spiegazioni elaborate e modelli sovraccarichi di variabili, dimenticando che la soluzione più semplice è statisticamente la più robusta ed efficiente.\n\nApplicare questo modello significa sottoporre ogni tesi d'investimento o strategia di wealth management a una rigorosa potatura delle ipotesi accessorie. Di fronte a dati contrastanti, occorre chiedersi quale spiegazione richieda il minor numero di passaggi logici non verificati, evitando di cadere nella paralisi da analisi tipica dei mercati finanziari iperconnessi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "se3ea03df411a27a6",
-   "tipo": "domanda",
-   "libro": "Family Wealth",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Introduzione",
-   "titolo": "Qual è il vero scopo del patrimonio di famiglia?",
-   "testo": "James E. Hughes Jr. invita a riflettere su una domanda fondamentale: il capitale accumulato serve a perpetuare il controllo finanziario o a sviluppare il potenziale umano dei membri della famiglia? Spesso le famiglie si concentrano unicamente sulla protezione dei numeri, dimenticando che senza una visione condivisa la ricchezza diventa un peso generazionale anziché un'opportunità di crescita.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s16a862357e57bbf3",
-   "tipo": "idea",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "L'intelligenza pratica e il superamento del falso apprendimento",
-   "testo": "Robert Greene spiega che la vera competenza non nasce dallo studio accademico teorico, ma dal confronto costante con la resistenza della realtà materiale. Molti professionisti accumulano titoli e nozioni senza sviluppare la capacità di agire con efficacia sotto pressione, confondendo la conoscenza teorica con la padronanza operativa necessaria nei momenti di crisi.\n\nNella gestione di patrimoni e trattative complesse, questa distinzione è cruciale. La padronanza richiede di sporcarsi le mani, analizzando fallimenti reali e sviluppando un'intuizione affinata dall'esperienza sul campo. Chi cerca scorciatoie teoriche si trova inevitabilmente impreparato quando le condizioni di mercato mutano bruscamente.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s54e1ab8b3a0aae02",
-   "tipo": "schema",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 8",
-   "titolo": "Come strutturare un apprendimento per analogie e contrasti",
-   "testo": "David Epstein descrive il processo attraverso cui i risolutori di problemi più efficaci accumulano esperienze in contesti diversi per poi applicarle brillantemente in ambiti nuovi.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Esplorazione deliberata di discipline non correlate al propr",
-     "d": ""
-    },
-    {
-     "t": "Astrazione dei principi chiave estraendo le logiche sottosta",
-     "d": ""
-    },
-    {
-     "t": "Trasferimento analogico applicando i modelli mentali estratt",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s8ba334c8366165d8",
-   "tipo": "citazione",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo XVII",
-   "titolo": "Gli uomini dimenticano prima la morte del padre",
-   "testo": "Machiavelli avverte che le ferite e le espropriazioni economiche lasciano un segno indelebile nei governati, molto più della perdita della vita dei propri cari. Per un family office e per chi gestisce grandi patrimoni, questa massima medievale si traduce in una regola fondamentale della governance: la tutela aggressiva del capitale e della continuità generazionale supera qualsiasi altra promessa di rendimento. Chi tocca il patrimonio di una famiglia genera un risentimento che non si estingue con il tempo, rendendo la conservazione della ricchezza una priorità assoluta rispetto all'espansione.",
-   "citazione": "Gli uomini dimenticano più presto la morte del padre che la perdita del patrimonio.",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s899b189fa8a2bbd0",
-   "tipo": "idea",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo XVIII",
-   "titolo": "Il duplice volto del governante: forza e astuzia",
-   "testo": "Secondo Machiavelli, il leader efficace non può affidarsi unicamente alle regole formali o alla sola bontà d'intenti, ma deve saper padroneggiare sia la natura della bestia che quella dell'uomo. La prima si divide in golpe e lione: la forza bruta senza l'intelligenza strategica fallisce, così come l'astuzia senza la fermezza difensiva rende vulnerabili. Questa analisi dimostra che la sopravvivenza al vertice richiede la capacità di alternare la diplomazia illuminata alla decisione muscolare quando le circostanze lo impongono.\n\nNel contesto odierno delle grandi trattative aziendali e della gestione di complessi assetti proprietari, questo principio significa non farsi mai trovare impreparati di fronte alle mosse spregiudicate della controparte. Un family office deve affiancare a una rigorosa pianificazione finanziaria la lucidità necessaria per intraprendere azioni legali o negoziali aggressive, dimostrando che dietro la protezione formale del capitale esiste una risolutezza pronta a difendere gli interessi della famiglia a ogni costo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s1428937a2a74204a",
-   "tipo": "modello",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 12",
-   "titolo": "La strategia della linea interiore nel mercato",
-   "testo": "Robert Greene spiega che trovarsi al centro di un conflitto consente di muoversi rapidamente lungo i raggi di cerchi concentrici, mentre chi attacca dall'esterno deve compiere tragitti lunghi e coordinare forze disperse. Questa superiorità di posizione riduce i tempi di reazione e concentra il massimo impatto energetico esattamente dove serve.\n\nApplicato alle operazioni straordinarie d'impresa o alla gestione di un portafoglio di partecipazioni, significa mantenere il controllo del baricentro informativo e finanziario. Chi possiede la regia centrale di un'operazione complessa può rispondere agli attacchi dei concorrenti o alle turbolenze di mercato spostando risorse in tempo reale, logorando gli avversari costretti a inseguire da posizioni periferiche e svantaggiose.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s41973a199a0202f4",
-   "tipo": "bias",
-   "libro": "Superforecasting",
-   "autore": "Philip Tetlock",
-   "tema": "decisioni",
-   "rif": "Capitolo 5",
-   "titolo": "Il bias del senno di poi nelle analisi di portafoglio",
-   "testo": "Tetlock evidenzia come la nostra mente tenda a riscrivere la storia dopo che un evento si è verificato, convincendoci che il risultato fosse ampiamente prevedibile e che i segnali fossero evidenti fin dall'inizio. Questo errore cognitivo distorce la nostra capacità di valutare il rischio reale, portandoci a sopravvalutare le nostre capacità previsionali e a punire o premiare i gestori sulla base della sola fortuna anziché della qualità del processo decisionale.\n\nPer un investitore istituzionale o un private banker, cadere in questa trappola significa attribuire a errori di analisi ciò che è dipeso da cigni neri o, all'opposto, giustificare strategie finanziarie spericolate perché terminate con un guadagno fortunato. La difesa consiste nell'implementare un registro delle decisioni scritte, tracciando le probabilità assegnate agli scenari prima che gli eventi si realizzino.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s1ee71b8ae6b26686",
-   "tipo": "idea",
-   "libro": "L'uomo in cerca di senso",
-   "autore": "Viktor Frankl",
-   "tema": "crescita",
-   "rif": "Parte Prima",
-   "titolo": "Il profitto come conseguenza e non come fine ultimo",
-   "testo": "Viktor Frankl sostiene che il successo, così come la felicità, non può essere perseguito direttamente ma deve insorgere come effetto collaterale inatteso della dedizione a una causa superiore al proprio ego. Più un individuo o un'azienda si concentrano ossessivamente sul guadagno o sul mero risultato economico, più rischiano di perderlo, smarrendo il senso profondo della propria funzione nel tessuto sociale ed economico.\n\nNella gestione patrimoniale e nella guida di imprese familiari centenarie, questa prospettiva ribalta l'approccio miope ai dividendi trimestrali. I grandi patrimoni sopravvivono e prosperano quando i proprietari considerano la ricchezza non come un trofeo da accumulare, ma come uno strumento per generare valore duraturo, occupazione e impatto positivo sul territorio, allineando la redditività a una visione etica e generazionale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s9af3dc6b91ee157c",
-   "tipo": "citazione",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 1",
-   "titolo": "Distinguere ciò che dipende da noi",
-   "testo": "Epitteto apre il suo Manuale ponendo una distinzione fondamentale tra il dominio assoluto della nostra volontà e la totale indipendenza degli eventi esterni, come ricchezza, reputazione e potere. Questa massima stoica è il fondamento della lucidità mentale necessaria per chi gestisce capitali rilevanti, insegnando a non farsi travolgere dalla volatilità dei mercati o dalle congiunture macroeconomiche avverse.\n\nNella pratica quotidiana degli investimenti, significa accettare con totale distacco la perdita temporanea di valore causata da fattori sistemici incontrollabili, focalizzando invece ogni risorsa mentale sulla qualità dell'analisi, sulla diversificazione rigorosa e sulla disciplina di portafoglio. Ciò che non possiamo governare non deve mai compromettere la nostra stabilità emotiva.",
-   "citazione": "Le cose sono in nostro potere e le cose non sono in nostro potere.",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s41b88e56debbe6b5",
-   "tipo": "schema",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 7",
-   "titolo": "La strategia di uscita dal confronto diretto",
-   "testo": "Greene descrive come la resistenza frontale contro un nemico più forte sia un errore strategico che porta inevitabilmente alla distruzione. Il modello richiede di riconoscere quando cedere terreno per preservare le forze.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Riconoscimento della sproporzione di forze e risorse in camp",
-     "d": ""
-    },
-    {
-     "t": "Cessione calcolata del terreno di scontro primario per disor",
-     "d": ""
-    },
-    {
-     "t": "Conservazione e accumulazione segreta delle risorse residue ",
-     "d": ""
-    },
-    {
-     "t": "Controffattacco spietato nel momento di massima vulnerabilit",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "saf0030ac955b2a7f",
-   "tipo": "modello",
-   "libro": "Superforecasting",
-   "autore": "Philip Tetlock",
-   "tema": "decisioni",
-   "rif": "Capitolo 4",
-   "titolo": "La scomposizione dei problemi complessi in Fermi-points",
-   "testo": "Tetlock spiega che i migliori previsori non tirano a indovinare macro-scenari globali, ma scompongono un quesito complesso in sotto-problemi più piccoli e gestibili, isolando ciò che è conoscibile da ciò che è pura speculazione. Questo metodo riduce drasticamente l'errore sistemico derivante da giudizi intuitivi affrettati.\n\nNella valutazione di un'acquisizione societaria o nell'allocazione strategica di un grande patrimonio familiare, questo modello impedisce di farsi guidare dalle mode del momento o dalle opinioni degli esperti televisivi. Si procede isolando i driver fondamentali di valore, testando singolarmente ogni ipotesi di crescita e assegnando probabilità numeriche trasparenti a ogni variabile critica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s793ae943960791b9",
-   "tipo": "bias",
-   "libro": "Le armi della persuasione",
-   "autore": "Robert Cialdini",
-   "tema": "psicologia",
-   "rif": "Capitolo 4",
-   "titolo": "La riprova sociale estrema nelle crisi",
-   "testo": "Quando ci troviamo in situazioni ambigue o di pericolo, tendiamo istintivamente a guardare cosa fanno gli altri per decidere la nostra reazione. Questo comportamento, noto come ignoranza pluralistica, si attiva perché ognuno di noi, sentendosi incerto, osserva la calma o l'inazione altrui interpretandola come un segnale che va tutto bene, generando così una catena di inerzia collettiva che può rivelarsi fatale.\n\nNel contesto aziendale o finanziario, questo si traduce nel pericoloso fenomeno della mentalità da gregge: si compra un asset sopravvalutato o si ignora un segnale di crisi solo perché 'lo fanno tutti'. Per disinnescare questo automatismo, è fondamentale cercare dati oggettivi indipendenti e interrogarsi sempre sulle motivazioni reali della folla, isolando il proprio giudizio dal rumore della massa.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
-  {
-   "id": "s462266b43fddcefe",
-   "tipo": "schema",
-   "libro": "Le armi della persuasione",
-   "autore": "Robert Cialdini",
-   "tema": "psicologia",
-   "rif": "Capitolo 2",
-   "titolo": "La tecnica del ripiegamento dopo il rifiuto",
-   "testo": "Cialdini descrive una potente strategia di concessione reciproca basata sul principio del contrasto e della reciprocità: si inizia avanzando una richiesta iniziale volutamente esagerata o onerosa, sapendo che verrà rifiutata, per poi ripiegare sulla richiesta reale, che apparirà improvvisamente ragionevole e modesta.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. L'offerta iniziale ambiziosa",
-     "d": ""
-    },
-    {
-     "t": "2. Il rifiuto prevedibile",
-     "d": ""
-    },
-    {
-     "t": "3. La concessione strategica",
-     "d": ""
-    },
-    {
-     "t": "4. L'accordo facilitato",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-06T22:21:04.057229+00:00"
-  },
   {
    "id": "s6a566e2d838d30d8",
    "tipo": "modello",
@@ -25617,6 +25363,278 @@
     }
    ],
    "time": "2026-12-13T03:01:12.006622+00:00"
+  },
+  {
+   "id": "s3d3617b4eb2e67ff",
+   "tipo": "modello",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello ERR: eliminare, ridurre, alzare, creare",
+   "testo": "Per uscire dai mercati affollati e sanguinosi, W. Chan Kim e Renée Mauborgne propongono di superare il trade-off tradizionale tra valore e costo attraverso una matrice a quattro quadranti. Invece di accettare i fattori competitivi che il settore dà per scontati, il modello impone di mettere in discussione ogni singolo elemento dell'offerta per ridisegnare la curva del valore. I quattro verbi chiave obbligano l'azienda a eliminare i fattori che il mercato considera standard ma che non generano più valore reale, a ridurre drasticamente gli elementi sovradimensionati per contenere i costi, ad alzare quegli standard che sono stati cronicamente trascurati dall'industria, e infine a creare fattori del tutto inediti che non sono mai stati offerti prima.\n\nApplicato alla gestione di un family office o alla strutturazione di un servizio di wealth management, questo modello impedisce di inseguire i concorrenti sui soliti campi di battaglia come le commissioni di gestione o la gamma standard di fondi. Un patrimonio complesso richiede di eliminare la burocrazia inutile, ridurre la complessità dei report illeggibili, alzare il livello di consulenza strategica e cre-are servizi di governance familiare e protezione intergenerazionale che nessun istituto tradizionale offre in modo integrato, ridefinendo così lo spazio competitivo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s2ba539cf6fcfb6ee",
+   "tipo": "idea",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "La fase del tirocinio e la subordinazione dell'ego",
+   "testo": "Robert Greene sostiene che la fase iniziale di qualsiasi percorso verso la maestria non deve essere guidata dal desiderio di esprimere la propria personalità o di ottenere gratificazioni immediate, ma da una totale subordinazione dell'ego all'apprendimento. Il futuro maestro si pone in una posizione di umiltà radicale, trattando ogni compito apparentemente banale, ripetitivo o frustrante come un tassello fondamentale per costruire una comprensione profonda e viscerale delle regole del campo. Chi cerca scorciatoie o vuole dimostrare subito il proprio talento finisce per sviluppare competenze superficiali che crolleranno alla prima vera difficoltà complessa.\n\nNel contesto della gestione di patrimoni rilevanti o di carriere dirigenziali di alto livello, questo principio smaschera l'illusione di poter saltare i passaggi tecnici fondamentali affidandosi solo alla delega o al carisma. Un professionista che non ha dedicato anni a comprendere nei minimi dettagli la meccanica degli investimenti, la fiscalità internazionale o le dinamiche psicologiche dei clienti rimarrà sempre vulnerabile agli eventi inattesi. La vera autorità decisionale si conquista solo dopo aver attraversato la fase oscura e silenziosa della pratica rigorosa e senza riflettori.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s0e81dddd75b13df2",
+   "tipo": "bias",
+   "libro": "Never Split the Difference",
+   "autore": "Chris Voss",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "Il mito della simmetria negoziale e della via di mezzo",
+   "testo": "Chris Voss smonta uno dei dogmi più radicati nella cultura aziendale e finanziaria: l'idea che un buon accordo debba necessariamente prevedere che entrambe le parti lascino sul tavolo qualcosa attraverso il compromesso. Spesso la ricerca del punto medio non è altro che una soluzione pigra e paurosa che accontenta la mediocrità e danneggia gravemente gli interessi reali. Dividere la differenza in una trattativa complessa significa spesso accettare il peggio di entrambe le posizioni, creando un accordo zoppo che genererà inevitabilmente conflitti futuri e insoddisfazione profonda.\n\nNella negoziazione di grandi transazioni immobiliari, accordi di shareholder o passaggi generazionali di aziende familiari, cedere alla tentazione del compromesso per quieto vivere è un errore strategico capitale. Se una parte chiede condizioni inaccettabili sulla governance e l'altra resiste, trovare una via di mezzo numerica significa spesso violare la logica economica dell'operazione. L'approccio avanzato richiede invece di cambiare prospettiva, esplorare le variabili nascoste e rifiutare soluzioni simmetriche quando la simmetria è solo un'illusione ottica che avvantaggia la controparte più aggressiva.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "se2ef18b23d3c7ce9",
+   "tipo": "domanda",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Per quale responsabilità ti stai interrogando oggi?",
+   "testo": "Viktor Frankl capovolge la domanda esistenziale classica: non dobbiamo chiederci cosa ci aspettiamo dalla vita, ma dobbiamo renderci conto che siamo noi stessi a essere interpellati dalla vita. Ogni giorno e in ogni situazione complessa, la realtà ci pone una domanda precisa e spetta a noi fornire una risposta attraverso le nostre azioni e le nostre decisioni, assumendoci la piena responsabilità del risultato senza cercare alibi nelle circostanze avverse o nella sfortuna.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s69269e99769f548b",
+   "tipo": "idea",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Il pericolo invisibile della lode focalizzata sul talento innato",
+   "testo": "Carol Dweck dimostra attraverso decenni di ricerche psicologiche che lodare le persone, e in particolare i giovani o i collaboratori, per le loro doti naturali o per la loro intelligenza innata produce un effetto devastante a lungo termine. Quando un individuo si convince che il suo valore dipenda da una qualità statica, sviluppa immediatamente la paura ossessiva di commettere errori che possano smentire la sua presunta genialità. Di conseguenza, inizia a evitare le sfide complesse, sceglie compiti facili per proteggere la propria reputazione e interpreta ogni fallimento non come un feedback utile, ma come una prova inequivocabile della propria inadeguatezza strutturale.\n\nNella gestione di team di analisti, gestori patrimoniali o nella crescita dei successori designati in un'azienda di famiglia, lodare solo i risultati brillanti ottenuti senza sforzo crea professionisti fragili e difensivi. Per costruire una leadership resiliente orientata alla crescita, occorre spostare radicalmente l'attenzione sul processo, sulla qualità del metodo di analisi, sulla tenacia di fronte alla volatilità dei mercati e sulla capacità di correggere gli errori con lucidità, premiando il coraggio di affrontare l'incertezza anziché la perfezione apparente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s0cf4a5168f05b2e0",
+   "tipo": "schema",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 2",
+   "titolo": "Il quadro strategico per visualizzare la curva del valore",
+   "testo": "Questo strumento visivo permette di fotografare la situazione attuale di un settore e di progettare una nuova traiettoria di differenziazione radicale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappare i fattori attuali identificando su cosa investe oggi",
+     "d": ""
+    },
+    {
+     "t": "Tracciare la curva del valore esistente per evidenziare le s",
+     "d": ""
+    },
+    {
+     "t": "Azzerare i fattori obsoleti applicando la matrice di elimina",
+     "d": ""
+    },
+    {
+     "t": "Disegnare la nuova curva del valore introducendo elementi di",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s53f3dbcece1227a4",
+   "tipo": "schema",
+   "libro": "Never Split the Difference",
+   "autore": "Chris Voss",
+   "tema": "negoziazione",
+   "rif": "Capitolo 7",
+   "titolo": "Il protocollo operativo delle domande calibrate",
+   "testo": "Un metodo strutturato per guidare il tavolo delle trattative complesse senza scatenare resistenze o conflitti frontali con la controparte.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Evitare le domande chiuse che ricevono solo un sì o un no me",
+     "d": ""
+    },
+    {
+     "t": "Formulare interrogativi che iniziano con 'come' o 'cosa' per",
+     "d": ""
+    },
+    {
+     "t": "Disinnescare le richieste economiche irrealistiche ribaltand",
+     "d": ""
+    },
+    {
+     "t": "Mantenere un tono di voce calmo, deferente e controllato per",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "sa8d698dea7a394dd",
+   "tipo": "modello",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 5",
+   "titolo": "Il ciclo di transizione dall'apprendimento meccanico all'intuizione",
+   "testo": "Robert Greene spiega che la maestria non si raggiunge attraverso un incremento lineare delle conoscenze, ma attraverso un salto qualitativo profondo. Nelle prime fasi, l'individuo deve memorizzare regole rigide, procedure standard e protocolli operativi che sembrano soffocare la creatività. Tuttavia, quando la pratica diventa talmente intensa e ripetuta da essere interiorizzata dal sistema nervoso, le regole svaniscono e lasciano spazio a un'intuizione fluida e immediata capace di cogliere istantaneamente la complessità di una situazione senza bisogno di calcoli consapevoli.\n\nQuesto modello descrive perfettamente l'evoluzione del grande investitore o del negoziatore esperto: ciò che all'inizio richiede uno sforzo mentale estenuante e l'applicazione rigida di checklist, dopo anni di esposizione e pratica diventa una percezione viscerale del rischio e dell'opportunità. Di fronte a una crisi di mercato o a un'operazione straordinaria complessa, il professionista maturo non analizza ogni singolo dato in modo accademico, ma coglie immediatamente la struttura nascosta dell'evento, agendo con una rapidità e una precisione che appaiono inspiegabili a chi si trova ancora nelle fasi meccaniche dell'apprendimento.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s10f3dd83d4eb996e",
+   "tipo": "schema",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "La costruzione del consiglio di famiglia",
+   "testo": "Charles W. Collier evidenzia come la protezione della ricchezza intergenerazionale richieda istituzioni interne stabili. Il consiglio di famiglia non è un organo formale ma il motore della coesione, progettato per allineare i valori dei discendenti con la missione del patrimonio attraverso fasi strutturate di condivisione e decisione.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura dei valori e della visione comune della dinastia f",
+     "d": ""
+    },
+    {
+     "t": "Costituzione delle regole di ingaggio, dei criteri di access",
+     "d": ""
+    },
+    {
+     "t": "Istituzione di rituali periodici di confronto per gestire i ",
+     "d": ""
+    },
+    {
+     "t": "Delegabilità delle decisioni operative a professionisti este",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "sfcfb502f1efcf35b",
+   "tipo": "modello",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 10",
+   "titolo": "Il modello giornalistico per la concentrazione",
+   "testo": "Cal Newport riconosce che non tutti i professionisti possono isolarsi come monaci o sincronizzarsi con ritmi rigidi. Il modello giornalistico consiste nel saper attivare immediatamente uno stato di lavoro profondo ogni volta che si apre una finestra temporale libera, sfruttando l'abitudine mentale dei professionisti dell'informazione a produrre contenuti complessi sotto pressione e in contesti caotici.\n\nNella gestione di un family office o di operazioni di M&A complesse, questo modello permette di sfruttare i micro-spazi tra un cda e una negoziazione. Invece di cedere alla tentazione di controllare le email, il professionista entra in immersione cognitiva per novanta minuti, elaborando pareri legali o analizzando strutture di portafoglio con la stessa intensità di chi si è ritirato in un eremo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "sbca3b034d9b01535",
+   "tipo": "bias",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 6",
+   "titolo": "La sindrome del veterano invincibile",
+   "testo": "Ryan Holiday descrive la pericolosa tendenza a credere che il successo passato garantisca l'immunità dagli errori futuri. Chi ha chiuso grandi operazioni finanziarie o gestito passaggi generazionali complessi rischia di sviluppare un pregiudizio di infallibilità, liquidando i nuovi rischi di mercato come dettagli irrilevanti e smettendo di sottoporre le proprie tesi a rigorose confutazioni esterne.\n\nPer neutralizzare questo bias, i family office più solidi impongono procedure di revisione critica post-investimento (post-mortem) indipendenti dall'esito dell'operazione. Se un investimento ha generato profitto ma ha violato la strategia di rischio stabilita, il team deve analizzare l'errore metodologico con la stessa severità riservata a una perdita finanziaria.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s40913f9d2d1cb2d0",
+   "tipo": "idea",
+   "libro": "L'ostacolo è la via",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "La volatilità di mercato come banco di prova",
+   "testo": "Ryan Holiday sostiene che di fronte a una crisi sistemica o a un crollo dei mercati, il professionista non deve cercare di eludere il problema ma deve considerarlo la materia prima stessa della sua evoluzione. Quando la liquidità si contrae o una normativa fiscale stravolge la pianificazione successoria, l'evento avverso diventa il test definitivo per misurare la robustezza della struttura patrimoniale.\n\nInvece di adottare una difesa passiva o lamentarsi del contesto macroeconomico, il gestore patrimoniale trasforma la crisi in un'opportunità di riorganizzazione strategica. Acquisire asset sottovalutati durante il panico o rinegoziare patti di famiglia in un momento di tensione dimostra che l'ostacolo non ha bloccato il piano ma ne è diventato il motore propulsore.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s2832bc60050953ac",
+   "tipo": "schema",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 3",
+   "titolo": "Le tre fasi del ritorno sociale del capitale",
+   "testo": "James E. Hughes Jr. delinea il percorso attraverso cui una famiglia trasforma la propria ricchezza economica in un’eredità sociale duratura, evitando che i discendenti subiscano passivamente il peso della successione senza aver sviluppato una reale autonomia personale e professionale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Acquisizione e consolidamento del capitale finanziario e ind",
+     "d": ""
+    },
+    {
+     "t": "Investimento strutturato nella formazione del capitale umano",
+     "d": ""
+    },
+    {
+     "t": "Restituzione alla comunità attraverso la filantropia strateg",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s5d5dedc24ac6ccef",
+   "tipo": "domanda",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Stai finanziando l'autonomia o la dipendenza?",
+   "testo": "Charles W. Collier invita a riflettere su come ogni singola erogazione economica fatta ai figli o ai nipoti influisca sulla loro spinta a realizzarsi. Quando il capitale familiare copre ogni rischio e ogni ambizione senza richiedere alcun impegno in termini di capitale umano, il denaro cessa di essere uno strumento di libertà e diventa una gabbia dorata che inibisce lo sviluppo di competenze reali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "sb07c99fa096635a5",
+   "tipo": "idea",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "La compensazione tra profondità e superficialità",
+   "testo": "Cal Newport dimostra che il volume di lavoro superficiale svolto in una giornata non compensa la mancanza di risultati profondi. Partecipare a riunioni di allineamento e rispondere tempestivamente alle richieste dei clienti dà una falsa sensazione di produttività, ma consuma l'energia cognitiva necessaria per elaborare visioni strategiche a lungo termine, che sono le uniche a generare valore reale nel settore dei patrimoni.\n\nNel lavoro di un advisor patrimoniale, dedicare intere mattinate a incontri non programmati impedisce di studiare in profondità le strutture di holding estere o i nuovi strumenti di protezione fiduciaria. Chi protegge blocchi di quattro ore consecutive senza notifiche digitali produce in un giorno un valore intellettuale superiore a quello di un'intera settimana trascorsa a inseguire le urgenze operative.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
+  },
+  {
+   "id": "s73052194f05b4afd",
+   "tipo": "modello",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "La spirale discendente del successo precoce",
+   "testo": "Ryan Holiday analizza il modello del crollo post-successo, in cui un individuo o un erede che ottiene un grande risultato in età giovanile scambia la fortuna o il contesto favorevole per un talento innato, iniziando a trascurare lo studio, l'ascolto dei senior e la disciplina quotidiana che avevano reso possibile la prima vittoria.\n\nQuesto schema si osserva spesso nei giovani eredi che assumono la guida di un family office senza aver prima affrontato il mercato in ruoli esterni. Per evitare il declino, il modello impone di trattare ogni traguardo come un punto di partenza per una nuova fase di apprendimento, azzerando simbolicamente i titoli acquisiti e tornando a misurarsi con problemi complessi sotto la supervisione di mentori indipendenti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T04:01:11.904549+00:00"
   }
  ],
  "shorts": [
