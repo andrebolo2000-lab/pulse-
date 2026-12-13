@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "6fd8884ba9e72956",
+   "t": "fisco",
+   "time": "2026-12-13T12:47:11+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_a79deb14-68ae-4ec8-97f4-8199e9717d80.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_a79deb14-68ae-4ec8-97f4-8199e9717d80.html"
+    }
+   ],
+   "big": "31 marzo",
+   "kick": "Rottamazione cartelle",
+   "title": "Fisco: in arrivo rottamazione-quinquies, saldo Imu e acconto Iva",
+   "punti": [
+    "Scadenza per la domanda telematica di rottamazione-quinquies su multe e Tari di Comuni e Regioni",
+    "Primo versamento della definizione agevolata previsto entro il 31 marzo, anche a rate",
+    "In arrivo anche il saldo Imu 2026 il 16 dicembre e il versamento dell'acconto Iva 2027"
+   ],
+   "sunto": "I contribuenti italiani affrontano tre rilevanti scadenze fiscali a ridosso della fine dell'anno. Al centro vi è l'opportunità di definire i carichi pendenti tramite la rottamazione-quinquies, che interessa i ruoli relativi a tributi ed entrate di enti locali, come Comuni e Regioni, con particolare riguardo alle sanzioni per violazioni del codice della strada e alla tassa sui rifiuti (Tari). La misura consente di estinguere i debiti iscritti a ruolo senza l'applicazione di sanzioni, interessi e aggio di riscossione, alleggerendo l'esborso complessivo a carico dei debitori.\n\nPer accedere al beneficio è necessario trasmettere l'istanza formale in via telematica attraverso i canali web dedicati dell'Agenzia delle entrate-Riscossione. Il calendario dei pagamenti fissa al 31 marzo il primo versamento utile, con facoltà di rateizzare l'importo dovuto. Il quadro degli adempimenti si completa con il versamento del saldo dell'imposta municipale propria (Imu 2026) fissato al 16 dicembre e con la successiva scadenza legata all'acconto dell'imposta sul valore aggiunto (Iva 2027).",
+   "cosa": "I contribuenti italiani affrontano tre rilevanti scadenze fiscali a ridosso della fine dell'anno. Al centro vi è l'opportunità di definire i carichi pendenti tramite la rottamazione-quinquies, che interessa i ruoli relativi a tributi ed entrate di enti locali, come Comuni e Regioni, con particolare riguardo alle sanzioni per violazioni del codice della strada e alla tassa sui rifiuti (Tari). La mi",
+   "perche": "",
+   "concetto": {
+    "termine": "Rottamazione dei ruoli fiscali e delle cartelle es",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Count down per la rottamazione di multe e tasse comunali, alla cassa per l'Imu",
+   "ai": true
+  },
+  {
    "id": "9ff2b717c5af3e41",
    "t": "fisco",
    "time": "2026-12-13T11:49:18+00:00",
@@ -7926,42 +7962,6 @@
    "cap": "",
    "orig_title": "La Manovra rallenta con lo stop allo spalmacrediti e inciampa su giovani e donne. Il punto di Bonetti (Azione)",
    "ai": true
-  },
-  {
-   "id": "a0f9f51fa520d3af",
-   "t": "mercati",
-   "time": "2026-12-11T14:18:55+00:00",
-   "tier": "testata",
-   "src": "Money.it",
-   "url": "https://www.money.it/il-prezzo-del-bitcoin-perde-il-21-in-un-mese-il-rimbalzo-sopra-50000-dollari-e-gia-finito",
-   "conferme": [
-    "Money.it"
-   ],
-   "links": [
-    {
-     "s": "Money.it",
-     "u": "https://www.money.it/il-prezzo-del-bitcoin-perde-il-21-in-un-mese-il-rimbalzo-sopra-50000-dollari-e-gia-finito"
-    }
-   ],
-   "big": "-21%",
-   "kick": "Bitcoin in calo",
-   "title": "Bitcoin perde il 21% in un mese e scende sotto i supporti chiave",
-   "punti": [
-    "Il prezzo del Bitcoin è sceso a 46.385 dollari registrando un -1,54%.",
-    "Pesano il recente rialzo dei tassi deciso dalla Fed e le vendite sull'AI.",
-    "Il rimbalzo sopra quota 50.000 dollari appare ormai concluso."
-   ],
-   "sunto": "Il mercato delle criptovalute registra una fase di forte debolezza, con il Bitcoin che scende a 46.385 dollari registrando una flessione del 21% nell'arco di un mese. La criptovaluta si trova ora al di sotto dei principali supporti di giornata.\n\nLa discesa è guidata principalmente da fattori macroeconomici globali, tra cui il recente rialzo dei tassi d'interesse deliberato dalla Federal Reserve e le forti vendite che hanno colpito i titoli legati all'intelligenza artificiale prima a Wall Street e poi sui mercati asiatici.",
-   "cosa": "Il mercato delle criptovalute registra una fase di forte debolezza, con il Bitcoin che scende a 46.385 dollari registrando una flessione del 21% nell'arco di un mese. La criptovaluta si trova ora al di sotto dei principali supporti di giornata.",
-   "perche": "",
-   "concetto": {
-    "termine": "Supporto tecnico, Federal Reserve, intelligenza ar",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Il prezzo del Bitcoin perde il 21% in un mese. Il rimbalzo sopra 50.000 dollari è già finito?",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8380,8 +8380,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 47522.0,
-   "ch": -0.17
+   "v": 47702.24,
+   "ch": 0.21
   },
   {
    "n": "T-Note 10a",
@@ -8389,14 +8389,19 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-13T12:01:15.411081+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-13T13:01:16.475597+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "AI ok con gemini-3.8-flash",
-  "AI ok con gemini-3.8-flash"
+  "gemini-3.8-flash: JSON non valido (Unterminated string starting at: line 1 column 1561 (char 1560))",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: JSON non valido (Unterminated string starting at: line 1 column 1561 (char 1560))",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9701,127 +9706,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s0022f8279700d574",
-   "tipo": "domanda",
-   "libro": "Oracolo manuale e arte di prudenza",
-   "autore": "Baltasar Gracián",
-   "tema": "potere",
-   "rif": "Aforisma 115",
-   "titolo": "A chi stai concedendo il potere della tua reazione?",
-   "testo": "Gracián insiste sul fatto che perdere la calma in una trattativa o di fronte a una provocazione significa consegnare spontaneamente la vittoria all'avversario. Stai reagendo con freddezza strategica agli imprevisti o ti stai lasciando guidare dall'impulsività?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T03:01:17.411438+00:00"
-  },
-  {
-   "id": "s11f7d75e89d75f11",
-   "tipo": "idea",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "La fatica non è un difetto, è il motore dell'apprendimento",
-   "testo": "Chi possiede una mentalità fissa vede lo sforzo come la prova inequivocabile di una mancanza di talento naturale: se sei davvero bravo in qualcosa, secondo questa visione distorta, dovresti farlo senza faticare. Carol Dweck dimostra invece che il cervello umano si sviluppa proprio affrontando compiti complessi che richiedono impegno prolungato. Lo sforzo è il carburante che trasforma il potenziale in capacità reali e durature.\n\nNel contesto della gestione patrimoniale e della leadership, questo principio cambia radicalmente il modo in cui si valutano i collaboratori e le strategie di investimento a lungo termine. Un team che evita le sfide difficili per paura di commettere errori sta in realtà stagnando. Promuovere una cultura aziendale in cui la fatica e i fallimenti iniziali sono considerati passaggi obbligati per la maestria permette di costruire organizzazioni resilienti e capaci di adattarsi ai cambiamenti di mercato più complessi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T03:01:17.411438+00:00"
-  },
-  {
-   "id": "sf8d49a7bb57834c3",
-   "tipo": "modello",
-   "libro": "Poor Charlie's Almanack",
-   "autore": "Charlie Munger",
-   "tema": "decisioni",
-   "rif": "Lettera annuale",
-   "titolo": "La checklist mentale per evitare decisioni catastrofiche",
-   "testo": "Charlie Munger sostiene che la chiave per una vita e una carriera straordinarie non risieda nel fare molte cose eccezionali, ma nell'evitare sistematicamente le stupidaggini madornali. Per farlo, applica una checklist implacabile basata sull'eliminazione dei pregiudizi cognitivi, sull'analisi degli incentivi perversi e sulla verifica rigorosa delle proprie ipotesi prima di allocare capitali importanti.\n\nQuando si valuta un'operazione straordinaria di finanza aziendale o un investimento patrimoniale complesso, questo modello impone di fermarsi a considerare non solo il rendimento atteso, ma soprattutto cosa potrebbe andare storto e perché ci stiamo innamorando dell'affare. Invertire il processo decisionale partendo dai rischi di fallimento totale protegge il capitale e costringe a una lucidità superiore rispetto ai concorrenti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T03:01:17.411438+00:00"
-  },
-  {
-   "id": "sf2427faa26a1bf6a",
-   "tipo": "schema",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Capitolo Ricchezza",
-   "titolo": "I gradini della scalabilità economica personale",
-   "testo": "Naval Ravikant delinea un percorso preciso per svincolare il proprio guadagno dal tempo speso lavorando, passando attraverso leve sempre più potenti che permettono di generare valore a costo marginale zero.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Competenza specifica e unicità di mercato",
-     "d": ""
-    },
-    {
-     "t": "Assunzione di responsabilità e rischio reputazionale",
-     "d": ""
-    },
-    {
-     "t": "Leva del codice e dei media a costo zero",
-     "d": ""
-    },
-    {
-     "t": "Leva del capitale finanziario e umano",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-07T03:01:17.411438+00:00"
-  },
-  {
-   "id": "s8140fa70ba3111d2",
-   "tipo": "idea",
-   "libro": "$100M Offers",
-   "autore": "Alex Hormozi",
-   "tema": "marketing",
-   "rif": "Capitolo 3",
-   "titolo": "Il divario tra prezzo pagato e valore percepito",
-   "testo": "Alex Hormozi spiega che per azzerare la resistenza all'acquisto non bisogna abbassare i prezzi, ma amplificare a dismisura il valore percepito della soluzione offerta. Il valore è una funzione matematica composta dal sogno del cliente moltiplicato per la probabilità percepita di successo, diviso per il tempo e lo sforzo richiesti per raggiungere il risultato.\n\nNella strutturazione di servizi di advisory per grandi patrimoni, applicare questo concetto significa smettere di competere sulle commissioni. Presentare un'offerta significa dimostrare al cliente che il costo del servizio è irrilevante rispetto al beneficio economico e alla tranquillità generata, riducendo al minimo lo sforzo burocratico e operativo richiesto alla controparte.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T03:01:17.411438+00:00"
-  },
-  {
-   "id": "sb97383eccaf49724",
-   "tipo": "bias",
-   "libro": "Never Split the Difference",
-   "autore": "Chris Voss",
-   "tema": "negoziazione",
-   "rif": "Capitolo 2",
-   "titolo": "Il pericolo mortale della ricerca del compromesso",
-   "testo": "Chris Voss avverte che il compromesso è spesso la peggiore soluzione possibile in una negoziazione complessa, perché accontenta entrambe le parti a metà senza risolvere il problema reale. Spesso accettiamo un compromesso solo per quieto vivere o per paura di rompere la trattativa, finendo per firmare accordi svantaggiosi che generano risentimento nascosto.\n\nNel contesto delle trattative commerciali di alto livello o delle riorganizzazioni societarie, cercare il compromesso porta a soluzioni ibride inefficaci. La difesa da questo errore consiste nell'utilizzare l'empatia tattica e domande calibrate per far emergere gli interessi reali delle parti, rifiutando soluzioni al ribasso e puntando a un accordo basato sulla massima creazione di valore condiviso.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T03:01:17.411438+00:00"
-  },
-  {
-   "id": "sef764f5c4780c81e",
-   "tipo": "domanda",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "La reazione silenziosa di fronte al successo altrui",
-   "testo": "Di fronte al trionfo inaspettato di un collega o di un concorrente, provi un senso di ispirazione e curiosità per il suo metodo, oppure avverti una sottile minaccia alla tua autostima? Carol Dweck mostra come questa reazione riveli la natura della tua mentalità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T03:01:17.411438+00:00"
-  },
-  {
-   "id": "sb3db2b27361a6639",
-   "tipo": "idea",
-   "libro": "Poor Charlie's Almanack",
-   "autore": "Charlie Munger",
-   "tema": "decisioni",
-   "rif": "Discorso sui modelli mentali",
-   "titolo": "La potenza combinatoria dei modelli mentali multipli",
-   "testo": "Charlie Munger sostiene che possedere una sola lente disciplinare per interpretare la realtà economico-finanziaria sia un limite gravissimo. Chi sa usare soltanto i modelli della microeconomia interpreterà ogni crisi aziendale attraverso quel filtro, ignorando la psicologia cognitiva, la biologia evolutiva o la fisica dei sistemi complessi.\n\nPer un professionista che gestisce investimenti e patrimoni, costruire una griglia mentale multidisciplinare significa prevenire errori macroscopici. Quando si analizza un'azienda o un mercato, la capacità di incrociare concetti di ingegneria, storia economica e comportamento umano permette di vedere rischi e opportunità che sfuggono completamente agli specialisti settoriali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T03:01:17.411438+00:00"
-  },
   {
    "id": "sb272bdd2b7add5b5",
    "tipo": "schema",
@@ -25575,6 +25459,140 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-13T12:01:15.411081+00:00"
+  },
+  {
+   "id": "s256f6493184700cf",
+   "tipo": "schema",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Il percorso di creazione della gratitudine familiare",
+   "testo": "Nel loro lavoro con le grandi famiglie, James E. Hughes Jr. e i coautori mostrano come il passaggio generazionale fallisca quando i beni vengono trasferiti come un obbligo anziché come un'opportunità. Questo framework descrive le quattro fasi attraverso cui una famiglia trasforma la ricchezza finanziaria in un legame di gratitudine e crescita reciproca.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Definizione dello scopo comune di famiglia e patrimonio o",
+     "d": ""
+    },
+    {
+     "t": "2. Sviluppo del capitale intellettuale attraverso l'educazio",
+     "d": ""
+    },
+    {
+     "t": "3. Condivisione della filantropia attiva come palestra prati",
+     "d": ""
+    },
+    {
+     "t": "4. Trasferimento graduale della governance e del potere deci",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-13T13:01:16.475597+00:00"
+  },
+  {
+   "id": "sb6890353a70436fd",
+   "tipo": "idea",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 5",
+   "titolo": "Il capitale umano come unico vero scudo generazionale",
+   "testo": "Hughes sostiene che la vera ricchezza di una famiglia non risiede nei titoli o negli immobili intestati al trust, ma nelle competenze, nella resilienza e nella salute emotiva dei suoi singoli membri. Quando una famiglia concentra tutte le sue energie sulla protezione asfissiante del capitale finanziario, dimenticandosi di investire nelle persone, produce inevitabilmente eredi impreparati, dipendenti e incapaci di generare valore autonomamente.\n\nNella gestione di un family office moderno, questo principio si traduce nello spostare parte del budget dedicato alla consulenza legale e fiscale verso programmi di mentorship, coaching e sviluppo personale per i discendenti. Invece di blindare i figli dentro strutture societarie complesse che li esautorano da ogni responsabilità, bisogna esporli gradualmente al rischio calcolato e alla gestione diretta di progetti imprenditoriali o filantropici.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T13:01:16.475597+00:00"
+  },
+  {
+   "id": "s053982146da7276d",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Sezione 1",
+   "titolo": "La forza di un'idea che rompe il conformismo sociale",
+   "testo": "Emerson ci ricorda che la società è una società per azioni che richiede ai suoi membri di rinunciare alla propria libertà interiore in cambio di una sicurezza materiale e di un quieto vivere conformista. Accettare le convenzioni del proprio ceto o del proprio ambiente professionale per paura del giudizio altrui rappresenta la forma più sottile di autodistruzione intellettuale.",
+   "citazione": "Chi vuol essere un uomo deve essere un nonconformista.",
+   "passi": [],
+   "time": "2026-12-13T13:01:16.475597+00:00"
+  },
+  {
+   "id": "s98eecb2fbbf1adc1",
+   "tipo": "modello",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "Il giudizio supera l'esecuzione nella creazione di ricchezza",
+   "testo": "Naval Ravikant distingue nettamente tra l'input lavorativo e la qualità decisionale. In un'economia globale e tecnologica, l'esecuzione pura può essere delegata, automatizzata o appaltata a basso costo. Il vero valore risiede nel giudizio: la capacità di comprendere le conseguenze a lungo termine delle proprie azioni, di valutare i rischi con precisione e di allocare le risorse scarse in modo asimmetrico.\n\nNel lavoro dei professionisti di alto livello, questo modello implica che passare ore a ottimizzare l'operatività quotidiana è un errore strategico se sottrae tempo alla riflessione critica, allo studio e alla definizione della direzione strategica. Chi ha un ottimo giudizio prende poche decisioni ma radicalmente corrette, riducendo drasticamente il lavoro inutile e massimizzando i ritorni sul lungo periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T13:01:16.475597+00:00"
+  },
+  {
+   "id": "s23effa4ee32d9127",
+   "tipo": "schema",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Parte prima",
+   "titolo": "Le tre fasi del tirocinio secondo Robert Greene",
+   "testo": "Robert Greene analizza le biografie dei grandi maestri della storia per dimostrare che la genialità non è un dono innato ma il risultato di un percorso rigoroso. Il tirocinio è la prima fase cruciale e si articola in tre momenti sequenziali che ogni professionista deve attraversare per padroneggiare il proprio campo senza scorciatoie.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Tirocinio profondo e osservazione silenziosa, in cui si i",
+     "d": ""
+    },
+    {
+     "t": "2. Acquisizione delle competenze tecniche attraverso la prat",
+     "d": ""
+    },
+    {
+     "t": "3. Sperimentazione sociale e intelligenza pratica, per compr",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-13T13:01:16.475597+00:00"
+  },
+  {
+   "id": "sd49758a600e89c9c",
+   "tipo": "idea",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il tirocinio funzionale e la subordinazione totale dell'ego",
+   "testo": "Greene spiega che il più grande ostacolo all'apprendimento avanzato è l'impazienza dell'ego giovanile, che pretende riconoscimenti immediati e rifiuta i compiti umili o ripetitivi. Nelle prime fasi di una carriera complessa, come la finanza strutturata o la consulenza strategica, l'obiettivo non deve essere apparire brillanti, ma accumulare ore di esposizione diretta ai problemi reali, accettando la posizione di subalternità per assorbire il mestiere dai migliori.\n\nQuesto approccio ribalta la tendenza moderna a cercare scorciatoie e titoli di facciata senza una vera sostanza operativa. Chi accetta di fare il lavoro sporco con dedizione assoluta durante i primi anni costruisce fondamenta cognitive così solide da risultare inattaccabile quando la complessità del mercato aumenta esponenzialmente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T13:01:16.475597+00:00"
+  },
+  {
+   "id": "s7bd3944da5325e05",
+   "tipo": "citazione",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Capitolo 3",
+   "titolo": "La generosità sconsiderata con il proprio tempo vitale",
+   "testo": "Seneca osserva con amarezza come gli esseri umani siano estremamente gelosi dei propri beni materiali, dei confini terrieri e del denaro, ma siano incredibilmente prodighi e negligenti quando si tratta di custodire l'unica risorsa davvero irripetibile: il tempo. Regaliamo giornate intere a richieste futili, obblighi sociali vuoti e persone che non meritano la nostra attenzione.",
+   "citazione": "Vi comportate in tutto come dei mortali, eppure temete tutto come degli immortali.",
+   "passi": [],
+   "time": "2026-12-13T13:01:16.475597+00:00"
+  },
+  {
+   "id": "sd3f09762db4afcd4",
+   "tipo": "idea",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Capitolo 7",
+   "titolo": "La tirannia delle occupazioni futili mascherate da lavoro",
+   "testo": "Seneca denuncia come la maggior parte delle persone si consumi in una frenetica attività esteriore che chiama dovere o lavoro, ma che in realtà è solo una fuga dalla consapevolezza di sé. Riempire le agende di riunioni irrilevanti, pratiche burocratiche e impegni mondani dà la finta rassicurazione di essere utili, mentre sta sottraendo tempo alla riflessione profonda e alla costruzione di una vita saggia e autonoma.\n\nNel contesto professionale odierno, questo errore si manifesta nella tirannia delle email continue, delle notifiche incessanti e del multitasking esasperato. Saper dire di no a ciò che è urgente per gli altri ma irrilevante per la propria missione di crescita è l'atto di igiene mentale più rivoluzionario che un professionista possa compiere per riprendere il controllo del proprio destino.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-13T13:01:16.475597+00:00"
   }
  ],
  "shorts": [
