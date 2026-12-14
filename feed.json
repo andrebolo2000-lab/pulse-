@@ -8337,13 +8337,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49379.54,
-   "ch": 0.29
+   "v": 49444.18,
+   "ch": 0.42
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6090.54,
-   "ch": 0.25
+   "v": 6096.84,
+   "ch": 0.35
   },
   {
    "n": "S&P 500",
@@ -8357,43 +8357,43 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.076,
-   "ch": -0.02
+   "v": 1.0765,
+   "ch": 0.03
   },
   {
    "n": "Oro $/oz",
-   "v": 3734.8,
-   "ch": -0.24
+   "v": 3728.8,
+   "ch": -0.4
   },
   {
    "n": "Petrolio Brent",
-   "v": 85.38,
-   "ch": 0.72
+   "v": 85.53,
+   "ch": 0.9
   },
   {
    "n": "Bitcoin $",
-   "v": 46740.59,
-   "ch": -1.78
+   "v": 46924.6,
+   "ch": -1.39
   },
   {
    "n": "T-Note 10a",
    "v": 4.88,
-   "ch": -0.93
+   "ch": -0.08
   }
  ],
- "updated": "2026-12-14T13:01:21.836361+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-14T14:01:20.798082+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-latest: 503, riprovo",
+  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -25805,6 +25805,15 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yDahtzHvSA7U",
+   "vid": "DahtzHvSA7U",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "What Makes Good Customer Service",
+   "time": "2026-12-14T14:01:53+00:00"
+  },
   {
    "id": "yp2mj3WMmSbE",
    "vid": "p2mj3WMmSbE",
