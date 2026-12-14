@@ -8357,23 +8357,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0789,
-   "ch": 0.25
+   "v": 1.079,
+   "ch": 0.26
   },
   {
    "n": "Oro $/oz",
-   "v": 3726.0,
-   "ch": -0.47
+   "v": 3723.9,
+   "ch": -0.58
   },
   {
    "n": "Petrolio Brent",
-   "v": 83.82,
-   "ch": -1.12
+   "v": 83.96,
+   "ch": -6.9
   },
   {
    "n": "Bitcoin $",
-   "v": 47343.02,
-   "ch": -0.54
+   "v": 47309.4,
+   "ch": -0.61
   },
   {
    "n": "T-Note 10a",
@@ -8381,15 +8381,17 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-14T04:01:19.171037+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-14T05:01:19.332561+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 936 (char 935))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1037))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1037))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 921 (char 920))",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -9736,127 +9738,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s2d25d3d825ecacdb",
-   "tipo": "citazione",
-   "libro": "La brevità della vita",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Capitolo III",
-   "titolo": "Il tempo sperperato in occupazioni vane",
-   "testo": "Seneca osserva come gli uomini si indignino se qualcuno tenta di impossessarsi dei loro beni immobili, ma siano stranamente prodighi nel lasciare che altri dispongano del loro tempo, l'unica risorsa che avrebbe senso custodire gelosamente. Oggi questo si traduce nella facilità con cui cediamo ore preziose a riunioni inutili, distrazioni digitali e richieste altrui, dimenticando che il tempo è l'unico capitale che non può essere reintegrato.",
-   "citazione": "Vi è gran prodigalità nel patrimonio delle cose materiali; ma riguardo al tempo si è gretti colà dove invece è l'unico luogo in cui l'avarizia è onesta.",
-   "passi": [],
-   "time": "2026-12-08T01:01:12.503678+00:00"
-  },
-  {
-   "id": "s1c5bfc53049481b5",
-   "tipo": "idea",
-   "libro": "La brevità della vita",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Capitolo XIV",
-   "titolo": "La saggezza di accumulare il passato",
-   "testo": "Secondo Seneca, la vita dei più è breve e ansiosa non perché sia naturalmente troppo corta, ma perché viene frammentata tra mille desideri e rimandata al futuro. La vera ricchezza temporale appartiene a chi sa fare tesoro del passato, integrando nel presente la lezione di filosofi e pensatori antichi, che diventano così consiglieri sempre disponibili.\n\nNel contesto professionale e patrimoniale odierno, questo principio si applica rifiutando la frenesia del breve termine e studiando la storia economica e i cicli secolari. Un investitore saggio non vive nell'ansia della notizia dell'ultima ora, ma fonda le sue decisioni sulla profondità storica, dialogando idealmente con i grandi maestri del passato per guidare le famiglie e i capitali attraverso l'incertezza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T01:01:12.503678+00:00"
-  },
-  {
-   "id": "s16da8a1527789a15",
-   "tipo": "bias",
-   "libro": "A spasso per Wall Street",
-   "autore": "Burton Malkiel",
-   "tema": "investimenti",
-   "rif": "Capitolo 4",
-   "titolo": "La follia della caccia agli hot stock",
-   "testo": "Gli investitori tendono a inseguire i titoli che hanno registrato le performance più spettacolari nel recente passato, convinti che la tendenza continui indefinitamente. Malkiel spiega come questo comportamento sia alimentato dalla copertura mediatica e dall'illusione di poter individuare il prossimo unicorno prima degli altri, ignorando che i prezzi di mercato spesso incorporano già aspettative irrealistiche.\n\nPer difendersi da questo errore cognitivo, occorre adottare una rigorosa disciplina di portafoglio basata su indici ampi e diversificati. Quando l'emotività spinge verso l'ultimo titolo alla moda, il professionista deve ricordare che la ricerca del rendimento eccezionale a breve termine si traduce quasi sempre in un rischio sproporzionato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T01:01:12.503678+00:00"
-  },
-  {
-   "id": "s203b5d9798aabcac",
-   "tipo": "schema",
-   "libro": "A spasso per Wall Street",
-   "autore": "Burton Malkiel",
-   "tema": "investimenti",
-   "rif": "Capitolo 11",
-   "titolo": "La strategia di difesa del DCA",
-   "testo": "Malkiel illustra come il Dollar Cost Averaging (DCA) rappresenti uno strumento fondamentale per neutralizzare la volatilità psicologica ed evitare il rischio di timing errato sul mercato.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Costanza temporale d'acquisto",
-     "d": ""
-    },
-    {
-     "t": "Eliminazione del market timing",
-     "d": ""
-    },
-    {
-     "t": "Sfruttamento dei ribassi di prezzo",
-     "d": ""
-    },
-    {
-     "t": "Riduzione dell'ansia emotiva",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-08T01:01:12.503678+00:00"
-  },
-  {
-   "id": "s82d84710057ecae8",
-   "tipo": "modello",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 5",
-   "titolo": "Il segreto del vantaggio tecnologico duraturo",
-   "testo": "Peter Thiel sostiene che un'azienda per prosperare deve puntare a un monopolio basato sulla creazione di qualcosa di radicalmente nuovo (da zero a uno), anziché competere in mercati affollati dove i margini si azzerano. Il modello richiede quattro caratteristiche chiave: tecnologia proprietaria, effetti di rete, economie di scala e un marchio forte.\n\nNell'ambito della gestione patrimoniale e degli investimenti di lungo periodo, questo modello insegna a cercare aziende capaci di definire una categoria anziché inseguire il leader del settore. Che si tratti di un'impresa manifatturiera o di un fondo di private equity, il valore reale risiede nella capacità di rendere la concorrenza irrilevante grazie all'innovazione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T01:01:12.503678+00:00"
-  },
-  {
-   "id": "s0940d2a6b5790430",
-   "tipo": "idea",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il tirocinio funzionale e la subordinazione dell'ego",
-   "testo": "Robert Greene spiega che la prima fase verso la maestria non è l'accumulo teorico, ma il tirocinio profondo, in cui l'individuo accetta di occupare una posizione subalterna per osservare, assorbire le regole del campo e comprendere i meccanismi reali del potere e del lavoro. L'ego iniziale va messo da parte per concentrarsi sull'apprendimento pratico.\n\nNella gestione di un family office o nella guida di un'azienda di famiglia, questo approccio si traduce nel rifiuto della scorciatoia e della presunzione di competere senza aver prima compreso le dinamiche operative di base. Chi eredita un patrimonio o una carica direttiva deve affrontare un rigoroso apprendistato sul campo per guadagnarsi la reale autorevolezza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T01:01:12.503678+00:00"
-  },
-  {
-   "id": "sf244fe57d9d83ddb",
-   "tipo": "domanda",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 1",
-   "titolo": "Stai speculando o stai investendo davvero?",
-   "testo": "Graham pone questa domanda fondamentale distinguendo chi analizza rigorosamente il valore sottostante e la sicurezza del capitale da chi scommette sull'andamento futuro dei prezzi sperando in una rapida plusvalenza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T01:01:12.503678+00:00"
-  },
-  {
-   "id": "sd9c0985607b642b7",
-   "tipo": "modello",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 14",
-   "titolo": "Il test dei dividendi stabili e continuativi",
-   "testo": "Benjamin Graham propone un modello di selezione basato sulla verifica della storia dei dividendi distribuiti da un'azienda. Un record ininterrotto di pagamenti per decenni dimostra non solo la solidità finanziaria dell'impresa, ma anche la sincerità dei guadagni dichiarati nei bilanci, difficilmente manipolabili quando si traducono in liquidità effettiva per gli azionisti.\n\nQuesto modello offre una guida eccellente per la costruzione di portafogli patrimoniali difensivi. Quando si valutano aziende per il lungo termine, la presenza di una politica di dividendi costante e di una struttura patrimoniale solida costituisce il filtro principale per proteggere il capitale dalle fasi di recessione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T01:01:12.503678+00:00"
-  },
   {
    "id": "sca3b0f68ffbfd34e",
    "tipo": "modello",
@@ -25683,6 +25564,144 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-14T04:01:19.171037+00:00"
+  },
+  {
+   "id": "s0d7040af7f9530e1",
+   "tipo": "schema",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 12",
+   "titolo": "La strategia di accerchiamento psicologico dell'avversario",
+   "testo": "Robert Greene spiega che attaccare frontalmente un competitor consolidato è il modo più rapido per sprecare risorse ed energie. La vera svolta strategica richiede di isolare l'avversario dai suoi alleati, riducendone la capacità di manovra e costringendolo a subire la pressione su più fronti simultaneamente fino al collasso della resistenza.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura delle alleanze dell'avversario e dei suoi punti di",
+     "d": ""
+    },
+    {
+     "t": "Interruzione dei canali di comunicazione secondari per isola",
+     "d": ""
+    },
+    {
+     "t": "Apertura simultanea di micro-pressioni su asset complementar",
+     "d": ""
+    },
+    {
+     "t": "Sfruttamento del panico derivante dall'isolamento per imporr",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-14T05:01:19.332561+00:00"
+  },
+  {
+   "id": "s768145f621094d69",
+   "tipo": "bias",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 5",
+   "titolo": "Il bias dell'invidia latente nelle relazioni professionali",
+   "testo": "Robert Greene analizza come l'invidia sia uno dei motori più distruttivi e nascosti nelle dinamiche tra colleghi, soci e familiari. Spesso chi mostra ammirazione in superficie cova un profondo risentimento per il divario di successo o status, sabotando silenziosamente i progetti comuni senza che te ne accorga in tempo.\n\nPer difendersi da questa dinamica tossica, bisogna smettere di ostentare i propri traguardi e imparare a minimizzare i successi di fronte a chi mostra una naturale insicurezza. Condividere i meriti, attribuire parte dei risultati agli alleati e mostrarsi vulnerabili riduce la carica distruttiva dell'invidia e neutralizza i tentativi di boicottaggio.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T05:01:19.332561+00:00"
+  },
+  {
+   "id": "s26bfd60424327c88",
+   "tipo": "modello",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello di transizione del capitale intellettuale tra generazioni",
+   "testo": "Charles W. Collier dimostra che il vero rischio per un grande patrimonio non è la cattiva gestione finanziaria, ma l'estinzione del capitale intellettuale della famiglia. Se la generazione fondatrice non trasmette il 'perché' e il 'come' della creazione del valore, gli eredi vedono i beni solo come una rendita passiva e non come una responsabilità da custodire e far fruttare.\n\nQuesto modello richiede di istituire momenti formali di educazione finanziaria e valoriale, coinvolgendo gradualmente i discendenti nella gestione di progetti filantropici o investimenti a basso rischio. Solo trasformando i beneficiari passivi in gestori consapevoli del proprio capitale umano si garantisce la longevità della dinastia e la stabilità del patrimonio nel lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T05:01:19.332561+00:00"
+  },
+  {
+   "id": "sf37b2c575e87eae5",
+   "tipo": "idea",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 10",
+   "titolo": "Il paradosso della diversificazione e la riduzione del rischio",
+   "testo": "Burton Malkiel spiega che la diversificazione del portafoglio non è semplicemente una tecnica prudenziale, ma l'unico vero 'pasto gratis' nei mercati finanziari. Combinando asset class che non si muovono in perfetta sincronia, è possibile abbattere drasticamente la volatilità complessiva del portafoglio senza sacrificare in modo significativo il rendimento atteso nel lungo periodo.\n\nNel contesto della gestione patrimoniale moderna, questo principio si traduce nell'evitare la concentrazione eccessiva su singoli titoli o settori caldi, anche quando sembrano offrire performance eccezionali. Un portafoglio ben strutturato geograficamente e per asset class protegge il capitale dagli shock sistemici e permette all'investitore di mantenere la disciplina anche durante le fasi di correzione più acute dei mercati finanziari.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T05:01:19.332561+00:00"
+  },
+  {
+   "id": "s0aad5dd04e0c9e36",
+   "tipo": "domanda",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "Quale feedback critico stai evitando per proteggere il tuo ego?",
+   "testo": "Carol Dweck dimostra che chi possiede una mentalità fissa interpreta le critiche e i pareri negativi non come dati oggettivi per migliorare, ma come un attacco diretto al proprio valore personale. Di conseguenza, si circonda di persone accondiscendenti, bloccando la propria crescita professionale e aziendale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T05:01:19.332561+00:00"
+  },
+  {
+   "id": "s33313bfb5effd256",
+   "tipo": "idea",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 18",
+   "titolo": "La strategia della flessibilità operativa contro la rigidità dei piani",
+   "testo": "Robert Greene evidenzia come i piani troppo rigidi falliscano inevitabilmente al primo contatto con la realtà mutevole del mercato o della trattativa. La vera competenza strategica risiede nella capacità di adattare la tattica in tempo reale, sfruttando gli errori dell'avversario e le circostanze impreviste come opportunità di vantaggio competitivo.\n\nApplicare questo principio significa abbandonare l'illusione di poter controllare ogni variabile in un family office o in un'operazione straordinaria. Bisogna invece costruire strutture decisionali agili, capaci di riallocare risorse e cambiare rotta rapidamente non appena il contesto muta, trasformando l'imprevisto in un'arma a proprio favore.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T05:01:19.332561+00:00"
+  },
+  {
+   "id": "s032ff0f089600d4e",
+   "tipo": "schema",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 8",
+   "titolo": "Il protocollo di lettura delle intenzioni attraverso i comportamenti non verbali",
+   "testo": "Robert Greene spiega che le parole delle persone sono progettate per mascherare i reali interessi, mentre il corpo, le micro-espressioni e la coerenza dei comportamenti nel tempo rivelano la verità psicologica. Ecco il framework per smascherare le vere intenzioni di un partner d'affari.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Osservare le reazioni istintive e non filtrate nei momenti d",
+     "d": ""
+    },
+    {
+     "t": "Confrontare le dichiarazioni di principio con la cronologia ",
+     "d": ""
+    },
+    {
+     "t": "Identificare le discrepanze tra il tono rassicurante e la ri",
+     "d": ""
+    },
+    {
+     "t": "Testare la sincerità della controparte introducendo piccole ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-14T05:01:19.332561+00:00"
+  },
+  {
+   "id": "s92c3b8f14379cad7",
+   "tipo": "idea",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 7",
+   "titolo": "Il capitale sociale della famiglia come protezione del patrimonio",
+   "testo": "Charles W. Collier sottolinea che la ricchezza di una dinastia non si misura unicamente sui bilanci bancari o sugli asset immobiliari, ma sulla forza delle relazioni, sulla reputazione e sulla capacità di generare fiducia all'interno della comunità e del mercato. Una famiglia priva di capitale sociale è vulnerabile agli attacchi esterni e alla frammentazione interna.\n\nNel contesto della gestione patrimoniale avanzata, investire nella reputazione, nella trasparenza etica e nella coesione valoriale della famiglia rappresenta la migliore polizza assicurativa contro controversie legali, conflitti successori e perdite finanziarie. La vera eredità è il rispetto e l'autorevolezza che la famiglia sa esercitare nel proprio ecosistema di riferimento.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T05:01:19.332561+00:00"
   }
  ],
  "shorts": [
