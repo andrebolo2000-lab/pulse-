@@ -8337,63 +8337,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49430.12,
-   "ch": 0.39
+   "v": 49422.17,
+   "ch": 0.38
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6100.37,
-   "ch": 0.41
+   "v": 6095.07,
+   "ch": 0.32
   },
   {
    "n": "S&P 500",
-   "v": 7113.3,
-   "ch": 0.67
+   "v": 7095.29,
+   "ch": 0.41
   },
   {
    "n": "Nasdaq",
-   "v": 23844.75,
-   "ch": 1.09
+   "v": 23773.22,
+   "ch": 0.79
   },
   {
    "n": "EUR/USD",
-   "v": 1.075,
-   "ch": -0.11
+   "v": 1.0745,
+   "ch": -0.16
   },
   {
    "n": "Oro $/oz",
-   "v": 3703.7,
-   "ch": -1.07
+   "v": 3688.3,
+   "ch": -1.48
   },
   {
    "n": "Petrolio Brent",
-   "v": 85.36,
-   "ch": 0.7
+   "v": 85.7,
+   "ch": 1.1
   },
   {
    "n": "Bitcoin $",
-   "v": 46881.38,
-   "ch": -1.48
+   "v": 47098.44,
+   "ch": -1.02
   },
   {
    "n": "T-Note 10a",
    "v": 4.89,
-   "ch": 0.25
+   "ch": 0.2
   }
  ],
- "updated": "2026-12-14T15:01:22.821648+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-14T16:01:22.193438+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
-  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9816,127 +9816,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s417ad57ce2bd05b9",
-   "tipo": "idea",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 3",
-   "titolo": "La cooperazione su larga scala si fonda su miti condivisi",
-   "testo": "Yuval Noah Harari dimostra che l'Homo sapiens domina il pianeta perché è l'unico animale capace di cooperare in centinaia di migliaia con estranei grazie alla finzione. Denaro, religioni, nazioni e società per azioni non esistono in natura: sono storie in cui tutti crediamo collettivamente per regolare la convivenza.\n\nNel mondo della finanza e dei mercati globali, persino il denaro e la valutazione delle aziende quotate sono finzioni condivise basate interamente sulla fiducia reciproca nel futuro. Quando quella narrazione collettiva si incrina, i mercati crollano non per una perdita fisica di beni, ma perché svanisce la fede nella storia che teneva insieme il sistema economico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T05:01:14.842150+00:00"
-  },
-  {
-   "id": "s47f8cf47033cc5f6",
-   "tipo": "schema",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 5",
-   "titolo": "I quattro tratti distintivi di un monopolio duraturo",
-   "testo": "Peter Thiel spiega che le aziende di successo non cercano una competizione distruttiva sui prezzi, ma puntano a costruire un monopolio legale e tecnologico. Ecco la struttura fondamentale che caratterizza queste imprese straordinarie.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Offrire una tecnologia proprietaria che sia almeno dieci vol",
-     "d": ""
-    },
-    {
-     "t": "Creare effetti di rete in grado di rendere il prodotto più p",
-     "d": ""
-    },
-    {
-     "t": "Disegnare economie di scala efficaci, dove il costo di produ",
-     "d": ""
-    },
-    {
-     "t": "Sviluppare un brand forte che integri software e design per ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-08T05:01:14.842150+00:00"
-  },
-  {
-   "id": "sba10310675ddbe90",
-   "tipo": "domanda",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 4",
-   "titolo": "Quali storie stai finanziando senza averle mai messe in discussione?",
-   "testo": "Harari evidenzia come l'intera economia moderna poggi su miti astratti accettati come verità assolute. Viviamo immersi in narrazioni collettive su cosa abbia valore, su come debba funzionare il mondo e su chi meriti fiducia. Quali dogmi finanziari o culturali della tua categoria professionale stai seguendo ciecamente solo perché \"si è sempre fatto così\"?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T05:01:14.842150+00:00"
-  },
-  {
-   "id": "sab0b415eb105e008",
-   "tipo": "bias",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo 25",
-   "titolo": "L'illusione di poter controllare la fortuna con la sola prudenza",
-   "testo": "Machiavelli avverte che la fortuna governa metà delle azioni umane, mentre l'altra metà è lasciata alla nostra gestione. Molti leader e investitori cadono nell'errore di credere che i loro successi passati siano esclusivamente frutto di una genialità strategica ineguagliabile, dimenticando il peso decisivo delle congiunture favorevoli.\n\nPer difendersi da questo bias di attribuzione, il governante saggio deve agire come se stesse costruendo argini solidi durante i periodi di bonaccia, sapendo che la piena arriverà inevitabilmente. Chi confida ciecamente nella propria buona stella senza predisporre piani di contingenza finanziaria viene spazzato via al primo mutamento repentino del contesto politico o economico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T05:01:14.842150+00:00"
-  },
-  {
-   "id": "sdd74f54e197b4faf",
-   "tipo": "idea",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 7",
-   "titolo": "L'errore di Platone e l'illusione della forma",
-   "testo": "Taleb definisce errore platonico la tendenza innata della mente umana a scambiare le categorie astratte e i modelli teorici per la realtà oggettiva. Quando analizziamo i mercati, la storia o la gestione di un patrimonio familiare, tendiamo a ridurre la complessa e caotica varietà degli eventi in schemi ordinati, dimenticando che le mappe concettuali che usiamo sono semplificazioni arbitrarie. Questo errore ci rende ciechi verso tutto ciò che non rientra nelle nostre tassonomie, facendoci sottovalutare gli eventi rari e dirompenti.\n\nNel contesto della gestione patrimoniale e delle scelte di investimento, l'errore platonico si manifesta quando si affidano i capitali a modelli econometrici che descrivono il mondo come vorremmo che fosse, e non come è. Un portafoglio costruito unicamente su correlazioni storiche normalizzate ignora la natura non lineare della realtà finanziaria. Riconoscere questo limite significa accettare l'incertezza intrinseca, abbandonare la pretesa di prevedere l'imprevedibile e strutturare assetti patrimoniali resilienti anziché basati su previsioni ottimistiche.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T05:01:14.842150+00:00"
-  },
-  {
-   "id": "s785c60e39d93d501",
-   "tipo": "bias",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 5",
-   "titolo": "La distorsione retrospettiva: il senno di poi",
-   "testo": "La distorsione retrospettiva è il meccanismo cognitivo che ci induce a credere che gli eventi passati fossero prevedibili e dotati di una logica lineare nel momento esatto in cui accadevano. Una volta che un cigno nero si è manifestato, la nostra mente riscrive immediatamente la narrazione storica, collegando i puntini in modo da far apparire il disastro o il successo come l'inevitabile conseguenza di cause chiare e distinguibili. Questo processo mentale cancella l'incertezza originaria e ci lascia con una falsa sensazione di comprensione e controllo sul futuro.\n\nQuesto bias cognitivo è particolarmente pericoloso per chi gestisce investimenti o patrimoni complessi, perché alimenta un'illusione di competenza retrospettiva sia nei consulenti che nei clienti. Analizzando una crisi passata, si finisce per colpevolizzare chi non l'ha prevista o, peggio, per credere di poter evitare la prossima grazie a segnali che in realtà sono emersi solo a posteriori. Per difendersi, è essenziale valutare la qualità delle decisioni passate non in base al risultato ottenuto, ma in base alle informazioni e all'incertezza che esistevano nel momento in cui quelle scelte sono state compiute.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T05:01:14.842150+00:00"
-  },
-  {
-   "id": "s326ea4738e0f8bb8",
-   "tipo": "idea",
-   "libro": "Quattromila settimane",
-   "autore": "Oliver Burkeman",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il superamento della filosofia dell'efficienza",
-   "testo": "Burkeman sostiene che l'ossessione contemporanea per l'efficienza e la produttività non risolve il problema della mole di lavoro, ma lo aggrava inevitabilmente. Più diventiamo abili e veloci nel completare i compiti, più la nostra capacità di assorbire nuove richieste aumenta, attirando ulteriori responsabilità. Questo circolo vizioso trasforma la nostra esistenza in una corsa senza fine verso una linea del traguardo che continua ad allontanarsi, riducendo lo spazio mentale per la riflessione strategica e il riposo autentico.\n\nNel lavoro dei professionisti di alto livello e nella gestione di organizzazioni complesse, questa dinamica porta al burnout e a una costante superficialità decisionale. L'illusione di poter azzerare le priorità o di svuotare la casella di posta viene smascherata: la produttività non è la soluzione, ma spesso la fonte del problema. La svolta consiste nel passare dalla ricerca spasmodica della velocità alla capacità di tollerare l'incompletezza, accettando deliberatamente di lasciare alcune cose imperfette o non fatte per concentrarsi solo su ciò che genera valore reale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T05:01:14.842150+00:00"
-  },
-  {
-   "id": "s4c8362fbbecd774e",
-   "tipo": "modello",
-   "libro": "Quattromila settimane",
-   "autore": "Oliver Burkeman",
-   "tema": "crescita",
-   "rif": "Capitolo 6",
-   "titolo": "Il modello dei tre cassetti per la gestione delle priorità",
-   "testo": "Il modello proposto da Burkeman per affrontare la finitezza del tempo si basa sulla rinuncia radicale all'idea di poter fare tutto. Invece di accumulare task in un elenco infinito che genera solo ansia e paralisi, il metodo richiede di operare selezioni spietate attraverso una tripartizione dei progetti in corso. Si definiscono tre categorie rigide: i progetti attivi su cui investire tempo ed energia immediata, una lista di attesa limitata a un numero fisso di elementi, e la lista dei progetti consapevolmente abbandonati.\n\nQuesto modello si applica alla pianificazione strategica di un family office o alla gestione di un portafoglio di partecipazioni aziendali. Spesso si sprecano risorse su iniziative marginali solo perché avviate in passato. Applicare il modello significa accettare il costo opportunità di ogni scelta: dire di sì a un investimento o a una linea di business richiede di escluderne formalmente altre, bloccando la dispersione delle energie su cento fronti diversi e concentrando il capitale umano ed economico dove esiste un vero vantaggio competitivo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T05:01:14.842150+00:00"
-  },
   {
    "id": "s8ac7ad75e34ba517",
    "tipo": "citazione",
@@ -25822,9 +25701,148 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-14T13:01:21.836361+00:00"
+  },
+  {
+   "id": "sb42da35ddbc25e75",
+   "tipo": "citazione",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 1",
+   "titolo": "La saggezza di chi sa morire ogni giorno",
+   "testo": "Seneca ci ricorda che la maggior parte degli uomini sperpera l'esistenza nell'attesa del domani, divorando il presente in occupazioni futili. Applicare questo principio significa smettere di posticipare le decisioni chiave sul proprio patrimonio e sulla propria vita, trattando ogni singolo giorno come un'opera autonoma e completa.",
+   "citazione": "Non abbiamo poco tempo, ma ne perdiamo molto.",
+   "passi": [],
+   "time": "2026-12-14T16:01:22.193438+00:00"
+  },
+  {
+   "id": "s9620248876b49994",
+   "tipo": "schema",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 4",
+   "titolo": "Il protocollo della delega strategica",
+   "testo": "Drucker spiega che il manager efficace non fa tutto ma si concentra su ciò che produce valore reale, liberando tempo per le decisioni di alto livello.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura",
+     "d": ""
+    },
+    {
+     "t": "Eliminazione",
+     "d": ""
+    },
+    {
+     "t": "Delega",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-14T16:01:22.193438+00:00"
+  },
+  {
+   "id": "s197a26830febbb5e",
+   "tipo": "bias",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 2",
+   "titolo": "La fallacia dell'iper-razionalità economica",
+   "testo": "Rory Sutherland evidenzia come i mercati e i clienti non agiscano secondo modelli puramente logici o matematici. Affidarsi esclusivamente a fogli di calcolo per lanciare un servizio di wealth management significa ignorare le componenti emotive, come lo status e la rassicurazione psicologica, che guidano realmente le scelte dei grandi patrimoni.\n\nPer difendersi da questo errore, bisogna affiancare ai dati quantitativi un'analisi approfondita dei comportamenti irrazionali e dei segnali di valore simbolico che i clienti cercano in un partner finanziario, trasformando la percezione del servizio offerto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T16:01:22.193438+00:00"
+  },
+  {
+   "id": "s2cbca0528743449b",
+   "tipo": "modello",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "Il framework di sblocco della trattativa complessa",
+   "testo": "Fisher e Ury propongono di superare le impasses negoziali spostando il focus dalle posizioni rigide dichiarate dalle parti ai bisogni profondi sottostanti. Quando una trattativa patrimoniale si arena su cifre o condizioni apparentemente inconciliabili, il modello richiede di inventare opzioni creative che soddisfino gli interessi reali di entrambi.\n\nNella pratica, anziché discutere sul prezzo di vendita di un asset, si scompone l'accordo introducendo clausole di earn-out o garanzie differite, trasformando una negoziazione posizionale in una soluzione win-win basata su criteri oggettivi di mercato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T16:01:22.193438+00:00"
+  },
+  {
+   "id": "s58a0fe911e012557",
+   "tipo": "idea",
+   "libro": "The Great Mental Models",
+   "autore": "Shane Parrish",
+   "tema": "decisioni",
+   "rif": "Capitolo 5",
+   "titolo": "Il principio di asimmetria nel rischio di portafoglio",
+   "testo": "Shane Parrish esplora il concetto secondo cui in molti sistemi complessi le conseguenze non sono lineari: proteggersi dal rischio di rovina totale è infinitamente più importante che inseguire il rendimento marginale. Questo modello mentale ribalta l'approccio classico agli investimenti, imponendo di eliminare prima le vulnerabilità catastrofiche.\n\nApplicare questo principio nella gestione di un family office significa strutturare i portafogli blindando la protezione del capitale contro cigni neri e shock sistemici, accettando anche una minore efficienza teorica in cambio di una robustezza assoluta nel lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T16:01:22.193438+00:00"
+  },
+  {
+   "id": "sb2e69c5205710b87",
+   "tipo": "domanda",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Capitolo 3",
+   "titolo": "A chi stai regalando il tuo tempo oggi?",
+   "testo": "Seneca osserva indignato come proteggiamo gelosamente i nostri beni immobili e patrimoniali, mentre siamo straordinariamente prodighi nel regalare l'unica risorsa davvero irriproducibile: il tempo. Quali riunioni o impegni futili stai tollerando questa settimana per convenzione sociale?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T16:01:22.193438+00:00"
+  },
+  {
+   "id": "s1be1fedce0b3051d",
+   "tipo": "idea",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "La concentrazione sulle priorità uniche",
+   "testo": "Peter Drucker dimostra che l'efficacia non è una dote innata ma una disciplina ferrea focalizzata sul fare una cosa alla volta, la più importante. Chi gestisce grandi patrimoni o team complessi cade spesso nella trappola del multitasking operativo, disperdendo energie preziose su mille urgenze.\n\nIl segreto dei leader di successo risiede nella capacità di identificare l'unica attività critica che, se completata con eccellenza, rende irrilevanti o superflue tutte le altre, dedicandovi blocchi di tempo ininterrotto e blindato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T16:01:22.193438+00:00"
+  },
+  {
+   "id": "sced4622b3f0acbce",
+   "tipo": "schema",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 4",
+   "titolo": "Il processo alchemico di framing del servizio",
+   "testo": "Sutherland spiega che spesso non è necessario migliorare la realtà tecnica di un prodotto, ma cambiarne la cornice psicologica per renderlo desiderabile.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Analisi",
+     "d": ""
+    },
+    {
+     "t": "Segnale",
+     "d": ""
+    },
+    {
+     "t": "Framing",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-14T16:01:22.193438+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yPl9EGV2wf4A",
+   "vid": "Pl9EGV2wf4A",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "educati e Finanziati adesso anche con copertina rigida",
+   "time": "2026-12-14T15:35:14+00:00"
+  },
   {
    "id": "yDahtzHvSA7U",
    "vid": "DahtzHvSA7U",
