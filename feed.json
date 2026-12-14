@@ -8358,23 +8358,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.079,
-   "ch": 0.26
+   "v": 1.0786,
+   "ch": 0.22
   },
   {
    "n": "Oro $/oz",
-   "v": 3743.7,
-   "ch": -0.06
+   "v": 3758.0,
+   "ch": 0.38
   },
   {
    "n": "Petrolio Brent",
-   "v": 83.04,
-   "ch": -7.92
+   "v": 83.2,
+   "ch": -1.85
   },
   {
    "n": "Bitcoin $",
-   "v": 47902.34,
-   "ch": 0.63
+   "v": 47703.61,
+   "ch": 0.21
   },
   {
    "n": "T-Note 10a",
@@ -8382,16 +8382,19 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-13T23:01:20.340200+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-14T00:01:24.797423+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "AI ok con gemini-3.8-flash",
-  "AI ok con gemini-3.8-flash",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.7-flash"
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 877 (char 876))",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1230))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1230))",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8403,6 +8406,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c976af14cfec8c763",
+   "cat": "crescita",
+   "kind": "video",
+   "creator": "TED",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=2zplQdnphJE",
+   "vid": "2zplQdnphJE",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/2zplQdnphJE/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-13T23:00:22+00:00",
+   "titolo": "Il futuro delle criptovalute e dell'AI secondo Vitalik Buterin",
+   "orig": "Ethereum’s Cofounder on the Future of Crypto and AI | Vitalik Buterin | TED",
+   "idea": "Ethereum permette la cooperazione scalabile senza intermediari, affrontando le sfide che riguardano l'IA.",
+   "sunto": "Divya Siddharth introduce Vitalik Buterin, cofondatore di Ethereum, in collegamento da Singapore. La discussione si apre sul problema della coordinazione su larga scala. Nelle piccole società la fiducia reciproca è semplice, ma a livello globale si ricorre ad astrazioni come denaro, burocrazia e governi, che creano asimmetrie di potere. Ethereum mira a risolvere questo problema consentendo la cooperazione e la creazione di strutture digitali senza punti unici di fallimento o intermediari. Buterin definisce Ethereum non solo come finanza, ma come un organismo decentralizzato privo di un'organizzazione centrale che possa decretarne la fine.\n\nSiddharth pone una domanda sulla governance, paragonando i Federalist Papers, basati su istituzioni e controlli, alla Costituzione indiana, incentrata sulla partecipazione e sulle libertà positive. Buterin risponde che vi è spazio per entrambi gli approcci. La blockchain enfatizza la resistenza alla censura, garantendo che chiunque possa partecipare senza che nessuno possa escludere altri. Tuttavia, è essenziale bilanciare la stabilità dei protocolli con la responsabilità di una comunità attiva che si impegni nell'ecosistema, combinando regole rigide e governance decentralizzata.\n\nSiddharth sposta il focus sull'intelligenza artificiale, chiedendosi se possa risolvere problemi di governance come l'attenzione e la delega, oppure concentrare ulteriormente il potere. Buterin avverte che l'IA usata male può causare enormi danni, citando il rischio di accesso incontrollato alla blockchain da parte di modelli non allineati che ottimizzano attacchi. Tuttavia, l'IA può risolvere il problema dell'attenzione, riducendo drasticamente il tempo necessario per raccogliere informazioni, pur mantenendo il controllo umano per evitare di delegare le decisioni a riassunti inaffidabili.\n\nButerin porta l'esempio degli scacchi per illustrare l'evoluzione dell'IA. L'IA ha raggiunto il livello dei giocatori medi negli anni '70, dei migliori negli anni '90 e ha superato l'umano potenziato nel 2017. L'obiettivo futuro è massimizzare la collaborazione tra IA e umani, estendendo l'agenzia umana anziché sostituirla. La governance decentralizzata deve evolversi per integrare l'IA in modo da preservare la trasparenza e la partecipazione.\n\nIn conclusione, Siddharth e Buterin concordano sul fatto che la tecnologia debba potenziare l'azione umana e collettiva, non rimpiazzarla. Il vero valore dell'intelligenza artificiale e della blockchain risiede nella loro capacità di amplificare l'intelligenza collettiva e la cooperazione globale. L'intervista si",
+   "fonte_sunto": "video",
+   "livello": "avanzato",
+   "video_try": 1
+  },
   {
    "id": "cbb0f03d2fb3c8bdb",
    "cat": "crescita",
@@ -9716,218 +9739,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "se31d88419393abc7",
-   "tipo": "idea",
-   "libro": "Thinking in Bets",
-   "autore": "Annie Duke",
-   "tema": "decisioni",
-   "rif": "Capitolo 6 di Annie Duke",
-   "titolo": "Come effettuare un backcasting per proteggere i piani",
-   "testo": "Il backcasting è una tecnica di pianificazione strategica avanzata che ribalta la prospettiva temporale: invece di partire dal presente per immaginare il futuro, ci si proietta nel futuro ipotizzando il fallimento totale di un progetto per capire a ritroso cosa lo ha causato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T05:01:15.023054+00:00"
-  },
-  {
-   "id": "s99327d61c1b50f25",
-   "tipo": "idea",
-   "libro": "Nudge",
-   "autore": "Richard Thaler e Cass Sunstein",
-   "tema": "psicologia",
-   "rif": "Capitolo 2",
-   "titolo": "Il design dei default invisibili nelle scelte patrimoniali",
-   "testo": "L'architettura delle scelte dimostra che le persone tendono fortemente a mantenere l'opzione predefinita a causa dell'inerzia e dei costi di transizione. Chi progetta i processi, dai piani di successione ai mandati di gestione patrimoniale, detiene un potere enorme: decidere quale sia l'opzione di default significa guidare la stragrande maggioranza delle decisioni senza limitare la libertà formale di scelta.\n\nNel contesto dei servizi finanziari per i grandi patrimoni, sfruttare i default intelligenti significa impostare automaticamente i reinvestimenti o i piani di accumulo con opzioni a basso rischio fiscale o di governance. Invece di delegare alla forza di volontà del cliente la scelta di compiere azioni virtuose, si configurano i processi affinché la scelta migliore sia quella automatica, riducendo l'attrito burocratico ed emotivo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T05:01:15.023054+00:00"
-  },
-  {
-   "id": "s6e7cc67725dfd79c",
-   "tipo": "modello",
-   "libro": "La cosa più importante",
-   "autore": "Howard Marks",
-   "tema": "investimenti",
-   "rif": "Capitolo 8",
-   "titolo": "Il modello del controllo del rischio nei cicli di mercato",
-   "testo": "Howard Marks spiega che il rischio non risiede nella volatilità dei mercati, ma nella probabilità di subire una perdita permanente di capitale. Il modello del controllo del rischio richiede di agire come un termostato: aumentare la prudenza e la liquidità quando il mercato è euforico e tutti comprano, e assumere rischi calcolati quando il pessimismo è generalizzato.\n\nApplicare questo modello a un family office significa rifiutare l'illusione di poter prevedere il futuro e concentrarsi sulla costruzione di portafogli asimmetrici. Si valutano le opportunità non per il rendimento potenziale in condizioni ideali, ma per la capacità di resistere agli shock sistemici, acquistando asset con un margine di sicurezza tale da assorbire eventuali errori di stima.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T05:01:15.023054+00:00"
-  },
-  {
-   "id": "sdf9e8c27103a320b",
-   "tipo": "citazione",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 1",
-   "titolo": "La distinzione fondamentale tra ciò che dipende da noi",
-   "testo": "Questa celebre affermazione di Epitteto costituisce il pilastro di tutta la filosofia stoica applicata al governo di sé. Significa che la nostra sofferenza e la nostra inefficacia non derivano dagli eventi esterni, come la volatilità dei mercati o le crisi geopolitiche, ma dai giudizi che formuliamo su di essi.\n\nNel lavoro di un professionista di alto livello, usare questa massima significa smettere di sprecare energia emotiva nel tentativo di controllare l'esito di una trattativa o l'andamento macroeconomico. L'attenzione va focalizzata unicamente sulla qualità della preparazione, sull'integrità professionale e sulla disciplina con cui si eseguono i propri compiti.",
-   "citazione": "Le cose sono in nostro potere e non sono in nostro potere.",
-   "passi": [],
-   "time": "2026-12-07T05:01:15.023054+00:00"
-  },
-  {
-   "id": "s21c244f970e5ae2e",
-   "tipo": "domanda",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 5",
-   "titolo": "A quale giudizio stai delegando la tua serenità oggi?",
-   "testo": "Epitteto ricorda che non sono le cose a turbare gli uomini, ma i giudizi sulle cose. Quando subisci una pressione professionale o una perdita finanziaria inattesa, stai reagendo al fatto oggettivo o alla narrazione catastrofica che ti sei raccontato?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T05:01:15.023054+00:00"
-  },
-  {
-   "id": "s1dc2b18e01fb9912",
-   "tipo": "modello",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Modello 1",
-   "titolo": "Il modello del secondo livello: anticipare gli effetti degli effetti",
-   "testo": "Il pensiero al primo livello è semplice e superficiale: cerca una soluzione immediata e vede solo le conseguenze dirette di un'azione. Il pensiero al secondo livello è profondo, complesso e ortogonale: calcola le conseguenze successive, gli effetti collaterali e le reazioni a catena che quell'azione genererà nel sistema.\n\nQuando si struttura una complessa operazione di finanza straordinaria o un passaggio generazionale, fermarsi al primo livello porta a considerare solo i risparmi fiscali immediati. Il modello del secondo livello impone di chiedersi: quali tensioni familiari creerà questa scelta? Quali incentivi perversi attiveremo sui successori? Chi governerà la complessità tra dieci anni?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T05:01:15.023054+00:00"
-  },
-  {
-   "id": "s6230717ca4012384",
-   "tipo": "bias",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Modello 2",
-   "titolo": "La confusione tra mappa e territorio nei piani strategici",
-   "testo": "La mappa non è il territorio: il modello, il report o il bilancio che consultiamo è sempre una rappresentazione semplificata e imperfetta della realtà complessa che descrive. Il bias si manifesta quando ci innamoriamo dei nostri modelli previsionali o dei piani strategici quinquennali, trattandoli come dogmi assoluti e ignorando i segnali contrari del mondo reale.\n\nPer evitare questo errore nella gestione patrimoniale, bisogna trattare ogni forecast come un'ipotesi provvisoria da aggiornare continuamente. Quando i dati di mercato divergono dai modelli teorici, non è la realtà a sbagliare, ma la nostra rappresentazione di essa che deve essere immediatamente corretta con umiltà intellettuale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T05:01:15.023054+00:00"
-  },
-  {
-   "id": "s6550c40161b446c7",
-   "tipo": "idea",
-   "libro": "Quattromila settimane",
-   "autore": "Oliver Burkeman",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "La fallacia dell'efficienza e la sindrome della lista infinita",
-   "testo": "Oliver Burkeman smonta il dogma moderno secondo cui la produttività sia la chiave per liberarsi dal tempo. Più ottimizziamo i processi e riduciamo i tempi delle attività, più il volume delle cose da fare si espande inesorabilmente. Questo accade perché la nostra capacità di assorbire input cresce proporzionalmente alla velocità con cui evadiamo le richieste, intrappolandoci in una corsia di sorpasso perenne dove la quiete non arriva mai.\n\nNel contesto professionale dei family office o della gestione di patrimoni complessi, questo si traduce nell'ossessione per i software di task management e le agende millimetriche. La soluzione non è fare di più in meno tempo, ma accettare radicalmente che la lista delle cose da fare non sarà mai vuota. Scegliere a cosa dire di no significa smettere di fingere che l'efficienza possa risolvere il limite fondamentale della finitudine umana.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T06:01:17.137894+00:00"
-  },
-  {
-   "id": "s6eb882aa6dce9946",
-   "tipo": "domanda",
-   "libro": "Quattromila settimane",
-   "autore": "Oliver Burkeman",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Quali compromessi stai rifiutando per paura della mediocrità?",
-   "testo": "Burkeman spiega che ogni scelta di rinuncia implica accettare di fallire in alcune aree della vita per eccellere in pochissime altre. Quando cerchiamo di mantenere aperte tutte le opzioni, stiamo segretamente rifiutando la nostra stessa mortalità e limitatezza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T06:01:17.137894+00:00"
-  },
-  {
-   "id": "s84a35a7b29cf5869",
-   "tipo": "modello",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 4",
-   "titolo": "La scorciatoia alchemica: la segnalazione costosa",
-   "testo": "Rory Sutherland spiega che gli esseri umani non prendono decisioni basandosi su calcoli puramente razionali, ma su segnali psicologici ed evolutivi. Una spesa apparentemente irrazionale, come un design lussuoso o un ufficio di rappresentanza prestigioso, non serve a essere efficienti ma a comunicare affidabilità e stabilità a lungo termine.\n\nNel settore degli investimenti e della gestione di grandi patrimoni, questo modello si applica superando la tentazione di competere solo sul prezzo o sui rendimenti numerici lordi. Spesso, il cliente ad alto patrimonio cerca rassicurazioni emotive intangibili. Costruire rituali di onboarding complessi o interazioni umane curate nei minimi dettagli fornisce quel segnale di stabilità che giustifica la fiducia molto più di un grafico di performance.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T06:01:17.137894+00:00"
-  },
-  {
-   "id": "sa211ebc06f6241fe",
-   "tipo": "bias",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 1",
-   "titolo": "Il tabù della logica nel decision making strategico",
-   "testo": "Il cervello aziendale soffre del pregiudizio per cui una soluzione debba essere necessariamente logica e difendibile con fogli di calcolo per essere valida. Questo porta a scartare idee apparentemente assurde che invece funzionano magnificamente sulla psicologia umana, perché i dati storici non possono prevedere comportamenti guidati dall'irrazionalità.\n\nQuando si progetta un servizio di consulenza patrimoniale, affidarsi ciecamente ai modelli quantitativi impedisce di comprendere le vere leve emotive che spingono un cliente a proteggere o disinvestire il proprio capitale. Per difendersi da questo bias, bisogna smettere di cercare solo prove numeriche e iniziare a testare piccoli accorgimenti psicologici anche quando sembrano contrari al senso comune economico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T06:01:17.137894+00:00"
-  },
-  {
-   "id": "s47d0b30c48fb5c17",
-   "tipo": "idea",
-   "libro": "Il piccolo libro dell'investimento",
-   "autore": "John C. Bogle",
-   "tema": "investimenti",
-   "rif": "Capitolo 3",
-   "titolo": "La magnifica illusione della gestione attiva e delle fee",
-   "testo": "John C. Bogle dimostra attraverso decenni di dati che la stragrande maggioranza dei fondi di investimento a gestione attiva non riesce a battere il proprio indice di riferimento al netto dei costi. I gestori cambiano, le mode passano, ma le commissioni di gestione e i costi di transazione rimangono una tassa fissa che erode inesorabilmente il capitale composto nel lungo termine.\n\nPer un investitore accorto, la comprensione di questo principio cambia totalmente l'approccio alla costruzione del portafoglio per la famiglia. Invece di inseguire il gestore brillante del momento, la strategia vincente consiste nell'adottare un portafoglio di fondi indicizzati a bassissimo costo, riducendo al minimo l'attrito finanziario e lasciando che sia la crescita dell'economia globale a lavorare per il patrimonio.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T06:01:17.137894+00:00"
-  },
-  {
-   "id": "s175e4a8de5c7b9dc",
-   "tipo": "schema",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello per uscire dalla competizione distruttiva",
-   "testo": "W. Chan Kim e Renée Mauborgne presentano un framework per smettere di competere nei mercati saturi e sanguinosi, ridefinendo il perimetro del proprio valore attraverso azioni mirate sulla struttura dell'offerta.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Elimina",
-     "d": "Elimina i fattori che il settore dà per scontati ma che non generano più valore reale per i clienti."
-    },
-    {
-     "t": "Riduci",
-     "d": "Riduci drasticamente i costi e la complessità al di sotto degli standard medi di mercato."
-    },
-    {
-     "t": "Alza",
-     "d": "Alza significativamente gli standard su quegli elementi che contano davvero per il target."
-    },
-    {
-     "t": "Crea",
-     "d": "Crea elementi di valore mai offerti prima nel settore per aprire spazi di mercato inesplorati."
-    }
-   ],
-   "time": "2026-12-07T06:01:17.137894+00:00"
-  },
-  {
-   "id": "s3e16bd3c5d625b2a",
-   "tipo": "idea",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "Il passaggio generazionale come costruzione di gratitudine",
-   "testo": "James E. Hughes Jr. dimostra che il vero fallimento nella trasmissione dei patrimoni familiari non risiede nelle tasse o nella cattiva gestione finanziaria, ma nell'incapacità di trasformare gli eredi da semplici beneficiari passivi a custodi consapevoli del capitale ereditato. Un trasferimento di denaro privo di una narrazione valoriale e di un coinvolgimento attivo genera senso di colpa e disgregazione.\n\nNella gestione di un family office, questo significa che la pianificazione successoria non deve limitarsi a strumenti giuridici e fiduciari complessi. Occorre creare momenti strutturati in cui la seconda e terza generazione partecipino attivamente alla filantropia e agli investimenti valoriali della famiglia, trasformando l'eredità da peso soffocante a opportunità di crescita personale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T06:01:17.137894+00:00"
-  },
-  {
-   "id": "s6f2d25fe96e334a3",
-   "tipo": "modello",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 6",
-   "titolo": "La conservazione del capitale attraverso la filantropia condivisa",
-   "testo": "Il modello descritto da Hughes evidenzia come l'attività filantropica della famiglia rappresenti il banco di prova ideale per allineare i valori dei membri più anziani con quelli dei giovani eredi. Attraverso progetti comuni di investimento sociale, la famiglia sviluppa una governance condivisa e impara a prendere decisioni complesse insieme prima di dover gestire il patrimonio principale.\n\nApplicare questo modello significa istituire una fondazione di famiglia o un comitato di impatto sociale guidato congiuntamente dalle generazioni. Questo esercizio pratica la leadership e la negoziazione familiare in un contesto sicuro, prevenendo i conflitti distruttivi che spesso emergono al momento della successione patrimoniale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-07T06:01:17.137894+00:00"
-  },
   {
    "id": "s6fd4b8e0fda6fc39",
    "tipo": "schema",
@@ -25633,6 +25444,235 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-13T17:01:23.594684+00:00"
+  },
+  {
+   "id": "s8e17548bd0ea5711",
+   "tipo": "modello",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello del lavoro anonimo e della dedizione silenziosa",
+   "testo": "Ryan Holiday spiega che nelle fasi iniziali della carriera o quando si affrontano grandi scommesse patrimoniali, la tentazione di cercare gratificazione pubblica immediata è altissima. Il modello del lavoro anonimo impone di concentrarsi sulla costruzione della sostanza senza pretendere applausi o riconoscimenti precoci. Chi cerca costantemente l'approvazione esterna finisce per sprecare energie preziose nel marketing personale anziché perfezionare il proprio vantaggio competitivo.\n\nNel contesto dei family office e della gestione di grandi patrimoni, questo modello si traduce nel rifiutare operazioni finanziarie puramente di immagine o di facciata a favore di una diligente e silenziosa strutturazione di lungo termine. Quando si negozia un passaggio generazionale o si ristrutturano partecipazioni complesse, i risultati migliori si ottengono lontano dai riflettori mediatici, proteggendo la riservatezza e la stabilità della famiglia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "s556d622153fceccf",
+   "tipo": "schema",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo di revisione operativa e sblocco dei colli di bottiglia",
+   "testo": "Andrew Grove dimostra che la produttività di un'organizzazione dipende dalla capacità di identificare tempestivamente i punti in cui il flusso decisionale si arena. Questo framework operativo serve a eliminare le frizioni burocratiche e ad accelerare l'esecuzione nei momenti critici.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura del flusso di lavoro e delle decisioni critiche az",
+     "d": ""
+    },
+    {
+     "t": "Identificazione matematica del punto in cui la velocità di e",
+     "d": ""
+    },
+    {
+     "t": "Intervento diretto del manager per rimuovere l'ostacolo norm",
+     "d": ""
+    },
+    {
+     "t": "Rideterminazione dei parametri di controllo per prevenire fu",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "s82a3e109e915731e",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo XXV",
+   "titolo": "La natura ambivalente della fortuna negli affari umani",
+   "testo": "Machiavelli riflette su come il successo non dipenda unicamente dalla pianificazione razionale, ma sia governato per metà dalla fortuna e per l'altra metà dalla capacità umana di imbrigliarla. Oggi, questa osservazione si applica direttamente alla gestione del rischio di portafoglio: nessun modello quantitativo può eliminare l'imprevedibilità del mercato, ma un investitore accorto costruisce argini solidi prima che la piena si verifichi.",
+   "citazione": "Io giudico bene questo che la fortuna sia arbitra della metà delle azioni nostre, ma che ella ne lasci governare l'altra metà, o presso, a noi.",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "se9211afc0195c830",
+   "tipo": "idea",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Parte III",
+   "titolo": "La separazione tra dissenso costruttivo ed esecuzione rigida",
+   "testo": "Ray Dalio sostiene che una leadership efficace richiede una dicotomia rigorosa: nella fase di analisi e pianificazione, il dissenso deve essere totale, radicale e privo di gerarchie affinché emergano i difetti strutturali di un'idea. Tuttavia, nel momento in cui la decisione viene presa, l'allineamento deve diventare assoluto e l'esecuzione non può più essere sabotata da ripensamenti individuali.\n\nIn un comitato investimenti o nel board di un'azienda di famiglia, questo principio evita le paralisi decisionali. I soci e i familiari devono sentirsi liberi di contestare tesi e proiezioni finanziarie senza timori reverenziali durante il dibattito, ma una volta deliberata la linea strategica, tutti devono remare nella stessa direzione con totale lealtà operativa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "s17dab68a599713ff",
+   "tipo": "bias",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 3",
+   "titolo": "Il bias dell'equivalenza tra accumulazione e preparazione ereditaria",
+   "testo": "Charles W. Collier evidenzia un errore cognitivo comune tra i fondatori di grandi patrimoni: credere che proteggere e accrescere il capitale finanziario sia sufficiente a garantire la prosperità della discendenza. Questo bias trascura il fatto che la ricchezza senza competenze di gestione e senza una chiara identità individuale diventa un fardello tossico per gli eredi.\n\nPer difendersi da questa distorsione, occorre investire con la stessa dedizione nello sviluppo del capitale umano e intellettuale dei giovani membri della famiglia, insegnando loro non solo come si amministrano i beni, ma soprattutto come si produce valore autonomamente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "se3871fd1ea14391a",
+   "tipo": "domanda",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Stai proteggendo i tuoi risultati o stai difendendo la tua reputazione?",
+   "testo": "Quando un investimento intrapreso con convinzione inizia a mostrare segnali di deterioramento, l'ego del professionista tende a rifiutare l'evidenza per non ammettere l'errore pubblico. Ti stai ostinando su una posizione di mercato solo perché cambiare idea intaccherebbe la tua immagine di esperto infallibile?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "s75bdc504a61c1bb1",
+   "tipo": "idea",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 8",
+   "titolo": "Il valore moltiplicatore delle riunioni one-to-one ben condotte",
+   "testo": "Andrew Grove definisce i colloqui individuali tra manager e collaboratore diretto come uno degli strumenti a più alta leva nell'arsenale direzionale. Se condotti con cadenza regolare e con un'agenda dettata principalmente dal subordinato, questi incontri permettono di intercettare i problemi latenti, correggere le traiettorie operative e trasferire competenze critiche in modo estremamente efficiente.\n\nApplicato alla gestione di team complessi o di consulenti di alto livello, questo approccio impedisce che i piccoli malintesi si trasformino in crisi organizzative. Il manager agisce non come un controllore burocratico, ma come un facilitatore che rimuove gli ostacoli e orienta le priorità strategiche del collaboratore.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "sd6230384ab90e1f6",
+   "tipo": "schema",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo XXI",
+   "titolo": "Il protocollo di valutazione preventiva dei rischi di alleanza",
+   "testo": "Machiavelli analizza con estremo realismo le dinamiche di potere e la necessità di valutare la solidità dei partner prima di stringere accordi strategici. Questo schema serve a filtrare le partnership commerciali e finanziarie evitando sorprese tattiche.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Analisi delle reali motivazioni e degli incentivi economici ",
+     "d": ""
+    },
+    {
+     "t": "Verifica della sua autonomia decisionale rispetto a pression",
+     "d": ""
+    },
+    {
+     "t": "Definizione preventiva di clausole di uscita per tutelare i ",
+     "d": ""
+    },
+    {
+     "t": "Mantenimento di una forza autonoma senza delegare interament",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "sd6eec93468947975",
+   "tipo": "idea",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 45 e successivi dell'edizione o",
+   "titolo": "La costruzione di una visione condivisa del patrimonio",
+   "testo": "Hughes spiega che le famiglie longeve non uniscono i membri solo intorno a un portafoglio finanziario, ma intorno a una missione comune. Questo framework definisce i passi per costruire una visione condivisa che eviti la frammentazione del capitale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "sf9b9db603908b3dc",
+   "tipo": "bias",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Capitolo 2 - Come le tue abitudini influ",
+   "titolo": "Il bias della meta: confondere l'obiettivo col sistema",
+   "testo": "Spesso i leader e gli investitori fissano traguardi ambiziosi dimenticando che il successo non dipende dal bersaglio, ma dal processo quotidiano adottato per raggiungerlo. Chi si concentra solo sul risultato vive in uno stato di costante ansia e, una volta raggiunto il target, sperimenta il vuoto decisionale poiché il sistema sottostante non è stato modificato in modo permanente.\n\nPer difendersi da questo errore di giudizio, occorre spostare l'attenzione dai KPI di lungo periodo ai protocolli operativi quotidiani. Chi gestisce grandi patrimoni deve valutare la solidità dei processi di allocazione e governance, anziché affidarsi esclusivamente alla casualità di un rendimento eccezionale in un singolo anno finanziario.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "sbcb15e520357bc85",
+   "tipo": "idea",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 12 - Lo sviluppo sotto le istit",
+   "titolo": "Il monopolio della violenza e del credito come estrattivo",
+   "testo": "Acemoglu e Robinson dimostrano che le istituzioni estrattive non si limitano alla politica, ma controllano l'accesso al credito, ai mercati e ai fattori di produzione per soffocare la concorrenza. Quando un'oligarchia detiene il monopolio delle risorse finanziarie, impedisce la nascita di nuove imprese e l'ascesa di capitali indipendenti, bloccando ogni forma di innovazione strutturale.\n\nNel contesto degli investimenti e della protezione patrimoniale, occorre analizzare con rigore se il proprio capitale sia esposto a giurisdizioni in cui i mercati sono manipolati da monopoli di favore. Investire in contesti protetti da regole inclusive e trasparenti è l'unico vero antidoto contro l'erosione sistematica del valore generata da rendite di posizione e regimi oligarchici.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "s9a8baefcd75ab38c",
+   "tipo": "citazione",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 3",
+   "titolo": "La gestione saggia delle aspettative altrui",
+   "testo": "Gracián ammonisce sulla necessità di non rivelare mai interamente le proprie intenzioni e la propria capacità di riserva. Nel mondo degli affari e della gestione dei patrimoni familiari, mostrare subito ogni risorsa significa mettersi alla mercé degli interlocutori, perdendo il vantaggio strategico della sorpresa e della flessibilità negoziale.\n\nQuesta massima insegna a mantenere una costante riserva di mistero nelle trattative complesse. Chi gestisce grandi patrimoni deve proteggere le proprie mosse strategiche attraverso il silenzio e la misura, evitando che la trasparenza si trasformi in una vulnerabilità sfruttata da concorrenti o controparti commerciali.",
+   "citazione": "Non esaurire mai la tua capacità, né nel sapere né nel potere.",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "s2ea4933e6077f8c8",
+   "tipo": "citazione",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro IX, 15",
+   "titolo": "Il controllo sovrano del giudizio interiore",
+   "testo": "Marco Aurelio ricorda che le cose di fuori non hanno alcun contatto con l'anima e non possono toccare i nostri giudizi. La volatilità dei mercati, le crisi geopolitiche e le pressioni esterne sono eventi neutri; è il giudizio della mente a etichettarli come benefici o catastrofici, generando ansia o lucidità operativa.\n\nApplicare questa riflessione significa separare i dati oggettivi di un investimento dalle narrazioni emotive diffuse dal mercato. Di fronte a una perdita o a una turbolenza finanziaria, la forza del professionista risiede nella capacità di mantenere intatta la propria cittadella interiore, agendo con freddezza e distacco analitico.",
+   "citazione": "Le cose di fuori stanno fuori di noi, né sanno né possono dar giudizio di se stesse.",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "s3660684be03b92c6",
+   "tipo": "domanda",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2 - La transizione del patrimon",
+   "titolo": "Stai preparando i tuoi eredi alla stewardship o al consumo?",
+   "testo": "Hughes evidenzia come la trasmissione della ricchezza senza una preparazione adeguata trasformi i discendenti in consumatori passivi anziché in custodi responsabili del capitale familiare. Stai dedicando lo stesso rigore alla formazione del capitale umano dei tuoi figli rispetto alla strutturazione fiscale dei trust?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
+  },
+  {
+   "id": "s9576feedaeca87a0",
+   "tipo": "modello",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 3 - Le giunture critiche e la d",
+   "titolo": "Il modello delle giunture critiche nei mercati globali",
+   "testo": "Il modello delle giunture critiche descrive quei momenti storici di grande cambiamento tecnologico, politico o economico in cui i sistemi istituzionali si trovano a un bivio. In queste fasi, piccole differenze nelle regole di base determinano se un paese o un'azienda intraprenderà un percorso di crescita inclusiva o di declino estrattivo.\n\nPer un family office, questo modello mentale serve a interpretare i cambi di paradigma normativo o tecnologico. Quando si presenta una giuntura critica, come una transizione energetica o una riforma fiscale radicale, il capitale deve essere riposizionato anticipando quali strutture legislative sapranno premiare l'innovazione rispetto a quelle che proteggeranno le vecchie rendite oligopolistiche.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T00:01:24.797423+00:00"
   }
  ],
  "shorts": [
