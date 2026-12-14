@@ -8337,13 +8337,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49434.9,
-   "ch": 0.4
+   "v": 49259.15,
+   "ch": 0.05
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6100.57,
-   "ch": 0.41
+   "v": 6082.59,
+   "ch": 0.12
   },
   {
    "n": "S&P 500",
@@ -8357,23 +8357,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0756,
-   "ch": -0.06
+   "v": 1.076,
+   "ch": -0.02
   },
   {
    "n": "Oro $/oz",
-   "v": 3710.9,
-   "ch": -0.88
+   "v": 3701.7,
+   "ch": -1.12
   },
   {
    "n": "Petrolio Brent",
-   "v": 84.24,
-   "ch": -0.63
+   "v": 85.81,
+   "ch": 1.23
   },
   {
    "n": "Bitcoin $",
-   "v": 46789.27,
-   "ch": -1.67
+   "v": 46834.77,
+   "ch": -1.58
   },
   {
    "n": "T-Note 10a",
@@ -8381,19 +8381,19 @@
    "ch": -0.93
   }
  ],
- "updated": "2026-12-14T10:01:20.015209+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-14T11:01:24.397173+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: 503, riprovo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: JSON non valido (Expecting ',' delimiter: line 19 column 6 (char 80709))",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.8-flash",
-  "AI ok con gemini-3.8-flash",
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-flash-latest: JSON non valido (Expecting ',' delimiter: line 56 column 6 (char 7126))",
-  "gemini-flash-latest: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "AI ok con gemini-3.5-flash-lite"
+  "AI ok con gemini-3.8-flash"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9796,127 +9796,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s58caace09b491b06",
-   "tipo": "modello",
-   "libro": "Thinking in Bets",
-   "autore": "Annie Duke",
-   "tema": "decisioni",
-   "rif": "Capitolo 7",
-   "titolo": "Il backcasting per blindare i piani strategici",
-   "testo": "Il backcasting è un modello mentale che ribalta la pianificazione tradizionale: invece di partire dal presente per indovinare il futuro, ci si immagina nel futuro con il fallimento già avvenuto o con l'obiettivo raggiunto, lavorando a ritroso per identificare le singole scelte che hanno determinato quello scenario.\n\nQuesta tecnica azzera l'eccesso di ottimismo nelle trattative complesse o nella pianificazione patrimoniale. Costringendo il team a individuare preventivamente le cause di un ipotetico disastro, emergono vulnerabilità nascoste che l'analisi ottimistica del presente avrebbe inevitabilmente trascurato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T03:01:12.711208+00:00"
-  },
-  {
-   "id": "s6c77101e495f3457",
-   "tipo": "idea",
-   "libro": "High Output Management",
-   "autore": "Andrew Grove",
-   "tema": "leadership",
-   "rif": "Capitolo 8",
-   "titolo": "La gestione dei meeting ad alto rendimento",
-   "testo": "Grove spiega che i meeting non sono una distrazione dal lavoro, ma il mezzo principale attraverso cui il manager esercita la sua leadership e prende decisioni cruciali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T03:01:12.711208+00:00"
-  },
-  {
-   "id": "s7dd7b8806c9f7341",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 24",
-   "titolo": "La fallacia del tasso di base nelle proiezioni finanziarie",
-   "testo": "Rolf Dobelli spiega che quando valutiamo una nuova opportunità di investimento, tendiamo a concentrarci sulle caratteristiche specifiche del caso in esame, ignorando completamente le statistiche generali di fondo, note come tasso di base. Se una startup tecnologica ha un fondatore carismatico e un pitch eccezionale, il nostro cervello si innamora della storia e dimentica che statisticamente la maggior parte delle nuove iniziative fallisce nei primi tre anni. Questo errore cognitivo porta a sovrastimare il successo individuale basandosi su dettagli brillanti ma anomali.\n\nNella gestione patrimoniale e nel private banking, questo bias si manifesta quando si inseguono manager di fondi o strategie di nicchia particolarmente acclamate nell'ultimo biennio, ignorando la distribuzione storica dei rendimenti di quella classe di attività. Per difendersi, occorre sempre partire dalla statistica macroeconomica e dai tassi di base reali prima di farsi sedurre dalla narrazione affascinante del singolo operatore o del gestore di turno.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T04:01:12.660695+00:00"
-  },
-  {
-   "id": "s8382d9ad54806fea",
-   "tipo": "schema",
-   "libro": "L'arte del negoziato (Getting to Yes)",
-   "autore": "Roger Fisher e William Ury",
-   "tema": "negoziazione",
-   "rif": "Capitolo 3",
-   "titolo": "Metodo per generare alternative prima di decidere",
-   "testo": "Fisher e Ury evidenziano come la pressione di chiudere un accordo porti spesso i negoziatori a restringere il campo visivo su un'unica soluzione rigida. Questo framework serve a separare la fase di ideazione da quella di giudizio per trovare valore nascosto.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Pianificare una sessione di brainstorming congiunta o separa",
-     "d": ""
-    },
-    {
-     "t": "Moltiplicare le opzioni di accordo immaginando vari livelli ",
-     "d": ""
-    },
-    {
-     "t": "Individuare interessi condivisi e divergenze complementari c",
-     "d": ""
-    },
-    {
-     "t": "Valutare criteri indipendenti di equità per selezionare le o",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-08T04:01:12.660695+00:00"
-  },
-  {
-   "id": "sd236dada6ee4f299",
-   "tipo": "modello",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 4",
-   "titolo": "Il modello adleriano del compito relazionale",
-   "testo": "La psicologia di Alfred Adler, secondo l'interpretazione di Kishimi e Koga, suggerisce che quasi tutti i conflitti interpersonali nascono dal fallimento nel tracciare una linea di demarcazione netta tra i propri compiti e quelli altrui. Dobbiamo chiederci sempre: a chi appartiene in ultima istanza la conseguenza di questa decisione? Pretendere di dirigere le scelte altrui, o preoccuparsi eccessivamente dell'opinione che gli altri hanno di noi, costituisce un'intrusione indebita nei compiti altrui che genera frustrazione e paralisi operativa.\n\nNel contesto della governance familiare e della gestione di un family office, questo modello è illuminante quando si affrontano passaggi generazionali o investimenti complessi con i parenti. Il capofamiglia deve comprendere che la scelta di vita o professionale degli eredi è un compito che appartiene esclusivamente a loro. Offrire supporto e risorse è un dovere, ma pretendere di imporre una direzione esistenziale viola il confine psicologico, rovinando le relazioni e portando a risultati disastrosi per il patrimonio e per la famiglia.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T04:01:12.660695+00:00"
-  },
-  {
-   "id": "s826794a8cea0a69d",
-   "tipo": "idea",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 2",
-   "titolo": "La differenziazione simultanea di valore e costo",
-   "testo": "Kim e Mauborgne demoliscono il dogma secondo cui un'azienda debba scegliere obbligatoriamente tra offrire un valore superiore a un prezzo più alto oppure una qualità inferiore a un costo ridotto. La vera innovazione strategica degli oceani blu consiste nel superare questo aut aut attraverso l'innovazione di valore, puntando a ridurre drasticamente i costi eliminando fattori superflui per il mercato e contemporaneamente alzando vertiginosamente i parametri di utilità percepita dal cliente.\n\nApplicare questo principio nella consulenza patrimoniale significa smettere di competere sui tassi di commissione o sulla mera replica dei benchmark di mercato. Significa eliminare la burocrazia inutile e la complessità di reportistica illeggibile, investendo risorse in servizi di consulenza strategica globale, protezione intergenerazionale e governance familiare che nessun concorrente tradizionale offre, giustificando così una marginalità elevata senza subire pressioni competitive al ribasso.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T04:01:12.660695+00:00"
-  },
-  {
-   "id": "sb451f3aab0d3f812",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 1",
-   "titolo": "La gestione rigorosa del proprio patrimonio temporale",
-   "testo": "Questa riflessione di Seneca ci rammenta che l'umanità dimostra una totale irresponsabilità nel proteggere la propria risorsa più preziosa. Mentre difendiamo con ferocia ogni singolo ettaro di terreno o ogni frazione di capitale finanziario, siamo straordinariamente prodighi nel regalare il nostro tempo a chiunque ne faccia richiesta, perdendo per negligenza ciò che non potremo mai più recuperare o riacquistare sul mercato.\n\nNel lavoro di un professionista di alto livello, questa massima deve diventare il filtro fondamentale per l'agenda quotidiana. Dire di sì a riunioni superflue, chiamate non pianificate o richieste di favore senza valore strategico equivale a una bancarotta silenziosa. La gestione patrimoniale più importante non riguarda i titoli in portafoglio, ma la salvaguardia implacabile delle ore dedicate alla riflessione profonda, alla strategia e alle relazioni che contano davvero.",
-   "citazione": "Non c'è nessuno che faccia stimare il prezzo del denaro, mentre a proposito del tempo ognuno lo spende con grandissima prodigalità, come se fosse gratuito.",
-   "passi": [],
-   "time": "2026-12-08T04:01:12.660695+00:00"
-  },
-  {
-   "id": "s4978d61efffaea30",
-   "tipo": "idea",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 8",
-   "titolo": "Il pericolo nascosto della sovrabbondanza informativa",
-   "testo": "Rolf Dobelli spiega che la disponibilità costante di notizie e dati in tempo reale non migliora la qualità delle nostre decisioni, ma produce l'effetto opposto: genera un'illusione di conoscenza. Più dati grezzi e aggiornamenti continui consumiamo, più ci convinciamo di comprendere la realtà dei mercati o degli scenari geopolitici, mentre in realtà stiamo solo accumulando rumore irrilevante che stimola reazioni emotive impulsive.\n\nPer un investitore o un gestore di patrimoni, questo si traduce nella necessità di impostare una dieta mediatica rigorosa. Invece di seguire ogni fluttuazione giornaliera o commento macroeconomico dell'ultima ora, è infinitamente più saggio definire una tesi di investimento strutturale di lungo termine e chiudere le fonti di informazione rumorose che servono unicamente a generare ansia e transazioni superflue.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T04:01:12.660695+00:00"
-  },
   {
    "id": "s3d2781c2c355401b",
    "tipo": "modello",
@@ -25785,6 +25664,144 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-14T10:01:20.015209+00:00"
+  },
+  {
+   "id": "s8129cb52b6fea163",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 11",
+   "titolo": "L'effetto ancoraggio nella determinazione del prezzo",
+   "testo": "L'effetto ancoraggio si verifica quando stimiamo un valore numerico sconosciuto partendo da un dato di riferimento disponibile, anche se casuale o irrilevante. Il Sistema 1 tenta di confermare la cifra suggerita richiamando alla memoria indizi compatibili, mentre il Sistema 2 si adagia su un aggiustamento pigro e sistematicamente insufficiente rispetto alla cifra di partenza.\n\nNelle acquisizioni societarie o nelle compravendite immobiliari, la prima offerta avanzata non è un semplice punto di discussione: condiziona radicalmente l'intero spazio di negoziazione. Chi fissa per primo il prezzo sul tavolo vincola la controparte psicologicamente. Per difendersi, l'unica risposta efficace consiste nell'ignorare esplicitamente la cifra ricevuta e ricominciare l'analisi dai parametri fondamentali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T11:01:24.397173+00:00"
+  },
+  {
+   "id": "s80ba0eb3e74f0b76",
+   "tipo": "modello",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 23",
+   "titolo": "La visione esterna per calibrare le stime di rendimento",
+   "testo": "La visione interna ci spinge a prevedere il successo di un'operazione concentrandoci solo sui dettagli specifici del nostro piano, sulle nostre risorse e sull'esperienza diretta del team. Questo approccio genera previsioni sproporzionatamente ottimistiche perché ignora la statistica di base degli eventi simili già accaduti.\n\nLa visione esterna, al contrario, tratta il progetto come un caso statistico all'interno di una classe di riferimento più ampia. Di fronte a un nuovo investimento di private equity o al lancio di una controllata, la domanda da porsi non è 'cosa sappiamo fare noi?', ma 'qual è il tasso storico di successo e redditività di iniziative analoghe sul mercato?'. Calibrare la decisione sulla statistica di base evita di scambiare il proprio entusiasmo per probabilità oggettiva.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T11:01:24.397173+00:00"
+  },
+  {
+   "id": "s86b5fce95074f905",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "",
+   "titolo": "La corda di ferro della propria vocazione",
+   "testo": "Emerson ci ricorda che la vera autorità non proviene dal consenso sociale né dall'approvazione delle élite, ma dalla capacità di agire in sintonia con le proprie convinzioni più intime. Nel governo dei patrimoni e nelle scelte strategiche familiari, assecondare le mode del momento per timore del giudizio altrui disperde valore. Solo la fedeltà al proprio mandato genera risultati duraturi e rispettabili.",
+   "citazione": "Fidati di te stesso: ogni cuore vibra a quella corda di ferro.",
+   "passi": [],
+   "time": "2026-12-14T11:01:24.397173+00:00"
+  },
+  {
+   "id": "se2242977cd6b5df5",
+   "tipo": "schema",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo per un team orientato alla crescita",
+   "testo": "Framework operativo ideato da Carol Dweck per disinnescare la cultura difensiva del talento innato all'interno delle organizzazioni e favorire l'apprendimento strategico continuo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Ridefinire il successo aziendale come apprendimento progress",
+     "d": ""
+    },
+    {
+     "t": "Premiare pubblicamente il processo metodico, la sperimentazi",
+     "d": ""
+    },
+    {
+     "t": "Normalizzare l'errore calcolato come costo inevitabile dell'",
+     "d": ""
+    },
+    {
+     "t": "Eliminare la trappola del genio indiscusso, esigendo che ogn",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-14T11:01:24.397173+00:00"
+  },
+  {
+   "id": "sb05e7a18218fa5e3",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 6",
+   "titolo": "L'inganno delle regole universali nelle scelte umane",
+   "testo": "Guicciardini demolisce l'illusione di poter governare gli affari o la politica mediante formule astratte e leggi fisse. Ogni scenario patrimoniale o diplomatico possiede sfumature irripetibili che impongono flessibilità tattica, intuito ed esame meticoloso del contesto contingente, rifiutando scorciatoie ideologiche o modelli preconfezionati.",
+   "citazione": "È grandissimo errore parlare delle cose del mondo indistintamente e assolutamente, e, per dire così, per regola; perché quasi tutte hanno distinzione ed eccezione per la varietà delle circunstanzie.",
+   "passi": [],
+   "time": "2026-12-14T11:01:24.397173+00:00"
+  },
+  {
+   "id": "sb3573e3c190a8a53",
+   "tipo": "idea",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 114",
+   "titolo": "La fallacia dell'assoluto nell'analisi di mercato",
+   "testo": "Guicciardini osserva che gli uomini inclini alla speculazione teorica commettono l'errore di giudicare gli eventi attraverso massime generali, ignorando che le vicende umane dipendono dalla combinazione puntuale delle circostanze. Ciò che ha funzionato in passato in condizioni apparentemente simili può rivelarsi disastroso per una minima variazione di contesto.\n\nNegli investimenti complessi, l'errore tipico consiste nell'applicare un modello quantitativo o una formula contrattuale di successo replicandola ciecamente in un ciclo macroeconomico diverso. La saggezza operativa richiede di scendere nel dettaglio molecolare di ogni transazione, valutando l'affidabilità specifica dei partner, la liquidità contingente e i vincoli normativi locali prima di fidarsi delle grandi regole teoriche.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T11:01:24.397173+00:00"
+  },
+  {
+   "id": "s73216fd378ac8dcd",
+   "tipo": "schema",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Regola 4",
+   "titolo": "Il protocollo per svuotare le secche del lavoro superficiale",
+   "testo": "Metodologia concepita da Newport per contenere l'invasione delle incombenze a basso impatto cognitivo che erodono il tempo dedicato alle attività ad alto valore.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Censire la superficialità classificando ogni attività in bas",
+     "d": ""
+    },
+    {
+     "t": "Stabilire un tetto massimo invalicabile di tempo lavorativo ",
+     "d": ""
+    },
+    {
+     "t": "Imporre filtri espliciti di accesso alla propria disponibili",
+     "d": ""
+    },
+    {
+     "t": "Concludere la giornata lavorativa con un rito di spegnimento",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-14T11:01:24.397173+00:00"
+  },
+  {
+   "id": "s76d9c945ba18e97f",
+   "tipo": "domanda",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Regola 3",
+   "titolo": "L'audit sull'utilità marginale dei tuoi strumenti digitali",
+   "testo": "Cal Newport contesta la prassi diffusa di adottare un canale di comunicazione, un social network o una piattaforma digitale solo perché offre qualche vago beneficio collaterale. Ogni strumento comporta costi occulti di frammentazione dell'attenzione e drenaggio di energia profonda.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-14T11:01:24.397173+00:00"
   }
  ],
  "shorts": [
