@@ -8407,59 +8407,59 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48779.93,
-   "ch": -0.97
+   "v": 48679.31,
+   "ch": -1.17
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6024.75,
-   "ch": -0.83
+   "v": 6007.52,
+   "ch": -1.11
   },
   {
    "n": "S&P 500",
-   "v": 6981.83,
-   "ch": -0.04
+   "v": 6965.15,
+   "ch": -0.28
   },
   {
    "n": "Nasdaq",
-   "v": 23408.29,
-   "ch": 0.43
+   "v": 23366.93,
+   "ch": 0.25
   },
   {
    "n": "EUR/USD",
-   "v": 1.0753,
-   "ch": -0.3
+   "v": 1.0752,
+   "ch": -0.31
   },
   {
    "n": "Oro $/oz",
-   "v": 3713.8,
-   "ch": 0.66
+   "v": 3723.6,
+   "ch": 0.92
   },
   {
    "n": "Petrolio Brent",
-   "v": 82.62,
-   "ch": -2.55
+   "v": 81.98,
+   "ch": -3.3
   },
   {
    "n": "Bitcoin $",
-   "v": 44894.5,
-   "ch": -1.76
+   "v": 45031.59,
+   "ch": -1.46
   },
   {
    "n": "T-Note 10a",
-   "v": 4.88,
-   "ch": 0.33
+   "v": 4.86,
+   "ch": 0.08
   }
  ],
- "updated": "2026-12-15T15:01:23.943396+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-15T16:01:27.691753+00:00",
+ "fonti_attive": 83,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
@@ -9265,12 +9265,12 @@
    "thumb": "https://i.ytimg.com/vi/vlJgNKa8qUM/hqdefault.jpg",
    "durata": null,
    "time": "2026-12-08T14:00:32+00:00",
-   "titolo": "Malattie rare: un problema di finanziamento, non di scienza, con Neil Kumar",
-   "orig": "Treating rare diseases is a funding problem, not a science problem | Neil Kumar",
-   "idea": "Le malattie rare non difettano di scienza ma di fondi e modelli di business sostenibili.",
-   "sunto": "Nel settore farmaceutico paradossalmente la scienza progredisce ma l'efficienza nella creazione di medicinali diminuisce. Neil Kumar, CEO e fondatore di BridgeBio, evidenzia che mentre un tempo si scoprivano uno o due geni di malattie all'anno, oggi se ne scoprono uno o due al giorno. Tuttavia, per molte malattie rare la vera sfida non è trovare la cura ma finanziare tale ricerca, dato che solo il 5% dei 10.000 disturbi rari dispone di terapie approvate. Kumar sottolinea tre tendenze scientifiche rivoluzionarie: il sequenziamento del genoma sempre più economico, il confronto con i dati clinici reali sull'andamento della salute e lo sviluppo di nuove strategie di targeting come la terapia genica e genetica. Nonostante ciò, i finanziamenti tradizionali restano drammaticamente bassi rispetto alle migliaia di condizioni genetiche esistenti, mancando di modelli di business sostenibili per i piccoli mercati.\n\nPer illustrare l'impatto reale, Kumar porta l'esempio di Elliot, un bambino nato con il deficit di cofattore di molibdeno tipo A, una condizione solitamente mortale nei primi anni di vita. Grazie a un ricercatore in Germania e all'impegno di BridgeBio nel riprendere il progetto, Elliot ha ricevuto il trattamento ed è oggi un bambino attivo che gioca a calcio. Questo dimostra quanto ogni singola vita salvata abbia un valore inestimabile, sebbene il sistema spesso privilegi blockbuster da miliardi di dollari, tralasciando malattie con bacini di pazienti più ristretti ma altrettanto bisognosi.\n\nIl dogma della grande farmaceutica punta storicamente su prodotti da miliardi di dollari per spostare il mercato, un approccio paragonato da Kumar alla \"fisica dei buchi neri\". Al contrario, BridgeBio adotta un modello di \"corporation minima vitale\", gestendo programmi multipli in affiliate separate collegate a un quartier generale comune. Questa diversificazione del portafoglio aumenta esponenzialmente la probabilità di successo clinico, passando dal 17% di un singolo farmaco all'84% con dieci farmaci e al 98% con venti.\n\nGuardando al futuro, Kumar si definisce ottimista, prevedendo nei prossimi dieci anni un raddoppio dei farmaci approvati per le malattie rare e una diffusione del sequenziamento neonatale che permetterà diagnosi tempestive alla nascita. La vera sfida rimane la progettazione aziendale e l'aumento della consapevolezza sociale per attrarre capitali, superando le barriere economiche iniziali e dimostrando che la perseveranza nel superare i muri per i pazienti è la misura definitiva del successo in questo campo.",
+   "titolo": "Rapporre la scienza al centro: come ripensare il modello di business biotech",
+   "orig": "The science exists. The business model didn’t — until now. | Neil Kumar",
+   "idea": "Nonostante i progressi scientifici, la ricerca sulle malattie rare è sottofinanziata per mancanza di modelli di business.",
+   "sunto": "Il fondatore e CEO di BridgeBio, Neil Kumar, apre la discussione evidenziando un paradosso nel mondo scientifico: l'efficienza della ricerca e sviluppo farmaceutica sta diminuendo drasticamente. Sebbene aumenti la scoperta di geni patogeni, la capacità di sviluppare medicinali approvati per le malattie rare rimane estremamente bassa, con solo il 5% di queste condizioni che dispone di terapie approvate. Kumar sottolinea tre tendenze rivoluzionarie che dovrebbero cambiare questo scenario: il sequenziamento genomico sempre più economico, la disponibilità di dati sugli esiti clinici e lo sviluppo di nuove strategie di trattamento come la terapia genica e l'editing genetico.\n\nNonostante queste opportunità, la ricerca affronta un grave problema di finanziamento. Le malattie rare colpiscono un numero limitato di pazienti, il che spinge i finanziatori tradizionali a ignorare migliaia di condizioni genetiche ritenute non abbastanza redditizie. Kumar critica il dogma della grande industria farmaceutica, focalizzata unicamente su blockbuster da miliardi di dollari, lasciando un immenso vuoto clinico ed economico. La mancanza di un modello di business sostenibile per mercati più piccoli ostacola lo sviluppo di cure vitali per migliaia di bambini.\n\nPer superare questo ostacolo, BridgeBio adotta un modello operativo innovativo chiamato 'Minimum Viable Corporation'. L'azienda suddivide il portafoglio in affiliazione separate, ciascuna concentrata su un singolo programma di sviluppo di farmaci, collegato a una struttura centrale che fornisce capacità generiche come finanza e produzione clinica. Questo approccio riduce il rischio e aumenta la probabilità di successo clinico, superando le medie del settore e dimostrando che è possibile commercializzare terapie anche per mercati ristretti.\n\nGuardando al futuro, Kumar si dice ottimista riguardo alla cosiddetta 'età d'oro' della biologia, caratterizzata da progressi esponenziali nella comprensione del genoma. Prevede che nei prossimi dieci anni il numero di farmaci approvati per le malattie rare raddoppierà, grazie anche a innovazioni come il sequenziamento neonatale che permetterà diagnosi precoci alla nascita. La sfida principale non è tecnologica o scientifica, ma riguarda la capacità di progettare modelli aziendali sostenibili che diano priorità alla vita umana indipendentemente dalle dimensioni del mercato.",
    "fonte_sunto": "video",
-   "livello": "intermedio",
+   "livello": "avanzato",
    "video_try": 1
   },
   {
@@ -26115,6 +26115,15 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yE1bfh01mOB8",
+   "vid": "E1bfh01mOB8",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "Scopely’s Metric of Success | Simon Sinek + Walter Driver | A Bit of Optimism Podcast",
+   "time": "2026-12-15T15:04:25+00:00"
+  },
   {
    "id": "y13JMD87RtkI",
    "vid": "13JMD87RtkI",
