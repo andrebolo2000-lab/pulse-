@@ -1,6 +1,78 @@
 {
  "posts": [
   {
+   "id": "ce29028ed709f0c3",
+   "t": "mercati",
+   "time": "2026-12-15T00:18:32+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html"
+    }
+   ],
+   "big": "-0,61%",
+   "kick": "Borsa di Tokyo",
+   "title": "Borsa di Tokyo in ribasso dello 0,61% in attesa dei dati sull'inflazione USA",
+   "punti": [
+    "Il Nikkei ha chiuso in flessione a quota 58.324,5 punti, perdendo 359 punti.",
+    "Le vendite si sono concentrate su semiconduttori e intelligenza artificiale.",
+    "Pesano le notizie da Wall Street e le possibili strette regolatorie discusse al G20."
+   ],
+   "sunto": "La Borsa di Tokyo ha iniziato la sessione con il segno meno, risentendo del ribasso registrato a Wall Street dai titoli tecnologici e in attesa dei dati cruciali sull'inflazione americana. Le vendite si sono concentrate in particolare sui comparti dei semiconduttori e dell'intelligenza artificiale, spingendo il listino Nikkei a una flessione dello 0,61% a quota 58.324,5 punti, con una perdita complessiva di 359 punti.\n\nSul calo dei titoli legati all'IA pesano anche le possibili strette regolatorie alimentate dalle dichiarazioni di alcuni leader al G20. Sul fronte dei cambi, lo yen è rimasto poco variato sul dollaro a 161,80, mentre si è rafforzato sull'euro a quota 173,70.",
+   "cosa": "La Borsa di Tokyo ha iniziato la sessione con il segno meno, risentendo del ribasso registrato a Wall Street dai titoli tecnologici e in attesa dei dati cruciali sull'inflazione americana. Le vendite si sono concentrate in particolare sui comparti dei semiconduttori e dell'intelligenza artificiale, spingendo il listino Nikkei a una flessione dello 0,61% a quota 58.324,5 punti, con una perdita comp",
+   "perche": "",
+   "concetto": {
+    "termine": "Semiconduttori e AI regulazioneියා? Semiconduttori",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Borsa: Tokyo, apertura in ribasso (-0,61%)",
+   "ai": true
+  },
+  {
+   "id": "612b7db65a29708f",
+   "t": "legale",
+   "time": "2026-12-15T00:06:26+00:00",
+   "tier": "testata",
+   "src": "CNBC Finance",
+   "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "conferme": [
+    "CNBC Finance"
+   ],
+   "links": [
+    {
+     "s": "CNBC Finance",
+     "u": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
+    }
+   ],
+   "big": "24 stati",
+   "kick": "Coalizione USA",
+   "title": "Coalizione di 24 stati USA fa causa alla CFTC contro le nuove regole sui mercati di previsione",
+   "punti": [
+    "La causa punta a bloccare le regole finalizzate dalla CFTC sui mercati di previsione.",
+    "I 24 stati accusano l'agenzia federale di un'invasione di campo sulla regolazione del gioco.",
+    "La disputa riguarda i contratti di evento sportivo trattati come derivati federali."
+   ],
+   "sunto": "Una coalizione bipartisan composta da 24 stati americani ha citato in giudizio la Commodity Futures Trading Commission (CFTC) a seguito della finalizzazione delle nuove regole sui mercati di previsione. Secondo i procuratori generali statali, la norma conferirebbe alla CFTC il potere di regolare il gioco d'azzardo, materia da sempre di competenza locale, andando oltre il suo mandato sui derivati.\n\nLa disputa legale si inserisce in un braccio di ferro tra stati e governo federale circa la competenza sui contratti legati a eventi sportivi. Mentre le piattaforme e la CFTC sostengono che tali contratti siano derivati soggetti alla vigilanza federale, gli stati ribadiscono che configurano scommesse sportive soggette alle leggi locali, chiedendo alla corte di bloccare il provvedimento.",
+   "cosa": "Una coalizione bipartisan composta da 24 stati americani ha citato in giudizio la Commodity Futures Trading Commission (CFTC) a seguito della finalizzazione delle nuove regole sui mercati di previsione. Secondo i procuratori generali statali, la norma conferirebbe alla CFTC il potere di regolare il gioco d'azzardo, materia da sempre di competenza locale, andando oltre il suo mandato sui derivati.",
+   "perche": "",
+   "concetto": {
+    "termine": "Derivati finanziari: Strumenti finanziari il cui v",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+   "ai": true
+  },
+  {
    "id": "07c666b65c425981",
    "t": "mondo",
    "time": "2026-12-15T00:01:25.518908+00:00",
@@ -34,6 +106,42 @@
    "impatto": "medio",
    "cap": "",
    "orig_title": "US signs trade deals with Vietnam and India at G20 in Miami",
+   "ai": true
+  },
+  {
+   "id": "844c5b02d85a82b2",
+   "t": "macro",
+   "time": "2026-12-15T00:00:00+00:00",
+   "tier": "esperto",
+   "src": "CEPR VoxEU",
+   "url": "https://cepr.org/voxeu/columns/unpacking-stock-bond-covariance-puzzle",
+   "conferme": [
+    "CEPR VoxEU"
+   ],
+   "links": [
+    {
+     "s": "CEPR VoxEU",
+     "u": "https://cepr.org/voxeu/columns/unpacking-stock-bond-covariance-puzzle"
+    }
+   ],
+   "big": "Stock-bond",
+   "kick": "CEPR VoxEU",
+   "title": "Secondo il CEPR VoxEU, la correlazione tra azioni e obbligazioni riflette il tasso reale",
+   "punti": [
+    "Dagli anni 2000 alla pandemia i titoli di Stato USA hanno coperto le perdite azionarie.",
+    "Dopo il Covid, azioni e obbligazioni si muovono sempre più nella stessa direzione.",
+    "La reversione dipende dalla risposta dei titoli ai tassi reali e alla loro volatilità."
+   ],
+   "sunto": "Un'analisi pubblicata su VoxEU dal CEPR analizza la variazione nella covarianza tra azioni e obbligazioni, evidenziando come dalla prima parte degli anni Duemila fino alla pandemia da COVID-19 i titoli di Stato statunitensi abbiano rappresentato un efficace strumento di copertura contro le perdite del mercato azionario. Dal periodo pandemico in poi, tuttavia, le due asset class hanno iniziato a muoversi in sincronia.\n\nSecondo la ricerca, tale inversione di tendenza riflette un mutamento nella risposta dei listini azionari agli shock obbligazionari, con particolare riferimento alle variazioni del tasso reale e ai cambiamenti nella volatilità relativa tra i due mercati. Gli autori sottolineano che i modelli teorici tradizionali non riescono ancora a spiegare interamente il fenomeno.",
+   "cosa": "Un'analisi pubblicata su VoxEU dal CEPR analizza la variazione nella covarianza tra azioni e obbligazioni, evidenziando come dalla prima parte degli anni Duemila fino alla pandemia da COVID-19 i titoli di Stato statunitensi abbiano rappresentato un efficace strumento di copertura contro le perdite del mercato azionario. Dal periodo pandemico in poi, tuttavia, le due asset class hanno iniziato a mu",
+   "perche": "",
+   "concetto": {
+    "termine": "Covarianza tra asset: Misura statistica di come du",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Unpacking the stock–bond covariance puzzle",
    "ai": true
   },
   {
@@ -2273,6 +2381,78 @@
    "ai": true
   },
   {
+   "id": "b78a069ba86cd8c7",
+   "t": "patrimonio",
+   "time": "2026-12-14T10:33:11+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/unioncamere-353mila-entrate-programmate-dalle-imprese-a-dicembre_0f845136-5d84-4af4-9565-eae1e50051ee.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/14/unioncamere-353mila-entrate-programmate-dalle-imprese-a-dicembre_0f845136-5d84-4af4-9565-eae1e50051ee.html"
+    }
+   ],
+   "big": "353mila",
+   "kick": "Entrate programmate",
+   "title": "Unioncamere: 353 mila entrate programmate dalle imprese a dicembre, traina il turismo",
+   "punti": [
+    "Le assunzioni previste crescono dello 0,9% rispetto a dicembre dell'anno precedente.",
+    "Il Mezzogiorno registra la crescita più sostenuta con un incremento del 2,9%.",
+    "La difficoltà di reperimento si attenua al 44,1%, in calo di 1,9 punti percentuali."
+   ],
+   "sunto": "Il sistema di monitoraggio Excelsior di Unioncamere e Ministero del Lavoro evidenzia che a dicembre le imprese italiane hanno programmato 353 mila entrate nel mondo del lavoro, segnando una crescita dello 0,9% rispetto allo stesso mese dell'anno precedente. A trainare la domanda sono in particolare le attività legate alle festività, con il turismo, la ristorazione e il commercio che concentrano oltre un terzo del totale.\n\nIl settore dei servizi assorbe il 71,7% delle entrate complessive. Dal punto di vista geografico, il Mezzogiorno mostra la spinta più accentuata con un +2,9%. Parallelamente, si registra una leggera attenuazione della difficoltà di reperimento del personale da parte delle aziende, scesa al 44,1% rispetto al periodo precedente.",
+   "cosa": "Il sistema di monitoraggio Excelsior di Unioncamere e Ministero del Lavoro evidenzia che a dicembre le imprese italiane hanno programmato 353 mila entrate nel mondo del lavoro, segnando una crescita dello 0,9% rispetto allo stesso mese dell'anno precedente. A trainare la domanda sono in particolare le attività legate alle festività, con il turismo, la ristorazione e il commercio che concentrano ol",
+   "perche": "",
+   "concetto": {
+    "termine": "Entrate programmate: Stime previsionali sulle assu",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Unioncamere, 353mila entrate programmate dalle imprese a dicembre",
+   "ai": true
+  },
+  {
+   "id": "6fade647614e9772",
+   "t": "fisco",
+   "time": "2026-12-14T10:32:55+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/inps-166-milioni-di-imprese-nel-2025-063-aumentano-dipendenti_bbd879b6-bba3-4af1-bc9a-73745aa4582e.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/14/inps-166-milioni-di-imprese-nel-2025-063-aumentano-dipendenti_bbd879b6-bba3-4af1-bc9a-73745aa4582e.html"
+    }
+   ],
+   "big": "1,66 mln",
+   "kick": "Imprese private",
+   "title": "INPS: oltre 1,6 milione di imprese nel 2025 e contributi a quota 178 miliardi di euro",
+   "punti": [
+    "Le imprese attive nel settore privato non agricolo calano dello 0,63% rispetto al 2024.",
+    "Le posizioni lavorative medie annue salgono dell'1,89% a quota 16,02 milioni.",
+    "La somma totale dei contributi versati raggiunge circa 178 miliardi di euro."
+   ],
+   "sunto": "L'Osservatorio dell'INPS sulle imprese relative al settore privato non agricolo indica che nel 2025 le aziende attive con almeno un dipendente assicurato sono state 1.663.591, registrando una flessione dello 0,63% su base annua. Ciononostante, il numero medio annuo delle posizioni lavorative dipendenti è salito dell'1,89% raggiungendo quota 16.022.720.\n\nNel corso dell'anno la massa contributiva complessiva ha toccato i 178 miliardi di euro, segnando un incremento del 4,05% rispetto all'anno precedente. L'ente previdenziale specifica che il perimetro delle posizioni lavorative include anche i lavoratori in malattia, cassa integrazione, congedo e maternità.",
+   "cosa": "L'Osservatorio dell'INPS sulle imprese relative al settore privato non agricolo indica che nel 2025 le aziende attive con almeno un dipendente assicurato sono state 1.663.591, registrando una flessione dello 0,63% su base annua. Ciononostante, il numero medio annuo delle posizioni lavorative dipendenti è salito dell'1,89% raggiungendo quota 16.022.720.",
+   "perche": "",
+   "concetto": {
+    "termine": "Contributi previdenziali: Versamenti obbligatori e",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Inps, 1,66 milioni di imprese nel 2025, -0,63%, aumentano dipendenti",
+   "ai": true
+  },
+  {
    "id": "d12aee0916315043",
    "t": "mercati",
    "time": "2026-12-14T10:01:20.015209+00:00",
@@ -3134,6 +3314,42 @@
    "impatto": "medio",
    "cap": "",
    "orig_title": "Cavarero (Generali AM): \"Nelle crisi le banche centrali interverranno\". E l'oro diventa strategico",
+   "ai": true
+  },
+  {
+   "id": "8a1893bb0858e20c",
+   "t": "mercati",
+   "time": "2026-12-14T07:36:00+00:00",
+   "tier": "testata",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAycWlMV3JqOW5LdF9VaU4zX3hNX2Fkc080aFp6ZTNHRFoxQUVXbzFhOFBsZHdUTVpjTksxYjl6ZjNtQXRtMFVWN3NWWmFrSmRjYkFCbEh4TW1aT0xjTzIzVHBiN3RQZFhzWmRoMnhUWQ?oc=5",
+   "conferme": [
+    "TradingView"
+   ],
+   "links": [
+    {
+     "s": "TradingView",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAycWlMV3JqOW5LdF9VaU4zX3hNX2Fkc080aFp6ZTNHRFoxQUVXbzFhOFBsZHdUTVpjTksxYjl6ZjNtQXRtMFVWN3NWWmFrSmRjYkFCbEh4TW1aT0xjTzIzVHBiN3RQZFhzWmRoMnhUWQ?oc=5"
+    }
+   ],
+   "big": "571 mln $",
+   "kick": "Afflussi ETF Bitcoin",
+   "title": "ETF su Bitcoin: afflussi settimanali per 571 milioni di dollari, i primi in sette settimane",
+   "punti": [
+    "I prodotti di investimento in ETF Bitcoin registrano un'inversione di tendenza.",
+    "I flussi in entrata arrivano dopo un periodo di sette settimane negative.",
+    "Il movimento evidenzia un ritorno d'interesse per il comparto delle criptovalute."
+   ],
+   "sunto": "Il mercato degli ETF basati su Bitcoin ha registrato afflussi settimanali pari a 571 milioni di dollari, segnando un ritorno dei capitali nel settore dopo una striscia negativa durata sette settimane.\n\nL'inversione di rotta evidenzia una ripresa dell'interesse da parte degli investitori per i prodotti finanziari legati alle criptovalute quotati sui mercati regolamentati, offrendo una nuova iniezione di liquidità al comparto dopo settimane di deflussi o stallo.",
+   "cosa": "Il mercato degli ETF basati su Bitcoin ha registrato afflussi settimanali pari a 571 milioni di dollari, segnando un ritorno dei capitali nel settore dopo una striscia negativa durata sette settimane.",
+   "perche": "",
+   "concetto": {
+    "termine": "ETF (Exchange Traded Fund): Fondi d'investimento a",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Gli ETF su Bitcoin registrano afflussi settimanali per 571 milioni di dollari, i primi in sette settimane",
    "ai": true
   },
   {
@@ -7757,226 +7973,6 @@
    "cap": "",
    "orig_title": "US, China each have an Achilles' heel in the race to dominate AI",
    "ai": true
-  },
-  {
-   "id": "3d086966e851a568",
-   "t": "mondo",
-   "time": "2026-12-13T05:00:09+00:00",
-   "tier": "testata",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-   "conferme": [
-    "Financial Times"
-   ],
-   "links": [
-    {
-     "s": "Financial Times",
-     "u": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1"
-    },
-    {
-     "s": "Financial Times",
-     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkc4OVFacklDUmlKZ3ZhbVdoZU93SDZHdlYwRFlvQXZxbi15UzA2R21pX3lXcFMtV1haZlRQNkExXzFZNTNISGh5VnNuSmFKU1V5WHMzeFZ0NHNVd19UaGh2WXJxc01aSldweldFYnF1Vk1rVEpKeUs1SmxJTHREeE1qRWk?oc=5"
-    }
-   ],
-   "big": "10 mld $",
-   "kick": "Riciclaggio tramite stablecoin",
-   "title": "Fintech legata al Cremlino ha riciclato 10 miliardi di dollari utilizzando Tether",
-   "punti": [
-    "La rete russa A7 ha utilizzato la stablecoin USDT per i pagamenti",
-    "L'ammontare complessivo delle transazioni illecite raggiunge i 10 miliardi",
-    "Il sistema ha permesso di aggirare le sanzioni occidentali sulle importazioni"
-   ],
-   "sunto": "Una rete finanziaria fintech sostenuta dal Cremlino, identificata nello schema denominato A7, ha movimentato e riciclato circa 10 miliardi di dollari sfruttando la stablecoin USDT di Tether.\n\nIl meccanismo è servito alle aziende russe per effettuare pagamenti relativi alle importazioni, eludendo efficacemente il sistema delle sanzioni economiche imposte dai paesi occidentali. La notizia evidenzia l'uso crescente delle criptovalute e delle stablecoin per eludere i controlli finanziari internazionali.",
-   "cosa": "Una rete finanziaria fintech sostenuta dal Cremlino, identificata nello schema denominato A7, ha movimentato e riciclato circa 10 miliardi di dollari sfruttando la stablecoin USDT di Tether.",
-   "perche": "",
-   "concetto": {
-    "termine": "Stablecoin criptovaluta digitale progettata per ma",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Kremlin-backed fintech laundered $10bn using Tether",
-   "ai": true
-  },
-  {
-   "id": "8360472294a621d8",
-   "t": "fisco",
-   "time": "2026-12-13T04:00:35+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2026/12/13/news/usato_online_niente_segnalazione_al_fisco_fino_a_3mila_euro_sparisce_il_tetto_delle_30_vendite-425790949/?rss",
-   "conferme": [
-    "Repubblica Economia"
-   ],
-   "links": [
-    {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2026/12/13/news/usato_online_niente_segnalazione_al_fisco_fino_a_3mila_euro_sparisce_il_tetto_delle_30_vendite-425790949/?rss"
-    }
-   ],
-   "big": "3.000 €",
-   "kick": "Soglia segnalazione vendite usate",
-   "title": "Fisco e vendite online: le nuove regole Ocse per il commercio dell'usato",
-   "punti": [
-    "Esenzione dalla segnalazione al fisco per le transazioni di usato fino a 3.000 euro",
-    "Eliminato formalmente il precedente limite operativo delle 30 vendite complessive annue",
-    "L'applicazione delle nuove disposizioni di monitoraggio è stabilita a partire da gennaio 2028"
-   ],
-   "sunto": "L'Organizzazione per la cooperazione e lo sviluppo economico ha aggiornato le Model Rules relative alla trasparenza delle piattaforme online. La riforma stabilisce che non scatterà alcun obbligo di trasmissione dei dati fiscali per i venditori di beni usati i cui corrispettivi totali non superino la soglia annua di 3.000 euro. Viene inoltre soppresso il tetto massimo quantitativo delle 30 operazioni per singolo utente, riducendo gli adempimenti a carico dei privati. L'efficacia delle nuove misure è programmata per gennaio 2028.",
-   "cosa": "L'Organizzazione per la cooperazione e lo sviluppo economico ha aggiornato le Model Rules relative alla trasparenza delle piattaforme online. La riforma stabilisce che non scatterà alcun obbligo di trasmissione dei dati fiscali per i venditori di beni usati i cui corrispettivi totali non superino la soglia annua di 3.000 euro. Viene inoltre soppresso il tetto massimo quantitativo delle 30 operazio",
-   "perche": "",
-   "concetto": {
-    "termine": "Model Rules Ocse Questo standard internazionale de",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Usato online, niente segnalazione al fisco fino a 3mila euro. Sparisce il tetto delle 30 vendite",
-   "ai": true
-  },
-  {
-   "id": "041ddb97f2c23f5d",
-   "t": "legale",
-   "time": "2026-12-13T04:00:00+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/2026/12/13/news/licenziamento_via_whatsapp_spunte_blu_lavoro-425790813/?rss",
-   "conferme": [
-    "Repubblica Economia"
-   ],
-   "links": [
-    {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/2026/12/13/news/licenziamento_via_whatsapp_spunte_blu_lavoro-425790813/?rss"
-    }
-   ],
-   "big": "60 giorni",
-   "kick": "Decadenza impugnazione licenziamento",
-   "title": "Licenziamento su WhatsApp: il valore delle spunte blu per i termini di decadenza",
-   "punti": [
-    "Analisi giuridica sulla notifica del recesso datoriale via messaggistica istantanea",
-    "Focus sull'idoneità della doppia spunta a far decorrere il termine di 60 giorni",
-    "Restano elementi di incertezza probatoria sulla ricezione dell'atto di recesso"
-   ],
-   "sunto": "L'avvocato Luca Peron dello studio Trifirò & Partners ha approfondito la controversa questione della validità del licenziamento notificato al lavoratore mediante WhatsApp. Il quesito principale concerne la capacità della ricezione certificata visivamente dalle spunte blu di far scattare il termine decadenziale di 60 giorni per l'impugnazione. La prassi evidenzia notevoli criticità legali legate all'onere della prova e all'effettiva conoscibilità formale dell'atto rescissorio da parte del destinatario.",
-   "cosa": "L'avvocato Luca Peron dello studio Trifirò & Partners ha approfondito la controversa questione della validità del licenziamento notificato al lavoratore mediante WhatsApp. Il quesito principale concerne la capacità della ricezione certificata visivamente dalle spunte blu di far scattare il termine decadenziale di 60 giorni per l'impugnazione. La prassi evidenzia notevoli criticità legali legate al",
-   "perche": "",
-   "concetto": {
-    "termine": "Termine di decadenza È il periodo tassativo stabil",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Licenziamento via WhatsApp: le spunte blu possono far partire i 60 giorni per impugnarlo?",
-   "ai": true
-  },
-  {
-   "id": "04c7a1179a6a71dd",
-   "t": "macro",
-   "time": "2026-12-13T02:01:17.929919+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits"
-    }
-   ],
-   "big": "24/7",
-   "kick": "Regolamento istantaneo",
-   "title": "Bank of Japan e banche nipponiche accelerano sui depositi tokenizzati",
-   "punti": [
-    "Bank of Japan avvia lo studio di sistemi di pagamento basati su tecnologia blockchain",
-    "Le banche commerciali giapponesi puntano a tokenizzare i depositi a riserva per regolamenti 24/7",
-    "L'obiettivo prioritario è mantenere la competitività dell'infrastruttura finanziaria globale"
-   ],
-   "sunto": "La Bank of Japan e i principali istituti di credito commerciale giapponesi stanno accelerando lo sviluppo e l'integrazione di depositi tokenizzati su reti blockchain. L'iniziativa nasce dalla crescente necessità di modernizzare i circuiti di pagamento interbancari, allineandosi alle sperimentazioni condotte da altre banche centrali mondiali per consentire transazioni e regolamenti monetari istantanei e continui, operativi ventiquattro ore su ventiquattro.\n\nLa digitalizzazione delle riserve bancarie mira a superare i vincoli operativi delle infrastrutture tradizionali di compensazione, riducendo i tempi di liquidazione e i relativi rischi di controparte nelle transazioni di mercato. Per gli istituti nipponici, l'adeguamento a queste architetture distribuite rappresenta un fattore strategico irrinunciabile per preservare la propria competitività nello scacchiere finanziario internazionale.",
-   "cosa": "La Bank of Japan e i principali istituti di credito commerciale giapponesi stanno accelerando lo sviluppo e l'integrazione di depositi tokenizzati su reti blockchain. L'iniziativa nasce dalla crescente necessità di modernizzare i circuiti di pagamento interbancari, allineandosi alle sperimentazioni condotte da altre banche centrali mondiali per consentire transazioni e regolamenti monetari istanta",
-   "perche": "",
-   "concetto": {
-    "termine": "Depositi tokenizzatiI fondi indicizzati a leva amp",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "BOJ and Japan banks race to catch up on tokenized deposits",
-   "ai": true
-  },
-  {
-   "id": "d291662e644f558d",
-   "t": "mercati",
-   "time": "2026-12-13T02:00:00+00:00",
-   "tier": "testata",
-   "src": "Wall Street Journal",
-   "url": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
-   "conferme": [
-    "Wall Street Journal"
-   ],
-   "links": [
-    {
-     "s": "Wall Street Journal",
-     "u": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main"
-    }
-   ],
-   "big": "Maggio",
-   "kick": "Scadenza debito",
-   "title": "Carl Icahn affronta una pesante scadenza di debito per il suo impero",
-   "punti": [
-    "La società di Carl Icahn si trova di fronte a una massiccia scadenza di debito a maggio.",
-    "Gruppi rivali di obbligazionisti si stanno preparando a una battaglia finanziaria.",
-    "Il finanziere lotta per salvare la stabilità del proprio gruppo societario."
-   ],
-   "sunto": "La holding facente capo al celebre investitore Carl Icahn si trova a gestire una situazione finanziaria particolarmente critica, caratterizzata da una rilevante scadenza debitoria fissata per il mese di maggio. Nel frattempo, gruppi contrapposti di detentori di obbligazioni stanno organizzando le proprie mosse per dar vita a un confronto diretto sulla gestione della crisi.",
-   "cosa": "La holding facente capo al celebre investitore Carl Icahn si trova a gestire una situazione finanziaria particolarmente critica, caratterizzata da una rilevante scadenza debitoria fissata per il mese di maggio. Nel frattempo, gruppi contrapposti di detentori di obbligazioni stanno organizzando le proprie mosse per dar vita a un confronto diretto sulla gestione della crisi.",
-   "perche": "",
-   "concetto": {
-    "termine": "Obbligazionista (Bondholder): Fraintendimento comu",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
-   "ai": true
-  },
-  {
-   "id": "31b5705f67e14f48",
-   "t": "mercati",
-   "time": "2026-12-13T01:02:00+00:00",
-   "tier": "esperto",
-   "src": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelYzU1dxZEg3X0JuUGoydkdOaVRTQl8zNTN4Zkx3Sjl5MXVkeFhBUm00bEZOc3JTQnR0LWo5b3A1a1V1MDNuMjBzd1M5LXFLUFl3NFVwVlpfTExOM25UdzZEYl9HbHBzaWV0MV9JNVNkdk9kQ1R1aVJEWDIyeG5zcHF1Vl85emw3VVJkZUNFR0s?oc=5",
-   "conferme": [
-    "Wisevoter"
-   ],
-   "links": [
-    {
-     "s": "Wisevoter",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelYzU1dxZEg3X0JuUGoydkdOaVRTQl8zNTN4Zkx3Sjl5MXVkeFhBUm00bEZOc3JTQnR0LWo5b3A1a1V1MDNuMjBzd1M5LXFLUFl3NFVwVlpfTExOM25UdzZEYl9HbHBzaWV0MV9JNVNkdk9kQ1R1aVJEWDIyeG5zcHF1Vl85emw3VVJkZUNFR0s?oc=5"
-    }
-   ],
-   "big": "BlackRock",
-   "kick": "Analisi e prospettive",
-   "title": "Secondo BlackRock Bitcoin e oro potrebbero offrire meno diversificazione nelle vendite",
-   "punti": [
-    "BlackRock evidenzia possibili limiti di diversificazione per oro e Bitcoin.",
-    "La minore efficacia si manifesterebbe durante fasi di liquidazione di asset rischiosi.",
-    "Gli investitori devono riconsiderare le strategie di copertura nei momenti di tensione."
-   ],
-   "sunto": "In base all'outlook diffuso da BlackRock, asset tradizionalmente considerati rifugio o strumenti di decorrelazione come l'oro, insieme alle criptovalute come Bitcoin, potrebbero offrire una capacità di diversificazione inferiore al previsto nel caso di ampie vendite di asset a rischio. L'analisi invita a valutare con attenzione la tenuta delle correlazioni di portafoglio durante le fasi di stress dei mercati finanziari.",
-   "cosa": "In base all'outlook diffuso da BlackRock, asset tradizionalmente considerati rifugio o strumenti di decorrelazione come l'oro, insieme alle criptovalute come Bitcoin, potrebbero offrire una capacità di diversificazione inferiore al previsto nel caso di ampie vendite di asset a rischio. L'analisi invita a valutare con attenzione la tenuta delle correlazioni di portafoglio durante le fasi di stress ",
-   "perche": "",
-   "concetto": {
-    "termine": "Diversificazione: Strategia di gestione del portaf",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "BlackRock Outlook Says Bitcoin and Gold May Offer Less Diversification in Risk-Asset Sell-Offs",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8380,23 +8376,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0743,
-   "ch": -0.39
+   "v": 1.0742,
+   "ch": -0.4
   },
   {
    "n": "Oro $/oz",
-   "v": 3685.3,
-   "ch": -1.56
+   "v": 3702.6,
+   "ch": -1.1
   },
   {
    "n": "Petrolio Brent",
-   "v": 84.42,
-   "ch": -0.41
+   "v": 84.43,
+   "ch": -0.4
   },
   {
    "n": "Bitcoin $",
-   "v": 45796.75,
-   "ch": -3.76
+   "v": 45533.52,
+   "ch": -4.31
   },
   {
    "n": "T-Note 10a",
@@ -8404,19 +8400,19 @@
    "ch": -0.49
   }
  ],
- "updated": "2026-12-15T00:01:25.518908+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-15T01:01:29.287198+00:00",
+ "fonti_attive": 83,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1739))",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9878,192 +9874,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s3636875d4ec01d29",
-   "tipo": "idea",
-   "libro": "Ricordi",
-   "autore": "Francesco Guicciardini",
-   "tema": "potere",
-   "rif": "",
-   "titolo": "Il peso decisivo dei particolari nelle vicende umane",
-   "testo": "Guicciardini ammonisce che la comprensione della realtà non risiede nei grandi sistemi teorici o nelle leggi generali, ma nell'attenzione meticolosa ai dettagli concreti e alle circostanze irripetibili di ogni singola situazione.\n\nNel contesto finanziario odierno, questa massima traduce il fallimento dei modelli quantitativi astratti quando ignorano le dinamiche relazionali, i piccoli segnali di debolezza di una controparte o le specificità locali di un'azienda. La prudenza del saggio consiste nel non delegare mai la decisione finale agli algoritmi generali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T06:01:13.075069+00:00"
-  },
-  {
-   "id": "sf88f3a7dc1095747",
-   "tipo": "idea",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "",
-   "titolo": "La strategia della ritirata calcolata per guadagnare terreno",
-   "testo": "Ritirarsi non significa ammettere la sconfitta definitiva, ma riorganizzare le forze sottraendosi a un campo di battaglia sfavorevole dove l'avversario detiene il vantaggio temporaneo. Greene evidenzia come la testardaggine nel mantenere posizioni indifendibili sia la causa principale della distruzione di intere fazioni.\n\nNel mondo degli affari e degli investimenti, questo principio si traduce nella capacità di disinvestire in perdita da un settore ormai compromesso o di abbandonare una trattativa in cui la controparte sta dettando condizioni inaccettabili. Proteggere il capitale e la lucidità mentale cedendo terreno oggi permette di contrattaccare domani da una posizione di assoluta forza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T06:01:13.075069+00:00"
-  },
-  {
-   "id": "sabf2a70ad431d5dd",
-   "tipo": "schema",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "",
-   "titolo": "I quattro quadranti della comunicazione professionale",
-   "testo": "Uno schema fondamentale per mappare lo stile comunicativo dei leader, basato sull'intersezione tra l'interesse personale profondo per le persone e la disponibilità al confronto diretto.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Aggressione rovinosa: critica diretta senza cura, genera sol",
-     "d": ""
-    },
-    {
-     "t": "Rovina empatica: troppa cura e zero sfida, evita il conflitt",
-     "d": ""
-    },
-    {
-     "t": "Manipolazione disonesta: né cura né sfida, l'approccio più t",
-     "d": ""
-    },
-    {
-     "t": "Sincerità radicale: massima cura e massima sfida, l'unico st",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-08T06:01:13.075069+00:00"
-  },
-  {
-   "id": "s93306e44febcbe58",
-   "tipo": "domanda",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "",
-   "titolo": "Stai proteggendo il collaboratore o il tuo quieto vivere?",
-   "testo": "Quando eviti di fare un'osservazione severa ma necessaria a un membro del team o a un partner d'affari per paura di rovinare i rapporti, stai praticando la rovina empatica. In quale misura la tua presunta gentilezza sta danneggiando la performance a lungo termine della persona e dell'organizzazione?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T06:01:13.075069+00:00"
-  },
-  {
-   "id": "s43bd86a27dfd860d",
-   "tipo": "bias",
-   "libro": "Superforecasting",
-   "autore": "Philip Tetlock",
-   "tema": "decisioni",
-   "rif": "",
-   "titolo": "La trappola della falsa coerenza narrativa",
-   "testo": "La mente umana tende a costruire storie lineari e rassicuranti collegando eventi casuali, scartando tutte le informazioni che contraddicono la narrazione principale. Questo errore cognitivo porta a ignorare i segnali deboli di cambiamento, convincendosi che il successo passato sia garanzia di immunità futura.\n\nPer difendersi da questo bias nella pianificazione patrimoniale, bisogna adottare una mentalità probabilistica che accetti l'incertezza strutturale. Invece di cercare una spiegazione univoca e coerente per l'andamento dei mercati, è necessario mantenere scenari multipli aperti, assegnando a ciascuno una percentuale di probabilità basata sui dati e non sulla forza della narrazione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T06:01:13.075069+00:00"
-  },
-  {
-   "id": "sed994329179d25cd",
-   "tipo": "idea",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 7",
-   "titolo": "La strategia di raposizionamento della concorrenza",
-   "testo": "Quando non puoi essere il primo nella mente del cliente, devi attaccare il posizionamento del leader esistente. Gli autori spiegano che non serve distruggere il concorrente, ma ridefinire la sua forza agli occhi del mercato per creare un nuovo angolo di attacco.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T07:01:17.068779+00:00"
-  },
-  {
-   "id": "s292d7171b8c2d9e9",
-   "tipo": "idea",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "La metrica della produttività nel lavoro cognitivo",
-   "testo": "Cal Newport sostiene che il vero output professionale non si misura ore su YouTube o in riunioni di allineamento, ma moltiplicando il tempo speso per l'intensità della concentrazione. L'errore comune dei professionisti di alto livello è confondere il movimento frenetico con il valore reale generato.\n\nNella gestione di un family office o di grandi patrimoni, dedicare due ore senza distrazioni a un'analisi strategica complessa produce un valore esponenzialmente superiore a intere giornate passate a smistare email o a risposte reattive. La difesa intransigente della propria attenzione è il vantaggio competitivo definitivo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T07:01:17.068779+00:00"
-  },
-  {
-   "id": "s0ffbd0061381ced3",
-   "tipo": "bias",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 4",
-   "titolo": "Il paradosso del valore psicologico percepito",
-   "testo": "Gli esseri umani non valutano beni e servizi attraverso una funzione puramente economica e razionale, ma aggiungono un coefficiente emotivo e di segnalazione sociale. Spesso si cerca di risolvere un problema di percezione investendo di più in logica e cifre, fallendo miseramente.\n\nSe un servizio di consulenza patrimoniale ha un costo elevato, la logica direbbe di giustificarlo solo con fogli di calcolo complessi. L'alchimia suggerisce invece di curare i dettagli intangibili, come l'architettura degli incontri o l'esclusività dell'accesso, perché riducono l'ansia del cliente molto più di una tabella Excel.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T07:01:17.068779+00:00"
-  },
-  {
-   "id": "sea2e384acf94b757",
-   "tipo": "idea",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 6",
-   "titolo": "Il potere della struttura narrativa d'azione",
-   "testo": "Le idee complesse non vengono ricordate grazie a elenchi puntati o definizioni astratte, ma attraverso narrazioni che simulano mentalmente un comportamento. I fratelli Heath dimostrano che una storia ben costruita agisce come un simulatore di volo per il cervello, preparando chi ascolta ad agire.\n\nNel proporre una complessa riorganizzazione societaria o un passaggio generazionale ai membri di una famiglia imprenditrice, raccontare una trama basata su una sfida superata funziona sempre meglio di qualsiasi slide tecnica. La narrazione supera le resistenze psicologiche e attiva l'empatia decisionale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T07:01:17.068779+00:00"
-  },
-  {
-   "id": "s04488acf4da6576f",
-   "tipo": "domanda",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 1",
-   "titolo": "Qual è il vuoto esatto che occupi nella mente?",
-   "testo": "La mente del potenziale cliente è satura di messaggi e respinge tutto ciò che non si aggancia a categorie preesistenti. Se dovessi definire la tua unicità professionale con una sola parola o concetto distintivo, quale spazio lasceresti scoperto ai concorrenti?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T07:01:17.068779+00:00"
-  },
-  {
-   "id": "s55093873a8803af0",
-   "tipo": "idea",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "Il protocollo giornaliero di disconnessione totale",
-   "testo": "Per produrre valore profondo non basta concentrarsi, occorre saper staccare completamente la spina per rigenerare le riserve cognitive. Newport delinea un percorso strutturato per gestire il tempo libero e azzerare le micro-distrazioni.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T07:01:17.068779+00:00"
-  },
-  {
-   "id": "sfd4529a045feade7",
-   "tipo": "idea",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 5",
-   "titolo": "La segnalazione costosa come prova di affidabilità",
-   "testo": "In natura e nei mercati, la credibilità di un messaggio non dipende da quanto è economico da pronunciare, ma da quanto costa a chi lo emette. Un segnale costoso e apparentemente irrazionale dimostra un impegno a lungo termine che rassicura la controparte.\n\nNel settore della gestione patrimoniale, investire in una sede di prestigio o in un servizio clienti impeccabile non è uno sfizio logico, ma un segnale di solidità. Chi non è disposto a sostenere costi di segnalazione non può pretendere la fiducia totale su patrimoni familiari rilevanti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-08T07:01:17.068779+00:00"
-  },
-  {
-   "id": "sa51b96c0aa9ce960",
-   "tipo": "citazione",
-   "libro": "Fiducia in se stessi",
-   "autore": "Ralph Waldo Emerson",
-   "tema": "crescita",
-   "rif": "Saggio",
-   "titolo": "La forza di un'idea che sfida il mondo",
-   "testo": "Emerson ammonisce che la coerenza cieca è la spauracchio delle menti piccole. Per un professionista o un investitore, non significa essere incoerenti o inaffidabili, ma avere il coraggio di aggiornare la propria visione strategica quando i fatti cambiano, senza il timore di smentire le proprie posizioni passate pur di compiacere il pubblico.",
-   "citazione": "Un essere sciocco e incoerente è lo spauracchio delle menti piccole.",
-   "passi": [],
-   "time": "2026-12-08T08:01:17.458921+00:00"
-  },
   {
    "id": "scc6dd8821f5fd202",
    "tipo": "modello",
@@ -25876,9 +25686,238 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-15T00:01:25.518908+00:00"
+  },
+  {
+   "id": "sbb7dfc40f25bab55",
+   "tipo": "schema",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Legge 1",
+   "titolo": "La legge della visibilità dei segnali ambientali",
+   "testo": "James Clear spiega che le abitudini non dipendono solo dalla motivazione interiore, ma soprattutto dalla progettazione dell'ambiente circostante. Rimodellare lo spazio fisico e digitale in cui operi riduce la frizione per i comportamenti virtuosi e aumenta quella per le distrazioni.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Audit dello spazio fisico e digitale attuale",
+     "d": ""
+    },
+    {
+     "t": "2. Rendi invisibili i segnali delle vecchie abitudini",
+     "d": ""
+    },
+    {
+     "t": "3. Rendi evidenti i trigger dei comportamenti desiderati",
+     "d": ""
+    },
+    {
+     "t": "4. Crea associazioni stabili tra oggetti e nuove azioni",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "s822b065dbad74a79",
+   "tipo": "bias",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 8",
+   "titolo": "Il bias di grandiosità e la fragilità narcisistica",
+   "testo": "Robert Greene analizza come sotto la superficie di ogni individuo esista un Io fragile che cerca costantemente conferme della propria superiorità. Quando una persona narcisista riceve critiche o non ottiene l'ammirazione sperata, reagisce con rabbia sproporzionata o svalutazione totale dell'interlocutore, travisando completamente la realtà oggettiva dei fatti.\n\nNel contesto professionale e nella gestione di patrimoni o trattative complesse, riconoscere questo schema difensivo permette di non cadere nella trappola di ferire inavvertitamente l'ego della controparte. Mantenere toni misurati e offrire riconoscimenti formali disinnesca le reazioni impulsive e preserva il controllo della negoziazione strategica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "s44bb3e0ece7ce9a6",
+   "tipo": "modello",
+   "libro": "Partire dal perché",
+   "autore": "Simon Sinek",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il filtro del perché nelle decisioni di investimento",
+   "testo": "Simon Sinek dimostra che le organizzazioni longeve non prendono decisioni basandosi unicamente sulla convenienza economica estrinseca, ma filtrano ogni opportunità attraverso il proprio scopo fondamentale. Quando un investitore o un family office valuta un'acquisizione o un progetto, l'allineamento valoriale previene errori strategici costosi guidati solo dalle mode del mercato.\n\nPer applicare questo modello, prima di sottoscrivere un piano di investimento complesso, chiediti se l'operazione rafforza l'identità di lungo periodo del tuo patrimonio o se rappresenta una risposta puramente transazionale agli incentivi del momento. Se la risposta risiede nel secondo caso, il rischio di disallineamento e di perdita futura si alza esponenzialmente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "sec2aafe888f5ea40",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 110",
+   "titolo": "La prudenza nelle vicende umane e la discrezione",
+   "testo": "Francesco Guicciardini sottolinea come gli eventi umani siano complessi e dominati da variabili imprevedibili, rendendo pericoloso affidarsi a regole rigide o dogmi inflessibili. La vera abilità del decisore politico e del banchiere risiede nella capacità di leggere i particolari irripetibili di ogni singola situazione.\n\nOggi questo principio si traduce nella necessità di evitare modelli previsionali basati unicamente sulla statistica del passato. Di fronte a mercati volatili o transizioni generazionali complesse, la discrezione e l'analisi minuziosa dei dettagli contingenti valgono molto più di qualsiasi teoria economica astratta.",
+   "citazione": "Non si possono dare regole fisse alle cose umane, perché le variazioni dei tempi e dei casi portano effetti diversi.",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "s0e57fef6acab613b",
+   "tipo": "schema",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 12",
+   "titolo": "Il protocollo per decodificare le motivazioni oscure",
+   "testo": "Robert Greene fornisce un metodo rigoroso per andare oltre le maschere sociali e comprendere le reali intenzioni delle persone che ci circondano, osservando i comportamenti non verbali e le reazioni emotive inconsce.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Osserva i momenti di stress improvviso",
+     "d": ""
+    },
+    {
+     "t": "2. Annota le discrepanze tra parole e azioni",
+     "d": ""
+    },
+    {
+     "t": "3. Analizza chi beneficia in segreto dei tuoi errori",
+     "d": ""
+    },
+    {
+     "t": "4. Separa l'empatia emotiva dalla lucidità strategica",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "saf3566bf2137fbad",
+   "tipo": "idea",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 3",
+   "titolo": "Il framework a sei variabili per ridefinire i confini",
+   "testo": "Per uscire dai mercati affollati non serve battere la concorrenza sul suo stesso terreno, ma mappare sistematicamente le alternative che i clienti considerano. Questo framework spinge a guardare oltre i confini tradizionali del settore analizzando industrie sostitutive, gruppi strategici e la catena degli acquirenti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "s9b1b8a9332912dbc",
+   "tipo": "idea",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "La trappola del capitale ereditato senza coinvolgimento",
+   "testo": "Trasferire ricchezza finanziaria senza prima costruire le competenze e la maturità emotiva necessarie per gestirla produce inevitabilmente la distruzione del patrimonio nel giro di poche generazioni. James Hughes dimostra che la ricchezza sopravvive solo se il ricevente percepisce il capitale non come un diritto acquisito, ma come uno strumento per generare valore e gratitudine all'interno della comunità familiare.\n\nNella gestione dei patrimoni familiari, questo significa che il family office non deve limitarsi alla protezione fiscale e finanziaria degli asset, ma deve strutturare percorsi educativi formali per i discendenti. Coinvolgere i giovani nella filantropia attiva o nella governance degli investimenti prima della successione trasforma gli eredi da meri consumatori di rendita a custodi consapevoli del capitale intellettuale e finanziario.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "s45de49056765a999",
+   "tipo": "bias",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Parte 3",
+   "titolo": "La presunzione di avere sempre ragione nelle discussioni",
+   "testo": "Il desiderio istintivo di dimostrare il proprio errore all'interlocutore durante una trattativa complessa o un confronto professionale è il modo più sicuro per irrigidire le posizioni. Quando attacchiamo direttamente le tesi altrui, attiviamo nell'altro un meccanismo di difesa psicologica che rende impossibile qualsiasi apertura al compromesso, anche di fronte a prove inconfutabili.\n\nLa difesa strategica consiste nel disinnescare preventivamente il conflitto adottando un atteggiamento di sincera curiosità verso il punto di vista altrui. Nelle negoziazioni patrimoniali o societarie, anziché demolire le argomentazioni della controparte con la logica pura, conviene validare le sue preoccupazioni emotive e partire dai suoi interessi dichiarati per costruire una soluzione condivisa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "sb7d1645bfffd0c90",
+   "tipo": "modello",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 5",
+   "titolo": "Il modello per moltiplicare il valore percepito",
+   "testo": "Il valore di un'offerta non dipende dai costi di produzione, ma dal divario tra il risultato promesso e lo sforzo richiesto per ottenerlo. Alex Hormozi spiega che per poter praticare prezzi elevati senza subire la pressione della concorrenza bisogna agire su quattro leve fondamentali: aumentare il sogno del cliente, incrementare la probabilità percepita di successo, e ridurre drasticamente il tempo e gli ostacoli necessari per arrivare alla meta.\n\nNell'offerta di servizi professionali complessi, questo modello si traduce nell'abbandonare la fatturazione a ore per legare il compenso al valore strategico generato. Strutturare il servizio eliminando ogni frizione operativa per il cliente e offrendo garanzie basate sui risultati consente di posizionarsi in una categoria di prezzo superiore, azzerando il confronto basato unicamente sulle tariffe.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "safca599e5e6ae53a",
+   "tipo": "idea",
+   "libro": "Range",
+   "autore": "David Epstein",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il vantaggio competitivo dell'esperienza multidisciplinare",
+   "testo": "Nei contesti altamente volatili e complessi, i professionisti cresciuti con una specializzazione precoce e verticale tendono a fallire perché applicano schemi noti a problemi inediti. David Epstein dimostra attraverso ampie ricerche che i percorsi di apprendimento basati su un'ampia fase iniziale di esplorazione e contaminazione tra discipline diverse sviluppano una capacità superiore di adattamento e di pensiero analogico.\n\nPer un investitore o un consulente di direzione, coltivare interessi apparentemente distanti dalla propria specializzazione finanziaria o legale non è una perdita di tempo, ma la chiave per cogliere opportunità che sfuggono agli esperti di settore. La capacità di trasferire soluzioni da un settore all'altro è il vero motore dell'innovazione strategica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "s895256ea485b4a92",
+   "tipo": "modello",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "Il modello di ristrutturazione della catena del valore",
+   "testo": "La maggior parte delle aziende concentra l'attenzione sul cliente finale, ignorando che in molti settori il vero decisore d'acquisto è un attore diverso. Ridisegnare la proposta di valore focalizzandosi sugli influenzatori nascosti o sui canali trascurati permette di saltare la concorrenza diretta e di intercettare margini di profitto inesplorati.\n\nNell'ambito dei servizi finanziari e della consulenza patrimoniale, questo modello invita a spostare l'attenzione dai singoli prodotti di investimento alle esigenze complessive della famiglia e delle generazioni future, coinvolgendo attivamente i partner legali e fiscali per creare un ecosistema di protezione integrato che i concorrenti tradizionali non possono replicare.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "s17c0c74cbf2ec3f2",
+   "tipo": "schema",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "Le quattro fasi dello sviluppo del fiduciario",
+   "testo": "Questo percorso descrive l'evoluzione della responsabilità fiduciaria all'interno della gestione patrimoniale familiare, passando dal controllo tecnico alla guida strategica.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Custodia passiva degli asset finanziari tradizionali senza v",
+     "d": ""
+    },
+    {
+     "t": "Integrazione della protezione legale e fiscale con focalizza",
+     "d": ""
+    },
+    {
+     "t": "Sviluppo del capitale intellettuale e formazione attiva dei ",
+     "d": ""
+    },
+    {
+     "t": "Guida strategica e filantropica orientata a generare impatto",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-15T01:01:29.287198+00:00"
+  },
+  {
+   "id": "s512ed32f28403f7f",
+   "tipo": "domanda",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 7",
+   "titolo": "Stai vendendo una soluzione o stai riducendo gli ostacoli?",
+   "testo": "Nel definire i tuoi servizi, ti limiti a elencare le attività che svolgi o calcoli con precisione quanta fatica, tempo e ansia stai eliminando al tuo cliente? Spesso i professionisti giustificano i propri compensi basandosi sulle ore lavorate anziché sul peso degli ostacoli dai quali liberano chi li ingaggia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T01:01:29.287198+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "ylZmJ0KW1RY4",
+   "vid": "lZmJ0KW1RY4",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "If somebody else can figure it out, so can you.",
+   "time": "2026-12-15T00:24:42+00:00"
+  },
   {
    "id": "y5FVF-__MZv0",
    "vid": "5FVF-__MZv0",
