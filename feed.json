@@ -8407,13 +8407,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48835.34,
-   "ch": -0.86
+   "v": 48549.87,
+   "ch": -1.44
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6038.26,
-   "ch": -0.61
+   "v": 6016.8,
+   "ch": -0.96
   },
   {
    "n": "S&P 500",
@@ -8427,43 +8427,43 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0737,
-   "ch": -0.44
+   "v": 1.0739,
+   "ch": -0.43
   },
   {
    "n": "Oro $/oz",
-   "v": 3727.5,
-   "ch": 1.03
+   "v": 3695.1,
+   "ch": 0.15
   },
   {
    "n": "Petrolio Brent",
-   "v": 82.8,
-   "ch": -2.34
+   "v": 82.39,
+   "ch": -2.82
   },
   {
    "n": "Bitcoin $",
-   "v": 45816.41,
-   "ch": 0.26
+   "v": 45281.59,
+   "ch": -0.91
   },
   {
    "n": "T-Note 10a",
-   "v": 4.86,
-   "ch": -0.49
+   "v": 4.87,
+   "ch": 0.16
   }
  ],
- "updated": "2026-12-15T13:01:25.335055+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-15T14:01:30.442475+00:00",
+ "fonti_attive": 82,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8475,6 +8475,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "cbdcd17ab667bf020",
+   "cat": "marketing",
+   "kind": "podcast",
+   "creator": "Lenny's Podcast",
+   "lingua": "en",
+   "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+   "vid": null,
+   "audio": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228761237/269a328b5f7dc3a5dd5155cf583cea8f.mp3",
+   "thumb": "https://substackcdn.com/feed/podcast/10845/post/228761237/4b4faa45a484da761ca380dfa108b541.jpg",
+   "durata": "76 min",
+   "time": "2026-12-15T13:31:52+00:00",
+   "titolo": "Dentro DeepMind: la svolta di Google nella corsa all'AI",
+   "orig": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+   "idea": "Melvin Johnson racconta come Google ha ribaltato le previsioni con lo sviluppo dei modelli Gemini.",
+   "sunto": "Un'analisi approfondita dall'interno di Google DeepMind con Melvin Johnson, responsabile del post-training di Gemini. L'episodio esplora il recupero competitivo di Google dopo le prime difficoltà nell'era dell'intelligenza artificiale, spiegando il funzionamento del post-training e il ruolo dei feedback critici nella definizione del comportamento dei modelli. Vengono inoltre affrontati temi cruciali come l'allineamento dell'AI, il miglioramento iterativo e la preparazione delle nuove generazioni a un mondo guidato dalla tecnologia.",
+   "fonte_sunto": "descrizione",
+   "livello": "avanzato"
+  },
   {
    "id": "c0c6313d817f44ccf",
    "cat": "finanza",
@@ -26096,6 +26115,15 @@
   }
  ],
  "shorts": [
+  {
+   "id": "y13JMD87RtkI",
+   "vid": "13JMD87RtkI",
+   "creator": "Mr. RIP",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Lavorare nel pubblico potrebbe essere divertente",
+   "time": "2026-12-15T14:00:19+00:00"
+  },
   {
    "id": "yxmwojGF2dQU",
    "vid": "xmwojGF2dQU",
