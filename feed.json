@@ -8377,23 +8377,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0739,
-   "ch": -0.43
+   "v": 1.0737,
+   "ch": -0.44
   },
   {
    "n": "Oro $/oz",
-   "v": 3721.9,
-   "ch": -0.58
+   "v": 3721.5,
+   "ch": 0.86
   },
   {
    "n": "Petrolio Brent",
-   "v": 84.95,
-   "ch": 0.21
+   "v": 85.1,
+   "ch": 0.38
   },
   {
    "n": "Bitcoin $",
-   "v": 44790.62,
-   "ch": -5.87
+   "v": 44266.48,
+   "ch": -6.98
   },
   {
    "n": "T-Note 10a",
@@ -8401,19 +8401,19 @@
    "ch": -0.49
   }
  ],
- "updated": "2026-12-15T05:01:17.665536+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-15T06:01:18.641775+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9875,205 +9875,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s6a694cfc0b7c6be6",
-   "tipo": "modello",
-   "libro": "Perché le nazioni falliscono",
-   "autore": "Daron Acemoglu e James Robinson",
-   "tema": "storia",
-   "rif": "Capitolo 4",
-   "titolo": "La giuntura critica: piccoli bivi, destini divergenti",
-   "testo": "Il modello della giuntura critica descrive un evento di rottura epocale (una pandemia, una crisi finanziaria, uno shock normativo) che impatta su contesti apparentemente simili, generando traiettorie storiche opposte a causa di minuscole discrepanze istituzionali preesistenti. L'esempio cardine è la peste nera del 1348: in Europa occidentale la carenza di manodopera permise ai contadini di spezzare i vincoli feudali aumentando i salari; in Europa orientale le élite sfruttarono la medesima crisi per imporre un asservimento agrario ancora più feroce.\n\nNelle decisioni di portafoglio e nella riorganizzazione di grandi patrimoni, i momenti di dislocazione del mercato agiscono da giunture critiche. Le strutture dotate di regole di governance chiare e processi di delega trasparenti sfruttano la volatilità per acquisire asset strategici a sconto; i sistemi accentrati o gravati da conflitti irrisolti entrano invece in paralisi, disperdendo quote decisive di ricchezza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "s2f195f9134be732e",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 2",
-   "titolo": "L'illusione del corpo del nuotatore: scambiare l'effetto per la causa",
-   "testo": "L'illusione del corpo del nuotatore si manifesta quando scambiamo un criterio di selezione innato con il risultato tangibile di un'attività. I nuotatori professionisti non possiedono un fisico perfettamente armonico e idrodinamico solo perché compiono chilometri di vasche ogni giorno; al contrario, sono diventati nuotatori di punta proprio perché la loro specifica configurazione genetica li rendeva adatti a quella disciplina. Chi nuota per raggiungere quel corpo ideale confonde l'attributo di partenza con l'effetto ottenuto.\n\nQuesto bias colpisce costantemente il mondo degli affari e della finanza quando si cerca di replicare ciecamente i comportamenti esteriori dei grandi imprenditori o i portafogli dei gestori leggendari. Spesso si attribuisce il successo a routine mattutine, manuali aziendali o filosofie di lavoro, dimenticando che quei vincitori beneficiavano di vantaggi strutturali, tempi storici irripetibili o monopoli di fatto non trasferibili.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "s9a116806616ec2ac",
-   "tipo": "domanda",
-   "libro": "Thinking in Bets",
-   "autore": "Annie Duke",
-   "tema": "decisioni",
-   "rif": "Capitolo 2",
-   "titolo": "Se perdessi questa scommessa, come spiegherei il processo?",
-   "testo": "Annie Duke invita a separare la qualità del processo dall'esito finale simulando a priori l'insuccesso dell'operazione. Se questo investimento dovesse azzerarsi, riuscireste a difendere ogni passaggio logico della tesi davanti a soci e clienti dimostrando che il valore atteso era favorevole, oppure dovreste ammettere di aver agito per conformismo o intuito?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "sd6bc3d3c4d545664",
-   "tipo": "modello",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Lettera a Joseph Priestley (1772) citata",
-   "titolo": "L'algebra prudenziale per le scelte complesse",
-   "testo": "Franklin descrive un metodo rigoroso per superare l'indecisione quando le variabili in gioco sono molteplici e contrastanti. Tracciando una linea su un foglio, divideva lo spazio tra pro e contro; per tre o quattro giorni annotava gli spunti man mano che emergevano. Poi attribuiva un peso a ciascuna voce: se un motivo a favore equivaleva a uno contrario, li cancellava entrambi; se un pro valeva due contro, ne eliminava tre, fino a trovare l'equilibrio.\n\nNelle decisioni di allocazione o nei passaggi strategici d'impresa, l'errore comune è farsi paralizzare dai dettagli o dall'emotività dell'ultimo dato ricevuto. L'algebra prudenziale costringe a quantificare l'importanza relativa degli argomenti, impedendo che un singolo timore contingente offuschi una visione d'insieme strutturata.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "s73e716e3b39f0912",
-   "tipo": "idea",
-   "libro": "Le 48 leggi del potere",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Legge 1",
-   "titolo": "Legge 1: Non oscurare mai il superiore",
-   "testo": "Chi detiene il vertice di un'organizzazione ha bisogno di sentirsi sicuro della propria posizione, intelligenza e autorevolezza. Greene analizza la rovina di Nicolas Fouquet, ministro delle finanze di Luigi XIV: organizzò per il re una festa sontuosa a Vaux-le-Vicomte per dimostrare la propria brillantezza e lealtà, ma ottenne l'effetto opposto. Il sovrano si sentì oscurato e umiliato dallo sfarzo del ministro, facendolo arrestare poco dopo.\n\nNegli assetti proprietari o nei consigli d'amministrazione, l'ambizione non deve mai apparire come una minaccia per chi detiene il controllo. I consulenti e i manager più efficaci sanno che il modo migliore per implementare decisioni decisive non è vantarsi della paternità dell'idea, bensì far apparire il principale o il capofamiglia come la mente ispiratrice della strategia.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "s62e772e7ae4b012f",
-   "tipo": "schema",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 2",
-   "titolo": "I quattro capitali della dinastia familiare",
-   "testo": "Collier evidenzia come le famiglie che preservano il patrimonio per più generazioni considerino il denaro non come il fine, ma come uno strumento a servizio di quattro forme integrate di capitale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Capitale umano persona per persona培育 della persona fisicamte",
-     "d": ""
-    },
-    {
-     "t": "Capitale intellettuale della famiglia. Conoscenze, competenz",
-     "d": ""
-    },
-    {
-     "t": "Capitale sociale e relazionale. L'impatto della famiglia sul",
-     "d": ""
-    },
-    {
-     "t": "Capitale finanziario e patrimoniale. Le risorse economiche m",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "s0efcc272f4ccf47a",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 2",
-   "titolo": "La vera misura della povertà interiore",
-   "testo": "Seneca mette in guardia Lucilio dall'inganno dell'accumulazione senza fine. Non è la scarsità materiale a generare l'indigenza, bensì l'incapacità di stabilire un confine ai propri desideri. Chi è guidato da una fame inestinguibile di rendimenti, status o acquisizioni si trova permanentemente in uno stato di privazione soggettiva, a prescindere dall'entità del portafoglio che amministra.",
-   "citazione": "Non è povero colui che ha poco, ma colui che brama di più.",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "sb7d04e2296282e9f",
-   "tipo": "idea",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte 1: Aspirare",
-   "titolo": "La strategia della tela: servire per comandare",
-   "testo": "Holiday recupera la prassi dell'apprendistato antico: la cosiddetta strategia della tela (Canvas Strategy). All'inizio di un percorso professionale o nell'ingresso in un nuovo ambiente d'affari, l'ego spinge a voler dimostrare subito superiorità o a pretendere credito. Al contrario, il valore immenso consiste nel creare la tela su cui gli altri possano dipingere: liberare la strada ai superiori, rimuovere ostacoli logistici, generare idee lasciando ad altri la gloria.\n\nIn un contesto di family office o di M&A, adottare questo approccio trasforma il professionista da concorrente temibile a risorsa indispensabile. Aiutare gli interlocutori chiave a raggiungere i propri obiettivi senza reclamare i riflettori accumula un capitale di relazioni, informazioni e influenza sotterranea infinitamente superiore a una rapida affermazione d'immagine.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "s3b6c9b3870292b11",
-   "tipo": "bias",
-   "libro": "Le 48 leggi del potere",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Legge 3",
-   "titolo": "Il bias dell'onestà ingenua nelle trattative",
-   "testo": "Molti professionisti colti cadono nella trappola di credere che la totale franchezza sia sempre la virtù suprema nelle relazioni professionali. Greene mostra come svelare apertamente le proprie intenzioni, i propri dubbi o i propri piani strategici non generi fiducia automatica, ma fornisca semplicemente armi all'avversario e tolga mistero e rispetto alla propria figura.\n\nPer difendersi da questa ingenuità, occorre distinguere l'integrità morale dall'ingenuità tattica. Trattenere le informazioni non significa mentire, ma modulare la trasparenza in base al ruolo e al tempismo, proteggendo le proprie opzioni strategiche finché non si è pronti all'esecuzione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "sa5c18c96d7705bfc",
-   "tipo": "domanda",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "Quanto è abbastanza prima che il capitale soffochi i figli?",
-   "testo": "Collier pone alle famiglie patrimoniali la questione fondamentale dell'eredità: qual è la soglia oltre la quale il capitale cessa di offrire opportunità e inizia a togliere motivazione, indipendenza e autostima ai discendenti? Trasmettere risorse senza chiarire questo confine rischia di atrofizzare lo sviluppo del capitale umano degli eredi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "sc659d6bd9c065e6d",
-   "tipo": "idea",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 98",
-   "titolo": "La diversificazione dell'animo contro la sorte",
-   "testo": "Seneca esorta a considerare i beni materiali, le cariche e il benessere economico come prestiti temporanei della fortuna, mai come proprietà stabili. L'errore dello stolto è abituarsi alla prosperità come fosse un diritto acquisito, cadendo nello sconcerto e nel panico non appena un rovescio improvviso interviene a mutare il quadro economico o politico.\n\nPer chi gestisce patrimoni, la vera gestione del rischio non risiede soltanto nei modelli quantitativi o nelle coperture finanziarie, ma nell'assetto mentale del gestore e dei proprietari: l'esercizio costante del distacco interiore e della preparazione al cambiamento consente di prendere decisioni razionali, prive di disperazione, nei momenti di massima volatilità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T00:01:18.760081+00:00"
-  },
-  {
-   "id": "s071941c30d1d4f97",
-   "tipo": "modello",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 4",
-   "titolo": "Il modello delle quattro azioni per ridefinire la proposta",
-   "testo": "Il framework strategico ideato da W. Chan Kim e Renée Mauborgne rompe il dogma secondo cui un'azienda debba scegliere tra la differenziazione e la leadership di costo. Attraverso una griglia di quattro azioni, l'organizzazione mette in discussione i fattori dati per scontati dal settore: eliminare gli elementi superflui, ridurre quelli al di sopra degli standard di mercato, aumentare ciò che è carente e creare valore inesplorato. Il risultato è una radicale ristrutturazione della curva del valore.\n\nNella gestione patrimoniale o nella consulenza evoluta, questo modello permette di superare la concorrenza sui rendimenti a breve. Si eliminano la burocrazia cartacea e i report incomprensibili, si riducono i costi fissi di struttura, si aumentano la trasparenza e la disponibilità del consulente, e si creano servizi di educazione finanziaria e protezione familiare esclusivi, ridefinendo il posizionamento professionale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T01:01:14.891670+00:00"
-  },
-  {
-   "id": "s2cccf5cc1d4776af",
-   "tipo": "idea",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 20",
-   "titolo": "Il ruolo centrale e protettivo del margine di sicurezza",
-   "testo": "Benjamin Graham sostiene che il segreto di un investimento redditizio risieda interamente nel concetto di margine di sicurezza. Questa protezione matematica si ottiene acquistando un titolo finanziario a un prezzo significativamente inferiore al suo valore intrinseco stimato in modo prudente. Tale scudo assorbe gli errori di stima, le fluttuazioni impreviste del mercato e le recessioni macroeconomiche senza compromettere il capitale di base dell'investitore.\n\nNell'allocazione di grandi patrimoni, questo principio vieta l'inseguimento di mode speculative o società sopravvalutate per le loro prospettive di crescita futura. Significa pretendere sempre uno sconto fondamentale sul prezzo di carico, che si tratti di azioni a media capitalizzazione, obbligazioni societarie o immobili a reddito, garantendo che ogni investimento regga anche nello scenario peggiore.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T01:01:14.891670+00:00"
-  },
-  {
-   "id": "s3ee24e06de2a9914",
-   "tipo": "idea",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Capitolo 3",
-   "titolo": "Il richiamo costante all'interesse profondo dell'interlocutore",
-   "testo": "Dale Carnegie spiega che l'unico modo per influenzare gli altri è parlare di ciò che essi desiderano e mostrare loro come ottenerlo. Gli esseri umani sono guidati dalle proprie motivazioni, ambizioni e paure; insistere esclusivamente sulle nostre necessità o sui nostri prodotti genera resistenza naturale. Il fulcro di ogni trattativa di successo risiede nello spostamento del baratro comunicativo dal proprio punto di vista a quello della controparte.\n\nNella negoziazione con clienti facoltosi o partner commerciali complessi, questo approccio trasforma la vendita in un percorso di ascolto attivo. Invece di illustrare le caratteristiche tecniche di un fondo o di una polizza, il professionista deve partire dalle priorità del cliente, come la continuità aziendale, la successione generazionale o la protezione della famiglia, allineando la soluzione alle loro urgenze.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T01:01:14.891670+00:00"
-  },
   {
    "id": "sc12c18abe7b0b3fa",
    "tipo": "modello",
@@ -25894,6 +25695,256 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-15T04:01:19.881901+00:00"
+  },
+  {
+   "id": "sff673b1d2a05b082",
+   "tipo": "schema",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "Il protocollo per inventare opzioni di vantaggio reciproco",
+   "testo": "La maggior parte dei negoziatori cade nella trappola del torto o ragione, bloccandosi su una singola soluzione divisiva. Fisher e Ury propongono un processo strutturato per ampliare la torta prima di dividerla, separando la fase creativa dalla fase di giudizio.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Sessione di brainstorming senza giudizio preliminare e recip",
+     "d": ""
+    },
+    {
+     "t": "Mappatura incrociata degli interessi condivisi e complementa",
+     "d": ""
+    },
+    {
+     "t": "Costruzione di opzioni a costo basso per una parte ma ad alt",
+     "d": ""
+    },
+    {
+     "t": "Formalizzazione di accordi transitori o condizionati che rid",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s2301c8a2ac876c07",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Saggio I",
+   "titolo": "La forza di un'idea che sfida il mondo intero",
+   "testo": "Emerson ci ammonisce contro il bisogno paralizzante dell'approvazione sociale, che soffoca il genio individuale. La vera grandezza consiste nel rimanere fedeli alla propria percezione interiore, anche quando questa appare dissonante o incomprensibile al contesto circostante.",
+   "citazione": "Credi a te stesso: ogni cuore vibra di quella corda di ferro.",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "sa2d2196e0ace61a7",
+   "tipo": "modello",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 10",
+   "titolo": "Il modello del terreno di scontro economico e competitivo",
+   "testo": "Sun Tzu analizza come la conformazione del terreno influenzi radicalmente l'esito della campagna militare. In ambito patrimoniale e finanziario, il terreno rappresenta il contesto macroeconomico, le normative fiscali e la struttura dei mercati in cui un family office si muove per proteggere e far crescere i capitali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s6ed3c48f9c3ce8be",
+   "tipo": "schema",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 4",
+   "titolo": "Il framework di analisi della curva del valore aziendale",
+   "testo": "Per uscire dalla competizione sanguinosa dei mercati affollati, Kim e Mauborgne offrono un metodo visivo per mappare e ridefinire ciò che un settore offre ai clienti, mettendo in discussione i dogmi consolidati.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Tracciamento della curva del valore attuale del settore per ",
+     "d": ""
+    },
+    {
+     "t": "Applicazione del griglia di ristrutturazione per eliminare i",
+     "d": ""
+    },
+    {
+     "t": "Riduzione drastica dei costi su elementi superflui e innalza",
+     "d": ""
+    },
+    {
+     "t": "Introduzione di variabili totalmente inedite che spostano la",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s153cac6ec93fb1da",
+   "tipo": "domanda",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Saggio I",
+   "titolo": "Il costo invisibile della conformità sociale e professionale",
+   "testo": "Quali decisioni di investimento o di carriera stai prendendo unicamente per preservare il consenso del tuo gruppo di pari, tradendo la tua visione strategica originaria?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "se6582ec5a294a64f",
+   "tipo": "idea",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 11",
+   "titolo": "La gestione del tempo e della velocità nella competizione strategica",
+   "testo": "Sun Tzu sostiene che la velocità è l'essenza stessa della guerra: colpire dove l'avversario non è preparato e muoversi con rapidità fulminea neutralizza la superiorità numerica o finanziaria della controparte. La lentezza, al contrario, consuma le risorse e logora la forza del gruppo.\n\nNella gestione degli investimenti e delle acquisizioni di aziende familiari, la tempestività nell'esecuzione di un'operazione strategica vale spesso più dell'analisi perfetta ma tardiva. Chi anticipa i tempi di mercato e si muove con decisione quando gli altri esitano acquisisce un vantaggio competitivo incolmabile.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s817548dc64b4d409",
+   "tipo": "bias",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il bias dell'attività apparente scambiata per produttività reale",
+   "testo": "Andrew Grove mette in guardia contro l'illusione che lavorare sodo e produrre molti report equivalga a generare un reale output manageriale. Spesso i manager si rifugiano in attività formali ma a bassissimo valore aggiunto per dimostrare impegno, ignorando l'effettivo impatto sui risultati finali dell'organizzazione.\n\nQuesto errore cognitivo si manifesta nei family office quando si spende troppa energia nella burocrazia interna o in riunioni rituali di comitato anziché focalizzarsi sulla qualità delle decisioni di allocazione del capitale. La difesa consiste nel misurare ogni attività esclusivamente in base al suo ritorno incrementale sull'output complessivo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s4e9d4509a0200e86",
+   "tipo": "idea",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 8",
+   "titolo": "Il prezzo pagato determina il rendimento futuro",
+   "testo": "Benjamin Graham insiste sul fatto che nessun titolo, per quanto eccellente e dominante sia il business sottostante, rappresenti un buon investimento a prescindere dal prezzo pagato. L'errore comune degli operatori meno prudenti consiste nell'innamorarsi della qualità aziendale dimenticando che un prezzo eccessivo sconta già ogni futura prosperità, azzerando il margine di guadagno e trasformando un'ottima impresa in una pessima scommessa finanziaria.\n\nNel contesto della gestione patrimoniale e delle acquisizioni societarie, questo principio impone di separare la valutazione della qualità intrinseca dalla disciplina del prezzo. Chi guida un family office o seleziona partecipazioni deve rifiutare la logica del pagare qualsiasi multiplo pur di entrare in un trend di successo, pretendendo sempre una simmetria favorevole tra il capitale impegnato e i flussi di cassa reali attualizzati.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "sb8a18b9e357e6514",
+   "tipo": "modello",
+   "libro": "The Great Mental Models",
+   "autore": "Shane Parrish",
+   "tema": "decisioni",
+   "rif": "Volume 1",
+   "titolo": "Il modello del flusso di cassa e dei vincoli di sistema",
+   "testo": "Shane Parrish spiega come ogni sistema economico e aziendale sia regolato da colli di bottiglia e flussi limitati. Invece di ottimizzare le singole parti in modo isolato, il modello richiede di identificare l'esatto vincolo strutturale che impedisce all'intero sistema di scalare o di generare valore, concentrando lì tutte le risorse disponibili.\n\nApplicare questo modello a un portafoglio di investimenti o alla ristrutturazione di un'impresa familiare significa smettere di correggere marginali inefficienze operative e individuare la singola vulnerabilità sistemica, che sia la liquidità, la governance o il rischio di concentrazione, intervenendo con la massima leva esattamente su quel punto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s28d1838f856b56d7",
+   "tipo": "schema",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il protocollo di selezione radicale delle priorità",
+   "testo": "Greg McKeown propone un metodo rigoroso per eliminare il rumore operativo e concentrare il capitale energetico unicamente su ciò che produce un impatto trasformativo, superando la trappola del fare troppe cose discretamente bene.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Esplorazione e isolamento del segnale dal rumore quotidia",
+     "d": ""
+    },
+    {
+     "t": "2. Valutazione estrema applicando il filtro del novanta perc",
+     "d": ""
+    },
+    {
+     "t": "3. Eliminazione sistematica di tutto ciò che non rientra nei",
+     "d": ""
+    },
+    {
+     "t": "4. Esecuzione senza attriti attraverso la rimozione di ogni ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s94bba1ba80df4615",
+   "tipo": "bias",
+   "libro": "L'arte di pensare chiaramente",
+   "autore": "Rolf Dobelli",
+   "tema": "decisioni",
+   "rif": "Capitolo 42",
+   "titolo": "Il bias dell'associazione e la trappola del passato",
+   "testo": "Rolf Dobelli analizza la tendenza psicologica a valutare la bontà di una decisione passata unicamente in base al risultato ottenuto, ignorando le condizioni di rischio e l'informazione disponibile nel momento in cui la scelta è stata compiuta. Questo errore porta a premiare decisioni sfortunate ma corrette, o peggio, a glorificare investimenti scellerati baciati da una fortunata congiuntura di mercato.\n\nNella governance aziendale e nella supervisione degli investimenti, cadere in questo bias impedisce di costruire un processo decisionale robusto. Un comitato patrimoniale deve valutare i gestori e i fondi analizzando la qualità metodologica ex-ante e non l'esito nominale ex-post, proteggendosi dalla tentazione di giustificare metodi pericolosi solo perché hanno generato profitti episodici.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s6bd58128b75599a1",
+   "tipo": "schema",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 20",
+   "titolo": "Il protocollo di difesa contro l'euforia di mercato",
+   "testo": "Benjamin Graham delinea un percorso operativo strutturato che l'investitore disciplinato deve seguire per evitare di farsi travolgere dalle bolle speculative e dalle oscillazioni emotive della borsa.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Fissare in anticipo una rigida politica di allocazione tr",
+     "d": ""
+    },
+    {
+     "t": "2. Rifiutare qualsiasi acquisto basato sulle proiezioni di c",
+     "d": ""
+    },
+    {
+     "t": "3. Acquistare solo titoli che offrono un margine di sicurezz",
+     "d": ""
+    },
+    {
+     "t": "4. Ignorare le fluttuazioni quotidiane di prezzo trattando M",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "s7c996f21c5e8bab5",
+   "tipo": "idea",
+   "libro": "The Great Mental Models",
+   "autore": "Shane Parrish",
+   "tema": "decisioni",
+   "rif": "Volume 2",
+   "titolo": "Il principio di asimmetria nel rischio e nel rendimento",
+   "testo": "Shane Parrish descrive come i sistemi più resilienti e le strategie di successo non cerchino la certezza assoluta, ma puntino a configurazioni in cui il potenziale guadagno supera di ordini di grandezza la perdita massima teorica. Questa asimmetria permette di sbagliare ripetutamente senza compromettere la sopravvivenza o la stabilità complessiva del sistema.\n\nNel governo dei patrimoni familiari, adottare questa prospettiva significa strutturare ogni investimento e ogni copertura assicurativa o finanziaria affinché il peggior scenario possibile sia circoscritto e tollerabile, mentre il lato positivo rimanga aperto a illimitate opportunità di rivalutazione. La vera maestria non sta nel prevedere il futuro, ma nell'ingegnerizzare posizioni asimmetriche.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
+  },
+  {
+   "id": "sc8b2b35397c2af73",
+   "tipo": "domanda",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 3",
+   "titolo": "A chi stai prestando te stesso e le tue energie?",
+   "testo": "Seneca ammonisce Lucilio sul pericolo di disperdere la propria esistenza accontentandosi di soddisfare le richieste futili di chiunque avanzi pretese sul nostro tempo. Quali impegni marginali nel tuo lavoro o nel tuo patrimonio stai alimentando solo per inerzia sociale, sottraendo risorse preziose alla tua crescita e al tuo governo strategico?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-15T06:01:18.641775+00:00"
   }
  ],
  "shorts": [
