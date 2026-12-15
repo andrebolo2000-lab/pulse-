@@ -8407,58 +8407,58 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48679.31,
-   "ch": -1.17
+   "v": 48685.5,
+   "ch": -1.16
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6007.52,
-   "ch": -1.11
+   "v": 6008.3,
+   "ch": -1.1
   },
   {
    "n": "S&P 500",
-   "v": 6965.15,
-   "ch": -0.28
+   "v": 6953.8,
+   "ch": -0.44
   },
   {
    "n": "Nasdaq",
-   "v": 23366.93,
-   "ch": 0.25
+   "v": 23356.41,
+   "ch": 0.2
   },
   {
    "n": "EUR/USD",
-   "v": 1.0752,
-   "ch": -0.31
+   "v": 1.0767,
+   "ch": -0.17
   },
   {
    "n": "Oro $/oz",
-   "v": 3723.6,
-   "ch": 0.92
+   "v": 3722.5,
+   "ch": 0.89
   },
   {
    "n": "Petrolio Brent",
-   "v": 81.98,
-   "ch": -3.3
+   "v": 81.58,
+   "ch": -3.77
   },
   {
    "n": "Bitcoin $",
-   "v": 45031.59,
-   "ch": -1.46
+   "v": 44918.25,
+   "ch": -1.7
   },
   {
    "n": "T-Note 10a",
    "v": 4.86,
-   "ch": 0.08
+   "ch": -0.04
   }
  ],
- "updated": "2026-12-15T16:01:27.691753+00:00",
- "fonti_attive": 83,
+ "updated": "2026-12-15T17:01:22.725970+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
@@ -8475,6 +8475,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c8bc52135118dfcea",
+   "cat": "crescita",
+   "kind": "video",
+   "creator": "TED",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=XWT_poqg3PM",
+   "vid": "XWT_poqg3PM",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/XWT_poqg3PM/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-15T16:00:09+00:00",
+   "titolo": "Catturare la CO2 dall'aria: funzionamento, limiti energetici e sfide della tecnologia",
+   "orig": "Can We Just Suck the Bad Stuff out of the Air? | Actually Possible | TED",
+   "idea": "L'aspirazione diretta dell'anidride carbonica dall'aria è possibile, ma difficile, costosa e richiede immensa energia.",
+   "sunto": "Kate Biberdorf, chimica e professoressa, introduce il problema dell'eccesso di anidride carbonica (CO2) nell'atmosfera terrestre. Spiega che la CO2 è un gas invisibile che intrappola il calore, provocando eventi climatici estremi quando è presente in quantità eccessive a causa delle attività umane. Interagendo con due bambini, Phoenix e Micah, esplora i concetti chimici di base legati alla composizione dell'aria e alla natura della CO2.\n\nLa discussione si sposta sulle soluzioni naturali, come gli alberi, che assorbono e immagazzinano la CO2 nei loro tronchi. Tuttavia, Kate dimostra che per compensare le emissioni globali servirebbe una foresta grande quanto un intero continente, un'opzione impraticabile e vulnerabile agli incendi che rilascerebbero nuovamente il carbonio accumulato.\n\nSi affronta quindi la tecnologia del Direct Air Capture (DAC), che utilizza enormi ventilatori e filtri per catturare la CO2 direttamente dall'aria e stoccarla in profondità nel sottosuolo sotto forma di minerali o all'interno di strutture molecolari chiamate MOF (metal-organic frameworks). Viene spiegato che catturare la CO2 prima che venga emessa alla fonte è quasi impossibile a causa dei innumerevoli punti di emissione sparsi nel mondo.\n\nAttraverso un gioco con diecimila fagioli bianchi (azoto e ossigeno) e pochi fagioli scuri (CO2), i bambini sperimentano la difficoltà di isolare le molecole di CO2, che rappresentano una piccolissima frazione dell'atmosfera. Questo esperimento visivo serve a illustrare l'enorme quantità di energia necessaria per alimentare gli impianti di cattura diretta.\n\nInfine, Kate conclude che gli impianti di Direct Air Capture sono straordinari dal punto di vista scientifico, ma rimangono inefficienti e molto costosi. Gli esseri umani rilasciano oltre quaranta miliardi di tonnellate di CO2 ogni anno, e rimuovere una sola tonnellata richiede l'energia consumata da una famiglia americana in tre mesi. Perciò, la priorità assoluta rimane prevenire le emissioni alla fonte piuttosto che tentare di rimuovere la CO2 dall'aria.\n\nL'incontro si conclude con una nota ironica sui combustibili fossili e sull'importanza di proteggere il pianeta attraverso scelte strategiche e consapevoli, ribadendo che la scienza continua a cercare soluzioni innovative per affrontare la crisi climatica.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "cbdcd17ab667bf020",
    "cat": "marketing",
@@ -26115,6 +26135,42 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yjbh0Rh2-U8A",
+   "vid": "jbh0Rh2-U8A",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "L'AI usa libri PIRATATI per ADDESTRARSI",
+   "time": "2026-12-15T17:00:27+00:00"
+  },
+  {
+   "id": "yKUdvy3i78Us",
+   "vid": "KUdvy3i78Us",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "La leggenda dei 5000 euro sulla prestazione occasionale",
+   "time": "2026-12-15T16:45:05+00:00"
+  },
+  {
+   "id": "ymWI1WHlDU7o",
+   "vid": "mWI1WHlDU7o",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "You will never be legitimate to the ignorant.",
+   "time": "2026-12-15T16:24:26+00:00"
+  },
+  {
+   "id": "yZZWD4mnkgtk",
+   "vid": "ZZWD4mnkgtk",
+   "creator": "Rick DuFer",
+   "cat": "psicologia",
+   "lingua": "it",
+   "title": "Ma PARMENIDE che problemi aveva? Ecco la domanda giusta! #filosofia #rickdufer",
+   "time": "2026-12-15T16:02:34+00:00"
+  },
   {
    "id": "yE1bfh01mOB8",
    "vid": "E1bfh01mOB8",
