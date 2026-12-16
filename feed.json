@@ -8465,58 +8465,58 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48540.1,
-   "ch": -0.3
+   "v": 48250.32,
+   "ch": -0.89
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5972.19,
-   "ch": -0.6
+   "v": 5951.21,
+   "ch": -0.95
   },
   {
    "n": "S&P 500",
-   "v": 6893.46,
-   "ch": -1.3
+   "v": 6914.68,
+   "ch": 0.31
   },
   {
    "n": "Nasdaq",
-   "v": 23106.43,
-   "ch": -0.87
+   "v": 23284.61,
+   "ch": 0.77
   },
   {
    "n": "EUR/USD",
-   "v": 1.0705,
-   "ch": -0.36
+   "v": 1.0699,
+   "ch": -0.41
   },
   {
    "n": "Oro $/oz",
-   "v": 3659.7,
-   "ch": -2.1
+   "v": 3664.4,
+   "ch": -1.97
   },
   {
    "n": "Petrolio Brent",
-   "v": 83.89,
-   "ch": 0.87
+   "v": 83.71,
+   "ch": 0.65
   },
   {
    "n": "Bitcoin $",
-   "v": 43673.74,
-   "ch": -1.27
+   "v": 43198.66,
+   "ch": -2.34
   },
   {
    "n": "T-Note 10a",
-   "v": 4.88,
-   "ch": 0.74
+   "v": 4.85,
+   "ch": 0.21
   }
  ],
- "updated": "2026-12-16T14:01:20.109614+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-16T15:01:27.008052+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: 503, riprovo",
-  "AI ok con gemini-3.7-flash",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
@@ -26171,6 +26171,15 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yUeBUkDmgCns",
+   "vid": "UeBUkDmgCns",
+   "creator": "The School of Life",
+   "cat": "psicologia",
+   "lingua": "en",
+   "title": "Why do we keep buying things in the hope they’ll fix how we feel? #theschooloflife",
+   "time": "2026-12-16T14:00:26+00:00"
+  },
   {
    "id": "yXo6JfDVfSW0",
    "vid": "Xo6JfDVfSW0",
