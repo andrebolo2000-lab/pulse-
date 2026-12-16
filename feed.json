@@ -8466,13 +8466,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48540.28,
-   "ch": -1.46
+   "v": 48411.78,
+   "ch": -1.72
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5966.57,
-   "ch": -1.79
+   "v": 5959.93,
+   "ch": -1.9
   },
   {
    "n": "S&P 500",
@@ -8486,23 +8486,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0725,
-   "ch": -0.17
+   "v": 1.0707,
+   "ch": -0.34
   },
   {
    "n": "Oro $/oz",
-   "v": 3685.5,
-   "ch": -1.41
+   "v": 3669.9,
+   "ch": -1.82
   },
   {
    "n": "Petrolio Brent",
-   "v": 82.33,
-   "ch": -1.01
+   "v": 82.74,
+   "ch": -0.52
   },
   {
    "n": "Bitcoin $",
-   "v": 44018.2,
-   "ch": -0.49
+   "v": 43715.41,
+   "ch": -1.17
   },
   {
    "n": "T-Note 10a",
@@ -8510,19 +8510,19 @@
    "ch": -0.9
   }
  ],
- "updated": "2026-12-16T10:01:28.144447+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-16T11:01:28.414111+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
   "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.8-flash",
   "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8534,6 +8534,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c8330ad57e5dc558d",
+   "cat": "psicologia",
+   "kind": "video",
+   "creator": "Rick DuFer",
+   "lingua": "it",
+   "url": "https://www.youtube.com/watch?v=HDQtqMmex3o",
+   "vid": "HDQtqMmex3o",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/HDQtqMmex3o/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-16T11:00:09+00:00",
+   "titolo": "La democrazia in Israele dopo Netanyahu: analisi e prospettive",
+   "orig": "Israele è ancora una DEMOCRAZIA? Guardate come ha perso Netanyahu",
+   "idea": "Il passaggio di potere in Israele mette alla prova la tenuta delle istituzioni democratiche e gli equilibri nell'area.",
+   "sunto": "Il contenuto prende in esame lo scenario politico israeliano a seguito del passaggio di Benjamin Netanyahu all'opposizione e della nascita del nuovo governo guidato da Eisenkot. L'avvicendamento viene analizzato per comprendere lo stato di salute e la reale tenuta della democrazia israeliana.\n\nAttraverso le categorie teoriche di Adam Przeworski e Guglielmo Ferrero, la discussione approfondisce il significato istituzionale della transizione e valuta le possibili ripercussioni geopolitiche sulle aree di conflitto, in particolare a Gaza e in Cisgiordania.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c66c0440dab2e388b",
    "cat": "marketing",
@@ -10049,156 +10069,9 @@
    "video_try": 1,
    "sunto": "I conduttori del podcast 'Animal Spirits' aprono una puntata speciale dedicata alla memoria di Warren Buffett, definito la prima, unica e ultima icona globale dell'investimento. Ricordano come Buffett non abbia mai adottato le situazioni rischiose evitate da altri grandi investitori, lodando anche il tributo reso da Apple con una citazione sulla gentilezza. Si ripercorre la storia di Buffett partendo dai suoi inizi negli anni '50, quando praticava un vero e proprio 'deep value investing', cigar butt style, acquistando aziende scambiate sotto il loro valore netto contabile. I relatori esaminano il periodo della Buffett Partnership, Ltd. attiva dal 1957 al 1969, in cui Buffett ottenne risultati eccezionali, circa il 30% annuo lordo e il 25% netto, battendo nettamente il Dow Jones e dimostrando una straordinaria consistenza di rendimenti anno dopo anno.\n\nViene analizzata la performance di Berkshire Hathaway a lungo termine confrontata con l'S&P 500, evidenziando come, nonostante il rallentamento della sovraperformance nei decenni più recenti, Berkshire abbia continuato a battere il mercato in ben 41 anni su 62 dal 1965. I relatori mostrano grafici e tabelle che illustrano l'evoluzione del valore contabile di Berkshire, passato da 19 dollari per azione nel 1965 a oltre mezzo milione. Si discute anche la struttura operativa del conglomerato, dove le attività assicurative generano gran parte dei guadagni, affiancate da ferrovie come BNSF, energia e aziende manifatturiere e di servizi come Geico, Coca-Cola e American Express, mantenute per decenni grazie a una straordinaria pazienza e disciplina.\n\nDurante la discussione, vengono citati vari libri fondamentali sull'argomento, come 'The Warren Buffett Way', 'Warren Buffett's Ground Rules' di Jeremy C. Miller e le opere di Robert Hagstrom, sottolineando come la strategia di Buffett si fondasse sulla comprensione profonda delle aziende, sulla ricerca della qualità e sulla capacità di comunicare concetti complessi in modo semplice e accessibile ai normali investitori.\n\nVengono menzionati celebri articoli del Wall Street Journal, tra cui la vignetta 'Everyone Makes Investing Mistakes' del 2008 e le riflessioni di Buffett sul valore della pazienza e sulla gestione dei momenti di crisi di mercato, inclusa la sua celebre lettera 'Buy American. I Am' del 2008, in cui invitava a non farsi prendere dal panico e a sfruttare le opportunità offerte dalle recessioni.\n\nIn conclusione, i conduttori riflettono sugli insegnamenti morali e di vita lasciati da Buffett, ricordando il suo impegno filantropico attraverso la donazione",
    "fonte_sunto": "video"
-  },
-  {
-   "id": "c68c1fe180f066d4e",
-   "cat": "finanza",
-   "kind": "video",
-   "creator": "The Compound",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=-2r9KPxmrL4",
-   "vid": "-2r9KPxmrL4",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/-2r9KPxmrL4/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-02T11:00:20+00:00",
-   "titolo": "L'economia cresce: volatilità azionaria, IA e mercati nel 2026",
-   "orig": "The Economy Is Booming | Animal Spirits 493",
-   "idea": "Tra volatilità del mercato e bolle sull'AI, la disciplina nel risparmio resta la vera chiave per gli investitori.",
-   "punti": [
-    "Esame della nuova normalità della volatilità nei mercati azionari e delle sfide per gli investitori di lungo periodo.",
-    "Valutazione delle predizioni sull'intelligenza artificiale e della misurazione della sua produttività reale.",
-    "Analisi della resilienza economica dei baby boomers e delle dinamiche dei titoli aziendali."
-   ],
-   "perche": "Offre una panoramica macroeconomica e finanziaria avanzata, ideale per chi gestisce portafogli complessi e cerca spunti sui trend tecnologici.",
-   "livello": "avanzato",
-   "video_try": 2,
-   "sunto": "Michael Batnick e Ben Carlson aprono commentando gli errori dei piccoli investitori, come chi ha venduto Nvidia nel panico perdendosi un rimbalzo del 31%. L'espansione del trading azionario a 23 ore al giorno viene criticata: favorisce solo broker e market maker, incentivando un iper-trading dannoso per i risparmiatori al dettaglio, che dovrebbero ignorare le oscillazioni orarie e mantenere una rotta di lungo termine.\n\nSul mercato, Michael evidenzia come il tech abbia perso il 19% mentre il resto dell'S&P 500 è salito, richiamando le dinamiche post-bolla dot-com. Riguardo alle previsioni sull'AI verso il 2027, i due analizzano il lungo report di Leopold Aschenbrenner: Ben lo inquadra come un'efficace operazione di marketing per attirare capitali in hedge fund, ritenendo irrealistiche molte visioni estreme, dal crollo del mercato immobiliare all'estrazione di risorse spaziali.\n\nSulla finanza personale, i dati Vanguard mostrano che solo il 2% degli under 25 e il 10% tra 25 e 34 anni satura il proprio conto previdenziale 401(k), contro il 19% dei 55-64enni. Per Ben, la capacità di massimizzare i risparmi periodici conta dieci volte più della scelta delle singole azioni o del market timing.\n\nL'economia USA presenta luci e ombre: il PIL del terzo trimestre è stato rivisto al 4,3% e la disoccupazione resta bassa al 4,1%, ma la crescita dei salari reali si è azzerata. I consumi tengono e il Buy Now Pay Later registra insolvenze minime, tuttavia le morosità sulle carte di credito a 30 giorni sono salite all'8,4%, segnalando una pressione crescente sulle famiglie a minor reddito.\n\nInfine, analizzano la caduta di Nike dovuta alla scelta errata di tagliare i retailer tradizionali e alla sovrapproduzione di sneaker Jordan, oltre all'aumento dei costi delle piattaforme di streaming che spinge gli utenti verso abbonamenti con pubblicità. I due concludono ricordando che le abitudini umane e il potere dei brand resistono sempre alle mode speculative.",
-   "fonte_sunto": "video"
   }
  ],
  "scorri": [
-  {
-   "id": "s90ac4ded2455f265",
-   "tipo": "bias",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Capitolo 4",
-   "titolo": "La trappola della causalità lineare in sistemi complessi",
-   "testo": "Gli esseri umani tendono istintivamente a cercare una causa diretta e proporzionale per ogni effetto osservato, ignorando la natura non lineare e interconnessa della realtà. Quando un portafoglio d'investimenti subisce una perdita improvvisa, la mente cerca immediatamente un singolo colpevole o un unico fattore scatenante, riducendo una complessa concatenazione di eventi a una narrazione semplice ma fuorviante. Questo bias impedisce di comprendere le dinamiche sistemiche e porta a correttivi inefficaci.\n\nPer difendersi da questa distorsione cognitiva, occorre mappare le retroazioni e i ritardi temporali tra le variabili. Invece di reagire all'ultimo sintomo di mercato, un family office deve analizzare la struttura sottostante del sistema finanziario e geopolitico, accettando che gli eventi estremi spesso nascono dall'interazione invisibile di molteplici piccoli fattori piuttosto che da un'unica grande causa scatenante.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T03:01:16.525181+00:00"
-  },
-  {
-   "id": "s6ac85d980909d3f9",
-   "tipo": "citazione",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo 15",
-   "titolo": "La necessità di saper entrare nel male all'occorrenza",
-   "testo": "Machiavelli demolisce l'idealismo politico medievale ricordando che un governante che voglia preservare lo Stato non può seguire astratti codici morali in ogni circostanza. La sopravvivenza richiede il realismo politico: saper agire al di fuori della virtù tradizionale quando la conservazione del potere o del patrimonio lo richiede.\n\ncitazione: A uno principe, di necessità, sendo saputo usare el bene e el non lo usare secondo la necessità.",
-   "citazione": "A uno principe, di necessità, sendo saputo usare el bene e el non lo usare secondo la necessità.",
-   "passi": [],
-   "time": "2026-12-10T03:01:16.525181+00:00"
-  },
-  {
-   "id": "se78832bb586d03e3",
-   "tipo": "schema",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 4",
-   "titolo": "Il modello per eliminare la concorrenza con le quattro azioni",
-   "testo": "Questo framework consente di uscire dalla logica sanguinosa dei mercati saturi ridisegnando radicalmente la curva del valore della propria offerta patrimoniale o aziendale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Eliminare i fattori dati per scontati dal settore e ormai pr",
-     "d": ""
-    },
-    {
-     "t": "Ridurre gli elementi superflui che l'industria ha spinto olt",
-     "d": ""
-    },
-    {
-     "t": "Elevare gli standard qualitativi chiave che rispondono a bis",
-     "d": ""
-    },
-    {
-     "t": "Creare fattori di valore totalmente inediti che nessun conco",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T03:01:16.525181+00:00"
-  },
-  {
-   "id": "scd070d608002b50d",
-   "tipo": "idea",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 1",
-   "titolo": "La teoria adleriana del rifiuto del trauma passato",
-   "testo": "Alfred Adler sostiene che il passato non determina il presente e che i traumi psicologici non esistono in senso causale. Secondo questa prospettiva, le persone inventano spesso il trauma per giustificare uno scopo attuale, come evitare una responsabilità o ricevere attenzioni. Non siamo plasmati dalle nostre esperienze passate, ma dal significato che attribuiamo a esse in base agli obiettivi che vogliamo raggiungere oggi.\n\nQuesta chiave di lettura ribalta l'approccio alla leadership e alla gestione della propria carriera. Un professionista non può giustificare una stagnazione professionale o un errore di giudizio con le avversità passate o l'educazione ricevuta. Riconoscere che ogni comportamento è guidato da un fine attuale permette di assumersi la totale responsabilità delle proprie scelte e di cambiare rotta immediatamente, indipendentemente dal proprio storico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T03:01:16.525181+00:00"
-  },
-  {
-   "id": "sec62ec8220a000e0",
-   "tipo": "modello",
-   "libro": "Perché le nazioni falliscono",
-   "autore": "Daron Acemoglu e James Robinson",
-   "tema": "storia",
-   "rif": "Capitolo 3",
-   "titolo": "Il modello di estrazione economica delle oligarchie",
-   "testo": "Il modello descrive come le istituzioni estrattive concentrino il potere economico e politico nelle mani di una ristretta élite, la quale usa lo Stato per estrarre risorse dalla maggioranza della popolazione a proprio vantaggio. In questo sistema, l'innovazione e la crescita a lungo termine vengono soffocate perché qualsiasi cambiamento radicale minaccia il monopolio di potere dei detentori dello status quo.\n\nQuesto meccanismo si osserva chiaramente anche nel settore privato e nei mercati finanziari chiusi, dove gruppi di interesse proteggono rendite di posizione attraverso barriere normative e burocratiche. Riconoscere questo modello aiuta gli investitori a evitare asset esposti al rischio regolatorio e a puntare su economie e aziende basate su mercati aperti, concorrenza leale e protezione dei diritti di proprietà.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T03:01:16.525181+00:00"
-  },
-  {
-   "id": "sa10a91b01531c34e",
-   "tipo": "domanda",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Capitolo 2",
-   "titolo": "Quali sono le tue ipotesi non verificate sul futuro del mercato?",
-   "testo": "Spesso le strategie di investimento falliscono non perché l'esecuzione sia difettosa, ma perché poggiano su fondamenta di cui diamo per scontata la validità senza averle mai messe alla prova. Quali convinzioni fondamentali sulla tua attività o sui mercati finanziari accetti come verità assoluta solo perché 'si è sempre fatto così'?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T03:01:16.525181+00:00"
-  },
-  {
-   "id": "s70af6f41ef172e0e",
-   "tipo": "idea",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 2",
-   "titolo": "Il superamento del compromesso tra valore e costo",
-   "testo": "La visione tradizionale del mercato impone un aut-aut spietato: un'azienda deve scegliere se offrire un valore superiore attraverso costi più alti o puntare a una leadership di costo sacrificando l'esperienza e la qualità. La strategia oceano blu dimostra che questo compromesso è un limite mentale. Le aziende di maggior successo riescono a perseguire simultaneamente la differenziazione e la riduzione dei costi, eliminando ciò che non conta per il cliente e potenziando esponenzialmente ciò che conta davvero.\n\nNella gestione di un family office o di un grande patrimonio, questo principio si traduce nel rifiuto di accettare passivamente le commissioni e le inefficienze dei prodotti finanziari tradizionali. Ridefinire il servizio attraverso l'innovazione del valore permette di ottenere performance superiori riducendo al contempo i costi superflui di intermediazione, creando uno spazio di mercato incontestato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T03:01:16.525181+00:00"
-  },
-  {
-   "id": "s21d9b67e27e9e1ef",
-   "tipo": "modello",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 3",
-   "titolo": "Il modello della separazione dei compiti relazionali",
-   "testo": "Questo modello adleriano stabilisce che ogni conflitto interpersonale nasce dall'intrusione nei compiti altrui o dal permettere ad altri di interferire nei propri. La regola fondamentale consiste nel chiedersi sempre: 'Di chi è questo compito?'. Ognuno è responsabile esclusivamente delle proprie azioni e delle decisioni che prende, mentre il giudizio degli altri appartiene unicamente alla sfera altrui.\n\nAplicare questo modello nella gestione dei rapporti di lavoro, nelle trattative o nei consigli di amministrazione elimina lo stress derivante dal bisogno di approvazione. Il professionista capisce che non può controllare le aspettative o le critiche dei soci o dei clienti, ma può controllare unicamente la qualità del proprio operato, lasciando agli altri la responsabilità delle loro reazioni emotive.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T03:01:16.525181+00:00"
-  },
   {
    "id": "sbfe96686018bac22",
    "tipo": "modello",
@@ -26151,9 +26024,135 @@
     }
    ],
    "time": "2026-12-16T10:01:28.144447+00:00"
+  },
+  {
+   "id": "s76815b788f935865",
+   "tipo": "idea",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 4",
+   "titolo": "La mutualizzazione totale contro il rischio specifico",
+   "testo": "John C. Bogle spiega che il tentativo di selezionare i singoli titoli vincenti è un gioco a somma negativa per l'investitore, gravato da costi di transazione e commissioni che erodono sistematicamente il capitale. Invece di cercare l'ago nel pagliaio, la strategia economicamente più razionale consiste nel comprare l'intero pagliaio attraverso un fondo indicizzato a basso costo che replichi l'intero mercato azionario globale. Questa diversificazione radicale azzera il rischio aziendale specifico, lasciando esposti unicamente al rischio sistemico di mercato, che storicamente viene remunerato nel lungo periodo.\n\nNella gestione di un patrimonio familiare o aziendale, applicare questo principio significa abbandonare la presunzione di poter battere il mercato tramite gestori attivi o stock picking personale. Si costruisce un portafoglio core solido ed efficiente, azzerando le frizioni fiscali e commissionarie, focalizzando le energie unicamente sull'asset allocation strategica e sulla pianificazione fiscale complessiva.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T11:01:28.414111+00:00"
+  },
+  {
+   "id": "s23e58578725b225c",
+   "tipo": "citazione",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Capitolo 3",
+   "titolo": "La falsa generosità con il proprio tempo vitale",
+   "testo": "Seneca evidenzia l'enorme contraddizione degli uomini: mentre proteggono gelosamente i confini dei propri beni materiali e immobili, si mostrano estremamente prodighi e sconsiderati nel cedere agli altri l'unica risorsa che non potrà mai essere restituita, il tempo. Oggi questo errore si manifesta costantemente quando accettiamo riunioni inutili, consulenze non richieste o impegni sociali futili solo per incapacità di dire di no, dilapidando il capitale più prezioso della nostra esistenza.",
+   "citazione": "Disponibili a donare il denaro e i patrimoni, siete invece prodighi nel dilapidare l'unica cosa di cui sarebbe saggio essere gelosi.",
+   "passi": [],
+   "time": "2026-12-16T11:01:28.414111+00:00"
+  },
+  {
+   "id": "se12d6bd2f35423d4",
+   "tipo": "citazione",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 7",
+   "titolo": "La schiavitù volontaria dell'opinione altrui",
+   "testo": "Il filosofo ammonisce Lucilio sul pericolo di subordinare la propria serenità al giudizio della folla e alle convenzioni sociali del momento. La vera autonomia interiore inizia nel momento in cui si recide il cordone ombelicale con l'approvazione esterna. Nella vita professionale e nella gestione di un patrimonio importante, questo insegnamento si traduce nella capacità di mantenere le proprie convinzioni strategiche anche quando il mercato o la cerchia sociale spingono verso mode effimere e comportamenti gregari.",
+   "citazione": "Nessuno è schiavo per natura quanto colui che si sottomette spontaneamente al giudizio della moltitudine.",
+   "passi": [],
+   "time": "2026-12-16T11:01:28.414111+00:00"
+  },
+  {
+   "id": "scb650e20b0d6edfb",
+   "tipo": "bias",
+   "libro": "Le armi della persuasione",
+   "autore": "Robert Cialdini",
+   "tema": "psicologia",
+   "rif": "Capitolo 2",
+   "titolo": "La trappola della reciprocità nelle trattative commerciali",
+   "testo": "Il principio della reciprocità spinge gli esseri umani a sentirsi profondamente obbligati a restituire un favore, un regalo o una concessione ricevuta, anche quando non l'avevano richiesta. Robert Cialdini dimostra come questo automatismo evolutivo venga sfruttato sistematicamente dai venditori e dai negoziatori per disarmare il senso critico della controparte attraverso piccoli omaggi iniziali o concessioni strategiche apparentemente disinteressate.\n\nNel contesto delle trattative patrimoniali o aziendali avanzate, riconoscere questo bias significa mantenere una netta separazione emotiva tra la cortesia personale e l'accordo economico. Quando una controparte offre un vantaggio preliminare apparentemente gratuito, bisogna valutare freddamente se si tratta di un atto di vera cortesia o di un gancio psicologico volto a condizionare le successive decisioni finanziarie o contrattuali a proprio svantaggio.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T11:01:28.414111+00:00"
+  },
+  {
+   "id": "s45c255a631bbca86",
+   "tipo": "modello",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 3",
+   "titolo": "Il modello del valore intrinseco e del prezzo di mercato",
+   "testo": "Howard Marks insiste sulla necessità fondamentale di distinguere con precisione chirurgica il prezzo di un asset dal suo valore intrinseco reale. Il prezzo è ciò che paghiamo in un determinato momento in base all'emotività e alle mode del mercato, mentre il valore è il risultato oggettivo e fondamentale dei flussi di cassa futuri attualizzati. Gli investitori di primo livello guardano solo al prezzo che sale o scende, mentre quelli di secondo livello analizzano la discrepanza matematica tra i due fattori.\n\nQuesto modello mentale si applica non solo agli investimenti finanziari, ma a qualsiasi operazione di M&A o acquisizione immobiliare. Prima di impegnare capitali, bisogna calcolare il valore intrinseco basandosi su ipotesi prudenti e storiche, acquistando esclusivamente quando il prezzo di mercato offre un margine di sicurezza tale da assorbire eventuali errori di stima o shock macroeconomici imprevisti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T11:01:28.414111+00:00"
+  },
+  {
+   "id": "s7bc60a1080bd43c7",
+   "tipo": "schema",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 7",
+   "titolo": "I tre motori invisibili del rendimento azionario",
+   "testo": "Bogle scompone il rendimento totale di lungo termine del mercato azionario in tre componenti distinte e misurabili, svelando l'illusione della speculazione a breve termine.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Dividendi iniziali reali d'acquisto tassi di rendimento d",
+     "d": ""
+    },
+    {
+     "t": "2. Crescita fondamentale degli utili aumento reale del fattu",
+     "d": ""
+    },
+    {
+     "t": "3. Variazione del multiplo P/E impatto emotivo della specula",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T11:01:28.414111+00:00"
+  },
+  {
+   "id": "s9415242bd2734987",
+   "tipo": "domanda",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Capitolo 9",
+   "titolo": "A quale traguardo futuro stai sacrificando il tuo presente?",
+   "testo": "Seneca osserva come la maggior parte degli uomini sperperi l'intera esistenza rimandando la vera vita a un ipotetico domani, subordinando ogni giorno alla brama di ricchezze future o alla pensione. Quali priorità della tua giornata odierna stai realmente sacrificando sull'altare di un traguardo patrimoniale o professionale futuro che potrebbe non arrivare mai?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T11:01:28.414111+00:00"
+  },
+  {
+   "id": "sb5f2110bb938968f",
+   "tipo": "idea",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 8",
+   "titolo": "Il paradosso del rischio percepito nei mercati finanziari",
+   "testo": "Howard Marks ribalta la comune percezione finanziaria dimostrando che il rischio più elevato non si cela nei momenti di crisi conclamata, panico e ribassi profondi, bensì nei periodi di euforia collettiva in cui tutti credono che la crescita economica sia inarrestabile. Quando i prezzi raggiungono livelli spropositati spinti dall'ottimismo acritico, il potenziale di perdita aumenta vertiginosamente, anche se la volatilità storica appare ingannevolmente bassa e i rendimenti recenti sono stati eccezionali.\n\nNella pianificazione patrimoniale avanzata, questo principio impone di agire in controtendenza rispetto al sentiment generale. Quando il mercato è euforico e la percezione del rischio è ai minimi storici, bisogna aumentare le difese, liquidare gli asset sopravvalutati e accumulare liquidità strategica. Al contrario, quando il panico domina e il rischio viene percepito come inaccettabile, si presentano le migliori opportunità di acquisto a sconto per i capitali pazienti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T11:01:28.414111+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yXo6JfDVfSW0",
+   "vid": "Xo6JfDVfSW0",
+   "creator": "Ali Abdaal",
+   "cat": "crescita",
+   "lingua": "en",
+   "title": "The underrated way to actually achieve your goals",
+   "time": "2026-12-16T10:00:29+00:00"
+  },
   {
    "id": "yeOUqaM7WrmU",
    "vid": "eOUqaM7WrmU",
