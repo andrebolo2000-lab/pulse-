@@ -8465,63 +8465,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48602.6,
-   "ch": -1.33
+   "v": 48540.1,
+   "ch": -0.3
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5985.36,
-   "ch": -1.48
+   "v": 5972.19,
+   "ch": -0.6
   },
   {
    "n": "S&P 500",
    "v": 6893.46,
-   "ch": -2.44
+   "ch": -1.3
   },
   {
    "n": "Nasdaq",
    "v": 23106.43,
-   "ch": -2.04
+   "ch": -0.87
   },
   {
    "n": "EUR/USD",
-   "v": 1.0709,
-   "ch": -0.32
+   "v": 1.0705,
+   "ch": -0.36
   },
   {
    "n": "Oro $/oz",
-   "v": 3678.9,
-   "ch": -1.58
+   "v": 3659.7,
+   "ch": -2.1
   },
   {
    "n": "Petrolio Brent",
-   "v": 83.33,
-   "ch": 0.19
+   "v": 83.89,
+   "ch": 0.87
   },
   {
    "n": "Bitcoin $",
-   "v": 43968.42,
-   "ch": -0.6
+   "v": 43673.74,
+   "ch": -1.27
   },
   {
    "n": "T-Note 10a",
-   "v": 4.84,
-   "ch": -0.9
+   "v": 4.88,
+   "ch": 0.74
   }
  ],
- "updated": "2026-12-16T13:01:35.192547+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-16T14:01:20.109614+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: 503, riprovo",
+  "AI ok con gemini-3.7-flash",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
-  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -27358,15 +27358,6 @@
    "lingua": "en",
    "title": "What love bombing really is | Ramani Durvasula",
    "time": "2026-12-02T17:14:19+00:00"
-  },
-  {
-   "id": "yw5hh0q5O4r4",
-   "vid": "w5hh0q5O4r4",
-   "creator": "The School of Life",
-   "cat": "psicologia",
-   "lingua": "en",
-   "title": "The Importance of Soft Toys",
-   "time": "2026-12-02T14:00:11+00:00"
   }
  ]
 }
