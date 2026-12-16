@@ -8466,13 +8466,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48662.7,
-   "ch": -1.21
+   "v": 48540.28,
+   "ch": -1.46
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5979.41,
-   "ch": -1.58
+   "v": 5966.57,
+   "ch": -1.79
   },
   {
    "n": "S&P 500",
@@ -8486,23 +8486,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0717,
-   "ch": -0.24
+   "v": 1.0725,
+   "ch": -0.17
   },
   {
    "n": "Oro $/oz",
-   "v": 3681.7,
-   "ch": -1.51
+   "v": 3685.5,
+   "ch": -1.41
   },
   {
    "n": "Petrolio Brent",
-   "v": 82.2,
-   "ch": -1.17
+   "v": 82.33,
+   "ch": -1.01
   },
   {
    "n": "Bitcoin $",
-   "v": 44144.47,
-   "ch": -0.2
+   "v": 44018.2,
+   "ch": -0.49
   },
   {
    "n": "T-Note 10a",
@@ -8510,19 +8510,19 @@
    "ch": -0.9
   }
  ],
- "updated": "2026-12-16T09:01:33.331573+00:00",
- "fonti_attive": 83,
+ "updated": "2026-12-16T10:01:28.144447+00:00",
+ "fonti_attive": 82,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-latest: 503, riprovo",
-  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "AI ok con gemini-3.7-flash"
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10078,114 +10078,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "scd7f429e07f3fe84",
-   "tipo": "idea",
-   "libro": "Principles",
-   "autore": "Ray Dalio",
-   "tema": "decisioni",
-   "rif": "Parte 2 - Principi di vita",
-   "titolo": "La gestione sistematica della divergenza di opinioni",
-   "testo": "Ray Dalio sostiene che la qualità di una decisione complessa migliora esponenzialmente quando si istituzionalizza il dissenso qualificato. Nelle organizzazioni tradizionali il conflitto viene evitato per quieto vivere o represso gerarchicamente, mentre nel modello di Bridgewater le persone più competenti e qualificate hanno il dovere morale di esprimere pubblicamente la propria opposizione alle strategie dominanti. La verità non è una prerogativa della carica ricoperta, ma il sottoprodotto di un confronto impietoso tra diverse prospettive analitiche.\n\nNella gestione di un family office o nella supervisione di grandi patrimoni, applicare questo principio significa strutturare momenti in cui i collaboratori junior o i consulenti esterni possono contestare apertamente le ipotesi di investimento del senior partner senza temere ritorsioni politiche. Se l'obiettivo condiviso è proteggere e far crescere il capitale nel lungo termine, l'accordo formale fondato sulla cortesia formale è il nemico giurato dell'accuratezza analitica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T02:01:15.527994+00:00"
-  },
-  {
-   "id": "sdaebd3ae985dfae6",
-   "tipo": "modello",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 4",
-   "titolo": "Il modello di protezione patrimoniale dell'investitore difensivo",
-   "testo": "Benjamin Graham codifica un modello di allocazione patrimoniale pensato specificamente per chi possiede capitali importanti e non intende dedicare la propria esistenza al trading quotidiano o all'analisi maniacale dei bilanci. Il modello si fonda su una divisione strutturale e costante del portafoglio tra obbligazioni governative di massima sicurezza e un paniere diversificato di azioni ordinarie acquistate esclusivamente a prezzi ragionevoli, evitando le mode speculative del momento.\n\nNella gestione moderna della ricchezza familiare, questo schema evita la trappola della ricerca ossidata del rendimento straordinario che espone a rischi asimmetrici rovinosi. Mantenere una flessibilità controllata tra asset liquidi e partecipazioni di valore consente di assorbire i momenti di panico dei mercati finanziari senza essere costretti a svendere i propri asset nei momenti di massima contrazione economica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T02:01:15.527994+00:00"
-  },
-  {
-   "id": "s728b429d4c9d7b7c",
-   "tipo": "citazione",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Parte 1",
-   "titolo": "L'investimento in se stessi ripaga ogni aspettativa",
-   "testo": "Questa celebre affermazione di Benjamin Franklin sintetizza l'idea radicale secondo cui ogni risorsa finanziaria o temporale impiegata per affinare le proprie competenze cognitive, relazionali o morali produce un rendimento composto imbattibile su qualsiasi strumento finanziario. A differenza delle attività materiali, il capitale intellettuale non subisce le fluttuazioni cicliche dei mercati e non può essere eroso da imprevisti geopolitici.\n\nApplicare oggi questo principio significa rifiutare l'idea che la formazione specialistica termini con il completamento degli studi accademici. Per un professionista o un imprenditore, destinare una quota fissa della propria agenda e del proprio budget all'apprendimento rigoroso e multidisciplinare rappresenta la polizza assicurativa più solida contro l'obsolescenza professionale e la perdita di competitività.",
-   "citazione": "Un investimento in conoscenza paga il migliore interesse.",
-   "passi": [],
-   "time": "2026-12-10T02:01:15.527994+00:00"
-  },
-  {
-   "id": "s7f19a811ffd4ddca",
-   "tipo": "bias",
-   "libro": "Pensieri lenti e veloci",
-   "autore": "Daniel Kahneman",
-   "tema": "psicologia",
-   "rif": "Capitolo 19",
-   "titolo": "Il bias di attribuzione retrospettiva nei mercati finanziari",
-   "testo": "Daniel Kahneman descrive la tendenza sistematica della mente umana a interpretare gli eventi passati come prevedibili e inevitabili una volta che l'esito è noto. Questo errore cognitivo porta gli investitori e i decisori aziendali a sopravvalutare le proprie capacità previsionali, scambiando un successo fortunato per il risultato inequivocabile di una strategia impeccabile o, simmetricamente, giudicando un manager incompetente solo perché un investimento calcolato è stato travolto da un cigno nero imprevedibile.\n\nNel contesto degli investimenti e della gestione patrimoniale, cadere in questo tranello significa ignorare il ruolo fondamentale della casualità e della fortuna. Per difendersi è necessario documentare per iscritto le motivazioni e le ipotesi quantitative alla base di ogni scelta prima che i risultati si manifestino, valutando la bontà del processo decisionale indipendentemente dall'esito economico contingente.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T02:01:15.527994+00:00"
-  },
-  {
-   "id": "s02bfc039f36652af",
-   "tipo": "domanda",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Stai proteggendo il tuo status o stai espandendo le tue competenze?",
-   "testo": "Le persone con mentalità fissa tendono a scegliere costantemente compiti e sfide alla loro portata per confermare la propria intelligenza agli occhi altrui, evitando accuratamente ogni situazione in cui potrebbero apparire impreparati o inadeguati. Di fronte a una nuova complessità tecnologica o a un mercato inesplorato, quale metrica stai utilizzando per misurare il tuo valore attuale?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T02:01:15.527994+00:00"
-  },
-  {
-   "id": "s9b3b9a128c8ad80e",
-   "tipo": "schema",
-   "libro": "Principles",
-   "autore": "Ray Dalio",
-   "tema": "decisioni",
-   "rif": "Parte 2 - Principi di lavoro",
-   "titolo": "Il processo decisionale basato sui credibility-weighted votes",
-   "testo": "Ray Dalio spiega che in un gruppo non tutti i pareri hanno lo stesso valore ponderato. Questo schema algoritmico serve a evitare sia l'egualitarismo paralizzante sia l'autoritarismo cieco, pesando le opinioni dei singoli in base alla loro comprovata competenza storica sull'argomento specifico.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Raccolta trasparente aperta delle opinioni e delle previs",
-     "d": ""
-    },
-    {
-     "t": "2. Valutazione documentata della credibilità passata dei sin",
-     "d": ""
-    },
-    {
-     "t": "3. Ponderazione algoritmica del voto che attribuisce maggior",
-     "d": ""
-    },
-    {
-     "t": "4. Esecuzione e verifica del risultato per aggiornare costan",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T02:01:15.527994+00:00"
-  },
-  {
-   "id": "s11353908277303b9",
-   "tipo": "idea",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Parte 2",
-   "titolo": "Il metodo sistematico per sradicare i difetti caratteriali",
-   "testo": "Benjamin Franklin descrive nel dettaglio il suo metodo rigoroso per eliminare metodicamente i difetti comportamentali e acquisire nuove virtù morali e professionali. Invece di tentare di cambiare tutto contemporaneamente con sforzi di volontà dispersivi, Franklin decise di concentrarsi su una singola virtù alla volta per un ciclo settimanale prestabilito, annotando meticolosamente ogni singola infrazione commessa su un apposito registro tascabile.\n\nQuesto approccio si applica con straordinaria efficacia anche alla gestione complessa del business e della leadership moderna. Quando un imprenditore o un executive vuole eliminare un vizio organizzativo o migliorare un aspetto critico della propria efficacia esecutiva, la frammentazione del percorso in micro-obiettivi monitorabili quotidianamente è l'unico modo per trasformare un proposito astratto in una nuova e stabile abitudine operativa.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T02:01:15.527994+00:00"
-  },
   {
    "id": "s90ac4ded2455f265",
    "tipo": "bias",
@@ -26134,6 +26026,131 @@
     }
    ],
    "time": "2026-12-16T09:01:33.331573+00:00"
+  },
+  {
+   "id": "s8d80729c65a85643",
+   "tipo": "idea",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 1",
+   "titolo": "La ricchezza vera è invisibile",
+   "testo": "Morgan Housel spiega che la nostra percezione della ricchezza è distorta perché tendiamo a giudicare l'affluenza finanziaria attraverso ciò che riusciamo a vedere: auto di lusso, orologi costosi, case imponenti e beni di consumo ostentati. Tuttavia, chi guida un'auto da centomila euro potrebbe semplicemente avere centomila euro in meno sul conto o, peggio, un debito enorme. La vera ricchezza è invece costituita da tutto ciò che non si vede: le attività finanziarie non ancora convertite in beni materiali, la liquidità accantonata, gli investimenti che lavorano in silenzio e, soprattutto, la riserva di valore che garantisce opzioni e tranquillità.\n\nNel contesto della gestione patrimoniale e delle famiglie imprenditoriali, questo principio ribalta la prospettiva sul successo finanziario. Accumulare beni visibili serve spesso solo a soddisfare il bisogno psicologico di approvazione sociale altrui, ma consuma il capitale reale che protegge dalle intemperie economiche. La pianificazione patrimoniale sofisticata punta esattamente all'opposto: massimizzare il patrimonio non convertito in spesa superflua, garantendo così la longevità dell'impresa familiare e la libertà di decidere del proprio tempo senza dipendere dalle fluttuazioni del credito o del mercato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T10:01:28.144447+00:00"
+  },
+  {
+   "id": "sb9b1b933b8c5cd8d",
+   "tipo": "schema",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 8",
+   "titolo": "Il protocollo di difesa contro l'euforia",
+   "testo": "Benjamin Graham delinea un metodo rigoroso per proteggere il capitale durante le fasi di esuberanza irrazionale dei mercati finanziari, evitando di farsi trascinare dall'entusiasmo collettivo verso valutazioni insostenibili.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Fissare regole rigide d'acquisto a prescindere dal trend ",
+     "d": ""
+    },
+    {
+     "t": "2. Rifiutare l'acquisto di titoli con multipli di utile ecce",
+     "d": ""
+    },
+    {
+     "t": "3. Mantenere una quota di liquidità strutturale per le corre",
+     "d": ""
+    },
+    {
+     "t": "4. Valutare le aziende solo in base ai dividendi e al valore",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T10:01:28.144447+00:00"
+  },
+  {
+   "id": "s011e0dffb8a0f3c4",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 19",
+   "titolo": "Il bias del risultato e la fallacia retrospettiva",
+   "testo": "Daniel Kahneman dimostra come la nostra mente tenda sistematicamente a valutare la qualità di una decisione passata esclusivamente in base al risultato finale che ha prodotto, anziché analizzare la correttezza del processo logico e dei dati disponibili nel momento in cui la scelta è stata compiuta. Se un'operazione finanziaria azzardata si conclude con un profitto straordinario, l'investitore tende a considerarsi un genio strategico, ignorando che stava correndo un rischio rovinoso che avrebbe potuto distruggere il capitale.\n\nNel governo dei patrimoni e nella direzione aziendale, questo errore cognitivo porta a premiare manager o consulenti che hanno semplicemente beneficiato di una congiuntura di mercato favorevole, scambiando la fortuna per competenza. Per difendersi da questo inganno, è indispensabile separare la valutazione degli esiti dalla valutazione dei processi decisionali, redigendo diari delle decisioni in cui si annotano le ragioni e le informazioni disponibili prima che il mercato emetta il suo verdetto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T10:01:28.144447+00:00"
+  },
+  {
+   "id": "s5bdc98f7025f3726",
+   "tipo": "modello",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 6",
+   "titolo": "Il modello di compressione del tempo nel valore",
+   "testo": "Alex Hormozi spiega che il valore percepito di un'offerta commerciale non dipende soltanto dal risultato finale promesso al cliente, ma soprattutto dall'intervallo temporale necessario per ottenerlo. A parità di beneficio, una soluzione immediata vale esponenzialmente più di una soluzione che richiede anni di attesa e sforzi prolungati. Il cliente non compra il servizio in sé, compra la scorciatoia temporale che lo separa dal proprio obiettivo desiderato.\n\nQuesto modello si applica con grande efficacia nella consulenza patrimoniale e nei servizi professionali di alto livello. Invece di vendere un percorso di pianificazione fiscale o di ristrutturazione aziendale lungo e faticoso, il professionista deve strutturare l'offerta in modo da consegnare i primi risultati concreti e tangibili nel minor tempo possibile, riducendo al minimo lo sforzo cognitivo e operativo richiesto al cliente. La velocità di percezione del ritorno sull'investimento azzera la resistenza al prezzo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T10:01:28.144447+00:00"
+  },
+  {
+   "id": "s486436ccd9723429",
+   "tipo": "domanda",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 7",
+   "titolo": "Stai accumulando per la tranquillità o per lo status?",
+   "testo": "Morgan Housel evidenzia come la maggior parte delle persone confonda il desiderio di accumulare denaro con il desiderio di ricevere ammirazione e rispetto dagli altri. Quando compri beni di lusso per mostrare il tuo successo, stai barattando la tua vera indipendenza in cambio dell'approvazione temporanea di persone che spesso non ti apprezzano davvero.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T10:01:28.144447+00:00"
+  },
+  {
+   "id": "s26f499d7ffb7fa41",
+   "tipo": "idea",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "Il metodo del piano settimanale per le virtù",
+   "testo": "Benjamin Franklin descrive il suo rigoroso sistema per il perfezionamento personale, basato non sulla pretesa di correggere tutti i difetti simultaneamente, ma sull'affrontare una virtù alla volta per un'intera settimana, ruotandole sistematicamente nel corso dell'anno. Concentrando l'attenzione su un unico obiettivo comportamentale per sette giorni, si evita la dispersione di energie e si costruiscono abitudini stabili che trasformano profondamente il carattere e l'efficacia professionale.\n\nNel contesto della leadership e della gestione d'impresa, questo approccio metodico supera la frustrazione dei buoni propositi annuali. Che si tratti di migliorare la puntualità nelle decisioni, la qualità dell'ascolto nei consigli di amministrazione o la disciplina nella gestione del rischio, applicare un focus circoscritto e misurabile permette di ottenere progressi cumulativi straordinari. La crescita personale e patrimoniale non deriva da gesti eroici episodici, ma da un sistema quotidiano di micro-miglioramenti controllati.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T10:01:28.144447+00:00"
+  },
+  {
+   "id": "s5c11c7777ff98d30",
+   "tipo": "schema",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 12",
+   "titolo": "Il framework di difesa contro la WYSIATI",
+   "testo": "Daniel Kahneman svela il funzionamento del meccanismo mentale che ci porta a trarre conclusioni definitive basandoci unicamente sulle informazioni immediatamente disponibili, ignorando tutto ciò che non vediamo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Riconoscere l'impulso a decidere subito con pochi dati",
+     "d": ""
+    },
+    {
+     "t": "2. Cercare attivamente le informazioni che smentiscono la no",
+     "d": ""
+    },
+    {
+     "t": "3. Moltiplicare le fonti e consultare pareri contrari qualif",
+     "d": ""
+    },
+    {
+     "t": "4. Sospendere il giudizio finché il quadro informativo non è",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T10:01:28.144447+00:00"
   }
  ],
  "shorts": [
