@@ -8465,13 +8465,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48428.77,
-   "ch": -1.68
+   "v": 48602.6,
+   "ch": -1.33
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5968.25,
-   "ch": -1.76
+   "v": 5985.36,
+   "ch": -1.48
   },
   {
    "n": "S&P 500",
@@ -8485,23 +8485,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0707,
-   "ch": -0.34
+   "v": 1.0709,
+   "ch": -0.32
   },
   {
    "n": "Oro $/oz",
-   "v": 3677.3,
-   "ch": -1.63
+   "v": 3678.9,
+   "ch": -1.58
   },
   {
    "n": "Petrolio Brent",
-   "v": 82.81,
-   "ch": -0.43
+   "v": 83.33,
+   "ch": 0.19
   },
   {
    "n": "Bitcoin $",
-   "v": 43995.58,
-   "ch": -0.54
+   "v": 43968.42,
+   "ch": -0.6
   },
   {
    "n": "T-Note 10a",
@@ -8509,19 +8509,19 @@
    "ch": -0.9
   }
  ],
- "updated": "2026-12-16T12:01:25.108049+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-16T13:01:35.192547+00:00",
+ "fonti_attive": 82,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8547,11 +8547,11 @@
    "time": "2026-12-16T11:00:20+00:00",
    "titolo": "I rischi della Federal Reserve sul mercato azionario",
    "orig": "The Fed Just Might Crash the Stock Market | Animal Spirits 495",
-   "idea": "Analisi dei rischi macroeconomici globali, delle narrative di mercato e dei trend di spesa per il 2027.",
-   "sunto": "Michael Batnick e Ben Carlson discutono approfonditamente le prospettive economiche e i rischi legati alle decisioni della Federal Reserve sui mercati azionari. Tra i temi trattati figurano le curve dei tassi invertite, l'inflazione, l'impatto degli investimenti nei data center e nell'intelligenza artificiale, oltre a dinamiche comportamentali come l'economia del rimpianto e il mercato delle scommesse sportive. Vengono inoltre esaminati casi di studio finanziari rilevanti, tra cui la gestione patrimoniale dei pensionati e lezioni dai grandi investitori.\n\nL'episodio offre una panoramica strategica orientata alla pianificazione patrimoniale a lungo termine, esaminando potenziali opportunità di acquisto in scenari di volatilità e l'evoluzione del contesto normativo e finanziario globale.",
-   "fonte_sunto": "descrizione",
+   "idea": "Analisi dei mercati: tassi della Fed, bolle azionarie, investimenti dei giovani e scommesse sportive.",
+   "sunto": "Nel podcast, Michael e Ben aprono discutendo delle grandi storie di mercato previste per il 2027, concentrandosi principalmente sui potenziali aumenti dei tassi di interesse da parte della Federal Reserve e sulla possibile inversione della curva dei rendimenti. Viene analizzato un grafico di Deutsche Bank che mostra come i mercati abbiano navigato attraverso vari eventi nel 2026, come tensioni geopolitiche, crisi del debito e l'ascesa dell'intelligenza artificiale. I conduttori dibattono sull'impatto dei tassi alti sull'economia e sui giganti tecnologici, con Ben che sostiene che la Fed possa rallentare l'economia se lo desidera, mentre Michael esprime scetticismo sull'effettivo impatto sui colossi della tecnologia che continuano a spendere massicciamente.\n\nLa discussione si sposta poi sulle aspettative dei banchieri di Wall Street, che prevedono un rally delle azioni statunitensi nel 2027, nonostante i tassi elevati e i timori di recessione. Viene esaminato un grafico di PIMCO che evidenzia come le aspettative sui tassi della Fed siano aumentate rispetto all'anno precedente, con il mercato che prezza ulteriori rialzi. Si parla anche del comportamento degli investitori retail, con dati di VandaTrack che mostrano come novembre 2026 sia stato il mese con le maggiori vendite nette da parte dei piccoli investitori dal 2017, in particolare su titoli come Nvidia e Anthropic, mentre i titoli difensivi e a dividendo come SCHD hanno registrato performance sorprendenti.\n\nUn altro tema centrale è l'aumento della ricchezza e del coinvolgimento dei giovani investitori, confrontato con l'ascesa delle scommesse sportive. Citando articoli del Financial Times e di Wall Street, i conduttori discutono di come i giovani adulti stiano investendo di più, ma allo stesso tempo stiano dirottando fondi verso il betting sportivo, superando gli investimenti tradizionali in alcune fasce demografiche. Vengono analizzati i dati di Kalshi e Polymarket, evidenziando come i mercati di predizione siano dominati dalle scommesse sportive e come ciò sollevi interrogativi sulla regolamentazione e sulla psicologia del rischio tra i giovani.\n\nInfine, la conversazione si conclude con riflessioni su figure iconiche come Warren Buffett e Carl Icahn, confrontando le loro performance e filosofie di investimento in un contesto di mercati in rapida evoluzione. Vengono esaminati i dati sulle valutazioni di settore e sui multipli P/E, evidenziando una convergenza tra titoli growth e value. La puntata si chiude con considerazioni sui film classici e sulla cultura pop, collegando le dinamiche di mercato",
+   "fonte_sunto": "video",
    "livello": "avanzato",
-   "video_try": 1
+   "video_try": 2
   },
   {
    "id": "c8330ad57e5dc558d",
