@@ -8465,63 +8465,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48250.32,
-   "ch": -0.89
+   "v": 48349.98,
+   "ch": -0.69
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5951.21,
-   "ch": -0.95
+   "v": 5950.64,
+   "ch": -0.96
   },
   {
    "n": "S&P 500",
-   "v": 6914.68,
-   "ch": 0.31
+   "v": 6907.52,
+   "ch": 0.2
   },
   {
    "n": "Nasdaq",
-   "v": 23284.61,
-   "ch": 0.77
+   "v": 23175.81,
+   "ch": 0.3
   },
   {
    "n": "EUR/USD",
-   "v": 1.0699,
-   "ch": -0.41
+   "v": 1.0687,
+   "ch": -0.52
   },
   {
    "n": "Oro $/oz",
-   "v": 3664.4,
-   "ch": -1.97
+   "v": 3649.2,
+   "ch": -2.38
   },
   {
    "n": "Petrolio Brent",
-   "v": 83.71,
-   "ch": 0.65
+   "v": 84.04,
+   "ch": 1.05
   },
   {
    "n": "Bitcoin $",
-   "v": 43198.66,
-   "ch": -2.34
+   "v": 42768.24,
+   "ch": -3.31
   },
   {
    "n": "T-Note 10a",
-   "v": 4.85,
-   "ch": 0.21
+   "v": 4.87,
+   "ch": 0.66
   }
  ],
- "updated": "2026-12-16T15:01:27.008052+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-16T15:55:12.364201+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10091,101 +10091,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s89428b7bc2fd6956",
-   "tipo": "schema",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 3",
-   "titolo": "Il processo decisionale del Quadrante II",
-   "testo": "Per spostare il focus dalle urgenze quotidiane alla vera creazione di valore strategico, Covey propone un framework operativo in quattro fasi. Questo schema serve a riprogrammare la gestione del tempo focalizzandosi su ciò che è importante ma non urgente.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Identificare i ruoli chiave nel lavoro e nella vita privata ",
-     "d": ""
-    },
-    {
-     "t": "Selezionare per ciascun ruolo non più di due o tre obiettivi",
-     "d": ""
-    },
-    {
-     "t": "Pianificare settimanalmente i blocchi di tempo dedicati escl",
-     "d": ""
-    },
-    {
-     "t": "Valutare a fine settimana i risultati ottenuti non in base a",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s34a331582523d3ad",
-   "tipo": "bias",
-   "libro": "Never Split the Difference",
-   "autore": "Chris Voss",
-   "tema": "negoziazione",
-   "rif": "Capitolo 3",
-   "titolo": "La fallacia della ricerca del punto medio",
-   "testo": "Spesso nelle trattative patrimoniali complesse si tende a cedere alla tentazione di dividere la differenza per chiudere rapidamente l'accordo. Voss dimostra che questa scorciatoia è un grave errore strategico, perché non tiene conto del valore reale in gioco e spesso premia la parte irragionevole che ha sparato la richiesta iniziale più alta.\n\nNel contesto della gestione di grandi patrimoni o di fusioni societarie, accettare un compromesso al ribasso significa spesso firmare un accordo insoddisfacente per entrambe le parti. Per difendersi da questo bias cognitivo, occorre rifiutare il tavolo del baratto e utilizzare domande calibrate per costringere la controparte a giustificare la propria posizione senza calare le braghe.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "se97bdeed8776ee99",
-   "tipo": "idea",
-   "libro": "Good to Great",
-   "autore": "Jim Collins",
-   "tema": "leadership",
-   "rif": "Capitolo 6",
-   "titolo": "Il paradosso della tecnologia come amplificatore",
-   "testo": "Le aziende che compiono il salto da buone a grandi non utilizzano mai la tecnologia come principale motore o causa della loro svolta. Collins osserva che le imprese eccellenti rifuggono dalle mode tecnologiche del momento e non inseguono la digitalizzazione fine a se stessa o l'innovazione compulsiva.\n\nInvece, quando individuano una tecnologia pionieristica coerente con il loro Concetto del Riccio, la utilizzano come un acceleratore formidabile per potenziare un volano già in movimento. Per un family office o una holding di investimento, questo significa non comprare software o asset fintech alla moda solo perché il mercato lo richiede, ma adottare strumenti digitali esclusivamente per scalare un vantaggio competitivo già collaudato e validato dal mercato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s64b0925a9bd343ff",
-   "tipo": "modello",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "La strategia di programmazione giornaliera del lavoro profondo",
-   "testo": "Newport spiega che i professionisti di successo non lasciano al caso la gestione della propria attenzione. Il modello bitorre o la routine giornaliera strutturata permettono di isolare blocchi temporali di almeno novanta minuti in cui ogni forma di distrazione viene eliminata per produrre output cognitivi ad altissimo valore aggiunto.\n\nNella gestione di portafogli complessi o nella stesura di mandati fiduciari, applicare questo modello significa bloccare la prima parte della mattinata senza aprire email o Bloomberg, dedicandosi unicamente all'analisi strategica dei rischi e delle opportunità. Questo sforzo prolungato e senza interruzioni permette di elaborare decisioni che i concorrenti distratti non riusciranno mai a formulare.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s2cf36065a5238fc0",
-   "tipo": "idea",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 16",
-   "titolo": "La stabilità dei mercati basata sulla finzione del credito",
-   "testo": "Harari evidenza come l'intera economia moderna non si fondi sulle risorse materiali realmente esistenti nei caveau, ma sulla finzione giuridica e collettiva del credito, ovvero sulla fiducia condivisa nella crescita futura del PIL e della ricchezza globale.\n\nQuesto principio spiega perché i sistemi finanziari complessi e i mercati dei capitali possano espandersi esponenzialmente finché la narrazione della fiducia rimane intatta. Per un investitore istituzionale o privato, comprendere che il valore degli asset poggia su miti condivisi significa saper leggere i cicli di mercato non solo attraverso i bilanci contabili, ma monitorando le mutazioni psicologiche e narrative della fiducia collettiva globale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s701bd6aa8a4d5a75",
-   "tipo": "modello",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 4",
-   "titolo": "Il conto corrente emozionale nelle relazioni professionali",
-   "testo": "Covey introduce la metafora del conto corrente emozionale per descrivere la qualità della fiducia accumulata nei rapporti interpersonali. Ogni interazione, promessa mantenuta o sgarbo costituisce un versamento o un prelievo che determina la solidità di un legame negoziale o societario.\n\nApplicare questo modello nella governance di un'impresa familiare o nella gestione di clienti HNW (High Net Worth) significa comprendere che la risoluzione dei conflitti non dipende da tecniche oratorie, ma dalla riserva di fiducia accumulata nel tempo attraverso piccoli gesti coerenti. Quando il conto è in rosso, anche la proposta più logica verrà percepita come una minaccia e respinta dalla controparte.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
   {
    "id": "s2fb6363e3a7ffd38",
    "tipo": "schema",
@@ -26168,9 +26073,113 @@
     }
    ],
    "time": "2026-12-16T12:01:25.108049+00:00"
+  },
+  {
+   "id": "s8d584e8b2666325e",
+   "tipo": "schema",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Abitudine 3",
+   "titolo": "Il protocollo di gestione delle priorità",
+   "testo": "Covey spiega che la chiave per una leadership personale efficace non è fare più cose in meno tempo, ma concentrarsi esclusivamente su ciò che genera valore reale a lungo termine, evitando le urgenze ingannevoli degli altri.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Valutazione critica della mansione attuale e delle richieste",
+     "d": ""
+    },
+    {
+     "t": "Pianificazione preventiva e rigida delle attività del Quadra",
+     "d": ""
+    },
+    {
+     "t": "Eliminazione o drastica riduzione delle urgenze altrui che n",
+     "d": ""
+    },
+    {
+     "t": "Misurazione costante dei risultati ottenuti rispetto agli ob",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T15:55:12.364201+00:00"
+  },
+  {
+   "id": "s8e166648268ec605",
+   "tipo": "idea",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Abitudine 4",
+   "titolo": "La banca del capitale emotivo",
+   "testo": "Il concetto centrale si basa sull'idea che ogni relazione umana possieda un conto corrente invisibile, dove i depositi sono costituiti da atti di cortesia, ascolto sincero, mantenimento delle promesse e comprensione profonda, mentre i prelievi derivano da arroganza, tradimenti della fiducia e disattenzione. Un saldo positivo elevato permette di superare malintesi e comunicazioni imperfette senza compromettere il legame fondamentale.\n\nNella gestione di un family office o nella conduzione di trattative complesse con clienti facoltosi, accumulare capitale emotivo attraverso piccoli gesti coerenti e costanti crea una riserva di tolleranza e lealtà che si rivela decisiva durante le crisi finanziarie o nei momenti di forte tensione decisionale, trasformando un rapporto contrattuale in una partnership solida.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T15:55:12.364201+00:00"
+  },
+  {
+   "id": "sa1a8973c16bd39da",
+   "tipo": "idea",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Saggio sulla fiducia",
+   "titolo": "La spontaneità del genio contro il calcolo",
+   "testo": "L'autore sostiene che il vero valore di un individuo risiede nella sua intuizione spontanea e originaria, la quale viene spesso soffocata da anni di educazione mimetica e dalla ricerca ossessionata di una coerenza formale con il proprio passato. Quando un uomo esprime il suo pensiero autentico senza preoccuparsi di compiacere gli ascoltatori, genera un impatto trasformativo profondo.\n\nPer un professionista senior, questo significa smettere di replicare strategie standard solo perché hanno funzionato in passato per altri, accettando il rischio intellettuale di proporre soluzioni innovative e sartoriali basate sulla propria lettura diretta della realtà economica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T15:55:12.364201+00:00"
+  },
+  {
+   "id": "s7aa88e10838f2944",
+   "tipo": "modello",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 4",
+   "titolo": "Il principio del contributo orientato ai risultati",
+   "testo": "Drucker sposta l'attenzione del manager dalle attività operative, dalle procedure interne e dalle specializzazioni tecniche verso il contributo effettivo che egli deve fornire ai risultati complessivi dell'organizzazione. Il professionista efficace si chiede costantemente quale impatto reale stia generando all'esterno del proprio dipartimento.\n\nApplicare questo modello nella gestione di un patrimonio o di una struttura aziendale significa ridefinire le priorità dei collaboratori non in base alle mansioni svolte ma in base al valore aggiunto misurabile che producono per i clienti finali, eliminando le attività burocratiche prive di ritorno strategico.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T15:55:12.364201+00:00"
+  },
+  {
+   "id": "s93edb413b9111f28",
+   "tipo": "bias",
+   "libro": "L'arte di pensare chiaramente",
+   "autore": "Rolf Dobelli",
+   "tema": "decisioni",
+   "rif": "Capitolo 6",
+   "titolo": "La fallacia dei costi irrecuperabili",
+   "testo": "Dobelli analizza la tendenza irrazionale a continuare a investire tempo, denaro o energie in un progetto fallimentare unicamente perché vi abbiamo già dedicato molte risorse in passato, ignorando che i costi passati non possono più essere recuperati e non devono influenzare le decisioni future.\n\nQuesto errore cognitivo colpisce frequentemente gli investitori e i decisori aziendali che mantengono posizioni in perdita o portano avanti iniziative decotte per orgoglio o per paura di ammettere l'errore. Riconoscere il bias permette di tagliare rapidamente i rami secchi e riallocare il capitale dove può rendere davvero.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T15:55:12.364201+00:00"
+  },
+  {
+   "id": "s04134591dbdb3398",
+   "tipo": "bias",
+   "libro": "L'arte di pensare chiaramente",
+   "autore": "Rolf Dobelli",
+   "tema": "decisioni",
+   "rif": "Capitolo 32",
+   "titolo": "L'illusione di controllo nei mercati finanziari",
+   "testo": "Il bias descrive la forte inclinazione umana a credere di poter influenzare o prevedere eventi che, in realtà, dipendono interamente dal caso o da dinamiche esterne incontrollabili, portando a un eccesso di sicurezza nelle proprie previsioni a breve termine.\n\nNel settore degli investimenti e della gestione dei grandi patrimoni, questo errore spinge a sovra-analizzare i dati macroeconomici e a effettuare operazioni troppo frequenti. Difendersi significa costruire portafogli robusti basati sulla diversificazione e sulla gestione del rischio anziché sulla presunzione di indovinare i movimenti futuri del mercato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T15:55:12.364201+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yIcSRcrpvvDs",
+   "vid": "IcSRcrpvvDs",
+   "creator": "The Bull (Riccardo Spada)",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Non farti rubare il tempo in questo modo",
+   "time": "2026-12-16T15:06:10+00:00"
+  },
   {
    "id": "yUeBUkDmgCns",
    "vid": "UeBUkDmgCns",
