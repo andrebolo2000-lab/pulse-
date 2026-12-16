@@ -8466,63 +8466,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48355.56,
-   "ch": -0.68
+   "v": 48261.02,
+   "ch": -0.87
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 5953.57,
-   "ch": -0.91
+   "v": 5948.72,
+   "ch": -0.99
   },
   {
    "n": "S&P 500",
-   "v": 6900.76,
-   "ch": 0.11
+   "v": 6935.51,
+   "ch": 0.61
   },
   {
    "n": "Nasdaq",
-   "v": 23112.26,
-   "ch": 0.03
+   "v": 23244.63,
+   "ch": 0.6
   },
   {
    "n": "EUR/USD",
-   "v": 1.0694,
-   "ch": -0.46
+   "v": 1.0681,
+   "ch": -0.58
   },
   {
    "n": "Oro $/oz",
-   "v": 3641.7,
-   "ch": -2.58
+   "v": 3644.6,
+   "ch": -2.5
   },
   {
    "n": "Petrolio Brent",
-   "v": 83.96,
-   "ch": 0.95
+   "v": 84.29,
+   "ch": 1.35
   },
   {
    "n": "Bitcoin $",
-   "v": 42800.86,
-   "ch": -3.24
+   "v": 42889.05,
+   "ch": -3.04
   },
   {
    "n": "T-Note 10a",
-   "v": 4.87,
-   "ch": 0.7
+   "v": 4.88,
+   "ch": 0.87
   }
  ],
- "updated": "2026-12-16T16:01:19.002682+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-16T17:01:40.136545+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
-  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8534,6 +8534,46 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c748a1129b5d21161",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "Paolo Coletti",
+   "lingua": "it",
+   "url": "https://www.youtube.com/watch?v=UYwzaF8EtTk",
+   "vid": "UYwzaF8EtTk",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/UYwzaF8EtTk/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-16T16:00:23+00:00",
+   "titolo": "Fondi pensione: novita 2026 e proposte 2027",
+   "orig": "Ultima chiamata per il fondo pensione, novità 2026 e proposte 2027",
+   "idea": "Analisi dei fondi pensione e delle novità normative per il 2026 e 2027 in Italia.",
+   "sunto": "Il relatore Paolo Coletti esamina i fondi pensione, spiegandone il funzionamento e i vantaggi fiscali per risparmiare sulle tasse, specialmente in vista delle scadenze di dicembre. Viene illustrato come i contributi versati al fondo pensione siano deducibili fino a 5.300 euro all'anno e come tali versamenti permettano di ridurre l'imponibile IRPEF, con un impatto variabile a seconda dello scaglione di reddito e delle detrazioni applicabili. Vengono analizzati i diversi casi in cui l'adesione a un fondo pensione conviene o meno, evidenziando che per gli incapienti o per chi ha redditi molto bassi o spese elevate, il beneficio fiscale potrebbe essere nullo o ridotto.\n\nColetti spiega i due modi principali per versare i soldi nel fondo pensione: tramite il datore di lavoro, con prelievo diretto sullo stipendio, o tramite versamenti volontari, ad esempio a dicembre. Vengono analizzati i vantaggi specifici dei fondi negoziali, dove il datore di lavoro versa un contributo aggiuntivo gratuito e il TFR viene investito con un regime fiscale favorevole. Vengono inoltre fornite simulazioni numeriche basate su un reddito complessivo di circa 51.000 euro, mostrando l'effetto dei versamenti sulla determinazione dell'imposta netta e del reddito imponibile.\n\nVengono approfonditi i requisiti e le modalità di uscita dai fondi pensione, smentendo la falsa credenza che i soldi siano bloccati fino a 70 anni. Si spiegano le opzioni per la disoccupazione, il cambio di comparto, il trasferimento tra fondi e le regole per la portabilità del contributo datoriale, evidenziando le differenze tra fondi negoziali e fondi aperti.\n\nInfine, Coletti affronta le novità e le proposte normative per il 2026 e il 2027, come l'adesione automatica per i neolavoratori e la portabilità del contributo del datore di lavoro. Vengono dati consigli pratici su quando effettuare i versamenti, suggerendo di pianificarli entro i primi giorni di dicembre per evitare problemi tecnici con i bonifici di fine anno.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
+  {
+   "id": "c30859c0f6077f2b5",
+   "cat": "crescita",
+   "kind": "video",
+   "creator": "TED",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=4uED8_Grp3I",
+   "vid": "4uED8_Grp3I",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/4uED8_Grp3I/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-16T16:00:09+00:00",
+   "titolo": "Il boom dell'energia pulita in Texas spiegato da Barry Smitherman",
+   "orig": "The Clean Energy Juggernaut You Didn’t Know About | Barry Smitherman | TED",
+   "idea": "Il Texas dimostra che un sistema energetico basato su rinnovabili e abbondanza può sostenere una crescita record.",
+   "sunto": "Nel 2023, la rete elettrica del Texas ha affrontato picchi di domanda senza precedenti, raggiungendo 86 gigawatt e sfiorando la crisi energetica. Nonostante le ondate di calore estreme e l'aumento della domanda del 50% dal 2011, la rete ha retto grazie all'integrazione massiccia di solare, eolico e accumulo a batteria.\n\nIl relatore Barry Smitherman smonta l'idea che il Texas sia solo petrolio e gas. Se fosse una nazione indipendente, sarebbe al quarto posto mondiale nella produzione di combustibili fossili, ma oggi vanta ben 83 gigawatt di capacità eolica e solare, superando qualsiasi altro stato USA. In particolare, il 22 luglio 2023 il solare ha immesso quasi 30 gigawatt nella rete, mentre lo stoccaggio a batteria ha contribuito con 12 gigawatt durante le ore critiche.\n\nSmitherman analizza i tre fattori del successo texano: la vastità e la varietà geografica del territorio, un mercato elettrico estremamente competitivo e una pianificazione lungimirante della trasmissione. Il piano CREZ, avviato tra il 2005 e il 2005 con un investimento di 7 miliardi di dollari per 3.600 miglia di linee a 345 kV, ha permesso di trasportare l'energia eolica e solare dalle zone di produzione ai centri di consumo.\n\nIl modello texano dimostra che la transizione energetica non richiede austerità o tribalismo tra fonti, ma un approccio basato sull'abbondanza. La competizione di mercato spinge gli operatori a sfruttare le fonti più economiche e a zero emissioni, premiando l'efficienza e la flessibilità.\n\nIn conclusione, Smitherman invita a superare le divisioni ideologiche tra rinnovabili e fossili, puntando sull'innovazione e sulla costruzione di infrastrutture di trasmissione adeguate. L'esperienza del Texas prova che è possibile coniugare crescita economica, sicurezza energetica e rispetto per l'ambiente attraverso una visione coraggiosa e orientata al futuro.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c31b6881e5206844d",
    "cat": "finanza",
@@ -26172,6 +26212,33 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yuEretY2MGY8",
+   "vid": "uEretY2MGY8",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Perché il PANE è sempre più COSTOSO?",
+   "time": "2026-12-16T16:59:17+00:00"
+  },
+  {
+   "id": "yFUSg3u8T-Nc",
+   "vid": "FUSg3u8T-Nc",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Combo fiscale letale: lavoretto da dipendente e partita iva forfetaria",
+   "time": "2026-12-16T16:30:03+00:00"
+  },
+  {
+   "id": "ygbhJu0QK1ZE",
+   "vid": "gbhJu0QK1ZE",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "Look at your best attempts and figure out what made them different.",
+   "time": "2026-12-16T16:24:53+00:00"
+  },
   {
    "id": "yIcSRcrpvvDs",
    "vid": "IcSRcrpvvDs",
