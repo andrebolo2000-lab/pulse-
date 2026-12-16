@@ -8476,23 +8476,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0745,
-   "ch": 0.02
+   "v": 1.0738,
+   "ch": -0.05
   },
   {
    "n": "Oro $/oz",
-   "v": 3700.6,
-   "ch": -1.0
+   "v": 3695.4,
+   "ch": -1.14
   },
   {
    "n": "Petrolio Brent",
-   "v": 82.31,
-   "ch": -1.03
+   "v": 82.38,
+   "ch": -0.95
   },
   {
    "n": "Bitcoin $",
-   "v": 44159.61,
-   "ch": -0.17
+   "v": 44399.78,
+   "ch": 0.37
   },
   {
    "n": "T-Note 10a",
@@ -8500,17 +8500,19 @@
    "ch": -0.9
   }
  ],
- "updated": "2026-12-16T07:01:22.475748+00:00",
- "fonti_attive": 77,
+ "updated": "2026-12-16T08:01:35.502055+00:00",
+ "fonti_attive": 82,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 1318 (char 1317))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1117))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 1001 (char 1000))",
+  "gemini-3.8-flash: 503, riprovo",
+  "AI ok con gemini-3.8-flash",
+  "AI ok con gemini-3.8-flash"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10066,144 +10068,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sc9b05b87d379e75b",
-   "tipo": "bias",
-   "libro": "Essenzialismo",
-   "autore": "Greg McKeown",
-   "tema": "crescita",
-   "rif": "Capitolo 16",
-   "titolo": "La fallacia dei costi irrecuperabili nel portafoglio progetti",
-   "testo": "Greg McKeown analizza come i professionisti di alto livello cadano spesso nella trappola di continuare a investire tempo, capitale e risorse in iniziative, partnership o progetti solo perché vi hanno già dedicato molto in passato. Questo bias cognitivo impedisce di accettare la perdita iniziale per liberare risorse vitali verso opportunità a rendimento asimmetrico superiore.\n\nPer difendersi da questo errore di valutazione, l'essenzialista adotta una regola ferrea: azzerare mentalmente il pregresso. Di fronte a qualsiasi impegno in corso, ci si chiede se lo si sceglierebbe oggi da zero. Se la risposta è negativa, scatta immediatamente il disimpegno strategico, indipendentemente da quanto è stato speso fino al giorno prima.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T01:01:10.860397+00:00"
-  },
-  {
-   "id": "s3c6187acef122a4f",
-   "tipo": "modello",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 3",
-   "titolo": "Il modello alchemico del valore percepito nei servizi",
-   "testo": "Rory Sutherland dimostra che il valore di un servizio non risiede unicamente nella sua utilità funzionale, ma nella componente psicologica e simbolica che lo accompagna. Nei servizi finanziari di alto livello, per esempio, la percezione della sicurezza e dell'esclusività conta spesso più dei decimali di rendimento tecnico.\n\nPer applicare questo modello alla gestione di un family office, bisogna smettere di competere solo sui dati numerici e iniziare a curare i segnali di status, i tempi di risposta e la qualità dell'esperienza estetica e relazionale. Il cliente non compra solo la competenza tecnica, che dà per scontata, ma la tranquillità mentale e il prestigio che il brand riesce a trasferirgli attraverso ogni interazione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T01:01:10.860397+00:00"
-  },
-  {
-   "id": "s40bdb99e2747e959",
-   "tipo": "idea",
-   "libro": "$100M Offers",
-   "autore": "Alex Hormozi",
-   "tema": "marketing",
-   "rif": "Capitolo 7",
-   "titolo": "Il principio del naming e dell'etichettatura dell'offerta",
-   "testo": "Alex Hormozi spiega che il modo in cui si battezza un'offerta commerciale ne modifica radicalmente il valore percepito agli occhi del cliente. Invece di descrivere la propria attività con termini generici come consulenza o gestione patrimoniale, occorre creare un nome proprietario che includa il meccanismo unico, il target specifico e il risultato garantito.\n\nNel settore dei grandi patrimoni, presentare un servizio come 'analisi di portafoglio' suscita resistenza e confronto sui prezzi. Etichettarlo invece come 'Protocollo di Protezione Dinamica del Patrimonio Familiare' sposta immediatamente la conversazione dal costo all'esclusività e alla specificità della soluzione, giustificando compensi di livello nettamente superiore.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T01:01:10.860397+00:00"
-  },
-  {
-   "id": "s0735fd5ec27fff7f",
-   "tipo": "schema",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 12",
-   "titolo": "La strategia di contenimento del fronte multiplo",
-   "testo": "Robert Greene evidenzia come in situazioni di forte competizione il pericolo maggiore derivi dal disperdere le energie su troppi fronti contemporaneamente. Questo schema operativo serve a riorganizzare le priorità strategiche quando si è sotto attacco su più direzioni.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Mappa tutti i fronti aperti individuando quello che minaccia",
-     "d": ""
-    },
-    {
-     "t": "Crea una linea difensiva stabile e a basso dispendio energet",
-     "d": ""
-    },
-    {
-     "t": "Concentra tutte le risorse d'elite e il capitale disponibile",
-     "d": ""
-    },
-    {
-     "t": "Riconquista la libertà di movimento e riposiziona le forze p",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T01:01:10.860397+00:00"
-  },
-  {
-   "id": "sf21cd272645c5f36",
-   "tipo": "domanda",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Chi vuoi diventare tra cinque anni con i tuoi sistemi attuali?",
-   "testo": "Questa domanda nasce dal modello dell'identità di James Clear, secondo cui le abitudini durature non derivano dal concentrarsi su ciò che si vuole ottenere, ma sulla persona che si desidera diventare. I tuoi comportamenti attuali sono la prova coerente dell'identità che stai costruendo, che ti piaccia o no.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T01:01:10.860397+00:00"
-  },
-  {
-   "id": "s8b9c50706881330c",
-   "tipo": "idea",
-   "libro": "Essenzialismo",
-   "autore": "Greg McKeown",
-   "tema": "crescita",
-   "rif": "Capitolo 12",
-   "titolo": "La forza dirompente del potere del no strategico",
-   "testo": "Greg McKeown sostiene che la capacità di dire di no con eleganza ma senza esitazioni sia il filtro fondamentale che separa i professionisti di successo straordinario da quelli semplicemente sovraccarichi di impegni. Ogni volta che diciamo sì a una richiesta marginale, stiamo dicendo no alla nostra priorità principale, sacrificando il tempo e l'energia necessari per eccellere.\n\nNella gestione di un family office o nella guida di una struttura complessa, saper declinare incontri, partnership o richieste fuori perimetro protegge il capitale di attenzione. Il vero professionista non cerca l'approvazione immediata di tutti gli interlocutori, ma il rispetto a lungo termine basato sui risultati ottenuti grazie a un focus rigoroso.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T01:01:10.860397+00:00"
-  },
-  {
-   "id": "s0176fe53128e814c",
-   "tipo": "bias",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 5",
-   "titolo": "Il pregiudizio della linearità nei piani strategici",
-   "testo": "Rory Sutherland mette in guardia contro l'errore di affidarsi esclusivamente a modelli previsionali lineari e perfettamente razionali quando si affrontano mercati complessi o comportamenti umani imprevedibili. La mente umana tende a credere che a un grande investimento debba corrispondere un grande cambiamento visibile, ignorando i punti di non linearità e i fattori psicologici.\n\nPer evitare questo errore nelle decisioni di investimento o nella pianificazione strategica aziendale, bisogna accettare che il ritorno psicologico e il valore di un brand seguano dinamiche di soglia e paradossi. Spesso una piccola modifica apparentemente irrilevante nella percezione genera un impatto esponenziale, mentre raddoppiare gli sforzi logici produce solo costi crescenti senza alcun beneficio reale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T01:01:10.860397+00:00"
-  },
-  {
-   "id": "s95fda12238886df9",
-   "tipo": "schema",
-   "libro": "Il manager efficace",
-   "autore": "Peter Drucker",
-   "tema": "leadership",
-   "rif": "Capitolo 7",
-   "titolo": "Il protocollo di gestione della riunione efficace",
-   "testo": "Peter Drucker spiega che le riunioni sono per loro natura una calamita per il tempo sprecato. O si lavora o si fa una riunione, le due cose non possono coesistere. Ecco il protocollo operativo per trasformare ogni incontro da perdita di tempo a momento decisionale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Definizione dell'obiettivo unico e vincolante prima di co",
-     "d": ""
-    },
-    {
-     "t": "2. Eliminazione di ogni informazione puramente descrittiva, ",
-     "d": ""
-    },
-    {
-     "t": "3. Focalizzazione esclusiva sui contributi da generare e sul",
-     "d": ""
-    },
-    {
-     "t": "4. Chiusura tassativa con l'assegnazione nominale di respons",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T02:01:15.527994+00:00"
-  },
   {
    "id": "sfe602c21a4769432",
    "tipo": "idea",
@@ -26122,9 +25986,164 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-16T07:01:22.475748+00:00"
+  },
+  {
+   "id": "sa71f3c0751c8c4b7",
+   "tipo": "modello",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Il modello del rendimento composto nelle relazioni e nella reputazione",
+   "testo": "Naval spiega che quasi tutti i grandi ritorni nella vita derivano dall'interesse composto: non solo negli investimenti finanziari, ma soprattutto nelle relazioni, nella fiducia e nella reputazione. Nel lungo periodo, lavorare per decenni con le medesime persone ad alta integrità crea una leva implicita dove la frizione negoziale si azzera e le opportunità migliori arrivano senza attrito.\n\nNel wealth management o nel private equity, questo significa rifiutare mandati o partnership con controparti discutibili anche a fronte di commissioni immediate generose. Chi massimizza il profitto transazionale distrugge l'effetto valanga della reputazione: l'integrità inflessibile è un asset a crescita esponenziale che i concorrenti opportunisti non possono replicare.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T08:01:35.502055+00:00"
+  },
+  {
+   "id": "sdf09e4e67f77c376",
+   "tipo": "domanda",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Rifiuteresti questo affare se non potessi lavorarci per dieci anni?",
+   "testo": "Naval applica una regola binaria per azzerare il sovraccarico decisionale: se non vedi te stesso collaborare con una persona o investire su un progetto per i prossimi dieci anni, allora la risposta per domani mattina è no. Nei mandati strategici, quanti impegni assumi per inerzia, compromettendo il tuo orizzonte più profondo?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T08:01:35.502055+00:00"
+  },
+  {
+   "id": "s8a632d8cddb1767f",
+   "tipo": "schema",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Regola 4",
+   "titolo": "Il protocollo per lo svuotamento programmato della superficialità",
+   "testo": "Newport propone di quantificare e limitare rigidamente il lavoro superficiale per difendere il capitale cognitivo. Ecco come impostare una barriera operativa contro le attività a basso valore aggiunto che frammentano le giornate dei decisori.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Audit del coefficiente cognitivo per attività occupata e rip",
+     "d": ""
+    },
+    {
+     "t": "Audit del coefficiente cognitivo della mansione ordinaria sv",
+     "d": ""
+    },
+    {
+     "t": "Fissazione del tetto massimo di ore dedicate alla superficia",
+     "d": ""
+    },
+    {
+     "t": "Pianificazione a blocchi chiusi nel calendario settimanale. ",
+     "d": ""
+    },
+    {
+     "t": "Spegnimento graduale delle comunicazioni asincrone senza fil",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T08:01:35.502055+00:00"
+  },
+  {
+   "id": "s95c5e8d91e10eb0d",
+   "tipo": "idea",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Introduzione",
+   "titolo": "L'ipotesi artigianale contro la tirannia della metrica visibile",
+   "testo": "Newport evidenzia una distorsione fondamentale dell'economia della conoscenza: in assenza di indicatori chiari sulla produttività del singolo, i professionisti ripiegano su una metrica visiva industriale, mostrando occupazione costante tramite risposte immediate e presenza digitale. La profondità intellettuale richiede invece lunghi intervalli di riflessione silenziosa che all'apparenza sembrano inattività.\n\nPer chi governa asset allocation complesse o partecipazioni industriali, confondere la reattività frenetica con l'efficacia strategica è rovinoso. Una decisione di portafoglio eccellente maturata dopo giorni di studio produce milioni di valore aggiunto; rispondere a cento messaggi al giorno regala un'illusione di efficienza, ma intacca la lucidità critica e produce solo rumore operativo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T08:01:35.502055+00:00"
+  },
+  {
+   "id": "sa96339924ee71dfb",
+   "tipo": "idea",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera agli azionisti del 1983",
+   "titolo": "La distinzione tra capitale investito e capitale contabile",
+   "testo": "Nelle sue lettere, Buffett chiarisce come l'utile contabile e il rendimento sul patrimonio netto (ROE) possano ingannare gravemente se non depurati dall'indebitamento e da manovre di bilancio. La vera grandezza economica di un'impresa risiede nella capacità di generare flussi di cassa liberi crescenti richiedendo pochissimo capitale incrementale reinvestito per sostenere tale espansione, come dimostrato dalla redditività storica di See's Candies.\n\nNell'analisi di un'acquisizione societaria o di un private investment, non bisogna inseguire aziende che crescono solo divorando liquidità per comprare nuovi impianti o magazzino. La stella polare di un allocatore è individuare modelli con un forte fossato difensivo, capaci di aumentare i prezzi senza perdere volumi e di distribuire la quasi totalità della cassa prodotta agli azionisti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T08:01:35.502055+00:00"
+  },
+  {
+   "id": "s63eb1bed5dfce637",
+   "tipo": "schema",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Appendice criteri di acquisizione",
+   "titolo": "Il filtro di acquisizione proprietario di Berkshire Hathaway",
+   "testo": "Nelle appendici delle sue celebri lettere, Buffett elenca i criteri immutabili per l'acquisizione diretta di partecipazioni di controllo. Un processo rigoroso per evitare lunghe due diligence infruttuose e proteggere il portafoglio.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Redditività dimostrata e continuativa nel tempo. L'azienda d",
+     "d": ""
+    },
+    {
+     "t": "Rendimenti elevati sul capitale con debito nullo o limitato.",
+     "d": ""
+    },
+    {
+     "t": "Presenza di un management di comprovata eccellenza. Verifica",
+     "d": ""
+    },
+    {
+     "t": "Semplicità assoluta del modello di business. Il business dev",
+     "d": ""
+    },
+    {
+     "t": "Definizione immediata di un prezzo trasparente. Conduzione d",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T08:01:35.502055+00:00"
+  },
+  {
+   "id": "s871b6801eb558497",
+   "tipo": "modello",
+   "libro": "The Great Mental Models",
+   "autore": "Shane Parrish",
+   "tema": "decisioni",
+   "rif": "Volume 2, Sistemi",
+   "titolo": "Il modello del collo di bottiglia e la teoria dei vincoli",
+   "testo": "Shane Parrish descrive come in qualsiasi sistema complesso la capacità complessiva di generare output sia rigorosamente limitata da un singolo punto di strozzatura, il collo di bottiglia. Qualsiasi ottimizzazione o investimento di risorse effettuato al di fuori del vincolo principale non incrementa la produttività del sistema, ma genera solo accumulo di lavoro incompiuto, frizione e costi occulti.\n\nNel governo di una holding o di un family office, prima di lanciare nuove iniziative o assumere analisti, è indispensabile mappare il vincolo critico del processo decisionale. Se la strozzatura è la firma finale dell'imprenditore o la lentezza della compliance tributaria, potenziare l'origination delle opportunità non farà che generare dossier non esaminati e inutile paralisi operativa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T08:01:35.502055+00:00"
+  },
+  {
+   "id": "s927ae8c9e00f1c03",
+   "tipo": "bias",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Discorso sulla psicologia del giudizio u",
+   "titolo": "La distorsione da associazione condizionata e simpatia",
+   "testo": "Munger illustra come la mente umana tenda ad attribuire valore e credibilità a proposte, investimenti o persone semplicemente perché associati a contesti prestigiosi, celebrità o individui per cui si prova empatia spontanea. Questo riflesso pavloviano, ampiamente sfruttato dal marketing e dall'investment banking, disattiva il vaglio critico razionale e fa scambiare l'eleganza formale con la robustezza dei fondamentali.\n\nPer proteggere un patrimonio da collocamenti tossici o club deal velleitari, occorre separare nettamente l'apprezzamento per l'intermediario dalla validità economica dell'operazione. Una regola aurea consiste nel far analizzare i dati numerici e contrattuali da un revisore terzo o da un comitato indipendente tenuto all'oscuro dell'identità dei promotori e del loro blasone sociale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T08:01:35.502055+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "ydbDijbumEGU",
+   "vid": "dbDijbumEGU",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Educati e Finanziati copertina rigida o morbida?",
+   "time": "2026-12-16T06:30:05+00:00"
+  },
   {
    "id": "yk-5F-icuJ6k",
    "vid": "k-5F-icuJ6k",
