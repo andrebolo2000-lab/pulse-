@@ -8463,32 +8463,32 @@
   {
    "n": "S&P 500",
    "v": 6893.46,
-   "ch": -1.3
+   "ch": -2.44
   },
   {
    "n": "Nasdaq",
    "v": 23106.43,
-   "ch": -0.87
+   "ch": -2.04
   },
   {
    "n": "EUR/USD",
-   "v": 1.0746,
-   "ch": 0.03
+   "v": 1.0745,
+   "ch": 0.02
   },
   {
    "n": "Oro $/oz",
-   "v": 3711.0,
-   "ch": -0.72
-  },
-  {
-   "n": "Petrolio Brent",
-   "v": 82.54,
+   "v": 3709.6,
    "ch": -0.76
   },
   {
+   "n": "Petrolio Brent",
+   "v": 82.39,
+   "ch": -2.82
+  },
+  {
    "n": "Bitcoin $",
-   "v": 45049.07,
-   "ch": -1.42
+   "v": 45059.0,
+   "ch": -1.4
   },
   {
    "n": "T-Note 10a",
@@ -8496,15 +8496,16 @@
    "ch": -0.41
   }
  ],
- "updated": "2026-12-16T04:01:30.206755+00:00",
- "fonti_attive": 81,
+ "updated": "2026-12-16T05:01:20.949475+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1458))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1303))",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
@@ -10063,226 +10064,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s5b5eee62c2cd0b88",
-   "tipo": "domanda",
-   "libro": "La psicologia dei soldi",
-   "autore": "Morgan Housel",
-   "tema": "investimenti",
-   "rif": "Capitolo 3",
-   "titolo": "Dove si sposta il tuo traguardo finanziario?",
-   "testo": "Housel dimostra come il pericolo più insidioso nella gestione della ricchezza sia il traguardo che si sposta continuamente in avanti. Chi confronta i propri risultati con quelli altrui rischia di compromettere capitali sicuri e reputazione pur di inseguire guadagni superflui. Quale confine divide per te la legittima ambizione dalla spirale di un appetito senza termine?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T13:01:16.622618+00:00"
-  },
-  {
-   "id": "s5e2dba9897528118",
-   "tipo": "modello",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 8",
-   "titolo": "Mister Mercato: sfruttare l'emotività senza subirla",
-   "testo": "Graham propone la celebre allegoria di Mister Mercato, un socio d'affari che ogni singolo giorno si presenta offrendo di comprare la tua quota o venderti la sua a un prezzo variabile. Questo socio soffre di sbalzi d'umore cronici: nelle giornate di euforia vede solo profitti e propone prezzi esorbitanti, nei momenti di depressione vede solo fallimenti e offre liquidazioni a saldo.\n\nL'investitore intelligente deve considerare Mister Mercato come una controparte al proprio servizio, mai come una guida da seguire. Se l'investitore accetta passivamente i prezzi mutevoli come indicatori del reale valore intrinseco dell'azienda, finisce intrappolato nella volatilità. La regola consiste nel comprare quando le quotazioni sono declassate dal panico irrazionale e vendere quando l'euforia generale spinge i prezzi ben oltre la ragionevolezza fondamentale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T13:01:16.622618+00:00"
-  },
-  {
-   "id": "s3ea9610c8d2fc0d3",
-   "tipo": "bias",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "La sindrome del leader infallibile che distrugge il team",
-   "testo": "Carol Dweck analizza la trappola della mentalità fissa applicata ai vertici aziendali. Quando un leader è convinto che il proprio valore derivi da una genialità naturale superiore, sviluppa un bisogno ossessivo di convalida. Questo schema cognitivo porta a considerare ogni errore o dissenso come un attacco all'identità personale, trasformando la stanza dei bottoni in una corte di adulatori ed escludendo sistematicamente chi porta dati scomodi.\n\nNel family business e nei consigli di amministrazione, questo bias provoca cecità strategica. Si insiste su investimenti fallimentari pur di non ammettere una valutazione errata, attribuendo le perdite al contesto esterno. Per neutralizzare la deriva occorre premiare esplicitamente la trasparenza, istituire audit indipendenti sui progetti falliti e misurare il proprio prestigio non sull'avere sempre ragione, ma sulla capacità di correggere la rotta prima dei concorrenti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T13:01:16.622618+00:00"
-  },
-  {
-   "id": "s262c490e65b919be",
-   "tipo": "idea",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 2",
-   "titolo": "Il trasferimento della ricchezza come transazione emotiva",
-   "testo": "Charles W. Collier dimostra che il passaggio generazionale del patrimonio non è primariamente una questione legale o fiscale, ma un processo profondamente emotivo e psicologico. Quando le famiglie affrontano la successione concentrandosi unicamente sui numeri e sui veicoli societari, falliscono quasi sempre nel preservare l'unità e la capacità gestionale dei discendenti. Il vero capitale non è il denaro in sé, ma la capacità della famiglia di comunicare i valori originari che hanno generato quella ricchezza.\n\nNel contesto attuale dei family office e dei grandi patrimoni, questo significa che i consulenti devono evolvere il proprio ruolo da meri ingegneri finanziari a facilitatori della continuità familiare. Prima di strutturare trust o holding, è necessario mappare le aspettative dei figli, comprendere le loro paure legate al confronto con i fondatori e creare spazi di dialogo in cui il denaro non sia un tabù ma uno strumento di realizzazione personale e collettiva.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T18:51:32.977842+00:00"
-  },
-  {
-   "id": "sa04b06e0d29e472e",
-   "tipo": "schema",
-   "libro": "Le armi della persuasione",
-   "autore": "Robert Cialdini",
-   "tema": "psicologia",
-   "rif": "Capitolo 7",
-   "titolo": "Il protocollo di difesa contro la scarsità manipolativa",
-   "testo": "Cialdini spiega che la percezione di una risorsa limitata attiva una risposta viscerale ed emotiva che bypassa il pensiero razionale, spingendoci all'acquisto o all'accordo impulsivo. Ecco le quattro fasi per disinnescare questo trigger nelle trattative complesse.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Riconoscere l'eccitazione emotiva fisica e mentale causata d",
-     "d": ""
-    },
-    {
-     "t": "Isolare l'opportunità dal contesto di urgenza creato ad arte",
-     "d": ""
-    },
-    {
-     "t": "Rivalutare il valore intrinseco dell'asset o dell'accordo al",
-     "d": ""
-    },
-    {
-     "t": "Decidere freddamente se l'offerta ha senso economico anche i",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-09T18:51:32.977842+00:00"
-  },
-  {
-   "id": "s5ff1946f56cd322e",
-   "tipo": "idea",
-   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
-   "autore": "Warren Buffett",
-   "tema": "investimenti",
-   "rif": "Lettera 1992",
-   "titolo": "La superiorità del ritorno sul capitale rispetto alla crescita dimensionale",
-   "testo": "Warren Buffett insegna che la vera misura della qualità di un'azienda non è il fatturato totale o la quota di mercato, ma la capacità di generare alti ritorni sul capitale investito (ROIC) senza richiedere ingenti reinvestimenti continui per mantenere la posizione. Molti manager inseguono la crescita a tutti i costi perché aumenta il loro potere percepito e le loro retribuzioni, ma spesso distruggono valore economico reale accettando progetti con rendimenti inferiori al costo del capitale.\n\nPer un investitore o un imprenditore, questa distinzione è fondamentale quando si valutano nuove acquisizioni o si allocano risorse all'interno del proprio gruppo. Un business eccellente è quello che produce flussi di cassa eccedenti che possono essere reinvestiti ad alti tassi o restituiti ai soci, anziché essere intrappolati in cattedrali nel deserto guidate dall'ambizione personale del management anziché dalla logica economica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T18:51:32.977842+00:00"
-  },
-  {
-   "id": "s3c7da47a3f81829b",
-   "tipo": "bias",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte Terza",
-   "titolo": "L'illusione del successo permanente e il bias dell'infallibilità",
-   "testo": "Ryan Holiday evidenzia come il successo iniziale sia il terreno più fertile per coltivare un ego distruttivo. Quando una persona o un leader ottiene una vittoria straordinaria, tende ad attribuire il risultato esclusivamente al proprio genio, ignorando il ruolo fondamentale della congiuntura favorevole, del team e della pura fortuna. Questo bias cognitivo porta a prendere rischi sproporzionati e a rifiutare i consigli esterni.\n\nLa difesa consiste nell'adottare sistematicamente un atteggiamento di umiltà intellettuale, sottoponendo ogni nuova mossa strategica al vaglio di collaboratori capaci di dire la verità al potere. Chi guida un family office o un'azienda deve creare una cultura aziendale in cui il dissenso sia premiato e in cui i successi passati siano considerati un punto di partenza e non una patente di infallibilità futura.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T18:51:32.977842+00:00"
-  },
-  {
-   "id": "s2e582a02f27339e4",
-   "tipo": "modello",
-   "libro": "Poor Charlie's Almanack",
-   "autore": "Charlie Munger",
-   "tema": "decisioni",
-   "rif": "Lezioni di worldly wisdom",
-   "titolo": "L'approccio combinatorio dei modelli mentali per le decisioni critiche",
-   "testo": "Charlie Munger sostiene che nessun singolo settore della conoscenza possiede tutte le risposte per risolvere i problemi complessi del mondo reale. Per prendere decisioni di investimento o strategiche di alto livello, un professionista deve costruire un reticolo di modelli mentali attinti da discipline diverse: microeconomia, psicologia cognitiva, fisica, biologia e storia.\n\nQuando devi valutare un investimento patrimoniale complesso, non affidarti solo ai numeri del bilancio. Integra l'analisi finanziaria con i principi della psicologia umana sugli incentivi per capire le mosse del management, i concetti di ecologia per valutare la sostenibilità competitiva dell'ecosistema aziendale e l'inversione di Munger per scoprire cosa potrebbe far fallire l'azienda. Solo l'intersezione di queste prospettive offre una visione solida.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T18:51:32.977842+00:00"
-  },
-  {
-   "id": "s400507cce6b6b3ae",
-   "tipo": "domanda",
-   "libro": "Le armi della persuasione",
-   "autore": "Robert Cialdini",
-   "tema": "psicologia",
-   "rif": "",
-   "titolo": "La coerenza automatica sta sabotando le tue decisioni strategiche?",
-   "testo": "Nasce dal principio della coerenza di Cialdini, che mostra come le persone tendano a difendere vecchie posizioni, investimenti o alleanze solo per coerenza con una scelta fatta in passato, anche quando i dati attuali dimostrano chiaramente che la direzione è fallimentare. Quante risorse stai investendo oggi in progetti, relazioni o strategie solo perché ti sei impegnato pubblicamente a farlo in passato?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T18:51:32.977842+00:00"
-  },
-  {
-   "id": "s8239abf5eb8176fb",
-   "tipo": "schema",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 1",
-   "titolo": "Le quattro dimensioni del capitale familiare oltre il denaro",
-   "testo": "Charles W. Collier ridefinisce il concetto di patrimonio suddividendolo in quattro pilastri fondamentali che ogni famiglia deve coltivare per evitare la dissoluzione della ricchezza attraverso le generazioni. Ecco il framework operativo.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Capitale umano: lo sviluppo delle competenze individuali, de",
-     "d": ""
-    },
-    {
-     "t": "Capitale intellettuale: la condivisione della storia familia",
-     "d": ""
-    },
-    {
-     "t": "Capitale sociale: la qualità delle relazioni esterne, la rep",
-     "d": ""
-    },
-    {
-     "t": "Capitale finanziario: le risorse materiali e i beni gestiti,",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-09T18:51:32.977842+00:00"
-  },
-  {
-   "id": "s4abd20fc4cc5924c",
-   "tipo": "idea",
-   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
-   "autore": "Warren Buffett",
-   "tema": "investimenti",
-   "rif": "Lettera 1996",
-   "titolo": "Il costo opportunità come criterio guida nell'allocazione del capitale",
-   "testo": "Warren Buffett ribadisce costantemente che ogni decisione economica comporta una rinuncia: allocare capitale in un asset significa automaticamente rinunciare al miglior investimento alternativo disponibile sul mercato in quel preciso momento. Molti investitori commettono l'errore di valutare un'opportunità di investimento in isolamento, chiedendosi solo se produrrà un rendimento positivo, senza confrontarla con il rendimento del benchmark o delle altre opzioni eccellenti.\n\nNella gestione dei grandi patrimoni, questa disciplina mentale impone di avere il coraggio di rimanere liquidi o di attendere anni prima di effettuare un'operazione, finché non si presenta un'occasione che superi nettamente il costo opportunità. La pazienza strategica batte sempre la frenesia operativa dettata dall'ansia di dover giustificare la gestione attiva del denaro.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-09T18:51:32.977842+00:00"
-  },
-  {
-   "id": "sa6132445f9ab6123",
-   "tipo": "schema",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 13",
-   "titolo": "La costruzione sequenziale del monopolio aziendale",
-   "testo": "Peter Thiel spiega che la creazione di un'azienda di successo richiede una progressione geometrica e rigorosa, partendo da mercati estremamente ristretti per poi espandersi strategicamente. Ecco i passaggi fondamentali tratti dalla sua analisi.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Dominare la nicchia iniziale più piccola possibileesattament",
-     "d": ""
-    },
-    {
-     "t": "Allargare concentricamente il raggio d'azione verso mercati ",
-     "d": ""
-    },
-    {
-     "t": "Scalare la struttura operativa mantenendo margini elevati gr",
-     "d": ""
-    },
-    {
-     "t": "Proteggere il monopolio conquistato erigendo barriere all'en",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T00:01:31.170136+00:00"
-  },
-  {
-   "id": "s6afc712fe55b1a75",
-   "tipo": "modello",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "Il modello per correggere le performance senza distruggere la relazione",
-   "testo": "Il modello operativo di Kim Scott per erogare un feedback efficace si basa sull'equilibrio simultaneo tra l'interesse sincero per la persona e la disponibilità a creare frizioni dirette. Quando un collaboratore commette un errore strategico, il leader non deve né tacere per quieto vivere né aggredire la dignità professionale dell'individuo.\n\nNella gestione di patrimoni o team di consulenza, questo modello si traduce nel separare la qualità oggettiva del lavoro dall'identità del professionista. Si affronta l'errore analizzando i dati e le conseguenze sul cliente finale con estrema puntualità, offrendo al contempo pieno supporto umano e risorse per colmare il divario di competenza riscontrato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T00:01:31.170136+00:00"
-  },
   {
    "id": "sef5ef1d874110950",
    "tipo": "idea",
@@ -26187,6 +25968,209 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-16T04:01:30.206755+00:00"
+  },
+  {
+   "id": "s910a23ff3b30e591",
+   "tipo": "schema",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo per superare lo stallo negoziale",
+   "testo": "Quando una trattativa complessa si arena sulle posizioni di principio, insistere porta solo al fallimento. Gli autori propongono un percorso strutturato per spostare il focus dal braccio di ferro emotivo alla costruzione collaborativa del valore, disinnescando la rigidità delle parti.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Sospendere le decisioni immediate e i giudizi di valore s",
+     "d": ""
+    },
+    {
+     "t": "2. Redigere un documento preliminare di lavoro che riassuma ",
+     "d": ""
+    },
+    {
+     "t": "3. Invitare la controparte a criticare e modificare il testo",
+     "d": ""
+    },
+    {
+     "t": "4. Integrare progressivamente i feedback ricevuti nel docume",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "sbeda92f2c86e8615",
+   "tipo": "idea",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Parte 1, Capitolo 2",
+   "titolo": "Il principio dell'apprezzamento sincero e mirato",
+   "testo": "Dale Carnegie spiega che il motore più potente dell'azione umana non è la paura o la coercizione, ma il profondo desiderio di sentirsi importanti e valorizzati. La maggior parte dei leader commette l'errore di dare per scontato l'impegno altrui o di elargire complimenti di circostanza, che suonano falsi e manipolatori. L'apprezzamento autentico richiede di osservare con attenzione i dettagli del lavoro altrui, identificando contributi specifici che spesso passano inosservati, e riconoscendoli pubblicamente con precisione.\n\nNel contesto della gestione di un family office o di un patrimonio complesso, applicare questo principio significa valorizzare il lavoro di analisti, gestori e consulenti non attraverso bonus monetari impersonali, ma evidenziando il loro specifico rigore intellettuale e la cura dimostrata nella protezione del capitale. Quando le persone sentono che la loro competenza unica è realmente vista e rispettata, offrono una dedizione che va ben oltre il semplice obbligo contrattuale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "s636d6bb3cbbb1521",
+   "tipo": "modello",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 11",
+   "titolo": "Il modello del filtro a 90 gradi per la scelta",
+   "testo": "Greg McKeown propone di superare la paralisi da sovraccarico di opzioni e progetti attraverso un criterio di valutazione spietato ma oggettivo. Invece di valutare se un'opportunità sia interessante o se porti un margine marginale, bisogna sottoporla a un test numerico e qualitativo rigoroso che obbliga a un sì incondizionato o a un rifiuto netto.\n\nIl modello si applica definendo prima l'obiettivo principale e poi valutando ogni proposta con un voto da 0 a 100 basato su tre criteri specifici: qual è la minima opzione accettabile, qual è il criterio ideale e qual è la risposta dell'istinto. Se il punteggio complessivo scende sotto la soglia critica dei 90 gradi, l'opportunità deve essere scartata senza rimpianti. Nel governo di un portafoglio di investimenti o di iniziative imprenditoriali, questo filtro protegge il capitale e l'energia mentale dalla frammentazione cronica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "se3b84ba6b49df95c",
+   "tipo": "idea",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte 2",
+   "titolo": "Il paradosso dell'iper-intenzione del successo",
+   "testo": "Viktor Frankl osserva che più un individuo insegue direttamente il successo, il denaro o la felicità come scopi ultimi della propria esistenza, più questi obiettivi si allontanano. L'iper-intenzione, ovvero la focalizzazione ossessiva su un risultato desiderato, genera ansia da prestazione e blocca la spontaneità necessaria per eccellere, trasformando ogni attività in una fonte di frustrazione cronica.\n\nSecondo la logica esistenziale di Frankl, il successo e la realizzazione economica non sono mete da perseguire per se stesse, ma la conseguenza naturale e inevitabile della dedizione a una causa che supera l'individuo o della risposta a un compito specifico che la vita richiede. Per un investitore o un imprenditore, significa che la creazione di valore patrimoniale solida arriva quando l'attenzione si sposta interamente sulla qualità del servizio offerto e sulla risoluzione di problemi reali, anziché sull'accumulazione fine a se stessa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "s30194e0ffd6c7b5b",
+   "tipo": "bias",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "La fallacia della focalizzazione sulle posizioni",
+   "testo": "Nel negoziato, la trappola cognitiva più comune consiste nell'identificare la propria posizione iniziale (ciò che dichiariamo di volere) con i nostri reali interessi profondi (le motivazioni che ci spingono a chiederlo). Quando le parti difendono le proprie posizioni con rigidità, la trattativa si trasforma in un braccio di ferro dove vincere significa necessariamente far perdere l'interlocutore, distruggendo ogni margine di accordo.\n\nUn esempio classico si osserva quando due azionisti litigano sulla percentuale di un dividendo da distribuire, bloccando una fusione strategica. Uscire da questo bias richiede un'analisi spietata delle vere esigenze sottostanti: spesso la richiesta rigida di liquidità nasconde il bisogno di sicurezza o di reinvestimento in settori specifici. Spostando il dialogo dai numeri dichiarati agli obiettivi industriali reali, si sbloccano opzioni impensate.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "s7273beb4559889c4",
+   "tipo": "domanda",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Parte 3, Capitolo 1",
+   "titolo": "Stai imponendo la tua logica o cercando il consenso?",
+   "testo": "Dale Carnegie dimostra che anche quando si possiede una ragione cristallina e dati inattaccabili, cercare di dimostrare l'errore altrui attraverso la pura dialettica genera solo resistenza psicologica e chiusura difensiva. Ti stai ostinando a voler vincere la discussione logica, sacrificando la relazione e l'obiettivo finale?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "sd2cdb42ab279897a",
+   "tipo": "idea",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 6",
+   "titolo": "Il particulare come motore occulto delle decisioni",
+   "testo": "Francesco Guicciardini introduce il concetto di particulare per spiegare che, al di là delle grandi ideologie, dei discorsi solenni e della retorica sul bene pubblico, ogni azione umana è mossa fondamentalmente dall'interesse personale, dalla conservazione del proprio status e dalla ricerca del proprio utile. Ignorare questa molla psicologica universale significa interpretare erroneamente le mosse dei concorrenti, dei partner d'affari o dei familiari.\n\nNella gestione di patrimoni complessi e passaggi generazionali, comprendere il particulare significa accettare che le decisioni relative a trust, divisioni ereditarie e investimenti congiunti non seguono mai astratti principi di equità ideale, ma le specifiche agende personali e le insicurezze di ciascuno. Anticipare queste dinamiche nascoste permette di strutturare accordi blindati ed evitare conflitti rovinosi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "sff41d83017093cc2",
+   "tipo": "citazione",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Aforisma 112",
+   "titolo": "Non vivere di riflesso",
+   "testo": "Gracián ammonisce a non dipendere dall'opinione altrui per definire il proprio valore o orientare le proprie scelte. Nel contesto della gestione patrimoniale e delle relazioni di alto livello, farsi condizionare dai giudizi esterni significa perdere la sovranità decisionale. Bisogna coltivare criteri propri e agire con una bussola interna.",
+   "citazione": "Non vivere di riflesso, ma sii tu la sorgente del tuo valore.",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "s53829feff2f96d5d",
+   "tipo": "bias",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Capitolo 7",
+   "titolo": "Il bias della proiezione: attribuire agli altri i nostri valori",
+   "testo": "Robert Greene spiega come tendiamo a dare per scontato che collaboratori, soci o controparti ragionino esattamente come noi, condividendo la nostra etica e i nostri obiettivi di lungo termine. Questo errore cognitivo porta a sottovalutare le agende nascoste e le ambizioni personali altrui, lasciandoci impreparati di fronte a tradimenti o cambi di rotta inaspettati.\n\nPer difendersi da questo meccanismo, è necessario osservare i comportamenti reali delle persone anziché ascoltare le loro dichiarazioni di intenti. Nelle trattative patrimoniali o nella scelta dei partner, bisogna analizzare i fatti storici e le motivazioni profonde degli interlocutori, mantenendo sempre un sano distacco critico e verificando ogni singola assunzione.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "se288f00069718f77",
+   "tipo": "schema",
+   "libro": "Radical Candor",
+   "autore": "Kim Scott",
+   "tema": "leadership",
+   "rif": "Capitolo 3",
+   "titolo": "Il metodo per correggere senza distruggere",
+   "testo": "Kim Scott delinea un percorso operativo in quattro fasi per offrire un feedback correttivo efficace, che unisce la cura personale per l'individuo alla sfida diretta sugli standard professionali.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Contesto immediato e privatourto e tempestività del riscontr",
+     "d": ""
+    },
+    {
+     "t": "Focalizzazione sul comportamento",
+     "d": ""
+    },
+    {
+     "t": "Ascolto della prospettiva altrui",
+     "d": ""
+    },
+    {
+     "t": "Chiusura orientata al futuro",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "s4f211d0814bde303",
+   "tipo": "modello",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Abitudine 7",
+   "titolo": "Il modello P/CP per la sostenibilità patrimoniale",
+   "testo": "Stephen Covey introduce il concetto di equilibrio tra produzione (P) e capacità di produzione (CP). Spesso, nella gestione di aziende o patrimoni familiari, si spinge eccessivamente sui risultati immediati a scapito delle risorse che li generano, siano esse le relazioni, la governance o la solidità finanziaria di base.\n\nApplicare questo modello significa comprendere che spremere una risorsa oltre i suoi limiti distrugge il valore futuro. Nella pianificazione degli investimenti o nella gestione dei collaboratori chiave, occorre bilanciare la generazione di rendita con la manutenzione costante del capitale umano e strutturale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "sf535259793a1d465",
+   "tipo": "idea",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "La fase del tirocinio silenzioso e l'assimilazione",
+   "testo": "Robert Greene descrive la prima fase della maestria non come un momento in cui si cerca di dimostrare il proprio valore, ma come un periodo di apprendimento radicalmente ricettivo. L'errore comune dei giovani professionisti è voler imporre la propria visione prima di aver compreso profondamente le regole del gioco, i processi complessi e le dinamiche di potere sottostanti.\n\nNella costruzione di una carriera di vertice, che si tratti di finanza o di consulenza strategica, i primi anni devono essere dedicati all'osservazione attiva e all'assimilazione silenziosa. Mettendo da parte l'ego e subordinando la vanità all'acquisizione di competenze reali, si pongono le fondamenta per un'autorità indiscussa negli anni successivi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
+  },
+  {
+   "id": "sc14cca7e664f5ae9",
+   "tipo": "domanda",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Capitolo 9",
+   "titolo": "Quali motivazioni occulte guidano le tue alleanze?",
+   "testo": "Robert Greene evidenzia come le persone tendano a mascherare le proprie ambizioni personali dietro nobili cause ideologiche o aziendali. Quali interessi non detti stanno realmente muovendo i tuoi attuali partner strategici o i tuoi collaboratori più stretti?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T05:01:20.949475+00:00"
   }
  ],
  "shorts": [
