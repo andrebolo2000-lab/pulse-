@@ -8476,53 +8476,53 @@
   },
   {
    "n": "S&P 500",
-   "v": 6935.51,
-   "ch": 0.61
+   "v": 6942.69,
+   "ch": 0.71
   },
   {
    "n": "Nasdaq",
-   "v": 23244.63,
-   "ch": 0.6
+   "v": 23295.87,
+   "ch": 0.82
   },
   {
    "n": "EUR/USD",
-   "v": 1.0681,
-   "ch": -0.58
+   "v": 1.0669,
+   "ch": -0.69
   },
   {
    "n": "Oro $/oz",
-   "v": 3644.6,
-   "ch": -2.5
+   "v": 3642.7,
+   "ch": -2.55
   },
   {
    "n": "Petrolio Brent",
-   "v": 84.29,
-   "ch": 1.35
+   "v": 84.64,
+   "ch": 1.77
   },
   {
    "n": "Bitcoin $",
-   "v": 42889.05,
-   "ch": -3.04
+   "v": 42690.6,
+   "ch": -3.49
   },
   {
    "n": "T-Note 10a",
-   "v": 4.88,
-   "ch": 0.87
+   "v": 4.91,
+   "ch": 1.41
   }
  ],
- "updated": "2026-12-16T17:01:40.136545+00:00",
+ "updated": "2026-12-16T18:01:20.514176+00:00",
  "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
-  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 1290 (char 1289))",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1387))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 1271 (char 1270))",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10132,140 +10132,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s2fb6363e3a7ffd38",
-   "tipo": "schema",
-   "libro": "Never Split the Difference",
-   "autore": "Chris Voss",
-   "tema": "negoziazione",
-   "rif": "Capitolo 7",
-   "titolo": "Il protocollo dell'audit delle accuse preventive",
-   "testo": "Un framework negoziale avanzato per disinnescare sul nascere l'ostilità della controparte elencando preventivamente tutti i potenziali difetti e le critiche che potrebbero muoverci.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Elencare per iscritto tutte le peggiori cose che la contropa",
-     "d": ""
-    },
-    {
-     "t": "Formulare etichettature verbali preventive in cui si enuncia",
-     "d": ""
-    },
-    {
-     "t": "Neutralizzare l'impatto emotivo del pregiudizio dimostrando ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s45837d96fa2fa9e1",
-   "tipo": "bias",
-   "libro": "Good to Great",
-   "autore": "Jim Collins",
-   "tema": "leadership",
-   "rif": "Capitolo 5",
-   "titolo": "La trappola dell'azione frenetica senza disciplina",
-   "testo": "Molti manager confondono il movimento continuo con la direzione strategica, reagendo alle pressioni del mercato con ristrutturazioni caotiche e lanci continui di nuovi prodotti. Collins dimostra che le aziende mediocri cercano disperatamente la svolta saltando da una strategia all'altra, mentre le aziende eccellenti mantengono una calma implacabile basata sulla disciplina.\n\nQuesto errore cognitivo porta a sprecare capitali preziosi in iniziative non allineate al proprio core business. La difesa consiste nell'adottare un rigoroso 'indice delle cose da smettere di fare', eliminando tutto ciò che non rientra nella propria vocazione strategica primaria, concentrando ogni risorsa finanziaria e umana sul proprio specifico volano di crescita.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "sf2802000f4851e5f",
-   "tipo": "schema",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Capitolo 3",
-   "titolo": "La tecnica del nome per la leadership relazionale",
-   "testo": "Dale Carnegie insiste sul fatto che il nome di una persona sia il suono più dolce e importante in qualsiasi lingua per quella persona stessa. Spesso dimentichiamo i nomi perché non investiamo l'attenzione necessaria all'inizio. Questo schema operativo serve a fissare e onorare l'identità dell'interlocutore, uno strumento cruciale nella gestione di clienti istituzionali o grandi patrimoni.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Ascolto attivo iniziale d'impatto e ripetizione mentale imme",
-     "d": ""
-    },
-    {
-     "t": "Associazione visiva del nome a un dettaglio distintivo o a u",
-     "d": ""
-    },
-    {
-     "t": "Utilizzo naturale del nome durante la conversazione, inseren",
-     "d": ""
-    },
-    {
-     "t": "Annotazione tempestiva nel CRM o nell'agenda personale dei d",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s28ac7cba6be8f2cf",
-   "tipo": "idea",
-   "libro": "Poor Charlie's Almanack",
-   "autore": "Charlie Munger",
-   "tema": "decisioni",
-   "rif": "Discorsi e lezioni",
-   "titolo": "La potenza della scalabilità economica nei business",
-   "testo": "Charlie Munger spiega che i grandi investimenti a lungo termine prediligono le attività dotate di estrema scalabilità, ovvero quei modelli di business che permettono di replicare un prodotto o un servizio quasi a costo zero dopo aver sostenuto i costi fissi iniziali. Pensiamo al software o a certi servizi finanziari ad alto valore aggiunto: un professionista che vende solo il proprio tempo ha un modello non scalabile, mentre chi crea una piattaforma proprietaria o un fondo con economie di scala sfrutta una leva economica formidabile.\n\nNella gestione di un family office o nella selezione di partecipazioni societarie, privilegiare la scalabilità significa cercare aziende che non richiedano investimenti proporzionali enormi all'aumentare dei ricavi. Questo protegge i margini dall'inflazione e dalla concorrenza spietata, garantendo flussi di cassa solidi e un ritorno sul capitale investito straordinariamente elevato nel corso dei cicli economici.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "scb733b018e51435a",
-   "tipo": "bias",
-   "libro": "A spasso per Wall Street",
-   "autore": "Burton Malkiel",
-   "tema": "investimenti",
-   "rif": "Capitolo 8",
-   "titolo": "L'illusione della superiorità nella gestione attiva",
-   "testo": "Burton Malkiel analizza come la maggior parte dei gestori di fondi attivi non riesca a battere i propri benchmark di riferimento su orizzonti temporali estesi, nonostante i team di analisti e le costose ricerche di mercato. Questo accade perché i mercati incorporano rapidamente le informazioni disponibili e i costi di transazione erode sistematicamente i margini di guadagno, trasformando la presunta abilità in una semplice lotteria probabilistica.\n\nPer un investitore esigente, cadere in questo bias significa pagare commissioni elevate per ottenere performance inferiori a quelle di un portafoglio passivo efficiente. La difesa consiste nell'accettare la propria avversione alla complessità inutile, strutturando una base patrimoniale solida basata su indici globali diversificati e riservando la componente speculativa a nicchie realmente asimmetriche.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s38dc3f92baa1c7bf",
-   "tipo": "modello",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 16",
-   "titolo": "Il modello Barbell: la combinazione di iper-sicurezza e rischio estremo",
-   "testo": "Il modello Barbell di Nassim Nicholas Taleb suggerisce di evitare il pericoloso centro medio della curva di rischio e di polarizzare le risorse agli opposti: il novanta percento del capitale viene investito in strumenti totalmente sicuri e protetti dal peggiore degli scenari, mentre il restante dieci percento viene allocato in speculazioni ad altissima asimmetria e potenziale esplosivo.\n\nQuesto modello mentale si applica perfettamente alla protezione dei grandi patrimoni familiari: invece di assumere rischi moderati e continui che possono fallire simultaneamente durante una crisi sistemica, si protegge il capitale principale con asset blindati e liquidi, lasciando una piccola quota libera di inseguire venture capital o opportunità di mercato altamente volatili ma potenzialmente rivoluzionarie.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s82ce9f06183f3706",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 12",
-   "titolo": "Il bias dell'autorità e il pericolo dei pareri autorevoli",
-   "testo": "Rolf Dobelli descrive come tendiamo a inchinarci acriticamente di fronte alle figure percepite come autorevoli, specialmente in contesti complessi e incerti come l'economia, la medicina o la geopolitica. Quando un esperto riconosciuto formula una previsione, il nostro cervello tende a sospendere il senso critico, accettando diagnosi fallaci e proiezioni prive di basi statistiche solide.\n\nNella governance patrimoniale e nelle scelte strategiche d'impresa, questo errore costa caro. Per difendersi è necessario separare l'autorevolezza del ruolo dalle prove empiriche presentate, incoraggiando sempre il dissenso informato e verificando se gli incentivi di chi parla siano allineati ai nostri interessi di lungo periodo o alla ricerca di visibilità personale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s8c15494347a1ad35",
-   "tipo": "domanda",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Capitolo 11",
-   "titolo": "Stai cercando di avere ragione tu o di trovare una soluzione condivisa?",
-   "testo": "Questa riflessione nasce dall'osservazione di Dale Carnegie secondo cui nove volte su dieci una discussione finisce con entrambi i contendenti più persuasi che mai di avere ragione. Quando entriamo in conflitto con un partner d'affari o un erede, la nostra priorità istintiva diventa vincere il confronto dialettico, distruggendo però ogni possibilità di accordo duraturo e di alleanza strategica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
   {
    "id": "s115befd8259fc5b6",
    "tipo": "schema",
@@ -26209,9 +26075,156 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-16T15:55:12.364201+00:00"
+  },
+  {
+   "id": "sb56b724d9483a3cf",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Capitolo 8",
+   "titolo": "La libertà non si ottiene con i beni materiali",
+   "testo": "Epitteto ci ricorda che il vero padrone di sé non è colui che accumula ricchezze esterne, ma chi domina i propri desideri. Nel contesto del private banking e della gestione di grandi patrimoni, questo significa che la sicurezza finanziaria non coincide con la libertà interiore. Chi dipende dai propri averi per sentirsi sicuro è schiavo del proprio capitale.",
+   "citazione": "Non cercare che gli eventi vadano come tu vuoi, ma vogli che vadano come vanno, e sarai felice.",
+   "passi": [],
+   "time": "2026-12-16T18:01:20.514176+00:00"
+  },
+  {
+   "id": "s5c1fe41404e5fe32",
+   "tipo": "schema",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 5",
+   "titolo": "La scala di valutazione dei criteri oggettivi",
+   "testo": "Per evitare che una trattativa si trasformi in una prova di forza basata sui puntigli, Fisher e Ury propongono di ancorare ogni richiesta a standard indipendenti e legittimi, superando la soggettività.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Identificare lo standard morale o di mercato applicabile ",
+     "d": ""
+    },
+    {
+     "t": "2. Verificare che il criterio sia indipendente dalla volontà",
+     "d": ""
+    },
+    {
+     "t": "3. Mappare i precedenti storici o le prassi di settore per d",
+     "d": ""
+    },
+    {
+     "t": "4. Usare il criterio come base del confronto anziché cedere ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T18:01:20.514176+00:00"
+  },
+  {
+   "id": "s290d05a5340d4a4c",
+   "tipo": "modello",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 3",
+   "titolo": "Il modello della sorpresa per rompere gli schemi",
+   "testo": "Per fare in modo che un concetto economico o strategico venga ricordato, i fratelli Heath spiegano che bisogna violare le aspettative del pubblico. La nostra mente è programmata per ignorare i 패턴 previsibili. Se vuoi che un'idea di investimento o una linea guida aziendale resti impressa nei tuoi soci o collaboratori, devi prima creare un vuoto conoscitivo, disattendendo le loro previsioni iniziali.\n\nQuesto modello si applica presentando un dato che contraddice apertamente il senso comune del settore, per poi colmare immediatamente la lacuna con la tua tesi. Nell'ambito dei family office, ad esempio, partire affermando che la diversificazione spinta può distruggere valore rompe lo schema mentale del cliente, aprendo la strada a una strategia di concentrazione consapevole e mirata.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T18:01:20.514176+00:00"
+  },
+  {
+   "id": "s0e0adcd4a41fc34f",
+   "tipo": "idea",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "Il valore nascosto dei mercati verticali di nicchia",
+   "testo": "Peter Thiel sostiene che ogni grande monopolio inizia dominando una nicchia molto ristretta con una proposta radicalmente superiore. Chi cerca di aggredire subito l'intero mercato globale finisce per disperdere le proprie risorse nella competizione perfetta, azzerando i margini di profitto. Il segreto consiste nell'individuare un piccolo gruppo di clienti insoddisfatti e offrire loro una soluzione verticale che nessun altro può replicare.\n\nNella gestione del patrimonio e nella creazione di nuove iniziative imprenditoriali, questo principio impone di evitare i settori affollati dove la concorrenza erode ogni vantaggio. Se crei un prodotto finanziario o un servizio di consulenza così specifico da monopolizzare quel segmento, ottieni il potere di determinare i prezzi e di costruire una posizione difendibile nel lunghissimo termine, al riparo dalle fluttuazioni di mercato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T18:01:20.514176+00:00"
+  },
+  {
+   "id": "sec8f5f498513c578",
+   "tipo": "domanda",
+   "libro": "Partire dal perché",
+   "autore": "Simon Sinek",
+   "tema": "leadership",
+   "rif": "Capitolo 7",
+   "titolo": "La verifica di coerenza tra il capitale e lo scopo",
+   "testo": "Simon Sinek dimostra che le organizzazioni longeve non attraggono capitali o talenti per ciò che fanno, ma per il motivo profondo per cui lo fanno. Se il tuo scopo si riduce alla mera ottimizzazione del rendimento finanziario, la tua alleanza strategica resterà fragile e basata unicamente sulla transazione economica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T18:01:20.514176+00:00"
+  },
+  {
+   "id": "sce6ad4bb795663e3",
+   "tipo": "bias",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Capitolo 1",
+   "titolo": "L'illusione del controllo sulle variabili macroeconomiche",
+   "testo": "Epitteto evidenzia l'errore fondamentale di soffrire per cose che non dipendono dalla nostra volontà, come i mercati finanziari, le decisioni geopolitiche o le opinioni altrui. Spesso i professionisti del settore investono energie mentali enormi cercando di anticipare eventi imprevedibili, scambiando l'ansia per competenza e finendo per logorare la propria lucidità decisionale.\n\nLa difesa stoica consiste nel tracciare una linea di demarcazione rigorosa tra i fatti esterni e le proprie risposte operative. Quando separi ciò che puoi governare direttamente (la disciplina, il metodo di analisi, il rischio assunto) da ciò che è fuori dal tuo controllo, elimini il rumore di fondo e liberi una capacità di giudizio superiore nei momenti critici.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T18:01:20.514176+00:00"
+  },
+  {
+   "id": "s03d1686ecf0353f0",
+   "tipo": "idea",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "Inventare opzioni di vantaggio mutuo prima del compromesso",
+   "testo": "Fisher e Ury spiegano che la maggior parte dei negoziati fallisce o si arena perché le parti cercano il compromesso partendo da posizioni rigide, anziché esplorare soluzioni creative che aumentino la torta complessiva. Concentrarsi su una sola variabile, come il prezzo di cessione di un asset, trasforma la trattativa in un gioco a somma zero dove vincere significa far perdere l'altro.\n\nPer sbloccare operazioni complesse nel settore degli investimenti o nella governance patrimoniale, bisogna separare la fase di generazione delle opzioni da quella della decisione finale. Integrare interessi diversi, scadenze dilazionate o garanzie non monetarie permette di costruire accordi in cui entrambe le parti ottengono il massimo nei rispettivi ambiti di priorità, blindando la stabilità dell'intesa nel tempo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T18:01:20.514176+00:00"
+  },
+  {
+   "id": "s6830e64658f47598",
+   "tipo": "schema",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "I quattro pilastri strutturali di un monopolio duraturo",
+   "testo": "Thiel delinea i fattori chiave che permettono a un'impresa di dominare il proprio mercato a lungo, evitando la trappola della concorrenza distruttiva e garantendo flussi di cassa stabili.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Tecnologia proprietaria che offra un vantaggio di almeno ",
+     "d": ""
+    },
+    {
+     "t": "2. Effetti di rete che rendano il servizio esponenzialmente ",
+     "d": ""
+    },
+    {
+     "t": "3. Economie di scala strutturali che consolidino i margini o",
+     "d": ""
+    },
+    {
+     "t": "4. Branding e posizionamento di nicchia protetti da barriere",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T18:01:20.514176+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "ySLyVwdi8MyY",
+   "vid": "SLyVwdi8MyY",
+   "creator": "Mr. RIP",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Che impatto ho avuto sulla mia community?",
+   "time": "2026-12-16T18:00:32+00:00"
+  },
   {
    "id": "yuEretY2MGY8",
    "vid": "uEretY2MGY8",
@@ -27435,15 +27448,6 @@
    "lingua": "en",
    "title": "Peter Lynch tells Josh his best Warren Buffett story",
    "time": "2026-12-03T15:30:51+00:00"
-  },
-  {
-   "id": "y2s-DTdhnX1k",
-   "vid": "2s-DTdhnX1k",
-   "creator": "Big Think",
-   "cat": "psicologia",
-   "lingua": "en",
-   "title": "What love bombing really is | Ramani Durvasula",
-   "time": "2026-12-02T17:14:19+00:00"
   }
  ]
 }
