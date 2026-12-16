@@ -8481,53 +8481,53 @@
   },
   {
    "n": "S&P 500",
-   "v": 6977.18,
-   "ch": 1.21
+   "v": 6985.03,
+   "ch": 1.33
   },
   {
    "n": "Nasdaq",
-   "v": 23462.37,
-   "ch": 1.54
+   "v": 23502.98,
+   "ch": 1.72
   },
   {
    "n": "EUR/USD",
-   "v": 1.0667,
-   "ch": -0.71
+   "v": 1.0669,
+   "ch": -0.69
   },
   {
    "n": "Oro $/oz",
-   "v": 3651.2,
-   "ch": -2.32
+   "v": 3664.2,
+   "ch": -1.98
   },
   {
    "n": "Petrolio Brent",
-   "v": 84.74,
-   "ch": 1.89
+   "v": 84.89,
+   "ch": 2.07
   },
   {
    "n": "Bitcoin $",
-   "v": 43479.08,
-   "ch": -1.71
+   "v": 43743.27,
+   "ch": -1.11
   },
   {
    "n": "T-Note 10a",
-   "v": 4.9,
-   "ch": 1.24
+   "v": 4.89,
+   "ch": 1.12
   }
  ],
- "updated": "2026-12-16T19:01:21.816705+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-16T20:02:01.906160+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
-  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9389,10 +9389,10 @@
    "thumb": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b1ce672d-24f9-43a5-9bf5-b51b014181bc/image.jpg?t=1796844701&size=Large",
    "durata": "18 min",
    "time": "2026-12-09T19:38:28+00:00",
-   "titolo": "Come gestire e investire il patrimonio con entrate non regolari",
+   "titolo": "Come investire e gestire il patrimonio se fai il creativo",
    "orig": "At The Money: How Can Artists Also Be Investors?",
-   "idea": "Strategie finanziarie e di investimento su misura per professionisti creativi con flussi di cassa discontinui.",
-   "sunto": "In questo episodio della serie At The Money, il conduttore Barry Ritholtz ospita AJ Ayers, co-fondatrice di BKFi e autrice di Creative Money. La discussione si concentra su come artisti, scrittori, attori e lavoratori del mondo creativo possano gestire efficacemente le proprie finanze personali nonostante l'assenza di uno stipendio fisso e regolare.\n\nVengono affrontati temi chiave della pianificazione finanziaria, tra cui la costruzione del portafoglio di investimento, la gestione strategica della tassazione, la riduzione delle commissioni e l'importanza di adattare le regole tradizionali della finanza personale alle esigenze specifiche di chi opera nei settori creativi e innovativi.",
+   "idea": "Strategie di gestione finanziaria e costruzione del portafoglio per professionisti con entrate irregolari.",
+   "sunto": "Come dovrebbero gestire il proprio denaro artisti, scrittori, attori e chiunque lavori nel mondo creativo? Affrontare la pianificazione finanziaria quando si ha uno stipendio incostante richiede regole diverse. Ne discute Barry Ritholtz nel podcast At The Money insieme ad AJ Ayers, co-fondatrice di BKFi e autrice del libro Creative Money: New Financial Rules for Artists, Innovators, and Misfits.\n\nNel corso dell'episodio vengono analizzati i passaggi chiave per investire nel futuro, dalla costruzione del portafoglio alla gestione della fiscalità e all'ottimizzazione dei costi e delle commissioni, offrendo spunti pratici per mettere il capitale a frutto nonostante la volatilità dei guadagni.",
    "fonte_sunto": "descrizione",
    "livello": "intermedio"
   },
@@ -10191,218 +10191,9 @@
    "video_try": 1,
    "sunto": "I conduttori del podcast 'Animal Spirits' aprono una puntata speciale dedicata alla memoria di Warren Buffett, definito la prima, unica e ultima icona globale dell'investimento. Ricordano come Buffett non abbia mai adottato le situazioni rischiose evitate da altri grandi investitori, lodando anche il tributo reso da Apple con una citazione sulla gentilezza. Si ripercorre la storia di Buffett partendo dai suoi inizi negli anni '50, quando praticava un vero e proprio 'deep value investing', cigar butt style, acquistando aziende scambiate sotto il loro valore netto contabile. I relatori esaminano il periodo della Buffett Partnership, Ltd. attiva dal 1957 al 1969, in cui Buffett ottenne risultati eccezionali, circa il 30% annuo lordo e il 25% netto, battendo nettamente il Dow Jones e dimostrando una straordinaria consistenza di rendimenti anno dopo anno.\n\nViene analizzata la performance di Berkshire Hathaway a lungo termine confrontata con l'S&P 500, evidenziando come, nonostante il rallentamento della sovraperformance nei decenni più recenti, Berkshire abbia continuato a battere il mercato in ben 41 anni su 62 dal 1965. I relatori mostrano grafici e tabelle che illustrano l'evoluzione del valore contabile di Berkshire, passato da 19 dollari per azione nel 1965 a oltre mezzo milione. Si discute anche la struttura operativa del conglomerato, dove le attività assicurative generano gran parte dei guadagni, affiancate da ferrovie come BNSF, energia e aziende manifatturiere e di servizi come Geico, Coca-Cola e American Express, mantenute per decenni grazie a una straordinaria pazienza e disciplina.\n\nDurante la discussione, vengono citati vari libri fondamentali sull'argomento, come 'The Warren Buffett Way', 'Warren Buffett's Ground Rules' di Jeremy C. Miller e le opere di Robert Hagstrom, sottolineando come la strategia di Buffett si fondasse sulla comprensione profonda delle aziende, sulla ricerca della qualità e sulla capacità di comunicare concetti complessi in modo semplice e accessibile ai normali investitori.\n\nVengono menzionati celebri articoli del Wall Street Journal, tra cui la vignetta 'Everyone Makes Investing Mistakes' del 2008 e le riflessioni di Buffett sul valore della pazienza e sulla gestione dei momenti di crisi di mercato, inclusa la sua celebre lettera 'Buy American. I Am' del 2008, in cui invitava a non farsi prendere dal panico e a sfruttare le opportunità offerte dalle recessioni.\n\nIn conclusione, i conduttori riflettono sugli insegnamenti morali e di vita lasciati da Buffett, ricordando il suo impegno filantropico attraverso la donazione",
    "fonte_sunto": "video"
-  },
-  {
-   "id": "c313fd7d788113b7d",
-   "cat": "leadership",
-   "kind": "podcast",
-   "creator": "The Knowledge Project",
-   "lingua": "en",
-   "url": "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy/",
-   "vid": null,
-   "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI8050847261.mp3",
-   "thumb": "https://megaphone-images.spotifycdn.com/podcasts/bc027b44-ed2d-11f1-8e0f-db604018072c/image/1e57ecce5b345915099ea3683abbc2d9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "durata": "42 min",
-   "time": "2026-12-01T11:00:00+00:00",
-   "titolo": "L'arte della persuasione secondo David Ogilvy",
-   "orig": "How to Persuade Like David Ogilvy",
-   "idea": "I principi senza tempo di David Ogilvy insegnano a catturare l'attenzione e generare fiducia attraverso chiarezza e argomentazioni basate sui fatti.",
-   "sunto": "Vengono analizzati sette insegnamenti fondamentali sulla persuasione tratti dalla straordinaria carriera del pioniere dell'advertising David Ogilvy. Partendo dalle sue esperienze di vendita sul campo fino alle grandi campagne per marchi iconici, l'analisi mostra come strutturare una comunicazione efficace. Si approfondiscono l'importanza di evidenziare un beneficio unico e chiaro fin dalla prima riga, l'uso di un linguaggio semplice e privo di gergo, e la sostituzione di aggettivi vuoti con dati e fatti concreti.",
-   "fonte_sunto": "descrizione",
-   "livello": "intermedio"
-  },
-  {
-   "id": "c7ab2f7910ee7f12e",
-   "cat": "mondo",
-   "kind": "video",
-   "creator": "Caspian Report",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=ce3FYcu8sgk",
-   "vid": "ce3FYcu8sgk",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/ce3FYcu8sgk/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-11-30T15:40:03+00:00",
-   "titolo": "Come la Francia ha compromesso il proprio sistema politico",
-   "orig": "How France broke its own political system",
-   "idea": "Le proteste in Francia non sono casuali, ma il risultato di un sistema politico altamente centralizzato.",
-   "sunto": "Il 5 novembre 2026 la Francia è stata teatro di imponenti proteste di massa, che hanno bloccato trasporti e scuole. Studenti, lavoratori, pensionati e veterani si sono uniti per chiedere salari migliori e servizi pubblici efficienti. Le stime dei partecipanti oscillano tra i 500.000 calcolati dal governo e i 900.000 stimati dagli organizzatori, confermando una tendenza che vede una media di 20,5 manifestazioni al giorno in tutto il paese nel quinquennio precedente. Queste proteste, nate originariamente su temi specifici come l'istruzione o il costo della vita, si sono rapidamente trasformate in una contestazione radicale contro le politiche governative. Negli ultimi anni si sono susseguiti blocchi stradali, manifestazioni oceaniche e scontri violenti, riflettendo un malcontento profondo che non risparmia alcuna fazione politica e coinvolge sia la destra che la sinistra.\n\nIl fenomeno delle proteste frequenti e violente in Francia viene comunemente attribuito alla cultura rivoluzionaria del paese, ma la causa reale risiede nella struttura dello Stato francese. La Francia possiede infatti uno dei sistemi politici più centralizzati d'Europa, in cui le autorità locali e regionali gestiscono solo il 20% della spesa pubblica, contro una media UE del 31%. La regione di Parigi genera quasi un terzo del PIL nazionale e la pianificazione centralizzata controlla gran parte dell'istruzione e dei servizi. Questa concentrazione di potere conferisce all'esecutivo un'enorme influenza, ma trasforma Parigi nel principale bersaglio delle tensioni sociali quando il governo adotta misure impopolari.\n\nIl sistema costituzionale francese, fortemente presidenziale, accentua questa dinamica. Il presidente della Repubblica detiene ampi poteri, tra cui la nomina del primo ministro e la possibilità di sciogliere il parlamento. Di fronte a un'opposizione parlamentare ostile, i governi ricorrono spesso all'articolo 49.3 della Costituzione per far approvare leggi senza passare per il voto assembleare, scavalcando di fatto il parlamento e lasciando ai cittadini scarse vie di mediazione politica. Questo meccanismo, utilizzato oltre cento volte dal 1958, consente di superare le ostruzioni legislative ma esaspera l'elettorato, spingendo la popolazione a ricorrere alla protesta di piazza come unico strumento efficace per fermare o modificare le decisioni governative.\n\nLa centralizzazione e la forte spesa sociale, che assorbe oltre il 30% del PIL con un deficit di bilancio superiore al 5% e un debito pubblico al 119%, creano una pressione finanziaria insostenibile. L'invecchiamento",
-   "fonte_sunto": "video",
-   "livello": "avanzato",
-   "video_try": 1
-  },
-  {
-   "id": "c25c22100a8223300",
-   "cat": "marketing",
-   "kind": "video",
-   "creator": "The Futur (Chris Do)",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=zmENYq6PJ-A",
-   "vid": "zmENYq6PJ-A",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/zmENYq6PJ-A/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-11-27T22:08:33+00:00",
-   "titolo": "L'arte del pricing sicuro: perché non svalutare il tuo lavoro",
-   "orig": "Don't Discount Your Work: The Art of Confident Pricing",
-   "idea": "Non fare sconti: aumenta il valore percepito e attira clienti disposti a pagare il giusto.",
-   "sunto": "Chris Do spiega che molti liberi professionisti sbagliano a pensare che i clienti non abbiano soldi o che i prezzi siano troppo alti per il mercato. Il problema non è l'offerta economica, ma l'orientamento mentale verso il fallimento anziché verso il successo. Quando si pensa di essere i migliori nel proprio campo, non ha senso svendersi o giustificare prezzi bassi: il compito di un professionista non è rendere il servizio economico, ma comunicare valore e autorevolezza. La paura di non trovare acquirenti deriva da insicurezze personali, non da dati di mercato reali.\n\nPer superare questa barriera, Chris Do introduce concetti chiave come il 'Price Anchoring' e la 'Full Value Ladder'. Mostra come proporre alternative di prezzo differenti (ad esempio 50.000 o 100.000 dollari per il personal branding) serva a posizionare l'offerta in una fascia alta, filtrando fin da subito i clienti che non possono permettersela. L'obiettivo non è convincere tutti, ma attrarre chi riconosce l'eccellenza, esattamente come fanno i marchi di lusso che non fanno sconti e non svalutano mai i loro prodotti.\n\nIl relatore affronta poi il tema dei saldi e degli sconti, spiegando che l'uso frequente di riduzioni di prezzo educa i clienti ad aspettare sempre tariffe più basse e distrugge i margini di profitto. Racconta la propria esperienza con i corsi di tipografia online, passati da prezzi bassi a cifre più elevate grazie a strategie basate su urgenza, scarsità e valore percepito. Sottolinea che il lavoro di qualità e la maestria non devono essere svenduti per accontentare il mercato di massa.\n\nDurante la sessione di domande e risposte con il pubblico, emergono i dubbi tipici dei partecipanti, come la gestione delle trattative con clienti che non hanno budget definiti o il timore di parlare di soldi troppo presto. Chris Do ribadisce che il denaro è un filtro naturale: chi non vuole o non può pagare non è il cliente giusto, e perdere tempo a negoziare con chi non ha disponibilità economica è controproducente.\n\nLa conclusione del seminario si concentra sull'importanza di mantenere una comunicazione sicura, autorevole e focalizzata sul valore del proprio tempo e delle proprie competenze. Chris Do esorta i professionisti a smettere di temere il giudizio economico dei clienti, a definire chiaramente le proprie tariffe senza esitazioni e a puntare su servizi scalabili e di alto livello per far crescere il proprio business in modo sostenibile.",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
-  },
-  {
-   "id": "ca239e235f32e815c",
-   "cat": "finanza",
-   "kind": "video",
-   "creator": "The Plain Bagel",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=bR2sb-QinFg",
-   "vid": "bR2sb-QinFg",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/bR2sb-QinFg/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-11-27T17:00:20+00:00",
-   "titolo": "Analisi della correzione di mercato e del settore tech",
-   "orig": "Let's Talk About the Tech Sell-Off",
-   "idea": "Un esame macroeconomico e di mercato sulla recente correzione dei listini, tra timori legati all'intelligenza artificiale e valutazioni azionarie.",
-   "sunto": "Con i mercati entrati brevemente in territorio di correzione, si analizzano le cause alla base delle preoccupazioni e dei sell-off che hanno colpito i titoli tecnologici. Vengono esaminati il ruolo di aziende chiave come Nvidia, l'impatto dei contesti politici e macroeconomici globali, e la fondatezza dei timori legati a una potenziale bolla dell'intelligenza artificiale, offrendo una prospettiva equilibrata sulle valutazioni attuali degli indici azionari.",
-   "fonte_sunto": "descrizione",
-   "livello": "avanzato"
-  },
-  {
-   "id": "c313fd7d788113b7d",
-   "cat": "crescita",
-   "kind": "articolo",
-   "creator": "Farnam Street",
-   "lingua": "en",
-   "url": "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy/",
-   "vid": null,
-   "audio": null,
-   "thumb": null,
-   "durata": null,
-   "time": "2026-11-26T10:55:00+00:00",
-   "titolo": "Come persuadere ed comunicare con efficacia",
-   "orig": "[Outliers] How to Persuade Like David Ogilvy",
-   "idea": "I metodi classici di copywriting e comunicazione persuasiva basati sulla centralità del valore per il destinatario e sulla forza dei fatti.",
-   "sunto": "L'articolo riprende i concetti cardine della comunicazione persuasiva applicati dal padre della pubblicità moderna, David Ogilvy. Viene approfondito il principio fondamentale secondo cui ogni messaggio deve rispondere in modo inequivocabile alla domanda del ricevente su cosa guadagnerà dalla proposta. Vengono trattate le tecniche di editing rigoroso, la cura maniacale per l'incipit e l'eliminazione di fronzoli e argomentazioni astratte a favore di prove misurabili.",
-   "fonte_sunto": "descrizione",
-   "livello": "base"
   }
  ],
  "scorri": [
-  {
-   "id": "s115befd8259fc5b6",
-   "tipo": "schema",
-   "libro": "Poor Charlie's Almanack",
-   "autore": "Charlie Munger",
-   "tema": "decisioni",
-   "rif": "Discorso sulla saggezza pratica",
-   "titolo": "Il processo di inversione per la risoluzione dei problemi complessi",
-   "testo": "Munger adotta regolarmente la massima del matematico Jacobi: Inverti, ricorsivamente inverti. Di fronte a un progetto patrimoniale o a un'operazione straordinaria complessa, il modo migliore per trovare la soluzione non è concentrarsi su come avere successo, ma identificare con precisione chirurgica ciò che causerebbe un disastro catastrofico e fare di tutto per evitarlo.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Definire con chiarezza assoluta l'obiettivo finale che si vu",
-     "d": ""
-    },
-    {
-     "t": "Ribaltare la prospettiva chiedendosi: quali comportamenti, e",
-     "d": ""
-    },
-    {
-     "t": "Elencare le cause specifiche identificate al punto precedent",
-     "d": ""
-    },
-    {
-     "t": "Eliminare preventivamente ogni fattore di rischio individuat",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "s6846915589c3eb5f",
-   "tipo": "idea",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 4",
-   "titolo": "La fragilità nascosta dietro la stabilità apparente",
-   "testo": "Taleb spiega che i sistemi che appaiono più tranquilli e stabili nel breve periodo sono spesso i più fragili di fronte agli eventi estremi e imprevedibili. L'assenza di volatilità visibile induce a una falsa percezione di sicurezza, portando gli operatori a indebitarsi oltre misura e a eliminare le riserve di liquidità, convinti che il futuro assomiglierà sempre al passato recente.\n\nQuesto principio è fondamentale nella pianificazione finanziaria per famiglie facoltose: un portafoglio ottimizzato unicamente per massimizzare il rendimento in tempi di pace è una bomba a orologeria. La vera robustezza richiede di accettare una piccola inefficienza quotidiana pur di possedere la flessibilità e le risorse necessarie per assorbire qualsiasi shock macroeconomico inatteso senza subire perdite irreversibili.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T04:01:14.000560+00:00"
-  },
-  {
-   "id": "sd4a939cbf3aa786d",
-   "tipo": "idea",
-   "libro": "Nudge",
-   "autore": "Richard Thaler e Cass Sunstein",
-   "tema": "psicologia",
-   "rif": "Capitolo 6",
-   "titolo": "Il costo nascosto dell'eccesso di opzioni",
-   "testo": "Thaler e Sunstein dimostrano che quando il numero di scelte disponibili supera una soglia critica, gli individui non provano più benessere ma subiscono una paralisi decisionale. Spesso, di fronte a un catalogo sterminato di fondi di investimento o di opzioni previdenziali, i clienti non scelgono affatto o ripiegano sull'opzione di default per pura sfinimento cognitivo. L'illusione della libertà totale attraverso cataloghi infiniti produce in realtà insicurezza e pessimi risultati.\n\nNella gestione dei patrimoni familiari, questo principio impone di curare l'architettura dell'offerta riducendo la complessità visibile. Quando si presenta una strategia di allocazione a un comitato investimenti o a una famiglia, strutturare tre opzioni ben curate (difensiva, equilibrata, dinamica) ottiene tassi di conversione ed esecuzione enormemente superiori rispetto all'apertura di un ventaglio illimitato di possibilità tecniche. Meno opzioni ragionate battono sempre la libertà caotica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T05:01:20.063902+00:00"
-  },
-  {
-   "id": "sa83da94b8b210a7c",
-   "tipo": "schema",
-   "libro": "L'arte del negoziato (Getting to Yes)",
-   "autore": "Roger Fisher e William Ury",
-   "tema": "negoziazione",
-   "rif": "Capitolo 2",
-   "titolo": "Il protocollo in quattro passi per la trattativa",
-   "testo": "Fisher e Ury scompongono la negoziazione complessa in un metodo sequenziale che sposta il focus dalle schermaglie emotive alla creazione di valore strutturale. Questo framework impedisce alle parti di arenarsi sulle posizioni di partenza.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Diagnosi iniziale dello scenario emotivo e sostanziale de",
-     "d": ""
-    },
-    {
-     "t": "2. Analisi profonda degli interessi sottostanti. Scavare sot",
-     "d": ""
-    },
-    {
-     "t": "3. Generazione di opzioni a vantaggio reciproco. Creare un a",
-     "d": ""
-    },
-    {
-     "t": "4. Uso sistemico di criteri oggettivi esterni. Ancorare l'ac",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-10T05:01:20.063902+00:00"
-  },
-  {
-   "id": "sa06f7b2d8b0998e5",
-   "tipo": "citazione",
-   "libro": "Fiducia in se stessi",
-   "autore": "Ralph Waldo Emerson",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "La forza di un'intuizione solitaria",
-   "testo": "Questa affermazione di Emerson mette in guardia contro la tentazione costante di cedere al consenso della maggioranza. Nella vita professionale e nella gestione di investimenti contrarian, la capacità di sostenere una tesi corretta ma isolata è ciò che separa il vero stratega dal semplice esecutore di mode passeggere.\n\nNel lavoro patrimoniale, i momenti di crisi generano il panico collettivo. Rimanere fedeli alla propria analisi fondamentale quando tutti vendono richiede quella profonda convinzione interiore che Emerson descrive come l'unica fonte di vera autorità e successo duraturo nel tempo.",
-   "citazione": "Accetta il luogo che il divino ha trovato per te, la compagnia dei tuoi contemporanei, la connessione degli eventi.",
-   "passi": [],
-   "time": "2026-12-10T05:01:20.063902+00:00"
-  },
-  {
-   "id": "s48875747cbf9a7de",
-   "tipo": "bias",
-   "libro": "Extreme Ownership",
-   "autore": "Jocko Willink e Leif Babin",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "Il bias della delega morale e dello scaricabarile",
-   "testo": "Willink e Babin identificano un errore psicologico devastante nelle organizzazioni: la tendenza automatica dei leader a dare la colpa dei fallimenti operativi a fattori esterni, alle condizioni di mercato, alla sfortuna o all'incompetenza dei sottoposti. Chi cade in questo bias abdica al proprio ruolo di guida e si pone in una posizione di impotenza permanente, incapace di correggere la rotta.\n\nNel contesto dei servizi finanziari o nella guida di un'azienda familiare, se una strategia di investimento fallisce o un progetto si arena, il leader non deve cercare alibi tecnici. Assumersi la responsabilità totale significa analizzare ogni singolo dettaglio del processo decisionale per capire dove la comunicazione, la supervisione o la pianificazione siano state imperfette. Solo accettando la colpa totale si ottiene il potere totale di rimediare.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-10T05:01:20.063902+00:00"
-  },
   {
    "id": "s6ccbe2b28beeaa47",
    "tipo": "modello",
@@ -26372,6 +26163,101 @@
     }
    ],
    "time": "2026-12-16T18:01:20.514176+00:00"
+  },
+  {
+   "id": "s8133eb87d662c75b",
+   "tipo": "idea",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "rif": "Capitolo 5",
+   "titolo": "La divisione del lavoro coniugale nella gestione patrimoniale",
+   "testo": "Nei patrimoni di prima generazione, James Grubman osserva spesso una netta divisione dei ruoli: il partner che ha generato la ricchezza gestisce anche la complessità finanziaria, mentre l'altro si isola o viene escluso dalle decisioni strategiche. Questo squilibrio crea un profondo isolamento culturale e patrimoniale, trasformando il denaro in un territorio di esclusivo dominio di una sola parte.\n\nNel contesto dei family office e dei grandi patrimoni, questa dinamica esplode alla prima crisi o passaggio generazionale. Integrare la gestione significa superare questa asimmetria: il partner non coinvolto deve essere formato ed educato a comprendere la logica degli investimenti non per subire le scelte, ma per co-firmare la visione familiare ed evitare che il patrimonio diventi fonte di sudditanza psicologica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T20:02:01.906160+00:00"
+  },
+  {
+   "id": "s491331cecbc7adda",
+   "tipo": "schema",
+   "libro": "Superforecasting",
+   "autore": "Philip Tetlock",
+   "tema": "decisioni",
+   "rif": "Capitolo 4",
+   "titolo": "Il protocollo di scomposizione in Fermi-points",
+   "testo": "Philip Tetlock dimostra che i superforecaster non tirano a indovinare, ma scompongono i problemi macroeconomici complessi in sotto-problemi più piccoli e gestibili, isolando ciò che è conoscibile da ciò che è pura speculazione.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Isolare il quesito centrale poi suddividilo in componenti ch",
+     "d": ""
+    },
+    {
+     "t": "Stimare i fattori noti azzerando il rumore di fondo e le opi",
+     "d": ""
+    },
+    {
+     "t": "Quantificare le variabili sconosciute usando intervalli di p",
+     "d": ""
+    },
+    {
+     "t": "Aggregare i risultati parziali ricalcolando la probabilità c",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-16T20:02:01.906160+00:00"
+  },
+  {
+   "id": "s17e8ae1d6de1ca60",
+   "tipo": "bias",
+   "libro": "Radical Candor",
+   "autore": "Kim Scott",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il circolo vizioso della rovina empatica nei consigli di amministrazione",
+   "testo": "La rovina empatica si verifica quando si evita di dire una verità scomoda a un collaboratore o a un collega per paura di ferire i suoi sentimenti o di incrinare la relazione. Kim Scott spiega che questo atteggiamento, apparentemente gentile, è in realtà profondamente egoistico e distruttivo perché impedisce all'altra persona di correggere il tiro e migliorare.\n\nNei contesti di leadership e nei CDA, la gentilezza tossica si traduce nel tollerare performance mediocri o comportamenti tossici pur di mantenere una pace superficiale. Per neutralizzare questo bias bisogna separare l'affetto per la persona dalla rigorosa e immediata valutazione dei risultati, affrontando il conflitto costruttivo prima che diventi insanabile.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T20:02:01.906160+00:00"
+  },
+  {
+   "id": "s592316f3bd0b5638",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Saggio sulla Fiducia in se stessi",
+   "titolo": "La coerenza sciocca come rifugio delle menti mediocri",
+   "testo": "Ralph Waldo Emerson attacca frontalmente il culto della coerenza a tutti i costi, dimostrando che l'ossessione di dover giustificare oggi ciò che si è detto ieri è la tomba dell'evoluzione intellettuale. La vera integrità non consiste nel ripetere dogmi passati, ma nell'essere fedeli alla verità che si percepisce nel presente, anche se contraddice apertamente il proprio percorso precedente.\n\nNel mondo professionale e degli investimenti, questo principio libera dal peso di difendere tesi di portafoglio o visioni strategiche superate dai fatti. Cambiare idea di fronte a evidenze nuove non è debolezza o incoerenza, ma il segno distintivo di un pensatore lucido e indipendente che anteprende la realtà al proprio ego.",
+   "citazione": "La coerenza sciocca è lo spauracchio delle menti piccine.",
+   "passi": [],
+   "time": "2026-12-16T20:02:01.906160+00:00"
+  },
+  {
+   "id": "sc0cd26c5992e69c7",
+   "tipo": "idea",
+   "libro": "Superforecasting",
+   "autore": "Philip Tetlock",
+   "tema": "decisioni",
+   "rif": "Capitolo 6",
+   "titolo": "La superiorità della previsione granulare rispetto alla previsione binaria",
+   "testo": "I cattivi analisti tendono a ragionare in termini binari o macroscopici, dicendo che un mercato crollerà o che un'operazione andrà sicuramente bene. Philip Tetlock dimostra che la precisione predittiva migliora esponenzialmente quando si usano percentuali sfumate e granulari, come stimare un evento al 65% anziché al 70%, obbligando la mente a monitorare continuamente i micro-segnali che variano lo scenario.\n\nNell'allocazione dei patrimoni e nelle scelte di family office, abbandonare le certezze dogmatiche permette di costruire portafogli flessibili e resilienti. Quantificare i rischi con decimali e percentuali precise costringe a pesare le scommesse finanziarie con il rigore del vero professionista.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T20:02:01.906160+00:00"
+  },
+  {
+   "id": "sd56ce0bd814c729a",
+   "tipo": "bias",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "I 25 standard causes of human misjudgmen",
+   "titolo": "La distorsione da reazione sproporzionata alla privazione",
+   "testo": "Charlie Munger evidenzia come gli esseri umani reagiscano in modo visceralmente esagerato alla perdita reale o potenziale di qualcosa che possiedono o che si aspettavano di ottenere. Questo bias cognitivo spinge a compiere errori finanziari catastrofici pur di difendere una posizione in perdita o per recuperare un terreno ceduto, trasformando un piccolo danno in una tragedia patrimoniale.\n\nNei momenti di ribasso dei mercati o di contrazione economica, la reazione alla privazione acceca il giudizio e spinge a vendere sui minimi per paura di perdere ulteriormente. Riconoscere questo meccanismo permette di fermarsi, respirare e valutare le decisioni di portafoglio con distacco clinico, immunizzandosi contro il panico emotivo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-16T20:02:01.906160+00:00"
   }
  ],
  "shorts": [
