@@ -8398,62 +8398,62 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49192.25,
-   "ch": 1.93
+   "v": 49244.13,
+   "ch": 2.04
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6044.36,
-   "ch": 1.61
+   "v": 6051.28,
+   "ch": 1.72
   },
   {
    "n": "S&P 500",
-   "v": 7136.84,
-   "ch": 2.33
+   "v": 7171.81,
+   "ch": 2.84
   },
   {
    "n": "Nasdaq",
-   "v": 24176.19,
-   "ch": 3.1
+   "v": 24310.74,
+   "ch": 3.68
   },
   {
    "n": "EUR/USD",
-   "v": 1.0705,
-   "ch": -0.51
+   "v": 1.072,
+   "ch": -0.37
   },
   {
    "n": "Oro $/oz",
-   "v": 3692.5,
-   "ch": 1.48
+   "v": 3698.2,
+   "ch": 1.63
   },
   {
    "n": "Petrolio Brent",
-   "v": 86.97,
-   "ch": 0.92
+   "v": 87.5,
+   "ch": 1.53
   },
   {
    "n": "Bitcoin $",
-   "v": 45526.58,
-   "ch": 3.5
+   "v": 46317.47,
+   "ch": 5.29
   },
   {
    "n": "T-Note 10a",
-   "v": 4.96,
-   "ch": 1.43
+   "v": 4.98,
+   "ch": 1.68
   }
  ],
- "updated": "2026-12-17T16:02:35.987823+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-17T17:01:24.174124+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-latest: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
@@ -8581,6 +8581,25 @@
    "fonte_sunto": "video",
    "livello": "intermedio",
    "video_try": 1
+  },
+  {
+   "id": "ce4c87bd13ec1cd4f",
+   "cat": "leadership",
+   "kind": "podcast",
+   "creator": "WorkLife (Adam Grant)",
+   "lingua": "en",
+   "url": "http://ted.com/podcasts",
+   "vid": null,
+   "audio": "https://sphinx.acast.com/p/open/s/67585d9cc705e441796ddaf6/e/6b133c377607c1d7aa247e9c/media.mp3",
+   "thumb": "https://assets.pippa.io/shows/67585d9cc705e441796ddaf6/1796422717596-e13aeaa1-235b-4725-87fb-56cfc7be8aa5.jpeg",
+   "durata": "23 min",
+   "time": "2026-12-17T05:00:00+00:00",
+   "titolo": "Brené Brown e Reid Hoffman sulle competenze di leadership attuali",
+   "orig": "Brené Brown & Reid Hoffman on the skills every leader needs now | from Masters of Scale",
+   "idea": "La leadership richiede granularità emotiva, autoconsapevolezza e pensiero sistemico per gestire le pressioni moderne.",
+   "sunto": "Registrato al Masters of Scale Summit, l'episodio vede Brené Brown in dialogo con Reid Hoffman sui pilastri della leadership contemporanea. Vengono analizzati i meccanismi di difesa adottati dai leader sotto pressione e la differenza tra un'empatia che crea connessione e una che genera burnout.\n\nVengono inoltre esplorati il divario tra urgenza e urgenza produttiva, l'importanza della compassione nel business e il valore di competenze chiave come la granularità emotiva e il pensiero sistemico per guidare le organizzazioni complesse odierne.",
+   "fonte_sunto": "descrizione",
+   "livello": "avanzato"
   },
   {
    "id": "c0db9bacdbf1a7b59",
@@ -8833,6 +8852,25 @@
    "orig": "The leverage ladder",
    "idea": "La massima leva si ottiene migliorando gli input essenziali prima di investire in costosi strumenti accessori.",
    "sunto": "L'articolo affronta il tema dell'allocazione delle risorse attraverso la metafora della scala della leva. Godin evidenzia come, per ottenere un risultato eccellente, il valore aggiunto iniziale risieda nella qualita dei fattori essenziali piuttosto che negli strumenti accessori piu costosi. Chi prepara una salsa dovrebbe investire prima in pomodori di qualita superiore rispetto a costose attrezzature da cucina. Nel business e nella gestione strategica accade lo stesso: spesso si investe nell'ultimo miglio, come sedi di prestigio o apparati visibili ma costosi, dimenticando i veri elementi portanti che determinano l'efficacia del risultato finale.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
+  {
+   "id": "ce4c87bd13ec1cd4f",
+   "cat": "leadership",
+   "kind": "podcast",
+   "creator": "WorkLife (Adam Grant)",
+   "lingua": "en",
+   "url": "http://ted.com/podcasts",
+   "vid": null,
+   "audio": "https://sphinx.acast.com/p/open/s/67585d9cc705e441796ddaf6/e/6b1b05c9c79c576a2a59d595/media.mp3",
+   "thumb": "https://assets.pippa.io/shows/67585d9cc705e441796ddaf6/1775837690060-05fcbd8f-1d50-442a-8c72-b9734599558c.jpeg",
+   "durata": "47 min",
+   "time": "2026-12-15T05:00:00+00:00",
+   "titolo": "Gestire le emozioni sul lavoro con Joe Hudson",
+   "orig": "What to do when work gets emotional with Joe Hudson",
+   "idea": "Sopprimere le emozioni sul lavoro conferisce loro maggiore controllo; la vera professionalità richiede comprensione e accettazione.",
+   "sunto": "Il coach esecutivo Joe Hudson esplora il paradosso della professionalità intesa come soppressione emotiva, evidenziando come tale approccio finisca per dare alle emozioni ancora più potere. Vengono fornite strategie pratiche per accogliere sentimenti complessi in ambienti lavorativi ad alta pressione e decodificare i messaggi inviati dai diversi stati d'animo.\n\nVengono infine affrontate le origini psicologiche della sindrome dell'impostore e proposti esercizi mirati per sperimentare ed elaborare più in profondità le emozioni positive all'interno del contesto professionale.",
    "fonte_sunto": "descrizione",
    "livello": "intermedio"
   },
@@ -9623,15 +9661,15 @@
    "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
    "vid": null,
    "audio": "https://pdst.fm/e/traffic.megaphone.fm/FSMI6992586694.mp3",
-   "thumb": "https://megaphone-images.spotifycdn.com/podcasts/5fd2e0de-f1e7-11f1-8b1f-9ba3752c9eed/image/0681a5d242c284ec2474ad140f277b60.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "thumb": "https://megaphone-images.spotifycdn.com/podcasts/5fd2e0de-f1e7-11f1-8b1f-9ba3752c9eed/image/0681a5d242c284ec2474ad140f277b60.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "durata": "76 min",
    "time": "2026-12-08T11:00:00+00:00",
-   "titolo": "Costruire l'Apple Store con Steve Jobs: Lezioni di Ron Johnson",
-   "orig": "Building the Apple Store with Steve Jobs | Ron Johnson",
-   "idea": "La storia dietro la nascita dei negozi Apple e la visione radicale di Steve Jobs sul retail.",
-   "sunto": "Ron Johnson racconta la nascita dei celebri Apple Store, ideati insieme a Steve Jobs quando la gamma di prodotti dell'azienda si riduceva a soli quattro articoli. Vengono esplorati i criteri di scelta delle location, il design focalizzato sull'esperienza cliente ispirato agli hotel a cinque stelle, e il confronto tra la gestione di grandi cataloghi e l'approccio minimalista. Si discute anche della leadership di Steve Jobs e della gestione di team ad alte prestazioni.",
+   "titolo": "Ron Johnson: La creazione degli Apple Store insieme a Steve Jobs",
+   "orig": "How I Lost Steve Jobs’ Trust | Ron Johnson",
+   "idea": "Progettare innovazione retail richiede focalizzazione radicale, attenzione maniacale all'esperienza cliente e gestione di A-players.",
+   "sunto": "Ron Johnson racconta il dietro le quinte della nascita degli Apple Store insieme a Steve Jobs, partendo dallo shock iniziale di passare dai centomila prodotti di Target a un catalogo di soli quattro articoli. Vengono svelati i criteri strategici nella scelta delle location, il design dei negozi e le lezioni apprese sull'esperienza cliente ispirate al settore alberghiero di lusso.\n\nVengono inoltre analizzati il rapporto di lavoro con Steve Jobs, la flessibilità strategica, la gestione dei talenti di altissimo livello e gli errori di valutazione compiuti successivamente nella gestione di JCPenney.",
    "fonte_sunto": "descrizione",
-   "livello": "intermedio"
+   "livello": "avanzato"
   },
   {
    "id": "c0deced105bc88fbf",
@@ -10126,131 +10164,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "se2c0547e43a62947",
-   "tipo": "schema",
-   "libro": "Never Split the Difference",
-   "autore": "Chris Voss",
-   "tema": "negoziazione",
-   "rif": "Capitolo 8",
-   "titolo": "Il protocollo per condurre un audit delle accuse preventive",
-   "testo": "Chris Voss insegna a disinnescare le obiezioni e le ostilità latenti della controparte mettendo sul tavolo, prima ancora che lo facciano loro, tutti i potenziali difetti, le paure e i giudizi negativi che potrebbero avere nei vostri confronti.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Elencare preventivamente tutte le accuse peggiori o le criti",
-     "d": ""
-    },
-    {
-     "t": "Trasformare queste critiche in una lista di affermazioni ape",
-     "d": ""
-    },
-    {
-     "t": "Presentare le accuse con calma, dimostrando di comprendere i",
-     "d": ""
-    },
-    {
-     "t": "Neutralizzare il potenziale distruttivo delle obiezioni prim",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-11T05:01:25.904051+00:00"
-  },
-  {
-   "id": "sa3da12036b6ee0cc",
-   "tipo": "idea",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 2",
-   "titolo": "La legge della leadership: è meglio essere primi che migliori",
-   "testo": "Secondo Al Ries e Jack Trout, il errore fondamentale del marketing tradizionale è credere che la battaglia commerciale si vinca offrendo un prodotto superiore. Nel mercato moderno, la qualità è un prerequisito silenzioso, ma la mente umana rifiuta la complessità e premia la semplicità. Essere il primo brand a penetrare la coscienza collettiva in una determinata categoria permette di incidere il proprio nome in modo permanente, rendendo quasi impossibile per i concorrenti successivi scalzare tale posizione, anche se tecnicamente superiori.\n\nNel settore dei family office e della gestione patrimoniale, questo principio significa che non bisogna competere offrendo gli stessi servizi di tutti gli altri promettendo di farlo meglio. Piuttosto, bisogna creare o definire una nuova categoria di investimento o di consulenza in cui si è gli unici a operare. Chi arriva primo nella percezione del cliente diventa lo standard di riferimento, mentre i migliori tentano incessantemente di inseguire un leader che occupa già lo spazio ideale nella mente.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T05:01:25.904051+00:00"
-  },
-  {
-   "id": "s41a6cbb55e2e0667",
-   "tipo": "schema",
-   "libro": "Superforecasting",
-   "autore": "Philip Tetlock",
-   "tema": "decisioni",
-   "rif": "Capitolo 5",
-   "titolo": "Il protocollo di stima della probabilità in quattro fasi",
-   "testo": "Philip Tetlock dimostra che i superprevisori non tirano a indovinare, ma scompongono l'incertezza in passaggi metodici per calibrare le proprie stime quantitative e ridurre l'impatto dei pregiudizi cognitivi.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Esternalizzare la base rateosa generale prima di analizza",
-     "d": ""
-    },
-    {
-     "t": "2. Scomporre il problema complesso in sotto-problemi gestibi",
-     "d": ""
-    },
-    {
-     "t": "3. Assegnare probabilità granulari evitando percentuali fiss",
-     "d": ""
-    },
-    {
-     "t": "4. Aggiornare continuamente la stima man mano che arrivano n",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-11T05:01:25.904051+00:00"
-  },
-  {
-   "id": "s17ed2f28751ddf7f",
-   "tipo": "modello",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 7",
-   "titolo": "La strategia del polo opposto nella negoziazione complessa",
-   "testo": "Robert Greene spiega che quando ci si trova di fronte a una controparte aggressiva, dominante o che detiene una posizione di forza schiacciante, reagire con la stessa forza o cedere passivamente sono due errori fatali. Il modello del polo opposto consiste nell'adottare un comportamento totalmente inaspettato e asimmetrico che destabilizza gli schemi mentali dell'avversario, privandolo del terreno su cui sa come combattere.\n\nApplicato a una trattativa patrimoniale o societaria complessa, significa non cadere nella trappola della difesa muscolare. Se la controparte alza i toni e spinge per chiudere rapidamente a condizioni sbilanciate, la mossa corretta non è contrattaccare con la stessa durezza, bensì rallentare drasticamente il processo, spostando il focus su dettagli tecnici apparentemente marginali ma cruciali, costringendo l'interlocutore a ricalibrare la sua intera strategia negoziale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T05:01:25.904051+00:00"
-  },
-  {
-   "id": "sa03eed05b13a719c",
-   "tipo": "idea",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "La fase del tirocinio strutturale e il valore della pratica noiosa",
-   "testo": "Robert Greene sostiene che il percorso verso la vera maestria in qualsiasi campo professionale inizia inevitabilmente con un lungo periodo di apprendistato in cui l'obiettivo principale non è guadagnare o esprimere la propria creatività, ma assorbire le regole fondamentali del sistema. La nostra cultura impaziente cerca scorciatoie, ma la competenza profonda richiede di tollerare compiti ripetitivi e apparentemente marginali per costruire le fondamenta neurali e pratiche.\n\nNel contesto della gestione di patrimoni complessi o della consulenza strategica di alto livello, questo significa che i giovani professionisti non devono pretendere di saltare la fase di analisi tecnica dettagliata, della modellistica finanziaria di base o della verifica meticolosa dei dati. Solo attraversando la fatica dell'apprendimento strutturato si sviluppa quell'intuizione istantanea che, anni dopo, permetterà di valutare un rischio patrimoniale in pochi secondi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T05:01:25.904051+00:00"
-  },
-  {
-   "id": "s203da9df2ea46d1f",
-   "tipo": "bias",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "La trappola della leva transazionale a breve termine",
-   "testo": "Simon Sinek evidenzia l'errore sistemico di affidarsi esclusivamente a incentivi commerciali, sconti o promesse di rendimento a breve termine per acquisire la fiducia dei clienti. Quando un'organizzazione o un professionista si posiziona unicamente sulla base del cosa fa e del quanto costa, attira clienti che sono guidati unicamente dalla convenienza economica, pronti a lasciare il servizio non appena un concorrente offre condizioni marginalmente più vantaggiose.\n\nNel settore del wealth management e dei servizi fiduciari, questo bias genera un portafoglio clienti estremamente volatile e privo di reale lealtà. Per difendersi da questo circolo vizioso, occorre comunicare prima di tutto i propri valori di fondo, la filosofia di investimento e la visione di lungo periodo, filtrando i clienti in base alla condivisione di una causa comune anziché sulla base della mera tariffa applicata.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T05:01:25.904051+00:00"
-  },
-  {
-   "id": "s397806c0cebbe88c",
-   "tipo": "domanda",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 9",
-   "titolo": "Quale attributo unico possiedi nella mente del tuo cliente?",
-   "testo": "Nel mare di offerte standardizzate dei servizi finanziari, i clienti non ricordano chi offre la qualità migliore, ma chi possiede un attributo specifico e differenziante. Qual è l'unico concetto distintivo che i tuoi clienti associano immediatamente al tuo nome quando devono prendere una decisione patrimoniale critica?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T05:01:25.904051+00:00"
-  },
   {
    "id": "s8e1c190b011dfd78",
    "tipo": "idea",
@@ -26165,9 +26078,144 @@
     }
    ],
    "time": "2026-12-17T16:02:35.987823+00:00"
+  },
+  {
+   "id": "sd1259e80579623a5",
+   "tipo": "citazione",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Parte seconda",
+   "titolo": "La cura dei dettagli e la gestione del patrimonio",
+   "testo": "Questa affermazione di Franklin riflette la sua filosofia economica basata sul controllo metodico delle piccole voci di spesa. Nel contesto patrimoniale odierno, trascurare i costi marginali, le commissioni di gestione occulte o le inefficienze operative equivale a permettere a una piccola voragine di svuotare un grande capitale nel lungo termine.",
+   "citazione": "Chi compra ciò che è superfluo, presto dovrà vendere i suoi beni necessari.",
+   "passi": [],
+   "time": "2026-12-17T17:01:24.174124+00:00"
+  },
+  {
+   "id": "s221839cf576ba382",
+   "tipo": "idea",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 3",
+   "titolo": "La centralità dei diritti di proprietà nella crescita",
+   "testo": "Acemoglu e Robinson dimostrano che la prosperità a lungo termine di una nazione non dipende da fattori climatici o risorse naturali, ma dalla presenza di istituzioni economiche inclusive. Quando i diritti di proprietà sono rigorosamente tutelati e accessibili a tutti, gli individui sono incentivati a investire, innovare e assumersi rischi calcolati, sapendo che non saranno espropriati arbitrariamente da un'élite di potere.\n\nNel contesto degli investimenti e dei mercati finanziari globali, questo principio spiega perché i capitali rifuggano dai regimi caratterizzati da incertezza giuridica e regolamentazione predatoria. Valutare la solidità istituzionale di un paese prima di allocare patrimoni significa proteggere il portafoglio da rischi sistemici che i meri bilanci aziendali non possono evidenziare.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-17T17:01:24.174124+00:00"
+  },
+  {
+   "id": "s1c396caa09d422db",
+   "tipo": "schema",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo di gestione del passo limitante",
+   "testo": "Andrew Grove introduce il concetto di passo limitante per ottimizzare i flussi di lavoro complessi. Questo framework serve a identificare e sbloccare il collo di bottiglia che rallenta l'intera organizzazione, evitando di sprecare risorse su attività marginali.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura del flusso operativo end-to-end dall'inizio alla f",
+     "d": ""
+    },
+    {
+     "t": "Identificazione della fase operativa più lenta che determina",
+     "d": ""
+    },
+    {
+     "t": "Concentrazione di tutte le risorse straordinarie unicamente ",
+     "d": ""
+    },
+    {
+     "t": "Ricalibrazione del flusso per stabilire il nuovo passo limit",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-17T17:01:24.174124+00:00"
+  },
+  {
+   "id": "s458fe0fe054e457a",
+   "tipo": "modello",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 3",
+   "titolo": "Il modello dei mercati monopolistici verticali",
+   "testo": "Peter Thiel sostiene che le aziende davvero di successo non competono nei mercati saturi esistenti, ma creano monopoli verticali in nicchie ristrette dove detengono un vantaggio tecnologico o strutturale insormontabile. La competizione feroce distrugge i margini e rende le imprese vulnerabili, mentre il monopolio garantisce flussi di cassa stabili e potere di prezzo.\n\nNella gestione di portafoglio o nello sviluppo di un'impresa, questo modello invita a cercare asset o attività che offrano una combinazione unica di tecnologia proprietaria, effetti di rete e scalabilità, piuttosto che inseguire il consenso del mercato aperto dove la concorrenza azzera i rendimenti reali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-17T17:01:24.174124+00:00"
+  },
+  {
+   "id": "sb56318b6bc67b978",
+   "tipo": "domanda",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Parte seconda",
+   "titolo": "Il bilancio giornaliero delle proprie azioni",
+   "testo": "Qual è il bilancio netto del valore che hai generato oggi con le tue decisioni, escludendo le mere attività di mantenimento? Franklin chiudeva ogni singola giornata ponendosi questo interrogativo rigoroso per evitare che la frenesia degli impegni superficiali mascherasse una reale stagnazione nella sua crescita personale e professionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-17T17:01:24.174124+00:00"
+  },
+  {
+   "id": "s35bedf3baf02828a",
+   "tipo": "modello",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 12",
+   "titolo": "Il modello delle giunture critiche e dei bivi storici",
+   "testo": "Acemoglu e E. Robinson spiegano che le traiettorie economiche e politiche di un paese non sono prestabilite, ma vengono modellate da eventi straordinari detti giunture critiche. Si tratta di shock esterni, come guerre, pandemie o rivoluzioni tecnologiche, che mettono alla prova le istituzioni esistenti, spingendole verso una divergenza radicale: chi ha istituzioni inclusive si adatta e cresce, chi ha istituzioni estrattive collassa o si irrigidisce ulteriormente.\n\nApplicare questo modello significa analizzare i grandi cambiamenti macroeconomici globali non come semplici fluttuazioni di mercato, ma come bivi strutturali che premiano selettivamente i modelli di business flessibili e penalizzano chi si affida a rendite di posizione consolidate.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-17T17:01:24.174124+00:00"
+  },
+  {
+   "id": "s40f4bdf7c37bb6e2",
+   "tipo": "idea",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il valore moltiplicatore della formazione del team",
+   "testo": "Grove dimostra che l'attività a più alto rendimento che un manager possa compiere è la formazione dei propri collaboratori. A differenza di un intervento operativo diretto che risolve un singolo problema contingente, trasferire competenze e criteri decisionali aumenta permanentemente la produttività e la qualità del lavoro del team nel lungo periodo.\n\nNel contesto della gestione di patrimoni complessi o di strutture professionali, dedicare tempo strutturato all'affiancamento e al training dei collaboratori non è un costo operativo, ma l'investimento con il più alto tasso di ritorno in termini di delega sicura ed efficienza organizzativa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-17T17:01:24.174124+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yZJYhBuTMWUk",
+   "vid": "ZJYhBuTMWUk",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "KLARNA: le nuove regole dell'UE",
+   "time": "2026-12-17T17:00:29+00:00"
+  },
+  {
+   "id": "yQ4RohnzP5KE",
+   "vid": "Q4RohnzP5KE",
+   "creator": "Mr. RIP",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "il fondo sul gambling",
+   "time": "2026-12-17T16:37:29+00:00"
+  },
+  {
+   "id": "ynkqbZygvHNM",
+   "vid": "nkqbZygvHNM",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "There's only one way you go in service, which is up.",
+   "time": "2026-12-17T16:24:36+00:00"
+  },
   {
    "id": "yLxh9a5qbLNw",
    "vid": "Lxh9a5qbLNw",
@@ -27463,15 +27511,6 @@
    "lingua": "en",
    "title": "DELIBERATE COLD TO IMPROVE MEMORY (?!)",
    "time": "2026-12-03T20:30:48+00:00"
-  },
-  {
-   "id": "yaJdRMDE86Xw",
-   "vid": "aJdRMDE86Xw",
-   "creator": "Simon Sinek",
-   "cat": "leadership",
-   "lingua": "en",
-   "title": "Wait 5 Minutes Before Hitting 'Post' | Simon Sinek + Dr. Heather Berlin | A Bit of Optimism Podcast",
-   "time": "2026-12-03T16:03:36+00:00"
   }
  ]
 }
