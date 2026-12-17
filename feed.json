@@ -8398,13 +8398,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48955.52,
-   "ch": 1.44
+   "v": 49026.12,
+   "ch": 1.59
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6023.3,
-   "ch": 1.25
+   "v": 6019.39,
+   "ch": 1.19
   },
   {
    "n": "S&P 500",
@@ -8418,23 +8418,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0704,
-   "ch": -0.52
+   "v": 1.0705,
+   "ch": -0.51
   },
   {
    "n": "Oro $/oz",
-   "v": 3696.4,
-   "ch": 1.58
+   "v": 3694.5,
+   "ch": 1.53
   },
   {
    "n": "Petrolio Brent",
-   "v": 86.06,
-   "ch": -0.14
+   "v": 86.48,
+   "ch": 0.35
   },
   {
    "n": "Bitcoin $",
-   "v": 45707.31,
-   "ch": 3.91
+   "v": 45620.79,
+   "ch": 3.71
   },
   {
    "n": "T-Note 10a",
@@ -8442,19 +8442,19 @@
    "ch": 1.16
   }
  ],
- "updated": "2026-12-17T11:01:26.074044+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-17T11:37:01.478818+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-latest: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest"
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10103,29 +10103,6 @@
    "sunto": "Michael Dell ripercorre la sua straordinaria carriera imprenditoriale, dai primi anni fino alla trasformazione di Dell in un pilastro dell'infrastruttura per l'intelligenza artificiale e partner di SpaceX. Vengono analizzati i complessi passaggi finanziari per riportare l'azienda privata e l'attuale riprogettazione dei processi aziendali tramite l'AI, riducendo drasticamente i tempi di sviluppo software. Un'analisi lucida sulla leadership e sulla resilienza strategica.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
-  },
-  {
-   "id": "c5ec0946484c56929",
-   "cat": "leadership",
-   "kind": "podcast",
-   "creator": "HBR IdeaCast",
-   "lingua": "en",
-   "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era",
-   "vid": null,
-   "audio": "https://audio.hbr.org/ideacast/20261201130725_802200-InnovationSummit2026_HCLTech_sCVijayakumaronPivotingfortheAIEra.mp3",
-   "thumb": null,
-   "durata": "27 min",
-   "time": "2026-12-03T11:04:25+00:00",
-   "titolo": "Guidare nell'era dell'AI: trasparenza e scalabilità secondo HCLTech",
-   "orig": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
-   "idea": "Strategie di leadership e comunicazione trasparente per affrontare la transizione aziendale nell'era dell'AI.",
-   "punti": [
-    "Come comunicare con trasparenza durante le fasi di profonda transizione organizzativa.",
-    "Le sfide che le grandi imprese affrontano nel tentativo di scalare l'adozione dell'intelligenza artificiale.",
-    "Tradurre nuove idee e tecnologie emergenti in risultati di business concreti e misurabili."
-   ],
-   "perche": "Un'analisi mirata sui dilemmi manageriali legati all'implementazione su scala dell'AI e alla leadership in contesti complessi.",
-   "livello": "intermedio"
   }
  ],
  "scorri": [
