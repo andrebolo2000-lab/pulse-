@@ -8398,59 +8398,59 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 48999.62,
-   "ch": 1.53
+   "v": 49184.28,
+   "ch": 1.91
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6010.57,
-   "ch": 1.04
+   "v": 6034.44,
+   "ch": 1.44
   },
   {
    "n": "S&P 500",
-   "v": 6974.08,
-   "ch": 1.17
+   "v": 7129.92,
+   "ch": 2.23
   },
   {
    "n": "Nasdaq",
-   "v": 23448.5,
-   "ch": 1.48
+   "v": 24147.33,
+   "ch": 2.98
   },
   {
    "n": "EUR/USD",
-   "v": 1.0696,
-   "ch": -0.59
+   "v": 1.0699,
+   "ch": -0.56
   },
   {
    "n": "Oro $/oz",
-   "v": 3694.8,
-   "ch": 1.54
+   "v": 3687.2,
+   "ch": 1.33
   },
   {
    "n": "Petrolio Brent",
-   "v": 86.92,
-   "ch": 0.86
+   "v": 86.83,
+   "ch": 0.75
   },
   {
    "n": "Bitcoin $",
-   "v": 45359.93,
-   "ch": 3.12
+   "v": 45683.17,
+   "ch": 3.85
   },
   {
    "n": "T-Note 10a",
-   "v": 4.95,
-   "ch": 1.06
+   "v": 4.97,
+   "ch": 1.59
   }
  ],
- "updated": "2026-12-17T14:01:23.606194+00:00",
- "fonti_attive": 77,
+ "updated": "2026-12-17T15:01:26.037868+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
@@ -26151,6 +26151,24 @@
   }
  ],
  "shorts": [
+  {
+   "id": "yLxh9a5qbLNw",
+   "vid": "Lxh9a5qbLNw",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Devi fare un regalo al tuo antipatico cognato?",
+   "time": "2026-12-17T14:36:57+00:00"
+  },
+  {
+   "id": "yeEum5jiWlMc",
+   "vid": "eEum5jiWlMc",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "The Type of Friendship You Might Be Missing | Simon Sinek + Scopely co-CEO Walter Driver",
+   "time": "2026-12-17T14:03:02+00:00"
+  },
   {
    "id": "ymAeBrhplwho",
    "vid": "mAeBrhplwho",
