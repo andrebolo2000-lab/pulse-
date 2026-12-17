@@ -8398,13 +8398,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49209.73,
-   "ch": 1.97
+   "v": 48999.62,
+   "ch": 1.53
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6031.96,
-   "ch": 1.4
+   "v": 6010.57,
+   "ch": 1.04
   },
   {
    "n": "S&P 500",
@@ -8418,43 +8418,43 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0716,
-   "ch": -0.41
+   "v": 1.0696,
+   "ch": -0.59
   },
   {
    "n": "Oro $/oz",
-   "v": 3704.8,
-   "ch": 1.81
+   "v": 3694.8,
+   "ch": 1.54
   },
   {
    "n": "Petrolio Brent",
-   "v": 86.76,
-   "ch": 0.67
+   "v": 86.92,
+   "ch": 0.86
   },
   {
    "n": "Bitcoin $",
-   "v": 45542.93,
-   "ch": 3.53
+   "v": 45359.93,
+   "ch": 3.12
   },
   {
    "n": "T-Note 10a",
-   "v": 4.89,
-   "ch": 1.16
+   "v": 4.95,
+   "ch": 1.06
   }
  ],
- "updated": "2026-12-17T13:01:22.545034+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-17T14:01:23.606194+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-latest: 503, riprovo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "AI ok con gemini-flash-lite-latest",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8466,6 +8466,45 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c4129c624c7c87a43",
+   "cat": "psicologia",
+   "kind": "video",
+   "creator": "Huberman Lab",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=U1mH5TvJCYc",
+   "vid": "U1mH5TvJCYc",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/U1mH5TvJCYc/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-17T13:00:02+00:00",
+   "titolo": "Come i circuiti di ricompensa del cervello plasmano motivazione e dipendenza",
+   "orig": "Essentials: How Your Brain’s Reward Circuits Shape Behavior & Addiction | Dr. Robert Malenka",
+   "idea": "Il neuroscienziato Robert Malenka spiega come i circuiti cerebrali della ricompensa influenzano comportamento e dipendenze.",
+   "sunto": "Il dottor Andrew Huberman introduce il professor Robert Malenka della Stanford School of Medicine per esplorare il funzionamento della dopamina e dei circuiti di ricompensa nel cervello umano. Malenka definisce la dopamina un neuromodulatore chiave che segnala alla mente eventi o stimoli ambientali particolarmente gratificanti per la sopravvivenza o, al contrario, pericolosi. Questa circuiteria evolutiva si attiva nel ventral tegmental area e invia proiezioni al nucleo accumbens, modulando la motivazione, la memoria e l'apprendimento associato alle esperienze quotidiane.\n\nLa discussione si sposta poi sul ruolo fondamentale del contesto e delle aspettative nella modulazione della dopamina. Malenka spiega, attraverso esempi quotidiani come il cibo o le interazioni sociali, che i circuiti di ricompensa rispondono non solo alla gratificazione immediata ma anche all'anticipazione di essa. Questa dinamica spiega perché certi stimoli perdano efficacia nel tempo o perché il cervello interpreti i segnali ambientali in modo così variabile a seconda della situazione in cui ci si trova.\n\nAffrontando il tema delle dipendenze, Malenka analizza l'impatto di sostanze come cocaina, metanfetamina e oppioidi sui circuiti dopaminergici. Sottolinea come i psicostimolanti agiscano bloccando la ricaptazione della dopamina o provocandone un rilascio massiccio, alterando profondamente la plasticità sinaptica e generando una forte vulnerabilità alla dipendenza. L'efficacia e la velocità di rilassamento del neurotrasmettitore determinano la pericolosità e la potenza assuefacente delle diverse sostanze.\n\nIl dialogo approfondisce anche il ruolo cruciale dell'ossitocina e della serotonina nei comportamenti sociali e pro sociali. Malenka descrive come l'ossitocina moduli l'attività dopaminergica nel nucleo accumbens durante le interazioni positive, evidenziando una fitta rete di interazioni tra diversi sistemi neurotrasmettitoriali. Questo dimostra come le esperienze relazionali complesse sfruttino gli stessi canali neurobiologici associati alla ricompensa e all'adattamento sociale.\n\nIn conclusione, Malenka mette in guardia contro l'entusiasmo acritico per l'uso terapeutico di sostanze psichedeliche come MDMA o ketamina, ribadendo la necessità di una ricerca scientifica rigorosa ed etica. Sottolinea che, pur offrendo potenzialità cliniche interessanti per disturbi complessi, queste molecole non sono cure miracolose e richiedono una comprensione profonda dei meccanismi cerebrali per evitare rischi e abusi.",
+   "fonte_sunto": "video",
+   "livello": "avanzato",
+   "video_try": 1
+  },
+  {
+   "id": "c0484662d8773d15e",
+   "cat": "leadership",
+   "kind": "podcast",
+   "creator": "HBR IdeaCast",
+   "lingua": "en",
+   "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
+   "vid": null,
+   "audio": "https://audio.hbr.org/ideacast/20261211142040_508848-InnovationSummit2026_LumenTechnologies_KateJohnsononReinventingInfrastructurefortheAIEra.mp3",
+   "thumb": null,
+   "durata": "30 min",
+   "time": "2026-12-17T12:03:20+00:00",
+   "titolo": "Reinventare le infrastrutture nell'era dell'IA con Kate Johnson di Lumen",
+   "orig": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
+   "idea": "Guidare il cambiamento aziendale su scala e creare vantaggi competitivi duraturi nell'era dell'intelligenza artificiale.",
+   "sunto": "Registrato dal vivo durante l'Innovation Summit di Harvard Business Review, questo episodio speciale vede protagonista Kate Johnson, CEO di Lumen Technologies, in conversazione con Adi Ignatius. L'intervista si concentra sulle strategie per guidare trasformazioni aziendali su vasta scala e sulla costruzione di partnership strategiche.\n\nVengono affrontate le sfide legate all'innovazione rapida, al ripensamento dei processi organizzativi nell'era dell'intelligenza artificiale e alla traduzione concreta di nuove tecnologie in risultati di business misurabili.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
   {
    "id": "c2a1981fee8bb5aae",
    "cat": "crescita",
