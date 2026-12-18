@@ -8397,53 +8397,53 @@
   },
   {
    "n": "S&P 500",
-   "v": 7292.83,
-   "ch": 1.34
+   "v": 7298.36,
+   "ch": 1.41
   },
   {
    "n": "Nasdaq",
-   "v": 24755.08,
-   "ch": 1.37
+   "v": 24798.27,
+   "ch": 1.55
   },
   {
    "n": "EUR/USD",
-   "v": 1.0693,
-   "ch": 0.2
+   "v": 1.0688,
+   "ch": 0.15
   },
   {
    "n": "Oro $/oz",
-   "v": 3670.5,
-   "ch": -1.72
+   "v": 3671.7,
+   "ch": -1.68
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.96,
-   "ch": -1.9
+   "v": 87.98,
+   "ch": -1.87
   },
   {
    "n": "Bitcoin $",
-   "v": 45765.65,
-   "ch": 2.22
+   "v": 45785.6,
+   "ch": 2.26
   },
   {
    "n": "T-Note 10a",
    "v": 4.98,
-   "ch": 0.16
+   "ch": 0.2
   }
  ],
- "updated": "2026-12-18T18:01:23.591034+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-18T19:01:19.717816+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10136,6 +10136,26 @@
    ],
    "perche": "Utile per comprendere l'evoluzione del trading al dettaglio e l'impatto delle nuove piattaforme fintech sui mercati.",
    "livello": "avanzato"
+  },
+  {
+   "id": "c36ced70314cc38d8",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "Aswath Damodaran",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=NrpMuK54RbA",
+   "vid": "NrpMuK54RbA",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/NrpMuK54RbA/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-04T17:19:57+00:00",
+   "titolo": "Insegnare nell'era dell'IA: struttura e aggiornamenti dei corsi NYU Stern 2027",
+   "orig": "Teaching in the AI Age: My Spring 2027 Class Offerings!",
+   "idea": "Aswath Damodaran presenta l'offerta dei suoi corsi per la primavera 2027, adattati all'era dell'intelligenza artificiale.",
+   "sunto": "Il docente Aswath Damodaran illustra la sua offerta formativa per la primavera 2027, focalizzandosi su corsi come Corporate Finance, Valuation e Investment Philosophies. Spiega che l'obiettivo dell'insegnamento non è trasmettere nozioni statiche che gli studenti possono trovare online, ma stimolare il ragionamento critico e la capacità di pensare autonomamente. I suoi corsi si basano su principi fondamentali e casi di studio reali di aziende globali, senza l'uso di fogli di calcolo precompilati, per insegnare a valutare e prendere decisioni finanziarie consapevoli.\n\nDamodaran analizza le basi della finanza e i prerequisiti necessari, come la contabilità e la statistica applicata, riducendo i dettagli superflui per concentrarsi sul quadro generale. Discute le diverse filosofie di investimento (dal value investing al growth investing) e sottolinea come non esista una strategia universale, ma un approccio adatto al profilo di ciascuno. Presenta anche materiali didattici storici e futuri, inclusi libri e risorse aggiornate per guidare gli studenti.\n\nIl relatore descrive le diverse modalità di fruizione dei corsi: lezioni in tempo reale, versioni archiviate per chi preferisce il binge-watching, corsi online ridotti e seminari intensivi in presenza in varie città del mondo come Porto e Londra. Spiega i costi e i vantaggi delle certificazioni NYU, precisando che non può monitorare o certificare tutti gli studenti informali a causa dei limiti di tempo e risorse.\n\nViene affrontato il tema dell'impatto dell'intelligenza artificiale nell'insegnamento e nella finanza. Damodaran riconosce la potenza dei bot basati su IA, come quelli addestrati sui suoi contenuti, e descrive come intende integrarli nei progetti degli studenti, permettendo loro di confrontare le proprie analisi con quelle generate dalle macchine.\n\nIn conclusione, Damodaran ribadisce la sua passione per l'insegnamento che porta avanti da oltre quarant'anni, affermando che non cambierebbe la sua professione con nessuna attività finanziaria. Condivide il suo entusiasmo immutato per il primo giorno di lezione e augura agli studenti di trovare la stessa gioia nel loro percorso professionale.",
+   "fonte_sunto": "video",
+   "livello": "avanzato",
+   "video_try": 1
   }
  ],
  "scorri": [
@@ -26043,6 +26063,15 @@
  ],
  "shorts": [
   {
+   "id": "yYTtXjU-XM8c",
+   "vid": "YTtXjU-XM8c",
+   "creator": "The Compound",
+   "cat": "finanza",
+   "lingua": "en",
+   "title": "Why Young People Feel Poorer Than They Are",
+   "time": "2026-12-18T18:37:36+00:00"
+  },
+  {
    "id": "y7OoI4pO1hT8",
    "vid": "7OoI4pO1hT8",
    "creator": "Paolo Coletti",
@@ -27382,15 +27411,6 @@
    "lingua": "en",
    "title": "Every Great Invention Has a Hidden Cost",
    "time": "2026-12-06T02:56:22+00:00"
-  },
-  {
-   "id": "ysbJVgKcfxmc",
-   "vid": "sbJVgKcfxmc",
-   "creator": "TED",
-   "cat": "crescita",
-   "lingua": "en",
-   "title": "Coffee tastes better with a little gratitude",
-   "time": "2026-12-05T20:00:38+00:00"
   }
  ]
 }
