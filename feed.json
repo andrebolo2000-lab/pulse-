@@ -8386,13 +8386,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49452.07,
-   "ch": 0.42
+   "v": 49382.77,
+   "ch": 0.28
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6089.54,
-   "ch": 0.63
+   "v": 6076.36,
+   "ch": 0.41
   },
   {
    "n": "S&P 500",
@@ -8406,43 +8406,43 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0708,
-   "ch": 0.34
+   "v": 1.0694,
+   "ch": 0.21
   },
   {
    "n": "Oro $/oz",
-   "v": 3673.7,
-   "ch": -1.63
+   "v": 3659.2,
+   "ch": -2.02
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.31,
-   "ch": -2.62
+   "v": 87.95,
+   "ch": -1.91
   },
   {
    "n": "Bitcoin $",
-   "v": 44234.61,
-   "ch": -1.2
+   "v": 44010.99,
+   "ch": -1.7
   },
   {
    "n": "T-Note 10a",
-   "v": 4.97,
-   "ch": 1.55
+   "v": 4.98,
+   "ch": 0.24
   }
  ],
- "updated": "2026-12-18T13:01:36.605964+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-18T14:01:55.977039+00:00",
+ "fonti_attive": 84,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "AI ok con gemini-3.8-flash",
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: 503, riprovo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 527))",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10138,101 +10138,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sf248022c931f88ae",
-   "tipo": "domanda",
-   "libro": "Le leggi della natura umana",
-   "autore": "Robert Greene",
-   "tema": "psicologia",
-   "rif": "Legge 13",
-   "titolo": "Quali motivazioni occulte guidano le tue alleanze strategiche?",
-   "testo": "Robert Greene dimostra come le persone tendano a mascherare le proprie reali ambizioni dietro una facciata di nobili intenzioni, altruismo o adesione ai valori condivisi. Spesso i nostri alleati più stretti agiscono spinti da invidia inconscia, insicurezza o desiderio di controllo, celando abilmente questi impulsi persino a se stessi. Quali segnali di opportunismo mascherato stai ignorando nei tuoi soci o collaboratori chiave pur di preservare la quiete apparente?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
-  {
-   "id": "s8bdea65a72652500",
-   "tipo": "idea",
-   "libro": "Essenzialismo",
-   "autore": "Greg McKeown",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "Il paradosso del successo e la dispersione delle energie",
-   "testo": "Greg McKeown analizza come il successo iniziale generi inevitabilmente un eccesso di opzioni, richieste e opportunità che portano alla dispersione delle energie. Quando otteniamo risultati rilevanti, veniamo investiti di nuove responsabilità che diluiscono il nostro focus, trasformandoci da specialisti focalizzati su una sola grande priorità in generalisti sovraccarichi di impegni marginali. Questo trade-off invisibile erode progressivamente i margini di eccellenza che ci avevano reso competitivi.\n\nPer invertire questa tendenza nella gestione di un'impresa o del proprio portafoglio professionale, occorre trattare il successo non come un traguardo definitivo, ma come un catalizzatore di complessità da gestire con una selezione ancora più radicale. Dire continuamente di no alle buone opportunità è il prezzo inevitabile da pagare per preservare lo spazio mentale ed energetico necessario a perseguire esclusivamente quelle straordinarie.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
-  {
-   "id": "s6ea5ae0d1f54ee04",
-   "tipo": "citazione",
-   "libro": "Pensieri (A se stesso)",
-   "autore": "Marco Aurelio",
-   "tema": "stoicismo",
-   "rif": "Libro 5",
-   "titolo": "L'impedimento all'azione come motore del progresso",
-   "testo": "Marco Aurelio codifica uno dei capisaldi della flessibilità mentale: ciò che blocca un progetto o un investimento non rappresenta una sfortuna da subire passivamente, ma la materia stessa attraverso cui si esercita l'abilità e si genera il prossimo vantaggio strategico. L'ostacolo trasforma la direzione e crea le condizioni per trovare strade nuove che altrimenti sarebbero rimaste inesplorate.\n\nQuando un affare salta, una normativa cambia improvvisamente o un investimento subisce una battuta d'arresto inaspettata, la reazione del professionista saggio consiste nel ribaltare immediatamente la prospettiva. La difficoltà non è un interruzione del percorso, ma il percorso stesso che si evolve.",
-   "citazione": "L'impedimento all'azione fa avanzare l'azione. Ciò che si oppone alla via diventa la via.",
-   "passi": [],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
-  {
-   "id": "s474026fdadb19f14",
-   "tipo": "bias",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Capitolo 11",
-   "titolo": "La trappola emotiva del desiderio di vendetta e contesa",
-   "testo": "Dale Carnegie evidenzia come le discussioni e le polemiche non facciano altro che radicare l'interlocutore nelle proprie convinzioni, distruggendo qualsiasi possibilità di influenzarlo. Anche quando si vince una disputa logica, il costo relazionale è altissimo perché si ferisce l'orgoglio altrui, ottenendo solo un consenso formale ma un'opposizione sotterranea. L'errore comune è confondere il successo dialettico con l'efficacia relazionale, dimenticando che le persone non agiscono quasi mai secondo logica ma secondo orgoglio ed emozioni.\n\nNella gestione di un patrimonio o di una trattativa complessa tra soci o familiari, imporre la propria ragione con la forza dei fatti genera chiusura e contenziosi legali. Per difendersi da questo bias, bisogna adottare la regola d'oro di evitare la polemica diretta: anziché demolire le argomentazioni della controparte, è più efficace valorizzare ogni minimo punto di contatto, disinnescando il bisogno di rivalsa e orientando l'energia comune verso la soluzione del problema economico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
-  {
-   "id": "s46c42322283e87cb",
-   "tipo": "schema",
-   "libro": "Strangers in Paradise",
-   "autore": "James Grubman",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "I quattro stadi del lutto identitario nella migrazione patrimoniale",
-   "testo": "James Grubman descrive il percorso psicologico che i nouveaux riches compiono quando entrano in una nuova classe sociale. Non è solo un arricchimento finanziario, ma una vera migrazione culturale che attiva un processo simile al lutto, in cui si perdono i vecchi punti di riferimento senza ancora possedere i codici di quelli nuovi.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Disorientamento inizialea e shock culturale e patrimonial",
-     "d": ""
-    },
-    {
-     "t": "2. Tentativo di mimetismo superficiale tramite l'acquisto di",
-     "d": ""
-    },
-    {
-     "t": "3. Crisi di lealtà verso le origini familiari e operaie, vis",
-     "d": ""
-    },
-    {
-     "t": "4. Integrazione matura e riconciliazione tra i valori d'orig",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
-  {
-   "id": "s8b51f807a3584865",
-   "tipo": "modello",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il sistema di progettazione dell'identità tramite i piccoli voti",
-   "testo": "James Clear spiega che il cambiamento duraturo non avviene concentrandosi sui risultati da ottenere, ma sull'identità che si vuole incarnare. Ogni azione che compi è un voto per il tipo di persona che desideri diventare. Se vuoi essere un investitore disciplinato, ogni volta che analizzi un bilancio senza cedere al panico del mercato stai votando per quell'identità. I grandi patrimoni non sono altro che l'accumulo di micro-scelte identitarie ripetute nel corso degli anni senza clamore.\n\nPer applicare questo modello alla gestione patrimoniale e professionale, smetti di porti obiettivi finanziari astratti e definisci l'identità che li sostiene. Se ti percepisci come un professionista rigoroso, le decisioni complesse di allocazione o governance familiare smetteranno di essere faticose imposizioni e diventeranno la naturale espressione di chi sei, rendendo la disciplina automatica e resiliente agli stress di mercato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
   {
    "id": "s1863e0f3ad901576",
    "tipo": "idea",
@@ -26046,6 +25951,97 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-18T12:01:24.205779+00:00"
+  },
+  {
+   "id": "s78ddd67e3517f7fe",
+   "tipo": "modello",
+   "libro": "Partire dal perché",
+   "autore": "Simon Sinek",
+   "tema": "leadership",
+   "rif": "Capitolo 7",
+   "titolo": "Il modello della concentrazione del fuoco",
+   "testo": "Simon Sinek spiega che il successo di lungo termine non deriva dal disperdere le risorse su mille iniziative parallele, ma dal concentrare ogni energia sul punto focale definito dal proprio scopo originario. Quando una struttura complessa o un'azienda perde la rotta, la causa risiede quasi sempre nella frammentazione degli sforzi operativi, guidati dalla ricerca del profitto immediato anziché dalla fedeltà alla causa.\n\nNella gestione di patrimoni familiari o di organizzazioni complesse, questo modello si traduce nel rifiutare investimenti o partnership che, pur offrendo ritorni finanziari allettanti, non rispecchiano il nucleo valoriale dell'impresa. Concentrare il fuoco significa dire no a tutto ciò che non alimenta direttamente il perché profondo della propria esistenza professionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T14:01:55.977039+00:00"
+  },
+  {
+   "id": "s9a0d21528dcda4d6",
+   "tipo": "idea",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "La radicale accettazione della finitezza operativa",
+   "testo": "Oliver Burkeman smonta l'illusione contemporanea secondo cui, attraverso un'organizzazione ferrea e strumenti digitali avanzati, sia possibile completare ogni compito e azzerare la lista delle cose da fare. L'autore dimostra che più ci sforziamo di diventare efficienti, più il carico di lavoro aumenta, intrappolandoci in una spirale di ansia costante. La radice del benessere non sta nel fare di più, ma nell'accettare lucidamente che la maggior parte delle cose rimarrà inevitabilmente incompiuta.\n\nPer un professionista di alto livello, questo significa smettere di rincorrere la giornata perfetta e iniziare a operare scelte dolorose ma necessarie. Scegliere di abbandonare progetti marginali non è un fallimento, ma l'atto strategico fondamentale per dedicare attenzione assoluta e intransigente alle poche attività che generano davvero valore duraturo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T14:01:55.977039+00:00"
+  },
+  {
+   "id": "s997f8449b34ff2d3",
+   "tipo": "bias",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "Il bias della celebrazione prematura",
+   "testo": "Ryan Holiday evidenzia come il più grande pericolo per un professionista non sia il fallimento iniziale, ma il successo precoce. Quando i primi risultati arrivano, l'ego tende a convincerci che la nostra genialità sia l'unica variabile in gioco, oscurando il ruolo della fortuna, del contesto e del lavoro altrui. Questo errore cognitivo porta a interrompere lo studio, a trascurare i dettagli e ad assumere rischi finanziari o strategici ingiustificati.\n\nPer difendersi da questo meccanismo distruttivo, occorre mantenere la disciplina dello studente anche dopo aver raggiunto posizioni di vertice o chiuso grandi operazioni. La cura maniacale dell'anonimato operativo e la revisione critica dei propri errori, soprattutto dopo una vittoria, sono gli unici antidoti efficaci contro il delirio di onnipotenza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T14:01:55.977039+00:00"
+  },
+  {
+   "id": "s51608b032130694f",
+   "tipo": "schema",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 8",
+   "titolo": "Il protocollo di analisi del margine di sicurezza",
+   "testo": "Howard Marks spiega che il futuro è intrinsecamente imprevedibile e che il vero investitore non cerca di indovinare lo scenario macroeconomico perfetto, ma costruisce una struttura difensiva solida contro l'errore di calcolo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Stima del valore intrinseco spaziale e temporale dell'asset ",
+     "d": ""
+    },
+    {
+     "t": "Acquisto rigoroso unicamente a un prezzo che incorpori uno s",
+     "d": ""
+    },
+    {
+     "t": "Valutazione costante della resilienza del portafoglio in cas",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-18T14:01:55.977039+00:00"
+  },
+  {
+   "id": "se370c8c1e09e8e19",
+   "tipo": "modello",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello d'identità basato sui micro-voti",
+   "testo": "James Clear ribalta il concetto tradizionale di crescita personale, sostenendo che i cambiamenti duraturi non derivano dal concentrarsi sugli obiettivi da raggiungere, ma dal ridefinire la propria identità profonda attraverso piccoli comportamenti quotidiani. Ogni azione compiuta funziona come un voto espresso a favore della persona che decidiamo di diventare. Se agisci come un dilettante, rafforzerai l'identità del dilettante, indipendentemente dai traguardi dichiarati.\n\nNel contesto della gestione patrimoniale e della leadership strategica, questo significa che la reputazione di affidabilità e visione non si costruisce con proclami formali, ma con la coerenza invisibile e quotidiana nelle piccole decisioni operative. Ogni scelta rigorosa consolida l'architettura della propria autorità professionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T14:01:55.977039+00:00"
+  },
+  {
+   "id": "s22e40035d5463155",
+   "tipo": "domanda",
+   "libro": "Partire dal perché",
+   "autore": "Simon Sinek",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "Qual è la transazione che hai accettato pur sapendo che violava i tuoi valori?",
+   "testo": "Simon Sinek dimostra che la leva basata sulla manipolazione commerciale, sugli incentivi economici a breve termine e sulla pressione psicologica genera transazioni, ma distrugge la fiducia di lungo periodo. Quando accetti un accordo solo per convenienza numerica, stai compromettendo la coerenza del tuo sistema.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T14:01:55.977039+00:00"
   }
  ],
  "shorts": [
