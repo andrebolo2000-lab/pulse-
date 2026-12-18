@@ -8396,13 +8396,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49342.05,
-   "ch": 0.2
+   "v": 49468.35,
+   "ch": 0.46
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6064.57,
-   "ch": 0.22
+   "v": 6083.2,
+   "ch": 0.53
   },
   {
    "n": "S&P 500",
@@ -8416,23 +8416,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0725,
-   "ch": 0.5
+   "v": 1.072,
+   "ch": 0.45
   },
   {
    "n": "Oro $/oz",
-   "v": 3674.0,
-   "ch": -1.62
+   "v": 3665.1,
+   "ch": -1.86
   },
   {
    "n": "Petrolio Brent",
-   "v": 86.74,
-   "ch": -3.26
+   "v": 87.28,
+   "ch": -2.65
   },
   {
    "n": "Bitcoin $",
-   "v": 44517.61,
-   "ch": -0.57
+   "v": 44249.0,
+   "ch": -1.17
   },
   {
    "n": "T-Note 10a",
@@ -8440,19 +8440,19 @@
    "ch": 1.55
   }
  ],
- "updated": "2026-12-18T09:01:27.908138+00:00",
+ "updated": "2026-12-18T10:01:21.507498+00:00",
  "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.8-flash",
-  "gemini-3.8-flash: JSON non valido (Expecting ',' delimiter: line 11 column 6 (char 1321))",
-  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 20 column 6 (char 2456))",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8464,6 +8464,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c85fe04cbc29849a4",
+   "cat": "marketing",
+   "kind": "articolo",
+   "creator": "Seth Godin",
+   "lingua": "en",
+   "url": "https://seths.blog/2026/12/information-density-2/",
+   "vid": null,
+   "audio": null,
+   "thumb": null,
+   "durata": null,
+   "time": "2026-12-18T10:03:00+00:00",
+   "titolo": "Densità informativa e rapporto segnale-rumore",
+   "orig": "Information density",
+   "idea": "L'efficacia comunicativa dipende dall'aumento della densità informativa riducendo al minimo il rumore.",
+   "sunto": "L'articolo riflette sull'evoluzione storica della trasmissione delle informazioni, partendo dal celebre segnale di Paul Revere («uno se per terra, due se per mare»), privo di rumore e massimamente chiaro. Seth Godin evidenzia come gli ultimi cinquecento anni abbiano rappresentato una cascata di aumenti progressivi nella densità dei dati scambiati tra persone. Prima della diffusione dei libri, il contesto locale era l'unico orizzonte informativo a disposizione e la comunicazione era vincolata a strumenti limitati come i disegni, delineando una traiettoria storica sul valore della sintesi e della densità comunicativa.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
   {
    "id": "cdc18a05d98537efb",
    "cat": "finanza",
@@ -10137,157 +10156,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s1ec925eb28f13fcc",
-   "tipo": "modello",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte Terza",
-   "titolo": "Il modello di valutazione post-successo",
-   "testo": "Ryan Holiday descrive la fase immediatamente successiva a un grande trionfo come il momento di maggiore vulnerabilità per il professionista. L'ego spinge ad attribuire il risultato esclusivamente al proprio talento straordinario, ignorando le condizioni favorevoli o il contributo altrui, e apre la strada a decisioni avventate e investimenti privi di rigore.\n\nIl modello operativo richiede l'istituzione sistematica di una fase di revisione distaccata dopo ogni grande operazione o anno record. Invece di celebrare l'intuito, si analizzano gli errori latenti e le variabili esterne positive, disinnescando il bias dell'infallibilità prima che comprometta il patrimonio accumulato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T02:01:24.649281+00:00"
-  },
-  {
-   "id": "s7f2f1ebeec4ee120",
-   "tipo": "schema",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 5",
-   "titolo": "Il processo di sviluppo del capitale umano degli eredi",
-   "testo": "Collier spiega che la protezione finanziaria della famiglia fallisce se non si sviluppa in parallelo la maturità individuale dei discendenti. Ecco le quattro fasi per trasformare il passaggio generazionale da rischio di dispersione a opportunità di crescita.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Identificazione dei valori personali e familiari condivis",
-     "d": ""
-    },
-    {
-     "t": "2. Costruzione dell'autonomia lavorativa e professionale al ",
-     "d": ""
-    },
-    {
-     "t": "3. Educazione progressiva alla gestione della complessità pa",
-     "d": ""
-    },
-    {
-     "t": "4. Coinvolgimento graduale nella governance filantropica e s",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T02:01:24.649281+00:00"
-  },
-  {
-   "id": "s8f0d5af89e1202d8",
-   "tipo": "domanda",
-   "libro": "Perché le nazioni falliscono",
-   "autore": "Daron Acemoglu e James Robinson",
-   "tema": "storia",
-   "rif": "Capitolo 12",
-   "titolo": "Il tuo capitale è esposto a logiche estrattive?",
-   "testo": "Quando un sistema economico si regge su rendite di posizione, concessioni statali e barriere all'ingresso anziché sulla libera concorrenza e sull'innovazione, quanto è solido il valore dei tuoi investimenti a lungo termine di fronte al mutare del ciclo politico?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T02:01:24.649281+00:00"
-  },
-  {
-   "id": "saee5a915837e91a8",
-   "tipo": "schema",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 8",
-   "titolo": "La strategia di differenziazione tramite l'attributo focalizzato",
-   "testo": "Ries e Trout spiegano che la mente non tollera la complessità e richiede scorciatoie immediate. Per emergere in un mercato saturo di operatori indifferenziati, occorre seguire questo percorso strutturato.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Identificare l'attributo principale che i concorrenti già",
-     "d": ""
-    },
-    {
-     "t": "2. Evitare lo scontro frontale su quello stesso territorio e",
-     "d": ""
-    },
-    {
-     "t": "3. Semplificare l'intera offerta aziendale per incarnare esc",
-     "d": ""
-    },
-    {
-     "t": "4. Coerenza assoluta nella comunicazione per impedire la dil",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T02:01:24.649281+00:00"
-  },
-  {
-   "id": "sbe81eff34344e09e",
-   "tipo": "idea",
-   "libro": "Le 48 leggi del potere",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Legge 36",
-   "titolo": "Legge 36: Disprezzare ciò che non si può avere",
-   "testo": "Ignorare il proprio problema o rifiutare ciò che ci è negato è la migliore forma di vendetta politica. Quando desideri ardentemente qualcosa che non puoi ottenere, mostri debolezza e alimenti il potere altrui. Fissare l'attenzione su un obiettivo irraggiungibile o lamentarsi di un torto subito amplifica il potere del tuo avversario, che si nutre della tua frustrazione e della tua dipendenza emotiva. Squalificare pubblicamente ciò che non puoi controllare sposta immediatamente l'equilibrio della forza a tuo favore.\n\nNel contesto della gestione patrimoniale e delle trattative complesse, questa legge si applica quando un'acquisizione salta o un investitore istituzionale rifiuta la tua proposta. Invece di inseguire la controparte o mostrare disappunto, dimostrare totale indifferenza neutralizza la loro leva negoziale. Chi gestisce grandi capitali sa che la percezione della scarsità e del distacco genera attrazione, mentre l'ansia da chiusura affossa l'accordo e svuota la posizione di autorità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T02:01:24.649281+00:00"
-  },
-  {
-   "id": "s4ba2b00fa4853376",
-   "tipo": "schema",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 7",
-   "titolo": "Il test di allineamento del perché",
-   "testo": "Simon Sinek dimostra che la chiarezza di intenti non deve restare un manifesto astratto, ma deve guidare ogni scelta operativa attraverso una sequenza logica rigorosa e verificabile.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Definizione dello scopo chiaro e non finanziario",
-     "d": ""
-    },
-    {
-     "t": "2. Traduzione nei processi",
-     "d": ""
-    },
-    {
-     "t": "3. Comunicazione dall'interno",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T02:01:24.649281+00:00"
-  },
-  {
-   "id": "s51e636ebc789b808",
-   "tipo": "citazione",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Parte Seconda",
-   "titolo": "Chi spende meno di quanto guadagna possiede la chiave della libertà",
-   "testo": "Benjamin Franklin evidenzia come il controllo delle uscite non sia una questione di semplice avarizia, ma il fondamento strutturale dell'indipendenza personale e decisionale. Chi vive al limite delle proprie risorse si rende schiavo delle contingenze economiche e perde la facoltà di dire di no a compromessi etici o professionali.\n\nNella gestione di patrimoni familiari complessi e nella consulenza finanziaria di alto livello, questo principio si traduce nella costruzione di una riserva di liquidità strategica. Tale margine non serve solo a proteggere dai ribassi di mercato, ma garantisce al decisore la libertà mentale di rifiutare operazioni tossiche o pressioni esterne a breve termine.",
-   "citazione": "Chi spende meno di quanto guadagna possiede la chiave della libertà e del potere.",
-   "passi": [],
-   "time": "2026-12-12T02:01:24.649281+00:00"
-  },
-  {
-   "id": "sdf643ed923caa1d1",
-   "tipo": "idea",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 3",
-   "titolo": "La strategia del punto focale nella competizione",
-   "testo": "Robert Greene spiega che disperdere le risorse su più fronti contemporaneamente garantisce la sconfitta. Nelle dinamiche di mercato e nella gestione aziendale, la tendenza naturale è quella di inseguire ogni opportunità marginale per paura di perdere terreno, finendo per indebolire l'impatto principale. La vittoria appartiene a chi sa concentrare la massima forza e il capitale intellettuale su un unico punto critico, destabilizzando il concorrente con un colpo netto e definitivo.\n\nApplicare questo principio significa abbandonare la diversificazione caotica dei progetti per concentrarsi su un'unica linea di offerta ad alto valore aggiunto. Nella consulenza patrimoniale o nella gestione d'impresa, focalizzare tutte le energie su un segmento di clientela o su una specifica soluzione d'eccellenza crea un vantaggio competitivo inattaccabile, tagliando fuori i generalisti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T02:01:24.649281+00:00"
-  },
   {
    "id": "sf810bd446bf06336",
    "tipo": "bias",
@@ -26045,9 +25913,152 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-18T08:01:28.121815+00:00"
+  },
+  {
+   "id": "s1ff4fecb4fb193de",
+   "tipo": "idea",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il superamento della dipendenza dall'approvazione altrui",
+   "testo": "Robert Greene spiega che durante la fase di apprendimento il pericolo maggiore non è la mancanza di talento, ma il bisogno costante di validazione sociale. I principianti tendono a cercare lodi immediate, scoraggiandosi di fronte alla fatica silenziosa e invisibile necessaria per costruire una competenza reale. Chi punta alla padronanza deve invece sviluppare un distacco emotivo dal giudizio esterno, accettando la frustrazione di non ricevere alcun riconoscimento per anni.\n\nNel contesto professionale odierno, specialmente nella gestione patrimoniale e nei family office, questa dinamica si osserva quando si inseguono le mode di mercato per compiacere i clienti nel breve termine, sacrificando la solidità strategica di lungo periodo. Liberarsi dell'ansia da approvazione permette di costruire portafogli resilienti e relazioni fiduciarie basate sulla competenza oggettiva anziché sulla spettacolarizzazione delle performance.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T10:01:21.507498+00:00"
+  },
+  {
+   "id": "s02c11e86b8d109e7",
+   "tipo": "bias",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Le 25 cause della cattiva呢 giudizio uman",
+   "titolo": "Il bias della distorsione da super-reazione alla privazione",
+   "testo": "Charlie Munger evidenzia come gli esseri umani reagiscano in modo sproporzionatamente irrazionale alla perdita effettiva o potenziale di qualcosa che possiedono o che si aspettavano di ottenere. Questo meccanismo di difesa ancestrale induce a compiere errori madornali quando un investimento si svaluta o quando si rischia di perdere un vantaggio competitivo, spingendo a raddoppiare la posta su asset compromessi pur di evitare il dolore del rimpianto.\n\nNella gestione dei patrimoni familiari, questo bias si manifesta quando ci si rifiuta di tagliare una posizione in perdita o di liquidare un ramo d'azienda inefficiente per un radicato attaccamento emotivo. Per difendersi occorre predefinire regole rigide di stop-loss e affidarsi a comitati decisionali multidisciplinari che valutino la situazione senza il fardello emotivo del costo affondato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T10:01:21.507498+00:00"
+  },
+  {
+   "id": "s6d76daf10e6d6f33",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 25",
+   "titolo": "La prudenza nel valutare la vera natura dei tempi",
+   "testo": "Niccolò Machiavelli sottolinea che la rovina degli uomini nasce dal non sapersi conformare ai tempi. Chi fonda il proprio successo su un metodo che ha funzionato in passato fallisce inevitabilmente quando il contesto muta, poiché manca della flessibilità mentale necessaria per abbandonare le vecchie certezze.\n\nOggi, nei mercati finanziari e nella pianificazione patrimoniale, questo ammonimento è fondamentale. Un asset allocation che ha protetto i capitali durante un decennio di tassi a zero diventa tossica in uno scenario inflattivo. Il decisore saggio non si affida all'inerzia ma ricalibra costantemente la propria strategia leggendo i segnali del cambiamento strutturale prima che la crisi diventi irreversibile.",
+   "citazione": "El uomo felice è quello che concorda el modo suo con el tempo, e similmente è disfelice quello che si discordano i tempi suoi con el suo processo.",
+   "passi": [],
+   "time": "2026-12-18T10:01:21.507498+00:00"
+  },
+  {
+   "id": "sd841399f53ee0791",
+   "tipo": "schema",
+   "libro": "Le armi della persuasione",
+   "autore": "Robert Cialdini",
+   "tema": "psicologia",
+   "rif": "Capitolo 7",
+   "titolo": "Protocollo di difesa contro l'urgenza artificiale",
+   "testo": "Robert Cialdini mostra come la combinazione di scarsità e pressione temporale disattivi la corteccia prefrontale, spingendo a decisioni impulsive. Ecco come smontare questa trappola negoziale in quattro passaggi sistematici.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Isolare la spinta emotiva dall'assetto logico dell'offert",
+     "d": ""
+    },
+    {
+     "t": "2. Sospendere formalmente la decisione chiedendo un tempo te",
+     "d": ""
+    },
+    {
+     "t": "3. Verificare se il valore dell'opportunità sussisterebbe an",
+     "d": ""
+    },
+    {
+     "t": "4. Riaprire il negoziato alle proprie condizioni, azzerando ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-18T10:01:21.507498+00:00"
+  },
+  {
+   "id": "s8a1fa91d64886f28",
+   "tipo": "modello",
+   "libro": "Never Split the Difference",
+   "autore": "Chris Voss",
+   "tema": "negoziazione",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello di decostruzione delle richieste tramite l'etichettatura",
+   "testo": "Chris Voss insegna che di fronte a una richiesta aggressiva o a una pretesa economica irragionevole, rispondere con un rifiuto secco o con una controfferta immediata rafforza la posizione della controparte. Il modello dell'etichettatura emotiva consiste invece nel dare voce alla dinamica nascosta della richiesta usando formule come 'Sembra che per voi questo prezzo sia l'unico punto di partenza accettabile' o 'Sembra che abbiate molte pressioni su questo termine'.\n\nApplicare questo schema in una trattativa complessa o in una ristrutturazione societaria sposta il focus dalla posizione rigida alla realtà emotiva che la sostiene. L'interlocutore, sentendosi compreso nella sua urgenza, abbassa le difese e offre spontaneamente informazioni critiche che permettono di ridefinire i termini dell'accordo senza cedere sui margini.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T10:01:21.507498+00:00"
+  },
+  {
+   "id": "sbb21fe88de2bf0f0",
+   "tipo": "schema",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Le tre fasi del tirocinio strutturale avanzato",
+   "testo": "Robert Greene delinea il percorso obbligato per trasformare una conoscenza teorica in un'intuizione operativa superiore. Un framework in tre passaggi per padroneggiare qualsiasi settore complesso.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Assimilazione passiva delle regole fondamentali e studio ",
+     "d": ""
+    },
+    {
+     "t": "2. Pratica attiva e ripetitiva focalizzata sui dettagli più ",
+     "d": ""
+    },
+    {
+     "t": "3. Superamento delle regole e sintesi creativa, dove l'abili",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-18T10:01:21.507498+00:00"
+  },
+  {
+   "id": "s7989f82c8f5a4095",
+   "tipo": "idea",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Discorso sulla conoscenza elementare",
+   "titolo": "La superiorità dei sistemi di pensiero combinatori",
+   "testo": "Charlie Munger sostiene che la vera saggezza finanziaria e decisionale non derivi dall'essere specialisti geniali in una sola disciplina, ma dal possedere un reticolo di modelli mentali tratti da economia, psicologia, biologia, fisica e storia. Nessuna singola lente disciplinare è sufficiente per decodificare la complessità dei mercati o la gestione di un grande patrimonio familiare.\n\nNell'operatività quotidiana, questo significa che un investitore o un advisor non può limitarsi all'analisi fondamentale dei bilanci. Deve saper integrare i bias cognitivi della psicologia comportamentale con le dinamiche sistemiche della termodinamica e della teoria dei giochi. Solo questa visione olistica permette di identificare i punti di rottura e le asimmetrie di valore prima degli altri.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T10:01:21.507498+00:00"
+  },
+  {
+   "id": "s395562e612427a7c",
+   "tipo": "domanda",
+   "libro": "Never Split the Difference",
+   "autore": "Chris Voss",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "Stai negoziando contro un fantasma che hai creato tu?",
+   "testo": "Chris Voss spiega che spesso nelle trattative patrimoniali o aziendali spendiamo energie immani per difenderci da scenari catastrofici che esistono solo nella nostra mente, finendo per accettare compromessi svantaggiosi pur di chiudere il tavolo. Quali prove oggettive hai che la controparte farà esattamente quel mossa ostile che temi?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T10:01:21.507498+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "y3i8Q4LBHkAg",
+   "vid": "3i8Q4LBHkAg",
+   "creator": "Ali Abdaal",
+   "cat": "crescita",
+   "lingua": "en",
+   "title": "The biggest goal-setting mistake",
+   "time": "2026-12-18T10:00:08+00:00"
+  },
   {
    "id": "ya-jzNVEnnw8",
    "vid": "a-jzNVEnnw8",
@@ -27388,15 +27399,6 @@
    "lingua": "en",
    "title": "How gaslighting actually works | Ramani Durvasula",
    "time": "2026-12-04T17:10:40+00:00"
-  },
-  {
-   "id": "y00dctn5I4RI",
-   "vid": "00dctn5I4RI",
-   "creator": "Starting Finance",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "TRUMP non potrà più METTERE DAZI?",
-   "time": "2026-12-04T12:09:51+00:00"
   }
  ]
 }
