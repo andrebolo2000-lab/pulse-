@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "8fbdd8a770ed6557",
+   "t": "mondo",
+   "time": "2026-12-18T02:01:22.179134+00:00",
+   "tier": "testata",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/energy/seoul-s-czech-nuclear-power-plans-advance-but-us-royalties-limit-eu-scope",
+   "conferme": [
+    "Nikkei Asia"
+   ],
+   "links": [
+    {
+     "s": "Nikkei Asia",
+     "u": "https://asia.nikkei.com/business/energy/seoul-s-czech-nuclear-power-plans-advance-but-us-royalties-limit-eu-scope"
+    }
+   ],
+   "big": "2 reattori",
+   "kick": "Progetto nucleare in Europa",
+   "title": "Espansione nucleare in Europa: le ambizioni della Corea del Sud e il nodo Westinghouse",
+   "punti": [
+    "KHNP aprirà una gara per due reattori a Dukovany",
+    "I vincoli sulla proprietà intellettuale di Westinghouse limitano il raggio d'azione",
+    "L'avvio della costruzione è previsto per il 2029 con permesso nel 2027"
+   ],
+   "sunto": "La società statale Korea Hydro & Nuclear Power si avvia ad aprire una gara per la costruzione di due reattori di potenza nel sito di Dukovany, nella Repubblica Ceca meridionale. Si tratta del primo progetto europeo per la compagnia, che prevede di richiedere il permesso di costruire nel 2027 e di dare inizio ai lavori nel 2029. Nonostante le ambizioni di esportazione della Corea del Sud in mercati maturi come l'Unione Europea, gli esperti evidenziano come le ambizioni siano frenate da questioni di proprietà intellettuale legate al gigante energetico statunitense Westinghouse Electric.",
+   "cosa": "La società statale Korea Hydro & Nuclear Power si avvia ad aprire una gara per la costruzione di due reattori di potenza nel sito di Dukovany, nella Repubblica Ceca meridionale. Si tratta del primo progetto europeo per la compagnia, che prevede di richiedere il permesso di costruire nel 2027 e di dare inizio ai lavori nel 2029. Nonostante le ambizioni di esportazione della Corea del Sud in mercati",
+   "perche": "",
+   "concetto": {
+    "termine": "Proprietà intellettuale nel settore energetico (IP",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Seoul's Czech nuclear power plans advance but US royalties limit EU scope",
+   "ai": true
+  },
+  {
    "id": "3cf06afd5d0aa11b",
    "t": "mercati",
    "time": "2026-12-18T00:32:36+00:00",
@@ -7956,42 +7992,6 @@
    "cap": "",
    "orig_title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
    "ai": true
-  },
-  {
-   "id": "8b5d8a94c413153c",
-   "t": "legale",
-   "time": "2026-12-15T22:01:20.142979+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/business/technology/tech-asia/china-tech-s-rush-for-singaporean-identity-runs-into-reality-check",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/business/technology/tech-asia/china-tech-s-rush-for-singaporean-identity-runs-into-reality-check"
-    }
-   ],
-   "big": "2 mld $",
-   "kick": "Accordi M&A e controlli",
-   "title": "Singapore washing sotto tiro: le holding tech cinesi tra Pechino e USA",
-   "punti": [
-    "Pechino blocca l'acquisizione da 2 miliardi di dollari di Manus da parte di Meta.",
-    "Aumenta la pressione USA e cinese sulle entità di Singapore per l'export di chip.",
-    "Gli studi legali avvertono: spostare le holding fuori dalla Cina non riduce i rischi."
-   ],
-   "sunto": "Per anni numerose società tecnologiche fondate in Cina hanno stabilito la sede legale o entità operative a Singapore per mitigare i rischi geopolitici, attrarre capitali globali e facilitare operazioni transfrontaliere, in una prassi definita come Singapore washing. Questa configurazione societaria sta tuttavia affrontando crescenti difficoltà a causa dell'inasprimento della vigilanza da parte di Pechino e Washington.\n\nLe autorità cinesi hanno recentemente bloccato per motivi di sicurezza nazionale l'acquisizione da 2 miliardi di dollari della startup di intelligenza artificiale Manus da parte del gruppo Meta. Nel contempo sono emerse criticità relative a presunti aggiramenti delle restrizioni statunitensi sulle esportazioni di chip avanzati verso la Cina realizzati attraverso veicoli societari registrati proprio nella città-stato asiatica.\n\nStudi legali internazionali segnalano come il profilo di rischio sia mutato radicalmente per i fondatori. Detenere tecnologia, marchi o dati fuori dai confini cinesi non protegge più dalle misure di controllo delle esportazioni imposte da Pechino né dalle sanzioni americane, imponendo una profonda revisione delle architetture societarie transfrontaliere.",
-   "cosa": "Per anni numerose società tecnologiche fondate in Cina hanno stabilito la sede legale o entità operative a Singapore per mitigare i rischi geopolitici, attrarre capitali globali e facilitare operazioni transfrontaliere, in una prassi definita come Singapore washing. Questa configurazione societaria sta tuttavia affrontando crescenti difficoltà a causa dell'inasprimento della vigilanza da parte di ",
-   "perche": "",
-   "concetto": {
-    "termine": "Controllo delle esportazioni applicato al trasferi",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "China tech's rush for Singaporean identity runs into reality check",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8395,23 +8395,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0738,
-   "ch": 0.62
+   "v": 1.0741,
+   "ch": 0.65
   },
   {
    "n": "Oro $/oz",
-   "v": 3715.2,
-   "ch": 2.1
+   "v": 3724.9,
+   "ch": -0.26
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.36,
-   "ch": 1.37
+   "v": 87.48,
+   "ch": -2.43
   },
   {
    "n": "Bitcoin $",
-   "v": 45223.25,
-   "ch": 2.81
+   "v": 45062.89,
+   "ch": 2.44
   },
   {
    "n": "T-Note 10a",
@@ -8419,18 +8419,18 @@
    "ch": 1.55
   }
  ],
- "updated": "2026-12-18T01:01:32.988379+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-18T02:01:22.179134+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -10120,239 +10120,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s9d2a950f22c386c5",
-   "tipo": "idea",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Terza notte",
-   "titolo": "Relazioni orizzontali: superare lodi e rimproveri",
-   "testo": "Nel modello adleriano la lode e il rimprovero sono due facce della stessa medaglia: entrambe presuppongono una relazione verticale in cui una persona si colloca in una posizione di superiorità per manipolare o correggere il comportamento altrui. Chi elogia esprime un giudizio di valore dall'alto verso il basso, creando dipendenza dall'approvazione esterna e alimentando un senso di inadeguatezza camuffato da motivazione.\n\nLa vera cooperazione nasce solo all'interno di relazioni orizzontali basate sul principio di uguaglianza spirituale. Invece di esprimere giudizi valutativi come 'sei stato bravissimo', il leader o il mentore adleriano esprime gratitudine e incoraggiamento: 'grazie per il tuo contributo, è stato di grande utilità'.\n\nNelle dinamiche di governance o nei comitati d'investimento questo approccio trasforma il clima decisionale. Quando si abbandona la dinamica gerarchica del giudizio, i collaboratori e gli eredi smettono di difendersi o di cercare approvazione, concentrandosi unicamente sul valore concreto del compito condiviso.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T09:01:22.220911+00:00"
-  },
-  {
-   "id": "s494a23bdedc66779",
-   "tipo": "idea",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Parte prima",
-   "titolo": "La trappola della mano morta nel passaggio generazionale",
-   "testo": "James Hughes evidenzia come molti fondatori cadano nella tentazione della 'mano morta': tentare di governare il patrimonio e i discendenti anche dopo la propria scomparsa attraverso vincoli legali inflessibili, clausole punitive e trust iper-restrittivi. Questa postura nasce dall'illusione di proteggere il capitale, ma produce l'effetto opposto, trasformando il lascito in una prigione emotiva e intellettuale per i beneficiari.\n\nQuando le generazioni successive vengono private della libertà di scegliere, sbagliare e assumersi la responsabilità delle decisioni economiche, il loro sviluppo personale si atrofizza. Il patrimonio finanziario resta intatto nel breve periodo, ma il capitale umano e intellettuale della famiglia deperisce inesorabilmente.\n\nLa vera preservazione dinastica richiede il coraggio di trasferire non solo beni materiali, ma anche sovranità decisionale. Invece di blindare gli attivi con mandati testamentari rigidi, il disponente saggio costruisce strutture di governance flessibili e investe nell'educazione fiduciaria degli eredi prima che avvenga la transizione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T09:01:22.220911+00:00"
-  },
-  {
-   "id": "se167dc24af3ab8ac",
-   "tipo": "schema",
-   "libro": "$100M Offers",
-   "autore": "Alex Hormozi",
-   "tema": "marketing",
-   "rif": "Sezione III",
-   "titolo": "I quattro pilastri per generare scarsità e urgenza etica",
-   "testo": "Hormozi dimostra che la scarsità e l'urgenza aumentano esponenzialmente la domanda se ancorate a vincoli operativi reali. Questo processo in quattro fasi serve a proteggere il valore percepito senza ricorrere a false scadenze di marketing.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Plafond di capacità fissa limitata fisicamente al massimo as",
-     "d": ""
-    },
-    {
-     "t": "Apertura di finestre d'ingresso a coorti periodiche per conc",
-     "d": ""
-    },
-    {
-     "t": "Bonus a disponibilità decrescente riservati solo ai primi fi",
-     "d": ""
-    },
-    {
-     "t": "Chiusura rigorosa e documentata delle adesioni al raggiungim",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-11T09:01:22.220911+00:00"
-  },
-  {
-   "id": "sb3eca012eafc2a46",
-   "tipo": "idea",
-   "libro": "Il manager efficace",
-   "autore": "Peter Drucker",
-   "tema": "leadership",
-   "rif": "Capitolo 5",
-   "titolo": "L'abbandono sistematico per liberare risorse strategiche",
-   "testo": "Peter Drucker osserva che la maggior parte delle organizzazioni investe tempo, risorse e i talenti migliori nel tentativo sterile di difendere il passato, prolungando la vita a prodotti, servizi o iniziative che non hanno più futuro. L'efficacia non dipende dalla capacità di iniziare nuovi progetti, ma dalla determinazione nel chiudere sistematicamente ciò che ha esaurito la propria funzione.\n\nIl manager efficace applica una disciplina rigorosa: si chiede con cadenza periodica 'se non fossimo già dentro questa attività, investimento o partnership, vi entreremmo oggi alle condizioni attuali?'. Se la risposta sincera è un no, l'unica decisione razionale è programmarne l'uscita immediata o l'abbandono controllato.\n\nNei family office e nella gestione dei portafogli aziendali questo principio protegge dalla dispersione strategica. Liberare le persone più brillanti dalla gestione di business maturi o declinanti è l'unico modo per allocarle sulle opportunità capaci di costruire i profitti e la stabilità di domani.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T09:01:22.220911+00:00"
-  },
-  {
-   "id": "s1f63c60edc97ab02",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 24",
-   "titolo": "L'effetto dotazione: sopravvalutare ciò che ci appartiene",
-   "testo": "L'effetto dotazione ci porta a valutare un bene considerevolmente di più nel momento in cui ne diventiamo proprietari rispetto al valore che gli attribuiremmo se dovessimo acquistarlo sul mercato. Rolf Dobelli spiega che la componente affettiva e l'avversione a separarsi da ciò che sentiamo 'nostro' distorcono l'oggettività del prezzo, impedendo transazioni vantaggiose.\n\nNelle imprese familiari e nei comitati d'investimento questo bias si manifesta nel rifiuto categorico di vendere rami d'azienda improduttivi o partecipazioni illiquide a prezzi di mercato, ritenendole ingiustamente sottovalutate da chiunque altro. Per disattivare la distorsione, immagina di non possedere quell'asset e chiediti quanto saresti disposto a sborsare oggi per comprarlo da zero: se la cifra è inferiore all'offerta ricevuta, vendere è la mossa razionale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T09:01:22.220911+00:00"
-  },
-  {
-   "id": "se5b4505a52a21b6a",
-   "tipo": "schema",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Parte seconda",
-   "titolo": "I quattro stadi di evoluzione del fiduciario familiare",
-   "testo": "Il fiduciario secondo Hughes non deve limitarsi a custodire le attività contabili, ma accompagnare la maturazione della famiglia. Ecco il percorso progressivo delineato nel testo per trasformare la custodia patrimoniale in valore generazionale duraturo.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Garanzia della conformità legale e amministrativa del veicol",
-     "d": ""
-    },
-    {
-     "t": "Educazione economico-finanziaria dei giovani beneficiari per",
-     "d": ""
-    },
-    {
-     "t": "Mentoring orientato alla vocazione individuale, supportando ",
-     "d": ""
-    },
-    {
-     "t": "Cessione progressiva delle responsabilità decisionali al con",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-11T09:01:22.220911+00:00"
-  },
-  {
-   "id": "s77c58af058b2c6d5",
-   "tipo": "domanda",
-   "libro": "Il manager efficace",
-   "autore": "Peter Drucker",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "Quale contributo unico posso offrire all'organizzazione?",
-   "testo": "Drucker invita a passare dalla concentrazione sui propri compiti esecutivi e sull'autorità formale alla domanda sul contributo reale. Focalizzarsi sul contributo significa chiedersi quale valore tangibile, nei processi o nei risultati dell'intera organizzazione, nessun altro può produrre al di fuori di noi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T09:01:22.220911+00:00"
-  },
-  {
-   "id": "s5b9b09b7b499e9dd",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 14",
-   "titolo": "L'errore del senno di poi nella valutazione degli investimenti",
-   "testo": "L'errore del senno di poi è la tendenza sistematica a considerare gli eventi verificatisi come perfettamente prevedibili ed evidenti fin dall'inizio. Dobelli illustra come, dopo una crisi finanziaria o il fallimento di un'azienda, la nostra mente riscriva i ricordi e le analisi pregresse, convincendosi che i segnali d'allarme fossero inequivocabili e lampanti per chiunque.\n\nQuesta illusione retrospettiva nutre una pericolosa arroganza intellettuale negli investitori, inducendoli a credere di possedere capacità predittive superiori alla realtà e ad assumere rischi sconsiderati nelle mosse successive. La contromisura più efficace consiste nel tenere un diario decisionale rigoroso: annotare per iscritto le motivazioni e gli scenari probabilistici formulati prima di deliberare, confrontandoli poi con i fatti senza autoinganni.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T09:01:22.220911+00:00"
-  },
-  {
-   "id": "sa37d2716eed91d2c",
-   "tipo": "schema",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "La governance dei beni intangibili di famiglia",
-   "testo": "Charles W. Collier evidenzia che la vera ricchezza non risiede solo nei conti titoli o nel real estate, ma nella trasmissione strutturata del capitale umano e sociale. Per evitare che la terza generazione sperperi il patrimonio, occorre adottare un processo formale di allineamento valoriale che preceda ogni distribuzione finanziaria.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Censimento dei valori storici della dinastia fondatrice e",
-     "d": ""
-    },
-    {
-     "t": "2. Creazione di spazi di dialogo strutturato in cui la secon",
-     "d": ""
-    },
-    {
-     "t": "3. Definizione di un consiglio di famiglia con regole di ing",
-     "d": ""
-    },
-    {
-     "t": "4. Valutazione periodica del grado di coesione interna e del",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-11T10:01:15.964764+00:00"
-  },
-  {
-   "id": "s1ecfc9fa7814573c",
-   "tipo": "bias",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il miraggio della produttività basata sulla reattività",
-   "testo": "Nel mondo del wealth management e della gestione aziendale complessa, esiste un errore di fondo: confondere il rispondere prontamente a ogni email o messaggio con l'essere strategicamente produttivi. Questo comportamento crea un ciclo di dopamina che gratifica l'ego ma azzera la capacità di elaborare analisi finanziarie complesse o strategie di lungo periodo. L'illusione di lavorare intensamente copre la realtà di una totale assenza di profondità cognitiva.\n\nPer difendersi da questo bias, occorre istituire barriere invalicabili nei momenti chiave della giornata, bloccando periodi di due o tre ore totalmente offline. Nel lavoro con i grandi patrimoni, la qualità delle decisioni dipende direttamente dalla capacità di isolarsi dal rumore di fondo dei mercati e delle emergenze quotidiane, concentrandosi esclusivamente sulle variabili strutturali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T10:01:15.964764+00:00"
-  },
-  {
-   "id": "s9947a61fa331533f",
-   "tipo": "citazione",
-   "libro": "Fiducia in se stessi",
-   "autore": "Ralph Waldo Emerson",
-   "tema": "crescita",
-   "rif": "Saggio I",
-   "titolo": "L'invidia è ignoranza, l'imitazione è un suicidio",
-   "testo": "Ralph Waldo Emerson ammonisce che ogni tentativo di copiare le strategie altrui, in campo professionale o personale, rappresenta la negazione del proprio potenziale unico. Nel contesto degli investimenti e della direzione aziendale, inseguire il consenso della maggioranza o replicare ciecamente le mosse dei concorrenti porta inevitabilmente alla mediocrità.",
-   "citazione": "L'invidia è ignoranza, l'imitazione è un suicidio; deve accettarsi nel bene e nel male come sua parte.",
-   "passi": [],
-   "time": "2026-12-11T10:01:15.964764+00:00"
-  },
-  {
-   "id": "sa47648e843f12508",
-   "tipo": "modello",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 3",
-   "titolo": "Il ciclo di reazione al fallimento strategico",
-   "testo": "Carol Dweck dimostra che la differenza tra leader di successo e leader mediocri risiede nel modello con cui interpretano gli errori. Chi possiede una mentalità fissa vive il fallimento di un investimento o di un'acquisizione come una sentenza definitiva sulla propria intelligenza, innescando meccanismi di negazione, ricerca di capri espiatori o totale immobilismo futuro. Il modello della crescita impone invece di considerare l'errore come un dato grezzo da analizzare senza filtri emotivi.\n\nApplicare questo modello a una trattativa fallita o a un portafoglio in perdita significa dissezionare metodicamente le variabili che non hanno funzionato, separando la responsabilità personale dalle contingenze di mercato. Invece di proteggere la propria reputazione dichiarandosi infallibili, il professionista ad alto livello usa l'insuccesso per aggiornare i propri algoritmi decisionali, trasformando la crisi in un vantaggio competitivo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T10:01:15.964764+00:00"
-  },
-  {
-   "id": "s9e7d0c32033a8360",
-   "tipo": "idea",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il potere della transdisciplinarità nei mercati volatili",
-   "testo": "David Epstein dimostra che nei contesti complessi, imprevedibili e caratterizzati da informazioni incomplete, iper-specializzarsi troppo presto costituisce un grave limite cognitivo. Chi si isola nel proprio orticello disciplinare sviluppa una pericolosa cecità di fronte ai cambiamenti sistemici, interpretando qualsiasi segnale esterno attraverso un unico schema mentale preconfezionato. Al contrario, i generalisti con un'ampia gamma di interessi e competenze riescono a collegare domini apparentemente distanti tra loro, individuando correlazioni nascoste che sfuggono agli esperti di settore.\n\nNel governo dei patrimoni complessi o nella direzione di grandi organizzazioni, questa capacità di spaziare tra economia, storia, psicologia e tecnologia permette di anticipare i cigni neri e di cogliere opportunità di investimento che richiedono una visione olistica. Integrare letture ed esperienze lontane dal proprio core business non è un lusso intellettuale, ma un requisito fondamentale per mantenere il vantaggio strategico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T10:01:15.964764+00:00"
-  },
-  {
-   "id": "sb7a91de226b5f5d7",
-   "tipo": "domanda",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 6",
-   "titolo": "Stai preparando i tuoi figli a gestire il peso del privilegio?",
-   "testo": "Charles W. Collier pone l'accento sul fatto che trasferire grandi capitali senza fornire ai discendenti gli strumenti emotivi e intellettuali per gestirli equivale a consegnare un'arma carica a un minore. Quali responsabilità concrete stiamo assegnando oggi ai nostri eredi per far sì che sviluppino un'autentica autonomia finanziaria e morale?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-11T10:01:15.964764+00:00"
-  },
   {
    "id": "sbba6061912ad0e67",
    "tipo": "modello",
@@ -26155,6 +25922,205 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-18T01:01:32.988379+00:00"
+  },
+  {
+   "id": "sbc303bdfe8e46eb5",
+   "tipo": "idea",
+   "libro": "Il cigno nero",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 15",
+   "titolo": "La fragilità delle stime statistiche nelle code",
+   "testo": "Nassim Nicholas Taleb spiega che nei domini dominati dall'Estremistan, come i mercati finanziari, le medie e le deviazioni standard calcolate sui dati storici perdono ogni valore predittivo. Gli eventi rari ma di magnitudo estrema non seguono una distribuzione normale gaussiana, ma una curva di tipo frattale o a legge di potenza. Questo significa che la storia passata non offre alcuna garanzia di protezione contro i cigni neri negativi, poiché il campione osservato è sempre insufficiente a catturare la reale variabilità del sistema.\n\nNel contesto della gestione patrimoniale e delle decisioni di investimento, affidarsi a modelli di rischio basati sulla volatilità storica è un grave errore strategico. Un family office non deve costruire i portafogli assumendo che la normalità statistica prevalga, ma deve accettare l'incognita radicale. Proteggere i capitali significa non dipendere dalle previsioni econometriche, ma strutturare la liquidità e le coperture in modo da resistere a crolli sistemici che i modelli quantitativi consideravano statisticamente impossibili.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "safb4d35f062eff1f",
+   "tipo": "bias",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 3",
+   "titolo": "Il bias della mascherata sociale e del conformismo",
+   "testo": "Robert Greene evidenzia come la maggior parte delle persone si muova all'interno della società indossando una maschera protettiva che cela le vere motivazioni, le insicurezze profonde e l'aggressività latente. Il bisogno di appartenenza e il conformismo spingono gli individui ad adottare le opinioni del gruppo, sopprimendo il pensiero critico per evitare il conflitto o l'isolamento. Chi governa patrimoni o guida organizzazioni complesse cade spesso nell'errore di prendere per autentiche le manifestazioni di lealtà superficiali, scambiando l'armonia di facciata per coesione reale.\n\nPer difendersi da questo inganno, occorre sviluppare un distacco emotivo e osservare i comportamenti non verbali, le incongruenze tra le parole e le azioni, e le reazioni durante le crisi. Nelle negoziazioni complesse o nella selezione di partner commerciali, non bisogna mai valutare le persone in base a ciò che dichiarano di essere, ma attraverso l'analisi spassionata dei loro interessi economici e della loro storia passata in situazioni di pressione.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "sa69da86bef754dbb",
+   "tipo": "idea",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello del tirocinio sociale e dell'intelligenza pratica",
+   "testo": "Robert Greene descrive la fase del tirocinio in cui l'individuo deve uscire dai libri per comprendere le dinamiche umane e politiche che muovono il mondo reale, sviluppando l'intelligenza pratica necessaria per eccellere.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "s8b53cd112e799001",
+   "tipo": "modello",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 17",
+   "titolo": "Il modello della flessibilità contro la previsione rigida",
+   "testo": "Morgan Housel spiega che la pianificazione finanziaria rigida fallisce sempre non appena la realtà si discosta dalle ipotesi iniziali. Poiché il futuro è imprevedibile, l'unico modo per proteggere la ricchezza nel lungo termine è massimizzare la flessibilità anziché cercare l'ottimizzazione matematica dei rendimenti. Un piano finanziario solido deve prevedere un margine di errore così ampio da poter assorbire eventi avversi imprevisti senza costringere a liquidare asset nei momenti peggiorii del mercato.\n\nNella gestione di un patrimonio familiare, questo modello si traduce nel rifiuto di strategie troppo vincolate a scenari di crescita lineare. Mantenere una quota significativa di capitale in asset liquidi o decorrelati non serve a massimizzare il rendimento immediato, ma a comprare la libertà di agire quando gli altri sono costretti a vendere per disperazione o necessità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "s585166180a549a4e",
+   "tipo": "domanda",
+   "libro": "Il cigno nero",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 4",
+   "titolo": "Stai confondendo l'assenza di prove con la prova dell'assenza?",
+   "testo": "Taleb evidenzia l'errore induttivo del tacchino, che si sente sicuro ogni giorno che passa perché riceve cibo dall'allevatore, senza comprendere che il giorno prima del Thanksgiving la situazione si ribalterà radicalmente. Quali rischi estremi stai ignorando nel tuo portafoglio o nella tua azienda solo perché non si sono mai verificati nella tua storia recente?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "s91be1f48161eb997",
+   "tipo": "idea",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 4",
+   "titolo": "La legge dell'invidia latente nelle relazioni professionali",
+   "testo": "Robert Greene analizza l'invidia come l'emozione più repressa e negata della natura umana. Spesso le persone che vi circondano e che vi mostrano ammirazione o amicizia nutrono in realtà un risentimento profondo nei confronti del vostro successo o della vostra posizione sociale. Questo sentimento si manifesta raramente in modo aperto, ma emerge attraverso sottili sabotaggi, critiche velate o il compiacimento segreto di fronte alle vostre difficoltà.\n\nChi gestisce capitali o ruoli di potere deve imparare a riconoscere i segnali dell'invidia prima che si trasformino in danni concreti. Un errore comune consiste nel ostentare il proprio benessere o i propri risultati, attivando inutilmente la vulnerabilità altrui. La discrezione e la sobrietà non sono solo scelte di stile, ma strumenti di difesa strategica per non attirare ostilità gratuite in ambienti competitivi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "s5f5e362a1a39702c",
+   "tipo": "domanda",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 6",
+   "titolo": "A chi stai prestando te stesso e la tua attenzione?",
+   "testo": "Seneca ammonisce sul pericolo di sperperare la propria esistenza facendosi coinvolgere nei problemi, nelle ansie e nelle richieste degli altri, finendo per diventare schiavi delle priorità altrui. Nel tuo lavoro quotidiano di guida e consulenza, quanto tempo dedichi a ciò che è essenziale per la tua crescita e quanto ne consumi per spegnere incendi altrui?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "sddfdd54cc1cf38c0",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "La forza della convinzione contro il conformismo",
+   "testo": "Emerson ci ricorda che la società è una società per azioni che richiede ai suoi membri la rinuncia alla libertà in cambio di pane sicuro. Questa citazione spinge a riflettere sul costo invisibile del conformismo professionale e sociale. Chi gestisce grandi patrimoni o guida organizzazioni complesse sa quanto sia facile cedere alla tentazione di seguire il consenso generale per quieto vivere. Tuttavia, l'autentica crescita e la protezione del valore reale richiedono la forza di rimanere fedeli al proprio giudizio, anche quando l'intera comunità finanziaria o il mercato puntano nella direzione opposta.",
+   "citazione": "Whoso would be a man must be a nonconformist.",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "s9cc5ef9f83720cba",
+   "tipo": "modello",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera del 1984",
+   "titolo": "Il modello mentale dei guadagni trattenuti",
+   "testo": "Warren Buffett spiega che ogni dollaro di utile non distribuito trattenuto dall'azienda deve produrre almeno un dollaro di valore di mercato nel lungo termine. Molti manager reinvestono i profitti per pura vanità dimensionale o per aumentare le commissioni, distruggendo valore per gli azionisti. Per un investitore o un family office, valutare un'azienda significa verificare la capacità storica del management di allocare il capitale trattenuto con un ritorno superiore al costo opportunità.\n\nQuesto modello si applica direttamente alla gestione di holding familiari e partecipazioni industriali. Prima di approvare il reinvestimento degli utili in nuove linee di business o acquisizioni, bisogna pretendere lo stesso rigore di Buffett: ogni euro trattenuto deve giustificare la sua mancata distribuzione attraverso una crescita misurabile del ritorno sul capitale investito, evitando la trappola della diversificazione fine a se stessa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "s5edce6dcd74daa53",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 24",
+   "titolo": "L'illusione di controllo nella pianificazione strategica",
+   "testo": "Il bias dell'ottimismo porta i decisori a sovrastimare i benefici e a sottostimare i costi e i tempi di progetti complessi, ignorando le statistiche storiche di fallimento simili. Negli investimenti e nella gestione di grandi patrimoni, questo errore si manifesta quando si assumono traiettorie di crescita lineari per operazioni straordinarie, convinti che la propria abilità possa neutralizzare l'incertezza strutturale.\n\nPer difendersi da questa distorsione cognitiva, Kahneman suggerisce di adottare la cosiddetta 'visione esterna'. Invece di analizzare il singolo caso dall'interno con entusiasmo, bisogna confrontarlo con una classe di riferimento di progetti analoghi già realizzati da altri, accettando la dura realtà delle medie storiche e introducendo margini di sicurezza realistici prima di allocare capitali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "s8a2b9e31d2e7c471",
+   "tipo": "idea",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 2",
+   "titolo": "La ristrutturazione della catena del valore senza concorrenza",
+   "testo": "Gli autori dimostrano che la crescita duratura non deriva dall'imitazione o dal superamento dei concorrenti nei mercati esistenti, ma dalla creazione di spazi di mercato incontestati attraverso la simultanea differenziazione e riduzione dei costi. Invece di accettare i compromessi imposti dal settore, l'azienda ridefinisce i confini dell'offerta eliminando fattori considerati imprescindibili e introducendo nuove dimensioni di valore per clienti finora ignorati.\n\nPer un professionista o un gestore patrimoniale, questo significa smettere di competere sui soliti servizi standardizzati e sulle commissioni al ribasso. Applicare l'oceano blu significa identificare i bisogni inespressi dei grandi patrimoni familiari — come la governance intergenerazionale o la filantropia strategica — costruendo un'offerta unica che rende irrilevante la concorrenza tradizionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "sdd85fa92d6bac8b2",
+   "tipo": "domanda",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "A chi stai delegando il tuo giudizio morale e professionale?",
+   "testo": "Emerson ammonisce che l'uomo colto spesso abdica alla propria originalità per rifugiarsi nel consenso delle istituzioni e delle opinioni altrui. Ti fidi di più della tua analisi rigorosa o del giudizio collettivo del mercato?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "safb0ba2cfae27b43",
+   "tipo": "schema",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera del 1988",
+   "titolo": "I criteri per valutare l'integrità del management",
+   "testo": "Buffett spiega che nell'acquisizione di un'azienda privata la qualità morale e la razionalità economica del management sono decisive quanto i numeri del bilancio.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Verificare la trasparenza totale nella comunicazione delle c",
+     "d": ""
+    },
+    {
+     "t": "Controllare che la remunerazione dei manager sia legata a pa",
+     "d": ""
+    },
+    {
+     "t": "Analizzare se i dirigenti trattano il capitale aziendale con",
+     "d": ""
+    },
+    {
+     "t": "Osservare la coerenza tra le promesse fatte in passato nei r",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-18T02:01:22.179134+00:00"
+  },
+  {
+   "id": "s1f47a1f588efedd9",
+   "tipo": "modello",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 12",
+   "titolo": "Il modello della Barbell Strategy negli investimenti",
+   "testo": "La strategia bilanciata o barbell consiste nell'evitare il rischio medio — quello percepito come sicuro ma vulnerabile ai cigni neri — combinando una percentuale estrema di assoluta sicurezza con una piccola quota di rischio speculativo asimmetrico. In questo modo si elimina la possibilità di rovina totale pur mantenendo il potenziale di beneficiare di eventi straordinari positivi.\n\nQuesto modello mentale si applica con successo alla strutturazione di un patrimonio familiare. Invece di affidarsi a portafogli diversificati in modo convenzionale ma fragili durante le crisi sistemiche, si blindano le risorse primarie in asset privi di rischio di rovina, destinando una quota limitata a iniziative ad altissima asimmetria e potenziale di rendimento.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T02:01:22.179134+00:00"
   }
  ],
  "shorts": [
