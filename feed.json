@@ -8406,23 +8406,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0741,
-   "ch": 0.65
+   "v": 1.0742,
+   "ch": 0.66
   },
   {
    "n": "Oro $/oz",
-   "v": 3691.5,
-   "ch": -1.15
+   "v": 3690.7,
+   "ch": -1.18
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.38,
-   "ch": -2.54
+   "v": 87.3,
+   "ch": -2.63
   },
   {
    "n": "Bitcoin $",
-   "v": 44852.99,
-   "ch": 1.97
+   "v": 44842.08,
+   "ch": 0.16
   },
   {
    "n": "T-Note 10a",
@@ -8430,18 +8430,18 @@
    "ch": 1.55
   }
  ],
- "updated": "2026-12-18T06:01:23.115552+00:00",
+ "updated": "2026-12-18T07:01:20.031036+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 802 (char 801))",
-  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 708 (char 707))",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -10131,161 +10131,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s57eab63b49e3aafb",
-   "tipo": "idea",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Sezione Conoscenza",
-   "titolo": "La specificità irriproducibile delle competenze personali",
-   "testo": "La tesi centrale di Naval è che le competenze veramente remunerative nel lungo periodo non possono essere insegnate a scuola, poiché sono il risultato della tua unicità personale, delle tue passioni naturali e delle tue peculiarità caratteriali. Chi cerca di diventare il migliore in qualcosa che altri possono imparare facilmente sarà sempre sostituibile.\n\nNel contesto professionale odierno, investire su se stessi non significa accumulare diplomi generalisti, ma identificare quella combinazione di interessi e abilità innate che ti rende unico. Quando operi in quell'intersezione, la concorrenza svanisce e puoi imporre i tuoi termini nel mercato degli investimenti o della consulenza strategica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T00:01:19.963515+00:00"
-  },
-  {
-   "id": "se23c21d3683b0836",
-   "tipo": "idea",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il vantaggio della fase di campionamento strategico",
-   "testo": "David Epstein dimostra che i professionisti di maggior successo nei campi complessi e imprevedibili non sono coloro che si specializzano precocemente, ma chi attraversa una fase prolungata di campionamento. Sperimentare diversi ruoli, mercati e discipline apparentemente distanti permette di sviluppare un ampio repertorio cognitivo. Questo non rallenta la carriera, ma crea le basi per una flessibilità mentale superiore, utile quando ci si trova di fronte a problemi inediti dove i manuali del passato non funzionano.\n\nNel settore dei family office e della gestione patrimoniale, questo significa che un analista o un advisor con un background multidisciplinare (per esempio competenze che spaziano dalla finanza comportamentale alla psicologia delle successioni, fino all'imprenditoria diretta) sa cogliere correlazioni invisibili ai tecnici iper-specializzati. Quando si struttura un investimento complesso o si media tra generazioni in un passaggio di consegne, la capacità di attingere a schemi mentali eterogenei fa la differenza tra un rendimento medio e una soluzione patrimoniale d'eccellenza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T01:01:13.351256+00:00"
-  },
-  {
-   "id": "s6c4f29bceb3d00ab",
-   "tipo": "schema",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Abitudine 3",
-   "titolo": "Il protocollo di progettazione dei segnali ambientali",
-   "testo": "James Clear spiega che la nostra forza di volontà è una risorsa limitata e che il comportamento umano è fortemente guidato dall'ambiente fisico immediato. Per modificare le proprie abitudini professionali non serve motivazione extra, ma bisogna riprogettare lo spazio di lavoro affinché i comportamenti strategici siano evidenti e quelli improduttivi siano invisibili.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Mappatura visiva dello spazio di lavoro e digitale per id",
-     "d": ""
-    },
-    {
-     "t": "2. Riprogettazione fisica dell'ambiente ponendo i materiali ",
-     "d": ""
-    },
-    {
-     "t": "3. Isolamento dei fattori di distrazione rendendo invisibili",
-     "d": ""
-    },
-    {
-     "t": "4. Consolidamento del nuovo contesto ambientale per fare in ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T01:01:13.351256+00:00"
-  },
-  {
-   "id": "s618d0794c07dadd6",
-   "tipo": "modello",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "Il modello del tirocinio funzionale e attivo",
-   "testo": "Robert Greene spiega che la prima fase della carriera, definita tirocinio, non deve essere misurata in base allo stipendio o al prestigio immediato, ma in base a quanto si impara. L'obiettivo primario di questa fase è l'acquisizione di competenze pratiche e la comprensione profonda delle dinamiche reali del proprio settore, assorbendo il know-how dai maestri.\n\nNell'ambito della consulenza patrimoniale e finanziaria, applicare questo modello significa accettare di lavorare sui dettagli operativi più complessi e sulle analisi di portafoglio di fondo prima di pretendere ruoli di rappresentanza. Chi salta questa fase per impazienza si ritrova in posizioni di leadership senza possedere la robustezza tecnica necessaria per gestire crisi di mercato o trattative complesse con grandi clienti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T01:01:13.351256+00:00"
-  },
-  {
-   "id": "s870fa309cefaa9b4",
-   "tipo": "bias",
-   "libro": "Le leggi della natura umana",
-   "autore": "Robert Greene",
-   "tema": "psicologia",
-   "rif": "Legge 5",
-   "titolo": "Il bias della convinzione rigida e dell'Io inflessibile",
-   "testo": "Robert Greene evidenzia come la mente umana tenda a innamorarsi delle proprie idee e a interpretare qualsiasi dato di mercato o comportamento altrui come una conferma delle proprie convinzioni iniziali. Questa rigidità cognitiva impedisce di percepire i cambiamenti strutturali del contesto, portando a mantenere posizioni di investimento o strategie aziendali obsolete.\n\nPer un professionista che gestisce grandi patrimoni, questo errore si manifesta nell'incapacità di ammettere un errore di tesi su un investimento o su una struttura societaria. Difendersi richiede l'adozione sistematica di un atteggiamento di falsificazione attiva: invece di cercare conferme alla propria visione, bisogna cercare attivamente le prove che dimostrano perché la propria tesi potrebbe essere completamente errata.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T01:01:13.351256+00:00"
-  },
-  {
-   "id": "sb36517941399e68b",
-   "tipo": "domanda",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 7",
-   "titolo": "Stai applicando competenze lineari a un problema complesso?",
-   "testo": "Nel mondo del lavoro moderno tendiamo a premere l'acceleratore sulle competenze tecniche verticali perché sono misurabili e ci danno un senso di controllo immediato. Tuttavia, quando affrontiamo contesti dinamici e imprevedibili, la specializzazione eccessiva ci rende ciechi di fronte ai segnali deboli esterni. Ti stai affidando troppo a vecchi schemi consolidati?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T01:01:13.351256+00:00"
-  },
-  {
-   "id": "sc3bf784f7e5b21f4",
-   "tipo": "schema",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 4",
-   "titolo": "Il framework delle quattro azioni per ridefinire il valore",
-   "testo": "Questo modello consente di rompere il compromesso tra differenziazione e costo, spingendo a mettere in discussione i fattori su cui il settore compete da decenni per creare una nuova curva di valore.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Eliminare: identificare quali fattori dati da sempre per ",
-     "d": ""
-    },
-    {
-     "t": "2. Ridurre: determinare quali elementi di servizio o prodott",
-     "d": ""
-    },
-    {
-     "t": "3. Aumentare: stabilire quali standard qualitativi o di serv",
-     "d": ""
-    },
-    {
-     "t": "4. Creare: scoprire e introdurre fattori mai offerti prima d",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T01:01:13.351256+00:00"
-  },
-  {
-   "id": "sf28c0f5137558f56",
-   "tipo": "schema",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 2",
-   "titolo": "Il protocollo dei frammenti di asse per farsi capire",
-   "testo": "Chip e Dan Heath spiegano che per rendere un concetto complesso memorabile bisogna agganciarlo a strutture che il cervello umano riconosce all'istante, sfruttando il principio della valenza visiva e della sequenzialità logica. Questo framework serve a evitare il gergo tecnico e a costruire un percorso mentale sicuro per il cliente o il team.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Identificare il nucleo centrale di valore della tesi o de",
-     "d": ""
-    },
-    {
-     "t": "2. Eliminare ogni aggettivo superfluo e ogni tecnicismo non ",
-     "d": ""
-    },
-    {
-     "t": "3. Trovare un'analogia concreta con oggetti o dinamiche del ",
-     "d": ""
-    },
-    {
-     "t": "4. Verificare che l'interlocutore riesca a visualizzare la s",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T01:01:13.351256+00:00"
-  },
   {
    "id": "s12e824c15a5f420a",
    "tipo": "bias",
@@ -26060,9 +25905,139 @@
    "citazione": "Gli uomini non si muovono per quello che pare a te, ma per quello che pare a loro; e spesse volte si ingannano.",
    "passi": [],
    "time": "2026-12-18T06:01:23.115552+00:00"
+  },
+  {
+   "id": "s6c4b5fa7ff1f3cfa",
+   "tipo": "idea",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 3",
+   "titolo": "La distruzione creatrice e il controllo del cambiamento",
+   "testo": "Acemoglu e Robinson spiegano che la crescita economica sostenuta non è un processo indolore, ma richiede una continua trasformazione guidata dalla distruzione creatrice. Nuove tecnologie e modelli di business rimpiazzano inevitabilmente i vecchi, spazzando via intere industrie e rendendo obsolete competenze consolidate. Le élite estrattive si oppongono ferocemente a questa dinamica perché temono di perdere non solo il loro vantaggio economico, ma soprattutto il loro potere politico, che deriva dal controllo dello status quo.\n\nNel contesto degli investimenti e della gestione di un family office, comprendere questo principio significa valutare se le aziende in portafoglio possiedano una vera capacità di adattamento o se si affidino a rendite di posizione destinate a sgretolarsi. Quando un settore subisce una giuntura critica, le strutture rigide falliscono, mentre quelle inclusive premiano l'innovazione e ridistribuiscono il capitale verso chi genera valore reale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T07:01:20.031036+00:00"
+  },
+  {
+   "id": "s39e34d397469a507",
+   "tipo": "schema",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo di gestione del collo di bottiglia",
+   "testo": "Grove spiega che ogni processo produttivo o decisionale ha un passo limitante che determina la velocità dell'intero sistema. Il manager deve identificare questo vincolo e strutturare il flusso di lavoro attorno ad esso per massimizzare la produttività complessiva senza sprecare risorse.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura del flusso di lavoro operativo ed economico del te",
+     "d": ""
+    },
+    {
+     "t": "Isolamento del passo limitante che funge da collo di bottigl",
+     "d": ""
+    },
+    {
+     "t": "Ottimizzazione della capacità produttiva attorno al vincolo ",
+     "d": ""
+    },
+    {
+     "t": "Monitoraggio continuo degli indicatori anticipatori per prev",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-18T07:01:20.031036+00:00"
+  },
+  {
+   "id": "s326f9a01d10bc3b5",
+   "tipo": "bias",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "La fallacia della protezione esclusivamente finanziaria",
+   "testo": "James E. Hughes Jr. evidenzia l'errore comune delle famiglie facoltose di concentrare tutti gli sforzi sulla protezione legale e finanziaria del patrimonio, trascurando del tutto la preparazione dei beneficiari. Si crede erroneamente che un trust blindato o una gestione patrimoniale rigorosa possano compensare l'assenza di una visione condivisa e di una crescita personale degli eredi. Questo approccio crea generazioni alienate, prive di scopi e vulnerabili alla dispersione della ricchezza.\n\nPer evitare questo pericolo, la governance familiare deve affiancare agli strumenti di protezione del capitale un piano mirato allo sviluppo del capitale intellettuale e umano. La vera sicurezza patrimoniale non nasce dalla rigidità dei vincoli legali, ma dalla capacità degli eredi di agire come amministratori consapevoli e capaci di generare nuovo valore.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T07:01:20.031036+00:00"
+  },
+  {
+   "id": "sd88bb6408eb6e6d1",
+   "tipo": "citazione",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 6",
+   "titolo": "La forma dell'acqua nella strategia competitiva",
+   "testo": "Sun Tzu paragona l'esercito vittorioso all'acqua, che evita lealtà rigide e si adatta alla conformazione del terreno per fluire verso il basso. Questa citazione fondamentale ricorda che la rigidità strategica porta alla sconfitta, mentre la flessibilità assoluta permette di volgere a proprio favore qualsiasi mutamento del contesto competitivo.\n\nNella gestione di trattative complesse o di investimenti in mercati volatili, ostinarsi a seguire un piano prefissato senza guardare i fatti è un errore fatale. Bisogna saper leggere il terreno, assecondare i movimenti della controparte e colpire dove il sistema presenta debolezze temporanee, esattamente come l'acqua modella il suo corso.",
+   "citazione": "L'esercito si comporta come l'acqua: l'acqua evita le alture e si dirige verso il basso; la vittoria militare evita la forza e colpisce il vuoto.",
+   "passi": [],
+   "time": "2026-12-18T07:01:20.031036+00:00"
+  },
+  {
+   "id": "s6ec6b70922bc481b",
+   "tipo": "citazione",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Aforisma 1",
+   "titolo": "La gestione saggia delle risorse e delle riserve",
+   "testo": "Baltasar Gracián ammonisce contro l'errore di esaurire ogni risorsa, capacità o favore subito, privandosi del margine di manovra necessario per affrontare le evenienze future. Mantenere una riserva di potere, informazioni o capitale è la chiave per conservare autorevolezza e controllo in ogni circostanza.\n\nNei negoziati patrimoniali o nella gestione di accordi commerciali complessi, non bisogna mai mostrare tutte le proprie carte o spendere subito ogni argomento. Lasciare margini non svelati assicura la capacità di reagire agli imprevisti e mantiene alta la stima e la percezione del proprio valore agli occhi degli interlocutori.",
+   "citazione": "Non esaurire mai le tue capacità né le tue risorse, per quanto tu possa progredire nel corso della tua vita e della tua carriera.",
+   "passi": [],
+   "time": "2026-12-18T07:01:20.031036+00:00"
+  },
+  {
+   "id": "s7f44e76fa9c8c7a0",
+   "tipo": "modello",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 8",
+   "titolo": "Il modello degli indicatori anticipatori di performance",
+   "testo": "Andrew Grove distingue nettamente tra indicatori ritardati, che misurano un risultato quando ormai è troppo tardi per intervenire, e indicatori anticipatori, che segnalano la direzione futura di un processo permettendo correzioni tempestive. Il modello richiede di costruire cruscotti di controllo basati su metriche predittive e non solo storiche.\n\nApplicare questo modello nella direzione di un'impresa o nella supervisione di un portafoglio investimenti significa monitorare i segnali deboli del mercato, come il cambiamento nei volumi di attività o l'andamento della pipeline commerciale, anziché limitarsi a leggere il bilancio trimestrale. Intervenire sugli indicatori anticipatori previene le crisi operative.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T07:01:20.031036+00:00"
+  },
+  {
+   "id": "s9703fd19ad9fd7ac",
+   "tipo": "idea",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "Il capitale intellettuale come fondamento della dinastia",
+   "testo": "Hughes sostiene che il patrimonio di una famiglia non è costituito principalmente dai beni materiali o dalle partecipazioni finanziarie, ma dal capitale intellettuale dei suoi membri. Questo capitale comprende la capacità di comprendere il valore della ricchezza, l'abilità di prendere decisioni condivise, la leadership e la consapevolezza del proprio ruolo di custodi temporanei del benessere familiare.\n\nNei passaggi generazionali dei family office, la priorità assoluta deve essere la trasmissione di questo bagaglio immateriale agli eredi. Senza capitale intellettuale, qualsiasi somma di denaro ereditata si dissolve rapidamente in conflitti e cattivi investimenti, confermando il vecchio adagio secondo cui la ricchezza svanisce nel giro di pochissime generazioni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T07:01:20.031036+00:00"
+  },
+  {
+   "id": "s203120c6a30c177d",
+   "tipo": "domanda",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 1",
+   "titolo": "Le istituzioni del tuo ecosistema sono inclusive o estrattive?",
+   "testo": "Osservando il contesto economico e normativo in cui operi o in cui investi, ti sei chiesto se le regole premiano l'innovazione aperta e la concorrenza leale, oppure se proteggono rendite di posizione e monopoli politici?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T07:01:20.031036+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "y7dRWP-Y7Bwc",
+   "vid": "7dRWP-Y7Bwc",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Tutta la NASPI pagata subito mentre lavori",
+   "time": "2026-12-18T06:15:08+00:00"
+  },
   {
    "id": "yhh9O980KjqA",
    "vid": "hh9O980KjqA",
