@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "6c4e643e52d9911a",
+   "t": "fisco",
+   "time": "2026-12-18T12:29:30+00:00",
+   "tier": "testata",
+   "src": "Money.it",
+   "url": "https://www.money.it/tobin-tax-nuovo-raddoppio-in-vista-per-il-2027-ma-resta-il-nodo-delle-opa",
+   "conferme": [
+    "Money.it"
+   ],
+   "links": [
+    {
+     "s": "Money.it",
+     "u": "https://www.money.it/tobin-tax-nuovo-raddoppio-in-vista-per-il-2027-ma-resta-il-nodo-delle-opa"
+    }
+   ],
+   "big": "0,4%",
+   "kick": "Aliquota su scambi in Borsa",
+   "title": "Tobin Tax: disegno di legge prevede il raddoppio delle aliquote per il 2027",
+   "punti": [
+    "Il ddl Bilancio porta la Tobin Tax allo 0,4% sui mercati regolamentati nel 2027.",
+    "Per le operazioni finanziarie fuori mercato l'aliquota sale invece allo 0,8%.",
+    "Resta aperto il tema del disallineamento impositivo tra OPA e OPAS nelle grandi operazioni."
+   ],
+   "sunto": "Il disegno di legge di Bilancio per il 2027 prevede un marcato incremento della Tobin Tax. L'aliquota sulle transazioni azionarie nei mercati regolamentati sale allo 0,4%, mentre per gli scambi fuori borsa viene portata allo 0,8%. Il testo lascia però aperto il problema del disallineamento normativo e fiscale tra OPA e OPAS. Questa disparità rischia di produrre effetti distorsivi sulle operazioni societarie straordinarie più rilevanti, penalizzando l'efficienza complessiva di Borsa.",
+   "cosa": "Il disegno di legge di Bilancio per il 2027 prevede un marcato incremento della Tobin Tax. L'aliquota sulle transazioni azionarie nei mercati regolamentati sale allo 0,4%, mentre per gli scambi fuori borsa viene portata allo 0,8%. Il testo lascia però aperto il problema del disallineamento normativo e fiscale tra OPA e OPAS. Questa disparità rischia di produrre effetti distorsivi sulle operazioni ",
+   "perche": "",
+   "concetto": {
+    "termine": "Tobin Tax\",",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Tobin Tax, nuovo raddoppio in vista per il 2027 ma resta il nodo delle OPA",
+   "ai": true
+  },
+  {
    "id": "7b0e83edb710fd53",
    "t": "macro",
    "time": "2026-12-18T12:00:00+00:00",
@@ -7967,42 +8003,6 @@
    "cap": "",
    "orig_title": "Edison, Maire e Sgh2x Europa insieme per biometanolo da rinnovabili in Italia",
    "ai": true
-  },
-  {
-   "id": "50b246e67580f1d0",
-   "t": "fisco",
-   "time": "2026-12-16T11:00:59+00:00",
-   "tier": "testata",
-   "src": "Il Post",
-   "url": "https://www.ilpost.it/2026/12/16/cosa-prevedono-regole-accordo-quadro-sindacati-imprese-contratti/",
-   "conferme": [
-    "Il Post"
-   ],
-   "links": [
-    {
-     "s": "Il Post",
-     "u": "https://www.ilpost.it/2026/12/16/cosa-prevedono-regole-accordo-quadro-sindacati-imprese-contratti/"
-    }
-   ],
-   "big": "1993",
-   "kick": "Accordo quadro sindacati e imprese",
-   "title": "C’è un nuovo accordo sui contratti di lavoro che riguarda milioni di persone",
-   "punti": [
-    "Firmato da CGIL, CISL, UIL e 13 associazioni datoriali.",
-    "Introduce regole comuni per stipendi e inflazione.",
-    "Il primo accordo quadro di questo tipo dal 1993."
-   ],
-   "sunto": "I sindacati CGIL, CISL e UIL insieme a 13 associazioni dei datori di lavoro hanno siglato un accordo quadro che stabilisce regole comuni su contratti e stipendi per il settore privato.\n\nL'intesa, che non aveva precedenti simili dal 1993, punta ad affrontare il tema dell'adeguamento dei salari all'inflazione e a definire criteri condivisi per i rinnovi dei CCNL. L'accordo indica la direzione per i futuri contratti collettivi nazionali, sebbene la loro applicazione pratica spetterà alle singole categorie.",
-   "cosa": "I sindacati CGIL, CISL e UIL insieme a 13 associazioni dei datori di lavoro hanno siglato un accordo quadro che stabilisce regole comuni su contratti e stipendi per il settore privato.",
-   "perche": "",
-   "concetto": {
-    "termine": "Contratto Collettivo Nazionale di Lavoro (CCNL)lav",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "C’è un nuovo accordo sui contratti di lavoro che riguarda milioni di persone",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8386,13 +8386,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49447.67,
-   "ch": 0.41
+   "v": 49452.07,
+   "ch": 0.42
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6090.75,
-   "ch": 0.65
+   "v": 6089.54,
+   "ch": 0.63
   },
   {
    "n": "S&P 500",
@@ -8406,23 +8406,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0718,
-   "ch": 0.43
+   "v": 1.0708,
+   "ch": 0.34
   },
   {
    "n": "Oro $/oz",
-   "v": 3666.8,
-   "ch": -1.82
+   "v": 3673.7,
+   "ch": -1.63
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.18,
-   "ch": -2.77
+   "v": 87.31,
+   "ch": -2.62
   },
   {
    "n": "Bitcoin $",
-   "v": 44419.99,
-   "ch": -0.79
+   "v": 44234.61,
+   "ch": -1.2
   },
   {
    "n": "T-Note 10a",
@@ -8430,19 +8430,19 @@
    "ch": 1.55
   }
  ],
- "updated": "2026-12-18T12:01:24.205779+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-18T13:01:36.605964+00:00",
+ "fonti_attive": 82,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.8-flash",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-flash-latest",
   "gemini-flash-latest: 503, riprovo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 527))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -26050,6 +26050,15 @@
  ],
  "shorts": [
   {
+   "id": "y5zqXMOcc_-Y",
+   "vid": "5zqXMOcc_-Y",
+   "creator": "The Bull (Riccardo Spada)",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Tre strade, una sola regola",
+   "time": "2026-12-18T12:06:22+00:00"
+  },
+  {
    "id": "y3i8Q4LBHkAg",
    "vid": "3i8Q4LBHkAg",
    "creator": "Ali Abdaal",
@@ -27389,15 +27398,6 @@
    "lingua": "it",
    "title": "UN MONDO SENZA ETF ATTIVI",
    "time": "2026-12-04T18:00:06+00:00"
-  },
-  {
-   "id": "ylYHr5TjpVBE",
-   "vid": "lYHr5TjpVBE",
-   "creator": "Big Think",
-   "cat": "psicologia",
-   "lingua": "en",
-   "title": "How gaslighting actually works | Ramani Durvasula",
-   "time": "2026-12-04T17:10:40+00:00"
   }
  ]
 }
