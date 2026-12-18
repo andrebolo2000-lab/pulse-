@@ -8386,62 +8386,62 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49382.77,
-   "ch": 0.28
+   "v": 49694.27,
+   "ch": 0.91
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6076.36,
-   "ch": 0.41
+   "v": 6112.63,
+   "ch": 1.01
   },
   {
    "n": "S&P 500",
-   "v": 7196.6,
-   "ch": 3.19
+   "v": 7209.92,
+   "ch": 0.19
   },
   {
    "n": "Nasdaq",
-   "v": 24420.18,
-   "ch": 4.14
+   "v": 24423.33,
+   "ch": 0.01
   },
   {
    "n": "EUR/USD",
-   "v": 1.0694,
-   "ch": 0.21
+   "v": 1.0677,
+   "ch": 0.05
   },
   {
    "n": "Oro $/oz",
-   "v": 3659.2,
-   "ch": -2.02
+   "v": 3652.0,
+   "ch": -2.21
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.95,
-   "ch": -1.91
+   "v": 88.01,
+   "ch": -1.84
   },
   {
    "n": "Bitcoin $",
-   "v": 44010.99,
-   "ch": -1.7
+   "v": 44740.18,
+   "ch": -0.07
   },
   {
    "n": "T-Note 10a",
-   "v": 4.98,
-   "ch": 0.24
+   "v": 4.99,
+   "ch": 0.36
   }
  ],
- "updated": "2026-12-18T14:01:55.977039+00:00",
- "fonti_attive": 84,
+ "updated": "2026-12-18T15:01:31.370752+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
   "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -8454,6 +8454,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c826ac6191d1e71a5",
+   "cat": "leadership",
+   "kind": "video",
+   "creator": "Simon Sinek",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=gwXkS6HJJiA",
+   "vid": "gwXkS6HJJiA",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/gwXkS6HJJiA/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-18T14:00:35+00:00",
+   "titolo": "L'impatto della cultura aziendale sui profitti e sul business",
+   "orig": "Company Culture Impacts the Bottom Line More Than You Think",
+   "idea": "L'amore dei clienti verso un'azienda dipende strettamente dall'ambiente di leadership e dal benessere dei dipendenti.",
+   "sunto": "Simon Sinek esordisce affermando che i clienti non ameranno mai un'azienda finché i dipendenti non la ameranno per primi. Questa dinamica si riflette chiaramente nei diversi contesti di leadership, come dimostrano le esperienze vissute in prima persona e raccontate durante i suoi viaggi d'affari.\n\nSinek racconta un aneddoto avvenuto a Las Vegas, dove alloggiava presso un hotel di lusso delle catene Four Seasons. Durante il soggiorno, in un bar della hall, ha conosciuto Noah, un barista simpatico, charmante e molto coinvolgente, con cui si è intrattenuto a lungo.\n\nIncuriosito dalla naturalezza e dall'entusiasmo di Noah, Sinek gli ha chiesto direttamente se amasse il proprio lavoro, ricevendo una risposta immediata e convinta: \"I love my job\". Sinek evidenzia come \"like\" sia un concetto razionale, mentre \"love\" sia un'emozione profonda, paragonabile all'amore per un coniuge.\n\nApprofondendo il motivo di tale entusiasmo, Noah ha spiegato che i manager dell'hotel non solo controllano come sta lavorando, ma si accertano quotidianamente che abbia tutto il necessario per fare bene, creando un clima di supporto costante per chiunque.\n\nAl contrario, lo stesso barista lavorava anche in un altro hotel dove i manager si preoccupavano unicamente dei numeri e rimproveravano gli errori, inducendo i dipendenti a lavorare con timore e a concentrarsi solo sullo stipendio a fine mese.\n\nSinek conclude sottolineando che, sebbene si tratti della stessa persona, il comportamento e l'esperienza del cliente cambiano radicalmente in base all'ambiente di leadership e al supporto offerto dai manager, evidenziando il vero potere della leadership aziendale.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "cf17ae4ff952f9262",
    "cat": "mondo",
@@ -10138,79 +10158,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s1863e0f3ad901576",
-   "tipo": "idea",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Regola 5",
-   "titolo": "La centralità dell'ascolto empatico prima di proporre soluzioni",
-   "testo": "Stephen Covey osserva che la maggior parte delle persone non ascolta con l'intento di comprendere, ma con l'intento di replicare o consigliare. Filtriamo tutto attraverso la nostra autobiografia, giudicando rapidamente le situazioni altrui. Nelle relazioni professionali di alto livello, come quelle tra wealth advisor e clienti, questo atteggiamento distrugge la fiducia: il cliente cerca qualcuno che comprenda il peso emotivo delle sue decisioni patrimoniali, non un manuale di istruzioni preconfezionato.\n\nPrima di presentare qualsiasi strategia di investimento o passaggio generazionale, bisogna praticare l'ascolto empatico profondo, entrando nel quadro di riferimento dell'altra persona. Quando un imprenditore sente che hai compreso non solo i numeri della sua azienda ma le sue ansie di padre e fondatore, la resistenza al cambiamento svanisce e la collaborazione diventa spontanea ed efficace.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
-  {
-   "id": "s39db88853b1249fa",
-   "tipo": "bias",
-   "libro": "Il piccolo libro dell'investimento",
-   "autore": "John C. Bogle",
-   "tema": "investimenti",
-   "rif": "Capitolo 3",
-   "titolo": "L'illusione di battere il mercato attraverso la selezione attiva dei titoli",
-   "testo": "John C. Bogle smonta scientificamente la convinzione diffusa che sia possibile selezionare costantemente i gestori o i titoli capaci di sovraperformare il mercato nel lungo termine. Il bias deriva dall'attenzione distorta verso i successi passati, che vengono pubblicizzati, ignorando la mortalità dei fondi e la regressione alla media. Nel frattempo, i costi di transazione, le commissioni di gestione e le tasse erodono inesorabilmente il rendimento reale, trasformando la gestione attiva in una tassa occulta sulla ricchezza.\n\nPer difendersi da questo inganno cognitivo, l'investitore sofisticato deve accettare che il mercato azionario globale è un sistema a somma negativa al netto dei costi. Invece di cercare l'ago nel pagliaio comprando i singoli titoli o affidandosi a gestori costosi, la strategia più razionale consiste nel comprare l'intero pagliaio a costi minimi, lasciando che sia la crescita fondamentale dell'economia globale a generare valore.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
-  {
-   "id": "s2958f093b919bcf6",
-   "tipo": "schema",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Capitolo 2",
-   "titolo": "Le sei regole d'oro per conquistare la simpatia e la stima altrui",
-   "testo": "Dale Carnegie sintetizza i comportamenti quotidiani che permettono di costruire relazioni solide e durature, basate non sulla manipolazione ma su un genuino interesse per la natura umana e per le persone che ci circondano.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Interessati sinceramente agli altri senza secondi fini ut",
-     "d": ""
-    },
-    {
-     "t": "2. Sorridi: il volto comunica la disposizione d'animo molto ",
-     "d": ""
-    },
-    {
-     "t": "3. Ricorda che per una persona il proprio nome è il suono pi",
-     "d": ""
-    },
-    {
-     "t": "4. Sii un buon ascoltatore e incoraggia gli altri a parlare ",
-     "d": ""
-    },
-    {
-     "t": "5. Parla sempre in termini che interessino l'interlocutore e",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
-  {
-   "id": "s951054d2244380f2",
-   "tipo": "domanda",
-   "libro": "Strangers in Paradise",
-   "autore": "James Grubman",
-   "tema": "patrimonio",
-   "rif": "Capitolo 1",
-   "titolo": "Quale eredità invisibile condiziona le tue scelte finanziarie?",
-   "testo": "Crescendo in contesti economici differenti da quelli attuali, quali paure silenziose o miti sulla ricchezza ereditati dalla tua famiglia d'origine continuano a frenare la tua visione strategica e la tua serenità patrimoniale odierna?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T03:01:18.974124+00:00"
-  },
   {
    "id": "sd03e99e24336e1b7",
    "tipo": "idea",
@@ -26042,9 +25989,70 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-18T14:01:55.977039+00:00"
+  },
+  {
+   "id": "s06921ccf6f04ac97",
+   "tipo": "idea",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "La forza di un marchio personale autentico",
+   "testo": "Naval Ravikant sostiene che nell'era di Internet chiunque puo scalare la propria reputazione diventando unico anziche cercare di essere il migliore in qualcosa. Essere il migliore implica una competizione a somma zero dove il vincitore prende tutto ed e costantemente sotto pressione. Essere se stessi significa invece azzerare la concorrenza perche nessuno potra mai replicare esattamente la combinazione unica dei tuoi interessi, delle tue esperienze e delle tue competenze.\n\nNel contesto professionale dei family office e della gestione patrimoniale, questo principio si traduce nell'abbandonare l'approccio generalista e standardizzato. Un consulente o un gestore che pubblica analisi approfondite e originali basate sulla propria visione del mercato attrae clienti allineati senza dover fare prospecting attivo. La chiave e la trasparenza radicale: condividere il proprio pensiero in modo pubblico crea un filtro naturale che respinge i clienti non adatti e attira grandi patrimoni che cercano esattamente quella specifica competenza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T15:01:31.370752+00:00"
+  },
+  {
+   "id": "s3f60b3300890fc0e",
+   "tipo": "modello",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 3",
+   "titolo": "La matrice per smascherare il narcisismo nascosto",
+   "testo": "Robert Greene analizza come le persone affette da un narcisismo profondo e fragile sappiano indossare maschere affascinanti per ingraziarsi i leader e i decisori, salvo poi rivelarsi distruttive per le organizzazioni quando ottengono potere. Il modello consiste nell'osservare non cio che le persone dicono quando ricevono lodi, ma come reagiscono alle piccole critiche, ai ritardi o ai rifiuti.\n\nNella gestione di team complessi o nella selezione di partner strategici per operazioni di finanza straordinaria, applicare questo modello evita di affidare ruoli chiave a individui che antepongono costantemente il proprio ego agli interessi collettivi. Chi reagisce con rabbia sproporzionata a un feedback oggettivo rivela una fragilità strutturale che, in un momento di crisi finanziaria o di tensione aziendale, puo compromettere l'intera stabilità del patrimonio.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T15:01:31.370752+00:00"
+  },
+  {
+   "id": "sfbe53a052cf1f9ae",
+   "tipo": "idea",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 12",
+   "titolo": "La riserva di liquidità come strumento di indipendenza",
+   "testo": "Morgan Housel sostiene che la metrica piu importante della ricchezza non e il rendimento medio degli investimenti, ma il livello di controllo che possiedi sul tuo tempo. Avere una liquidità abbondante e apparentemente inefficiente non serve a massimizzare i profitti a breve termine, ma a comprare la liberta di dire di no a compromessi indesiderati, a trattative svantaggiose o a pressioni esterne nei momenti di crisi economica.\n\nPer un family office o un investitore evoluto, accumulare capitale non protetto da un'alta flessibilità finanziaria equivale a costruire una fortezza senza vie di fuga. La vera solidità patrimoniale risiede nella capacità di assorbire shock di mercato imprevisti senza essere costretti a liquidare asset strategici nel momento peggiore, trasformando la liquidità da costo opportunità a polizza di sopravvivenza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T15:01:31.370752+00:00"
+  },
+  {
+   "id": "sf31926411c566f16",
+   "tipo": "domanda",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Cosa faresti gratis per la tua insaziabile curiosità?",
+   "testo": "Naval Ravikant invita a riflettere sulla propria attività professionale chiedendosi quale sia quel compito che svolgeresti con dedizione totale anche senza alcuna remunerazione economica iniziale. La risposta a questa domanda indica l'area in cui risiede la tua specifica competenza, ovvero quell'insieme di attitudini naturali che per te sono un gioco ma che per gli altri rappresentano un lavoro faticoso.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-18T15:01:31.370752+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yI4ExtVeXzqA",
+   "vid": "I4ExtVeXzqA",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "Scopely Co-CEO's Leadership Lesson | Walter Driver + Simon Sinek | A Bit of Optimism Podcast",
+   "time": "2026-12-18T14:02:32+00:00"
+  },
   {
    "id": "y5zqXMOcc_-Y",
    "vid": "5zqXMOcc_-Y",
@@ -27385,15 +27393,6 @@
    "lingua": "en",
    "title": "The Truth About Honesty in High-Performing Teams",
    "time": "2026-12-05T14:02:01+00:00"
-  },
-  {
-   "id": "yc1mtvWuez6A",
-   "vid": "c1mtvWuez6A",
-   "creator": "Mr. RIP",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "UN MONDO SENZA ETF ATTIVI",
-   "time": "2026-12-04T18:00:06+00:00"
   }
  ]
 }
