@@ -8386,59 +8386,59 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 49757.7,
-   "ch": 1.04
+   "v": 49773.77,
+   "ch": 1.08
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6118.52,
-   "ch": 1.11
+   "v": 6120.59,
+   "ch": 1.15
   },
   {
    "n": "S&P 500",
-   "v": 7280.9,
-   "ch": 1.17
+   "v": 7310.84,
+   "ch": 1.59
   },
   {
    "n": "Nasdaq",
-   "v": 24678.76,
-   "ch": 1.06
+   "v": 24794.47,
+   "ch": 1.53
   },
   {
    "n": "EUR/USD",
-   "v": 1.0684,
-   "ch": 0.12
+   "v": 1.0694,
+   "ch": 0.21
   },
   {
    "n": "Oro $/oz",
-   "v": 3652.5,
-   "ch": -2.2
+   "v": 3668.6,
+   "ch": -1.77
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.06,
-   "ch": -1.78
+   "v": 87.75,
+   "ch": -2.13
   },
   {
    "n": "Bitcoin $",
-   "v": 45065.28,
-   "ch": 0.65
+   "v": 45354.96,
+   "ch": 1.3
   },
   {
    "n": "T-Note 10a",
-   "v": 4.99,
-   "ch": 0.36
+   "v": 4.98,
+   "ch": 0.2
   }
  ],
- "updated": "2026-12-18T16:01:24.242258+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-18T17:01:34.770823+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
@@ -9251,6 +9251,26 @@
    "sunto": "Barry ospita Gary Gensler, professore al MIT ed ex presidente della SEC, per discutere dei momenti chiave della sua carriera, inclusa la gestione della crisi finanziaria del 2008 con l'amministrazione Obama.\n\nIl dialogo si sposta poi sui mercati finanziari contemporanei, affrontando in modo critico le preoccupazioni relative all'attuale bolla del mercato dell'intelligenza artificiale, lo stato delle criptovalute e il ruolo dei mercati predittivi nella finanza globale.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
+  },
+  {
+   "id": "c63369fbdc98357d2",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "Starting Finance",
+   "lingua": "it",
+   "url": "https://www.youtube.com/watch?v=ENOYHsFv4iE",
+   "vid": "ENOYHsFv4iE",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/ENOYHsFv4iE/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-11T17:00:36+00:00",
+   "titolo": "Come i Moratti hanno costruito l'impero del petrolio italiano",
+   "orig": "Come i MORATTI hanno costruito l’impero del PETROLIO ITALIANO",
+   "idea": "La storia dei Moratti: dall'ascesa nel petrolio con Saras e i successi dell'Inter alla cessione.",
+   "sunto": "Angelo Moratti nasce nel 1909 a Varese da una famiglia modesta e colpita da lutti. Decide di non seguire le orme del padre farmacista e, dopo la scuola media e lavori umili, coglie l'opportunità nel settore petrolifero, diventando agente di commercio e rifornendo i pescatori a Civitavecchia. Durante le guerre mondiali, il petrolio diventa cruciale per alimentare motori, auto e carri armati, ma l'Italia manca di grandi riserve nazionali, affidandosi inizialmente a multinazionali estere e creando poi l'AGIP nel 1926. Negli anni '30, Moratti si sposta a Milano e Roma, fondando società come PetroCargom e assumendo la presidenza delle Società Minerali del Trasimeno e Permolio, accumulando esperienza e capitale nel settore della raffinazione del petrolio greggio.\n\nNegli anni '50 e '60, l'Italia vive il 'miracolo economico' con una forte crescita industriale del PIL (+6,3% annuo dal 1958 al 1963). Angelo Moratti punta sul petrolio e fonda a Sarroch (Sardegna) la Saras, la raffineria più grande d'Europa, capace di lavorare 15 milioni di tonnellate di petrolio all'anno e coprire fino al 20% della produzione italiana. Moratti adotta una strategia innovativa: importa greggi pesanti e acidi più economici, li lavora e rivende prodotti leggeri ad alto valore aggiunto (benzina, gasolio, kerosene) a grandi compagnie come Esso Standard Italiana, assicurandosi profitti stabili anche nei momenti di tempesta di mercato.\n\nNel 1955, Moratti acquista l'Inter, guidandola alla vittoria di tre campionati, due Coppe dei Campioni e due Coppe Intercontinentali tra il 1960 e il 1968, grazie anche all'allenatore Helenio Herrera. L'Inter diventa uno strumento di prestigio mediatico, consenso sociale e visibilità per la famiglia Moratti, che si inserisce saldamente nella borghesia milanese e nell'industria petrolifera italiana.\n\nNel 1981, alla morte di Angelo Moratti, i figli ereditano l'impero. Gianmarco Moratti gestisce la Saras e la presidenza, mentre Massimo Moratti riacquista l'Inter nel 1995, portandola al triplete nel 2010. Nel 2006, la Saras viene quotata in Borsa a 6 euro per azione, incassando 1,6 miliardi di euro, ma il titolo subisce forti cali nei primi anni a causa di prezzi iniziali troppo elevati.\n\nNegli anni successivi, la Saras affronta la transizione energetica, le nuove normative ambientali e la concorrenza internazionale, diversificando con la Sarlux e la produzione di energia elettrica (gas sintetico). Nel 2013, Rosneft acquista il 13% delle quote Saras, uscendo però nel 2017. Nel 2018 muore Gianmarco Moratti e Massimo assume la presidenza. Nel 2024, la famiglia",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
   },
   {
    "id": "cf165ee629f30a368",
@@ -10114,46 +10134,6 @@
    "sunto": "Il professore Aswath Damodaran introduce la sua offerta di corsi per la primavera 2027, riflettendo su cosa significhi insegnare nell'era dell'intelligenza artificiale e su come i docenti possano mantenere un valore aggiunto rispetto ai bot. Damodaran condivide la sua lunga esperienza di insegnamento iniziata nel 1984 a Berkeley e proseguita alla NYU, sottolineando che la sua passione è l'insegnamento in sé e non la finanza in senso astratto.\n\nLa sua filosofia di insegnamento si basa sul ragionamento piuttosto che sulla memorizzazione di contenuti, i quali sono ormai facilmente reperibili online. Damodaran spiega che il suo obiettivo non è addestrare le persone per un lavoro specifico in banca d'investimento, ma stimolare il pensiero critico e la capacità di analizzare problemi complessi. Tra i corsi principali menziona Corporate Finance, Valuation e Investment Philosophies, progettati per offrire una visione pratica e applicata a diverse aziende reali, evitando l'uso di fogli di calcolo complessi o modelli teorici astratti.\n\nVengono illustrati i materiali di supporto e i corsi preliminari di contabilità e statistica, pensati per fornire le basi essenziali senza perdersi in eccessivi dettagli tecnici. Damodaran presenta inoltre due libri fondamentali scritti da lui, tra cui Corporate Life Cycle e la nuova edizione di Investment Fables, che verranno integrati nei suoi programmi di studio.\n\nPer quanto riguarda le modalità di fruizione, i corsi sono disponibili in tempo reale a partire da gennaio 2027, in versione archiviata per chi preferisce il binge-watching, e in formato ridotto di 15-20 minuti per gli studenti con meno tempo a disposizione. Sono previste anche opzioni per ottenere certificati ufficiali NYU e seminari in presenza in varie città del mondo come Porto e Londra.\n\nIn merito all'intelligenza artificiale, Damodaran si definisce scettico riguardo al business potenziale dell'IA ma consapevole della sua potenza. Riferisce di aver sviluppato dei bot basati sui suoi insegnamenti e sulle sue valutazioni, e anticipa che nei suoi corsi del 2027 permetterà agli studenti di utilizzare questi bot come assistenti, modificando i metodi di esame per mantenere il coinvolgimento in aula.\n\nIn conclusione, Damodaran ribadisce la sua passione per l'insegnamento, affermando di non aver mai vissuto il \"lunedì mattina test\" e di essere entusiasta all'idea di continuare a insegnare per il suo quarantunesimo anno, augurando a tutti di trovare la stessa gioia nella propria professione.",
    "fonte_sunto": "video",
    "livello": "avanzato",
-   "video_try": 1
-  },
-  {
-   "id": "c4f8bf14a6f4e6862",
-   "cat": "finanza",
-   "kind": "video",
-   "creator": "Starting Finance",
-   "lingua": "it",
-   "url": "https://www.youtube.com/watch?v=509bem1JgRE",
-   "vid": "509bem1JgRE",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/509bem1JgRE/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-04T17:00:20+00:00",
-   "titolo": "Come San Marino ha costruito un paradiso fiscale in Europa",
-   "orig": "Come SAN MARINO ha creato un PARADISO FISCALE in mezzo all’ITALIA",
-   "idea": "San Marino è diventato un paradiso fiscale grazie alla diplomazia e al segreto bancario, ma l'Italia lo ha smantellato.",
-   "sunto": "San Marino, nato nel 301 d.C. e indipendente dal 1243, è la repubblica più antica del mondo. La sua sopravvivenza si fonda su una straordinaria abilità diplomatica, come dimostrato nel 1797 con Napoleone e successivamente durante l'Unità d'Italia, quando divenne un rifugio per i patrioti e ottenne il pieno sostegno dei Savoia. Nel 1862 fu firmata la Convenzione di Amicizia e Buon Vicinato, che garantiva l'indipendenza del piccolo Stato in cambio di un'unione doganale e del divieto di aprire case da gioco, come il Kursaal chiuso nel 1951 dopo pressioni italiane. Nonostante ciò, per decenni San Marino ha attratto capitali italiani grazie a un sistema fiscale caotico ma molto conveniente, con aliquote basse, deduzioni generose e una forte riservatezza.\n\nNel corso degli anni ottanta, con la legge sulla liberalizzazione del settore finanziario del 1986 e la legge sul segreto bancario, San Marino ha visto una crescita esponenziale del settore finanziario, arrivando ad avere decine di società fiduciarie specializzate nella gestione di capitali esteri. Il segreto bancario rendeva quasi impossibile fare indagini, permettendo l'afflusso di miliardi di euro dall'Italia, spesso in nero, eludendo le tasse italiane attraverso contanti, prestanome o società fiduciarie. Questo ha reso San Marino un paradiso fiscale molto appetibile per le aziende e i risparmiatori italiani, che potevano spostare i loro capitali a pochi chilometri dal confine senza pagare le imposte.\n\nTuttavia, la reazione dell'Italia non si è fatta attendere. Con la riforma fiscale del 1973 e l'introduzione dell'IRPEF, la pressione fiscale in Italia è salita vertiginosamente, aumentando la tentazione di portare i soldi a San Marino. La pressione italiana è culminata nel 1997 con il primo 'assedio' della Guardia di Finanza, che ha posizionato posti di blocco lungo i confini sammarinesi per scoraggiare il transito di capitali. Nel 1999 San Marino è stato inserito nella 'black list' dei paradisi fiscali. Nonostante ciò, il settore finanziario sammarinese ha continuato a crescere, arrivando a valere nel 2008 quasi il 20% del PIL, con attivi bancari pari a sette volte il PIL.\n\nLa svolta definitiva è arrivata con la crisi globale del 2008 e i successivi governi italiani, in particolare con il ministro dell'Economia Giulio Tremonti, che ha promosso lo 'scudo fiscale' nel 2009 e nel 2010. Questo ha permesso a chi aveva capitali a San Marino di riportarli in Italia pagando solo il 5% di tassa, provocando un esodo di capitali stimato in circa 4,5 miliardi di euro tra il 2009 e il 2010, e riducendo gli attivi",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
-  },
-  {
-   "id": "cece822e0d5c822b0",
-   "cat": "finanza",
-   "kind": "video",
-   "creator": "The Bull (Riccardo Spada)",
-   "lingua": "it",
-   "url": "https://www.youtube.com/watch?v=h51hG2Xb3_I",
-   "vid": "h51hG2Xb3_I",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/h51hG2Xb3_I/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-04T16:30:38+00:00",
-   "titolo": "Comunicare per convincere: strategie di ascolto e negoziazione",
-   "orig": "Comunicare per convincere: il segreto per farsi ascoltare | Enrico Bertolino",
-   "idea": "Comunicare e vendere con successo richiede empatia verso il pubblico, profonda preparazione, autenticità e confronto.",
-   "sunto": "Enrico Bertolino spiega che l'errore principale di chi parla in pubblico è ignorare l'uditorio: la vera bravura sta nell'adattarsi alla platea, che si tratti di piccole riunioni o di convention da 13.000 persone. Richiama l'esempio dell'attore Laurence Olivier, che provava il monologo di Amleto per un intero pomeriggio pur di poter improvvisare la sera: una preparazione meticolosa è la condizione necessaria per essere liberi ed efficaci sul palco.\n\nRiguardo al PowerPoint, Bertolino osserva che le slide distruggono il coinvolgimento se usate in modo improprio, ma risultano preziose se impiegate per rendere accessibili matrici e concetti complessi a ogni livello aziendale, dal magazziniere al top manager. Spesso i relatori abusano di slide piene di testo illeggibile o stringono telecomandi e microfoni come una «coperta di Linus», unicamente per mascherare l'ansia di esporsi a mani nude davanti agli spettatori.\n\nAffrontando il parallelismo tra comunicazione e vendita sollevato da Riccardo Spada, Bertolino chiarisce che vendere diventa riprovevole solo quando scade nel plagio o quando si promuove ciò in cui non si crede. Porta l'esempio ammirevole dei venditori porta a porta capaci di piazzare 750 aspirapolvere in un anno grazie a una fede incrollabile nel prodotto, e cita un giovane cameriere stagionale che lo ha convinto a cambiare ordinazione raccontando con pura passione le qualità di un formaggio di malga.\n\nInfine, esaminando la forte conflittualità attuale e l'impatto della digitalizzazione post-Covid, Bertolino mette in guardia dalla tendenza a polarizzare lo scontro sugli schermi. Rievocando una simulazione di negoziazione svolta con colleghi internazionali, evidenzia la specificità dell'approccio italiano rispetto all'intransigenza di altre culture. Conclude affermando che per disinnescare i conflitti occorre riscoprire il valore del dialogo vis-à-vis, evitando la facile critica a distanza tipica dei social.",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
    "video_try": 1
   }
  ],
@@ -26045,6 +26025,24 @@
  ],
  "shorts": [
   {
+   "id": "ySjFXElf1ScE",
+   "vid": "SjFXElf1ScE",
+   "creator": "Rick DuFer",
+   "cat": "psicologia",
+   "lingua": "it",
+   "title": "La Storia della Filosofia ti migliora la Vita #rickdufer #filosofia",
+   "time": "2026-12-18T16:33:25+00:00"
+  },
+  {
+   "id": "yhSDW6bF7N5U",
+   "vid": "hSDW6bF7N5U",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "People complained, but they didn't stop buying.",
+   "time": "2026-12-18T16:24:44+00:00"
+  },
+  {
    "id": "yuhduLi3sP74",
    "vid": "uhduLi3sP74",
    "creator": "Starting Finance",
@@ -27375,24 +27373,6 @@
    "lingua": "it",
    "title": "Assicurazione dagli asteroidi",
    "time": "2026-12-05T18:00:02+00:00"
-  },
-  {
-   "id": "y-Bgpauf1tJI",
-   "vid": "-Bgpauf1tJI",
-   "creator": "Starting Finance",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "La TRUFFA dei lavori ONLINE: non anticipare SOLDI!",
-   "time": "2026-12-05T17:00:02+00:00"
-  },
-  {
-   "id": "ypE_deDKc9L8",
-   "vid": "pE_deDKc9L8",
-   "creator": "Mr. RIP",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "Io non festeggerei...",
-   "time": "2026-12-05T15:32:38+00:00"
   }
  ]
 }
