@@ -8388,12 +8388,12 @@
   {
    "n": "FTSE MIB",
    "v": 49773.77,
-   "ch": 3.13
+   "ch": 1.08
   },
   {
    "n": "Euro Stoxx 50",
    "v": 6120.59,
-   "ch": 2.89
+   "ch": 1.15
   },
   {
    "n": "S&P 500",
@@ -8422,8 +8422,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46949.75,
-   "ch": 4.86
+   "v": 46766.75,
+   "ch": 4.45
   },
   {
    "n": "T-Note 10a",
@@ -8431,17 +8431,17 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-19T02:01:21.512875+00:00",
+ "updated": "2026-12-19T03:01:23.133352+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1371))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1314))",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1085))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1074))",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -10133,217 +10133,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s7667bf012bfd0aeb",
-   "tipo": "bias",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 1",
-   "titolo": "La trappola dell'iper-ottimizzazione razionale",
-   "testo": "Sutherland denuncia l'errore di voler ottimizzare ogni processo secondo standard ingegneristici ed economici lineari. Eliminare le ridondanze o tagliare i dettagli apparentemente inutili per incrementare l'efficienza pura spesso distrugge il valore psicologico percepito dal cliente finale, riducendo un'esperienza ad una mera commodity senza fascino né senso di cura.\n\nSe un family office digitalizzasse per intero la comunicazione patrimoniale con dashboard automatiche, ridurrebbe i costi di struttura ma azzererebbe il legame di fiducia esclusivo con il fondatore dell'impresa. Per difendersi da questo bias tecnocratico, mantieni deliberatamente elementi ad alta intensità relazionale e simbolica nei punti di contatto più critici, dove l'efficienza fredda è nemica dell'autorevolezza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T11:01:27.210567+00:00"
-  },
-  {
-   "id": "s12ff574e4199f048",
-   "tipo": "schema",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 4",
-   "titolo": "La sequenza di accordo Win-Win nella leadership negoziale",
-   "testo": "Stephen Covey articola la transizione dal pensiero distributivo alla cooperazione strategica di lungo periodo tramite un framework contrattuale preciso, capace di prevenire frizioni patrimoniali e conflitti di governance.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Definisci con precisione i risultati finali da raggiungere, ",
-     "d": ""
-    },
-    {
-     "t": "Fissa le linee guida e i paletti etici inderogabili entro i ",
-     "d": ""
-    },
-    {
-     "t": "Identifica le risorse umane, finanziarie, tecniche e informa",
-     "d": ""
-    },
-    {
-     "t": "Stabilisci gli standard oggettivi di rendimento e le cadenze",
-     "d": ""
-    },
-    {
-     "t": "Esplicita sia le conseguenze positive dell'adempimento sia l",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T11:01:27.210567+00:00"
-  },
-  {
-   "id": "s50a8baecfb5509b8",
-   "tipo": "domanda",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 3",
-   "titolo": "Qual è l'attività non urgente ma trasformativa che rimandi?",
-   "testo": "Covey mostra che le vere svolte strategiche non nascono dalla gestione delle emergenze quotidiane, ma dall'investimento deliberato di tempo in attività ad altissimo impatto prive di scadenze immediate: formazione, governance patrimoniale, prevenzione dei rischi, cura dei nodi successori. Se sai che quell'azione cambierebbe radicalmente il tuo posizionamento, perché non è già in agenda?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T11:01:27.210567+00:00"
-  },
-  {
-   "id": "s401bc6e5f22e112d",
-   "tipo": "citazione",
-   "libro": "La brevità della vita",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Capitolo 9",
-   "titolo": "La brama del futuro consuma il tempo presente",
-   "testo": "Seneca mette a nudo l'irrequietezza di chi pospone l'autonomia spirituale a una presunta stabilità futura. Per un investitore o un leader patrimoniale, l'ansia di accumulare ulteriori risorse spesso sacrifica la sola cosa reale: il presente. Chi vive proiettato verso il prossimo traguardo non governa la propria vita, ne subisce l'inerzia, trasformando l'esistenza in una fuga perenne.",
-   "citazione": "Massimo ostacolo del vivere è l'attesa, che dipende dal domani e consuma l'oggi. Ciò che deve ancora avvenire è nell'incertezza: vivi subito.",
-   "passi": [],
-   "time": "2026-12-12T11:01:27.210567+00:00"
-  },
-  {
-   "id": "s2d6270505d85a7d4",
-   "tipo": "idea",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo 12",
-   "titolo": "La rovina delle armi mercenarie e ausiliarie",
-   "testo": "Niccolò Machiavelli dedica capitoli cruciali alla condanna assoluta delle truppe mercenarie ed ausiliarie: esse sono disunite, ambiziose, prive di fedeltà e coraggiose tra gli amici ma vili di fronte al nemico. Chi affida la sicurezza del proprio Stato a forze estranee o a prestiti di potenza militare straniera vive in un'illusione precaria: in tempo di pace sarà spogliato da loro, in tempo di guerra sarà tradito o asservito a chi gli ha prestato soccorso.\n\nNel contesto finanziario e di gestione dei patrimoni familiari, questo principio si traduce nella necessità di possedere capacità analitiche e presidi decisionali autonomi. Chi delega interamente il controllo, la due diligence e la strategia a strutture terze o a intermediari mossi esclusivamente da commissioni a breve termine espone il patrimonio alla rovina. L'unica sovranità difendibile è quella fondata su competenze proprietarie e su consiglieri allineati agli interessi del mandante.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T11:01:27.210567+00:00"
-  },
-  {
-   "id": "sa5b98d9210b9f257",
-   "tipo": "modello",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Capitolo 2",
-   "titolo": "Il cerchio di competenza: delimitare il perimetro d'azione",
-   "testo": "Il cerchio di competenza impone di distinguere rigidamente ciò che si comprende a fondo dai settori in cui si possiede solo una conoscenza superficiale. Parrish osserva che l'ampiezza del perimetro conta molto meno della precisione con cui se ne tracciano i confini: operare all'interno del perimetro conferisce un vantaggio asimmetrico duraturo, mentre avventurarsi all'esterno senza riconoscerlo espone a rischi sistemici devastanti.\n\nNelle decisioni di un family office, questo modello richiede l'onestà di ammettere quando una classe di attivi emergenti esula dalla reale padronanza dell'advisory board. Invece di cedere all'ansia di allocare su comparti opachi o trend tecnologici non dominati, il professionista definisce protocolli rigorosi: delegare esclusivamente a specialisti indipendenti o escludere l'operazione, proteggendo il capitale dalla falsa convinzione di competenza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T12:01:13.119564+00:00"
-  },
-  {
-   "id": "s73d907c96732d5f1",
-   "tipo": "schema",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Volume 1, Pensiero Scientifico",
-   "titolo": "Il protocollo di falsificazione per le tesi d'investimento",
-   "testo": "Derivato dal principio di falsificabilità di Popper e strutturato nel libro come strumento analitico, questo framework serve a sradicare il bias di conferma prima di impegnare risorse significative in un'operazione straordinaria.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Isolamento dell'assunto critico;d:Identificare l'ipotesi chi",
-     "d": ""
-    },
-    {
-     "t": "Ricerca attiva della confutazione;d:Cercare deliberatamente ",
-     "d": ""
-    },
-    {
-     "t": "Definizione del test di rottura;d:Stabilire a priori quali m",
-     "d": ""
-    },
-    {
-     "t": "Regola di arresto automatico;d:Fissare una clausola non nego",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T12:01:13.119564+00:00"
-  },
-  {
-   "id": "s47f837f8c24e0624",
-   "tipo": "bias",
-   "libro": "La psicologia dei soldi",
-   "autore": "Morgan Housel",
-   "tema": "investimenti",
-   "rif": "Capitolo 17",
-   "titolo": "La seduzione del pessimismo nelle previsioni economiche",
-   "testo": "Il pessimismo intellettuale esercita un'attrazione sproporzionata rispetto all'ottimismo perché appare prudente, analitico e sofisticato, mentre l'ottimismo viene spesso liquidato come ingenuità commerciale. Housel dimostra che i crolli avvengono all'improvviso attirando tutta l'attenzione mediatica, mentre la crescita economica e l'accumulo di valore avvengono in modo lento, silenzioso e graduale, rendendo quasi invisibile il progresso strutturale.\n\nChi gestisce grandi patrimoni cade in questo bias quando scambia l'iper-cautela per rigore professionale. Rimanere sovraesposti alla liquidità per anni in attesa della catastrofe annunciata dai commentatori distrugge più potere d'acquisto dell'inflazione di quanto non facciano le normali correzioni cicliche del mercato azionario.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T12:01:13.119564+00:00"
-  },
-  {
-   "id": "s0cefecaed5dc2579",
-   "tipo": "domanda",
-   "libro": "La psicologia dei soldi",
-   "autore": "Morgan Housel",
-   "tema": "investimenti",
-   "rif": "Capitolo 3",
-   "titolo": "Quale rischio stai correndo per ottenere ciò che non ti serve?",
-   "testo": "Nel capitolo dedicato all'insaziabilità, Housel analizza le traiettorie di investitori brillanti che hanno distrutto fortune e reputazioni per inseguire una frazione di rendimento in più, mettendo a repentaglio ciò che possedevano e di cui avevano bisogno per ottenere qualcosa di totalmente superfluo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T12:01:13.119564+00:00"
-  },
-  {
-   "id": "s890455c3ca8011c9",
-   "tipo": "idea",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 18",
-   "titolo": "La strategia del fatto compiuto per eludere le resistenze",
-   "testo": "Greene illustra come il confronto aperto offra all'avversario il tempo materiale per mobilitare alleanze, pianificare contromisure e negoziare concessioni logoranti. La manovra del fatto compiuto consiste invece nell'eseguire l'azione decisiva in modo rapido, circoscritto e irreversibile prima che l'altra parte possa formalizzare un'opposizione, ponendola di fronte a una realtà già mutata.\n\nIn una trattativa per un passaggio generazionale d'impresa o in un riassetto di governance societaria complessa, dibattere preventivamente ogni dettaglio organizzativo genera veti incrociati paralizzanti. Il leader efficace attua passaggi operativi graduali e irrevocabili sul piano pratico, costringendo i rami familiari recalcitranti ad adattarsi allo stato di fatto anziché bloccare l'evoluzione in comitato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T12:01:13.119564+00:00"
-  },
-  {
-   "id": "sdf60a2d44a21f6a0",
-   "tipo": "schema",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 14",
-   "titolo": "La strategia di frammentazione delle coalizioni avversarie",
-   "testo": "Il metodo descritto da Greene per neutralizzare un fronte compatto senza affrontarlo in blocco, erodendo i legami fiduciari tra gli alleati prima di intavolare la trattativa determinante.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Mappatura delle asimmetrie;d:Individuare le divergenze laten",
-     "d": ""
-    },
-    {
-     "t": "Offerta selettiva asimmetrica;d:Presentare all'attore più de",
-     "d": ""
-    },
-    {
-     "t": "Inoculazione del sospetto;d:Lasciare che i restanti membri d",
-     "d": ""
-    },
-    {
-     "t": "Accordo progressivo isolato;d:Chiudere l'intesa con il primo",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T12:01:13.119564+00:00"
-  },
-  {
-   "id": "s94880f6966d58605",
-   "tipo": "bias",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 4",
-   "titolo": "L'illusione del valore nei titoli glamour ad alta crescita",
-   "testo": "Graham evidenzia l'errore sistematico commesso da analisti e risparmiatori nell'equiparare prospettive di rapida espansione settoriale alla certezza di un investimento redditizio. Il prezzo pagato incorpora già aspettative di crescita perfette e iperboliche; qualora tali risultati non si materializzino nella misura prevista, il collasso dei multipli di mercato cancella la ricchezza degli azionisti indipendentemente dalla bontà tecnologica del business.\n\nNel contesto patrimoniale moderno, questo bias si manifesta nell'allocazione su scale-up e colossi tecnologici a multipli irrazionali. La difesa insegnata da Graham è imporre che ogni acquisto mantenga un'ancora concreta agli utili storicamente realizzati e al valore di bilancio tangibile, rifiutando di pagare sovrapprezzi per un futuro non verificabile.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T12:01:13.119564+00:00"
-  },
   {
    "id": "s11b6462e254c1194",
    "tipo": "schema",
@@ -25997,6 +25786,192 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s7184b15afea6f06c",
+   "tipo": "modello",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 5",
+   "titolo": "La spirale dell'autopromozione e il tempo sottratto",
+   "testo": "Oliver Burkeman evidenzia come la ricerca costante di riconoscimento e validazione sociale finisca per divorare il nostro tempo più prezioso. Viviamo intrappolati nell'illusione che accumulare traguardi esterni possa colmare un vuoto interiore, riducendo l'esistenza a una corsa continua verso l'approvazione altrui. Questa dinamica non fa che sottrarre energie alle cose che contano davvero, trasformando la vita in una serie di adempimenti estenuanti.\n\nNel contesto professionale e patrimoniale, questo modello si manifesta quando si inseguono mandati, visibilità o operazioni solo per prestigio personale anziché per coerenza strategica. Applicare la consapevolezza di Burkeman significa avere il coraggio di rinunciare agli applausi superficiali per concentrarsi sul valore reale e duraturo generato per sé e per i propri clienti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "sc525aa7f2ca1b07e",
+   "tipo": "schema",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Regola 3",
+   "titolo": "Il ciclo di pianificazione delle priorità personali",
+   "testo": "Stephen Covey propone un metodo strutturato per spostare l'energia quotidiana dalle urgenze immediate alle attività ad alto impatto di lungo termine, basandosi sui ruoli chiave della propria vita.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Identificazione dei ruoli chiave nella vita professionale e ",
+     "d": ""
+    },
+    {
+     "t": "Selezione degli obiettivi chiave per ciascun ruolo senza far",
+     "d": ""
+    },
+    {
+     "t": "Pianificazione settimanale dedicata esclusivamente alle atti",
+     "d": ""
+    },
+    {
+     "t": "Adattamento quotidiano basato sull'integrità rispetto ai val",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "s30d4787372879ddb",
+   "tipo": "idea",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 8",
+   "titolo": "La moltiplicazione del valore tramite i bonus strategici",
+   "testo": "Alex Hormozi spiega che aggiungere bonus mirati a un'offerta principale è molto più efficace che abbassare il prezzo. Invece di svalutare il servizio, si inseriscono elementi complementari che risolvono i problemi successivi del cliente, aumentando vertiginosamente il divario percepito tra costo e valore complessivo.\n\nNella consulenza patrimoniale o nella gestione di family office, questo si traduce nel non competere sulle commissioni, ma nell'offrire pacchetti comprensivi di analisi fiscali avanzate, report di governance familiare e sessioni di educazione finanziaria per gli eredi. In questo modo il prezzo diventa irrilevante rispetto alla vastità dei benefici inclusi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "sc9b05b87d379e75b",
+   "tipo": "bias",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 12",
+   "titolo": "La fallacia dei costi irrecuperabili nel portafoglio progetti",
+   "testo": "Greg McKeown analizza l'errore cognitivo che spinge a continuare a investire tempo, denaro o energie in un progetto solo perché vi si è già molto investito in passato, ignorando se quel percorso abbia ancora senso nel presente.\n\nNella gestione del patrimonio e nella direzione di un'impresa, questo bias porta a mantenere attivi rami di business marginali, collaborazioni inefficaci o investimenti obsoleti per paura di ammettere l'errore. La difesa essenzialista consiste nel chiedersi regolarmente: se non fossi già dentro questo progetto, a queste condizioni, ci entrerei oggi?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "s2232e3ff193f768b",
+   "tipo": "modello",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 14",
+   "titolo": "Il modello RECAP per le scelte finanziarie complesse",
+   "testo": "Thaler e Sunstein propongono il modello RECAP per aiutare le persone a prendere decisioni migliori in contesti complessi come la previdenza o gli investimenti, rendendo trasparenti i costi, le opzioni e le conseguenze a lungo termine delle scelte effettuate.\n\nIl modello si applica creando griglie di decisione trasparenti per i clienti di un family office, mostrando chiaramente l'impatto di commissioni, fiscalità e orizzonte temporale. Invece di imporre una scelta, si strutturano le informazioni in modo che i benefici a lungo termine risultino evidenti e intuitivi da abbracciare.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "s9845b8516b787ee6",
+   "tipo": "domanda",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Quali aspettative irrealistiche stai cercando di soddisfare?",
+   "testo": "Questa riflessione nasce dalla constatazione che il nostro bisogno di controllo nasce dal rifiuto della finitudine umana. Quali standard impossibili stai mantenendo vivi nella tua professione o nella tua famiglia solo per dimostrare il tuo valore?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "sf55ab1028b8655d5",
+   "tipo": "idea",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Regola 1",
+   "titolo": "Il paradigma della vittoria privata prima della pubblica",
+   "testo": "Stephen Covey sostiene fermamente che non si può costruire una leadership efficace sugli altri o gestire relazioni complesse se prima non si è sviluppata una solida padronanza di sé, del proprio carattere e delle proprie promesse interiori. La vittoria privata precede sempre quella pubblica.\n\nNel lavoro con i grandi patrimoni, questo principio significa che la credibilità di un advisor o di un gestore non deriva dalle tecniche di vendita, ma dalla coerenza etica personale, dalla disciplina e dalla capacità di mantenere la parola data anche quando nessuno controlla.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "sead48edc3a2bbd02",
+   "tipo": "citazione",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 3",
+   "titolo": "La strategia suprema senza combattimento",
+   "testo": "Sun Tzu afferma che il massimo dell'eccellenza non consiste nel vincere cento battaglie su cento, ma nel sottomettere l'avversario senza combattere. Applicato oggi nella gestione di patrimoni complessi o nelle acquisizioni societarie, significa che una trattativa eccellente disinnesca il conflitto prima che diventi logorante. La vittoria vera è quella in cui l'architettura dell'accordo rende antieconomica e irrazionale ogni resistenza della controparte.",
+   "citazione": "Pertanto, sottomettere il nemico senza combattere è la massima eccellenza.",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "s5614d11195be5d70",
+   "tipo": "schema",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 4",
+   "titolo": "Il protocollo per inventare opzioni di mutuo vantaggio",
+   "testo": "Fisher e Ury spiegano che durante una trattativa complessa si cade spesso nella trappola del compromesso al ribasso. Questo framework in quattro passi serve a separare la fase di generazione delle idee da quella del giudizio, sbloccando accordi su patrimoni o partecipazioni societarie.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Separare brainstorming e giudizio di merito iniziale",
+     "d": ""
+    },
+    {
+     "t": "2. Ampliare le opzioni sul tavolo",
+     "d": ""
+    },
+    {
+     "t": "3. Cercare interessi complementari",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "saafe51e8ea6ef46d",
+   "tipo": "idea",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il task-relevant feedback come acceleratore",
+   "testo": "Andrew Grove dimostra che il compito principale del manager è massimizzare la produttività del proprio team attraverso interventi mirati. Il task-relevant feedback consiste nel fornire indicazioni precise, tecniche e tempestive modulate esattamente sul livello di esperienza del collaboratore in quel preciso compito.\n\nNella gestione di un team finanziario o di un family office, applicare questo concetto significa evitare valutazioni generiche annuali. Se un analista gestisce per la prima volta una due diligence complessa, necessita di un riscontro immediato e puntuale sui singoli errori procedurali, riducendo i tempi di apprendimento e azzerando i rischi operativi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "sc3527539e3ea2af2",
+   "tipo": "modello",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Discorso sull'educazione pratica",
+   "titolo": "L'inversione: risolvere i problemi partendo dalla fine",
+   "testo": "Charlie Munger adotta regolarmente il principio matematico di Jacobi: 'Inverti, guarda sempre in reversione'. Di fronte a una decisione strategica complessa, invece di domandarsi come raggiungere il successo, bisogna chiedersi cosa bisognerebbe fare per fallire miseramente ed evitare accuratamente quelle azioni.\n\nNel contesto della protezione patrimoniale o della pianificazione successoria, questo modello mentale si applica elencando preventivamente tutte le mosse che distruggerebbero il patrimonio di famiglia. Identificati i rischi fatali, si costruisce una struttura di governance e diversificazione che li neutralizza alla radice.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
+  },
+  {
+   "id": "sb87f90f975f78aaa",
+   "tipo": "domanda",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 4",
+   "titolo": "Stai comprando il valore o stai inseguendo il consenso?",
+   "testo": "La domanda nasce dall'analisi di Howard Marks sul prezzo e sul valore intrinseco. Spesso i investitori acquistano asset eccellenti pagandoli prezzi talmente gonfiati dal consenso generale da azzerare ogni margine di profitto reale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T03:01:23.133352+00:00"
   }
  ],
  "shorts": [
