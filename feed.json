@@ -2437,6 +2437,42 @@
    "ai": true
   },
   {
+   "id": "00149f08bcc55fcb",
+   "t": "patrimonio",
+   "time": "2026-12-18T09:02:02+00:00",
+   "tier": "testata",
+   "src": "Il Sole 24 Ore",
+   "url": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC",
+   "conferme": [
+    "Il Sole 24 Ore"
+   ],
+   "links": [
+    {
+     "s": "Il Sole 24 Ore",
+     "u": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+    }
+   ],
+   "big": "500",
+   "kick": "Filiera nucleare italiana",
+   "title": "Nucleare, in Italia fino a 500 aziende pronte per la filiera industriale",
+   "punti": [
+    "L'Associazione Italiana Nucleare fissa il 2027 come anno della svolta per il settore.",
+    "Richiesti decreti attuativi in primavera e operatività dell'Autorità per la sicurezza.",
+    "Quattordici Paesi UE su 27 hanno firmato la Dichiarazione per triplicare la capacità al 2050."
+   ],
+   "sunto": "Tornare a produrre energia nucleare in Italia entro dieci anni è un obiettivo raggiungibile, secondo l'Associazione Italiana Nucleare (Ain), che sottolinea la necessità di una roadmap nazionale che faccia del 2027 l'anno della svolta. Tra le priorità indicate figurano l'approvazione entro la primavera dei decreti attuativi della legge delega e la definizione degli strumenti finanziari per gli investimenti.\n\nNel contesto europeo l'atomo sta accelerando, con 14 Paesi dell'UE che hanno firmato la Dichiarazione per triplicare la capacità nucleare mondiale entro il 2050 e circa 50 nuovi progetti censiti sui quali le imprese italiane si stanno posizionando. Nel frattempo, in Francia e nel Regno Unito sono già stati compiuti passi concreti con l'approvazione di nuovi reattori e lo sviluppo di tecnologie modulari.",
+   "cosa": "Tornare a produrre energia nucleare in Italia entro dieci anni è un obiettivo raggiungibile, secondo l'Associazione Italiana Nucleare (Ain), che sottolinea la necessità di una roadmap nazionale che faccia del 2027 l'anno della svolta. Tra le priorità indicate figurano l'approvazione entro la primavera dei decreti attuativi della legge delega e la definizione degli strumenti finanziari per gli inve",
+   "perche": "",
+   "concetto": {
+    "termine": "Reattore modulare piccolo (SMR)솥Orologio atomico e",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Nucleare, «in Italia fino a 500 aziende pronte per la filiera»",
+   "ai": true
+  },
+  {
    "id": "e03586597bda9ba5",
    "t": "macro",
    "time": "2026-12-18T09:01:27.908138+00:00",
@@ -7968,42 +8004,6 @@
    "cap": "",
    "orig_title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
    "ai": true
-  },
-  {
-   "id": "4494dbe0692a0828",
-   "t": "mondo",
-   "time": "2026-12-16T21:15:58+00:00",
-   "tier": "testata",
-   "src": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "conferme": [
-    "BBC Business"
-   ],
-   "links": [
-    {
-     "s": "BBC Business",
-     "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "big": "1 mld $",
-   "kick": "Sanzione antitrust USA",
-   "title": "Google pagherà un miliardo di dollari per la spinta agli strumenti di AI nelle scuole",
-   "punti": [
-    "Google ha accettato di pagare una sanzione record di un miliardo di dollari negli Stati Uniti.",
-    "L'accordo pone fine alle contestazioni sull'imposizione di strumenti di intelligenza artificiale a minori e scuole.",
-    "Le istituzioni scolastiche potranno mantenere attivo il motore di ricerca anche in caso di bando dell'AI."
-   ],
-   "sunto": "Google ha patteggiato il pagamento di una sanzione record pari a un miliardo di dollari negli Stati Uniti, a seguito delle contestazioni relative alle pratiche di promozione e diffusione degli strumenti di intelligenza artificiale rivolti ai minori e alle scuole.\n\nNel quadro dell'accordo, la società ha inoltre stabilito che gli istituti scolastici saranno autorizzati a utilizzare il motore di ricerca di base anche qualora decidano di bloccare le funzionalità basate sull'intelligenza artificiale, segnando una significativa inversione di tendenza rispetto alle precedenti politiche commerciali annunciate a novembre.",
-   "cosa": "Google ha patteggiato il pagamento di una sanzione record pari a un miliardo di dollari negli Stati Uniti, a seguito delle contestazioni relative alle pratiche di promozione e diffusione degli strumenti di intelligenza artificiale rivolti ai minori e alle scuole.",
-   "perche": "",
-   "concetto": {
-    "termine": "Accordo di patteggiamentoശ്ശprocedimento mediante ",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8422,8 +8422,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46210.73,
-   "ch": 3.21
+   "v": 46949.75,
+   "ch": 4.86
   },
   {
    "n": "T-Note 10a",
@@ -8431,13 +8431,13 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-19T01:01:23.960006+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-19T02:01:21.512875+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: 503, riprovo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
@@ -8455,6 +8455,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c485ebb3b1b587938",
+   "cat": "finanza",
+   "kind": "podcast",
+   "creator": "Planet Money",
+   "lingua": "en",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning",
+   "vid": null,
+   "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236",
+   "thumb": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6e%2F16%2F58319b2b4c4a85163e9af9be428f%2Fcf51fb1b-7571-4f73-a2a3-f4324dba01ba.jpg",
+   "durata": "36 min",
+   "time": "2026-12-19T01:30:47+00:00",
+   "titolo": "La trappola delle vendite di cosmetici: truffe e frodi",
+   "orig": "Beware: the skincare sales trap",
+   "idea": "Le vendite aggressive di cosmetici nascondono frodi, riciclaggio ed evasione fiscale.",
+   "sunto": "Il team investigativo di NPR svela un sistema di vendite aggressive mirato a consumatori anziani e vulnerabili nei centri commerciali, con prodotti costosi e non rimborsabili. L'inchiesta mostra come dietro a marchi fittizi si celi un'industria sotterranea legata a schemi di immigrazione illegale, presunto riciclaggio di denaro, evasione fiscale e una filiera che riconduce a un unico magazzino a Los Angeles.\n\nVengono analizzate le tattiche psicologiche e commerciali utilizzate per raggirare le vittime, spingendole a spendere decine di migliaia di dollari per prodotti indesiderati. Un'analisi utile per comprendere i rischi legati alle frodi commerciali e proteggere il patrimonio familiare da raggiri strutturati.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
   {
    "id": "c23dc307546276d1f",
    "cat": "finanza",
@@ -10114,248 +10133,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sceee86be35e2c9ab",
-   "tipo": "schema",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 3",
-   "titolo": "Il ciclo strategico della relazione maestro-discepolo",
-   "testo": "Greene analizza come la vera eccellenza richieda di abbreviare il tempo di apprendimento assorbendo la conoscenza tacita di un mentore d'eccezione, per poi emanciparsi in modo tempestivo prima di cadere nella reverenza passiva.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Scelta per affinità strategica e stile complementare. Indivi",
-     "d": ""
-    },
-    {
-     "t": "Assorbimento intensivo attraverso il servizio. Lavorare a st",
-     "d": ""
-    },
-    {
-     "t": "Verifica indipendente delle nozioni acquisite. Iniziare ad a",
-     "d": ""
-    },
-    {
-     "t": "Superamento e distacco consapevole. Distaccarsi dalla tutela",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T09:01:10.550484+00:00"
-  },
-  {
-   "id": "se2c15b340373b6d4",
-   "tipo": "idea",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 10",
-   "titolo": "Il denaro come culmine supremo della fiducia universale",
-   "testo": "Harari dimostra che il denaro non è un fatto materiale ma una costruzione intersoggettiva: l'oro o le banconote non hanno valore intrinseco, ma funzionano perché milioni di sconosciuti concordano sul fatto che gli altri continueranno a riconoscerne il potere d'acquisto. Mentre le religioni e le ideologie dividono, la moneta è l'unico sistema di convinzioni condivise capace di unire l'intero pianeta sotto un codice comune.\n\nPer chi gestisce grandi patrimoni, comprendere questa radice psicologica è essenziale: il valore di una valuta, di un titolo sovrano o di un asset alternativo non risiede nella sua solidità apparente, ma nella tenuta del patto narrativo e istituzionale che ne sostiene la credibilità. Quando si incrina la credenza collettiva nell'autorità garante, la liquidità evapora all'istante.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T09:01:10.550484+00:00"
-  },
-  {
-   "id": "scbbc221e9ee01246",
-   "tipo": "idea",
-   "libro": "Antifragile",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Libro V",
-   "titolo": "L'euristica della convessità: quando il payoff batte la previsione",
-   "testo": "Taleb sostiene che nel mondo reale è vano concentrarsi sulla probabilità di un evento raro; ciò che conta davvero è l'asimmetria delle conseguenze. Se una decisione comporta perdite limitate in caso di errore ma guadagni sproporzionati in caso di successo, l'esito ha una curvatura convessa. In una posizione convessa, la volatilità e l'incertezza diventano alleati, rendendo superflua l'accuratezza predittiva che gli esperti pretendono di possedere.\n\nNegli affari e nella finanza straordinaria, la maggior parte dei consulenti spreca tempo a calibrare modelli previsionali dettagliati. Il vero investitore antifragile progetta invece contratti, opzioni e partecipazioni in modo che lo scenario peggiore sia circoscritto per contratto o dimensione, lasciando aperto il potenziale di catturare rialzi asimmetrici derivanti da shock imprevisti di mercato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T09:01:10.550484+00:00"
-  },
-  {
-   "id": "s5c446b24172a4260",
-   "tipo": "domanda",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 1",
-   "titolo": "Quale verità fondamentale nessuno attorno a te vuole ammettere?",
-   "testo": "Thiel costruisce la sua intera filosofia d'impresa su una domanda provocatoria: qual è quella tesi importante su cui quasi nessuno è d'accordo con te? Chi si limita a seguire il consenso comune crea solo repliche incrementali. Il vero valore non si trova imitando le tendenze, ma scoprendo verità nascoste che gli altri ignorano o reputano sconvenienti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T09:01:10.550484+00:00"
-  },
-  {
-   "id": "s8d787604e3f3fddf",
-   "tipo": "bias",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "L'illusione della precocità: scambiare l'imitazione per maestria",
-   "testo": "Greene descrive l'errore frequente di chi, avendo ottenuto rapidi successi iniziali o padroneggiato le nozioni di base di una disciplina, si convince di essere già arrivato al vertice. Questa scorciatoia dell'ego arresta la crescita: si smette di osservare con umiltà e ci si rifugia in formule ripetitive, diventando vulnerabili di fronte a complessità impreviste che richiederebbero intuizione profonda e anni di pratica silenziosa.\n\nNelle successioni generazionali e nella gestione di capitali, questo bias si manifesta negli eredi o giovani dirigenti che confondono il gergo finanziario e le simulazioni teoriche con l'intuito strategico. Per schermarsi, è doveroso imporre percorsi operativi prolungati sul campo, a diretto contatto con la frizione della realtà e privi di reti di protezione formali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T09:01:10.550484+00:00"
-  },
-  {
-   "id": "sc1d93996f2dd5d78",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 3",
-   "titolo": "Delibera a lungo prima di accordare la tua fiducia",
-   "testo": "Seneca ammonisce Lucilio sul doppio errore: fidarsi di tutti indistintamente per ingenuità o non fidarsi di nessuno per cinismo sterile. Nel contesto patrimoniale o nelle partnership strategiche, la due diligence relazionale richiede tempo e rigore preventivo. Tuttavia, una volta convalidata l'integrità della controparte, il dubbio sistematico paralizza: occorre concedere trasparenza assoluta per massimizzare la velocità decisionale.",
-   "citazione": "Rifletti a lungo prima di stringere amicizia; una volta decisa, accogli l'amico con tutto il cuore e parla con lui con la stessa franchezza con cui parli a te stesso.",
-   "passi": [],
-   "time": "2026-12-12T10:01:11.106588+00:00"
-  },
-  {
-   "id": "sd56672f4bceaa741",
-   "tipo": "idea",
-   "libro": "La cosa più importante",
-   "autore": "Howard Marks",
-   "tema": "investimenti",
-   "rif": "Capitolo 5",
-   "titolo": "La volatilità non è rischio: il vero pericolo è la perdita",
-   "testo": "Marks contesta la teoria finanziaria accademica che equipara il rischio alla volatilità o alla deviazione standard delle quotazioni. Per chi investe con orizzonte strategico, le oscillazioni di prezzo di breve termine non distruggono valore; il vero rischio da quantificare e mitigare è la perdita definitiva del capitale investito, causata da insolvenza strutturale, deterioramento irrecuperabile del modello di business o liquidazione forzata nel momento peggiore del ciclo.\n\nNella gestione di grandi patrimoni o partecipazioni dirette, confondere volatilità e rischio reale induce a vendere asset solidi durante i crolli di mercato scambiando oscillazioni temporanee per disastri. La corretta postura dell'allocatore non consiste nell'evitare le fluttuazioni, ma nel verificare che la struttura patrimoniale regga l'illiquidità temporanea senza mai essere costretti a vendere al minimo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T10:01:11.106588+00:00"
-  },
-  {
-   "id": "sefafd987c9f6e138",
-   "tipo": "modello",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Capitolo 3",
-   "titolo": "L'euristica del bivio: se sei indeciso, la risposta è no",
-   "testo": "Naval propone una regola euristica per le scelte binarie irreversibili: se davanti a un'opportunità di investimento, a un'acquisizione o a un'assunzione chiave ti ritrovi a dover bilanciare pro e contro senza un entusiasmo netto, la risposta razionale deve essere negativa. La mente moderna tende a razionalizzare i compromessi sprecando tempo ed energie cognitive su decisioni mediocri.\n\nNel contesto professionale e di allocazione del capitale, questo modello mentale protegge dalla tentazione dell'accomodamento. I ritorni asimmetrici derivano da convinzioni ad altissima confidenza. Rifiutare rapidamente tutto ciò che non suscita una certezza assoluta preserva liquidità, tempo e attenzione per le rare iniziative capaci di generare impatti trasformativi nel lungo periodo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T10:01:11.106588+00:00"
-  },
-  {
-   "id": "s10e9f9411fce9c2c",
-   "tipo": "idea",
-   "libro": "Fiducia in se stessi",
-   "autore": "Ralph Waldo Emerson",
-   "tema": "crescita",
-   "rif": "",
-   "titolo": "L'illusione del viaggio come fuga dalla povertà dell'animo",
-   "testo": "Emerson attacca duramente il mito del viaggio inteso come panacea per l'insoddisfazione interiore, definendolo un paradiso per stolti. Spostarsi geograficamente alla ricerca di novità o di sollievo non risolve l'incapacità di generare valore a partire dalla propria realtà: l'uomo porta sempre con sé il proprio fardello di insicurezze e vacuità, scoprendo che la bellezza esteriore dei luoghi non colma il vuoto di un pensiero sterile e dipendente.\n\nPer un leader o un gestore, questo principio smaschera la fuga costante verso nuovi progetti, nuovi mercati o nuove riconfigurazioni societarie quando le criticità risiedono nell'architettura fondamentale o nella chiarezza strategica interna. Cambiare scenario operativo senza aver prima dominato i propri fondamentali trasforma l'espansione in una costosa distrazione dai veri nodi irrisolti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T10:01:11.106588+00:00"
-  },
-  {
-   "id": "sce974fe61ecb15c5",
-   "tipo": "idea",
-   "libro": "Extreme Ownership",
-   "autore": "Jocko Willink e Leif Babin",
-   "tema": "leadership",
-   "rif": "Capitolo 10 Rubinetti e comandi verso l'",
-   "titolo": "I quattro passi per guidare verso l'alto la catena di comando",
-   "testo": "Quando i vertici aziendali non concedono risorse o bocciano una proposta strategica, la leadership estrema impone di non colpevolizzare il consiglio, ma di riprogettare la comunicazione dal basso verso l'alto con metodo e lucidità tattica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T10:01:11.106588+00:00"
-  },
-  {
-   "id": "sed9eeb698757a9db",
-   "tipo": "bias",
-   "libro": "La cosa più importante",
-   "autore": "Howard Marks",
-   "tema": "investimenti",
-   "rif": "Capitolo 8",
-   "titolo": "L'illusione dell'estrapolazione lineare del ciclo recente",
-   "testo": "Il bias dell'estrapolazione consiste nel proiettare all'infinito il trend economico o finanziario più recente: se i mercati crescono da anni, si dà per scontata l'espansione perpetua; se crollano, si ipotizza il collasso totale. Marks sottolinea come gli investitori dimentichino la natura pendolare e ciclica dell'economia, confondendo una fase eccezionale ma temporanea con una nuova normalità strutturale.\n\nPer difendersi da questo errore cognitivo durante le decisioni di allocazione, occorre ricordare che le dinamiche economiche sono autocorrettive: i prezzi elevati generano eccesso di capitale e minori rendimenti futuri, mentre le crisi creano i presupposti della ripresa. Anziché scommettere sul prolungamento indefinito della traiettoria attuale, il professionista deve verificare la sostenibilità dei multipli rispetto alle medie storiche.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T10:01:11.106588+00:00"
-  },
-  {
-   "id": "s5a383a47ae4fe33e",
-   "tipo": "domanda",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "Stai giocando per accumulare ricchezza o per difendere uno status?",
-   "testo": "Naval distingue nettamente i giochi di status, che sono a somma zero e richiedono di sminuire gli altri per primeggiare nelle gerarchie sociali, dai giochi di ricchezza, che generano risorse e valore a somma positiva senza bisogno del plauso altrui. Nel tuo posizionamento strategico, quante ore dedichi a impressionare i pari anziché a costruire asset indipendenti e duraturi?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T10:01:11.106588+00:00"
-  },
-  {
-   "id": "sba6a3b1e91502acb",
-   "tipo": "citazione",
-   "libro": "Fiducia in se stessi",
-   "autore": "Ralph Waldo Emerson",
-   "tema": "crescita",
-   "rif": "",
-   "titolo": "Nulla può darti pace se non il trionfo dei tuoi principi",
-   "testo": "Nel finale del suo saggio, Emerson riassume l'indipendenza etica come unico saldo ancoraggio dell'esistenza. Nessun successo esteriore, bene materiale o riconoscimento sociale può garantire stabilità interiore se si tradisce la propria scala valoriale. Per chi governa patrimoni complessi, questo monito serve a non farsi sedurre da scorciatoie tattiche o compromessi reputazionali che minano la serenità a lungo termine.",
-   "citazione": "Niente può darti la pace se non te stesso. Niente può darti la pace se non il trionfo dei tuoi principi.",
-   "passi": [],
-   "time": "2026-12-12T10:01:11.106588+00:00"
-  },
-  {
-   "id": "s03ae09a8d62dca60",
-   "tipo": "modello",
-   "libro": "Thinking in Bets",
-   "autore": "Annie Duke",
-   "tema": "decisioni",
-   "rif": "Capitolo 5",
-   "titolo": "La regola del 10-10-10 contro il tilt temporale",
-   "testo": "Annie Duke riprende la tecnica di Suzy Welch per spezzare la miopia reattiva quando siamo sotto pressione emotiva o reduci da una perdita bruciante. La nostra mente tende a privilegiare il sollievo immediato rispetto al rendimento di lungo termine, scambiando un disagio temporaneo per un disastro sistemico. Proiettare la scelta su tre distinti orizzonti temporali neutralizza l'amigdala e riallinea il giudizio con la reale magnitudo dell'evento.\n\nPrima di liquidare precipitosamente una posizione durante un drawdown o rinegoziare al ribasso un accordo strategico, chiediti: come giudicherò questo esito tra 10 minuti? Come tra 10 mesi? E tra 10 anni? Questa frizione cognitiva impedisce le decisioni di pancia e protegge i patrimoni da reazioni autodistruttive generate da volatilità transitorie.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T11:01:27.210567+00:00"
-  },
-  {
-   "id": "sfbb5eee5790dceff",
-   "tipo": "schema",
-   "libro": "Thinking in Bets",
-   "autore": "Annie Duke",
-   "tema": "decisioni",
-   "rif": "Capitolo 6",
-   "titolo": "Il premortem per mappare le vulnerabilità invisibili",
-   "testo": "A differenza del backcasting classico, il premortem di Gary Klein e Annie Duke costringe a postulare il fallimento completo di un'iniziativa prima ancora di allocare il capitale, superando l'ottimismo di facciata dei comitati d'investimento.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Assumi il collasso totale del piano strategico a 18 mesi da ",
-     "d": ""
-    },
-    {
-     "t": "Ogni decisore redige in silenzio cinque cause plausibili che",
-     "d": ""
-    },
-    {
-     "t": "Confronta le liste individuali, raggruppando i rischi taciut",
-     "d": ""
-    },
-    {
-     "t": "Costruisci alberi di contingenza e trigger di uscita vincola",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-12T11:01:27.210567+00:00"
-  },
-  {
-   "id": "s363bf3a2f2ce8dcf",
-   "tipo": "idea",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 2",
-   "titolo": "Il contesto definisce il valore, non l'utilità marginale",
-   "testo": "Rory Sutherland dimostra come gli esseri umani non attribuiscano valore alle cose in termini assoluti o puramente quantitativi, bensì attraverso il prisma del contesto in cui le sperimentano. Se un vino ordinario viene servito in un calice di cristallo pregiato durante una cerimonia esclusiva, la percezione sensoriale e il gradimento oggettivo aumentano; lo stesso identico liquido versato in un bicchiere di plastica in un ambiente dimesso viene giudicato scadente. La mente non calcola: interpreta segnali.\n\nNel wealth management e nell'advisory per grandi patrimoni, l'eccellenza dell'allocazione tecnica o la percentuale di rendimento contano meno della cornice narrativa e dell'esperienza relazionale in cui vengono comunicate. Un report patrimoniale asettico genera ansia e contestazioni sulle commissioni; la medesima analisi illustrata di persona, chiarendo il presidio sui rischi familiari e l'architettura fiduciaria, trasforma il costo percepito in un investimento irrinunciabile di protezione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-12T11:01:27.210567+00:00"
-  },
   {
    "id": "s7667bf012bfd0aeb",
    "tipo": "bias",
@@ -25969,6 +25746,257 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-19T01:01:23.960006+00:00"
+  },
+  {
+   "id": "s2456e47b4986b7ab",
+   "tipo": "idea",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 2",
+   "titolo": "La ricchezza invisibile dei beni non acquistati",
+   "testo": "Morgan Housel spiega che la vera ricchezza è costituita da ciò che decidiamo di non comprare, non dalle auto di lusso o dagli immobili di rappresentanza che decidiamo di esibire. Quando vediamo qualcuno alla guida di una supercar, tendiamo a pensare che sia ricco, ma in realtà stiamo solo osservando una persona che ha ridotto la propria liquidità o aumentato i propri debiti esattamente del valore di quell'auto. La ricchezza autentica si accumula rinunciando ai beni materiali visibili per preservare la capacità di decidere del proprio tempo.\n\nIn un contesto professionale e di gestione patrimoniale, questo principio si traduce nella costruzione di una riserva di valore che non deve necessariamente dimostrare alcunché al mercato. Per un imprenditore o un investitore, mantenere una struttura patrimoniale sobria e non ostentata riduce drasticamente la pressione sociale e psicologica, permettendo di affrontare le trattative o le crisi di mercato con una lucidità che chi è troppo esposto finanziariamente non può permettersi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s32eda3233367e8c7",
+   "tipo": "modello",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 15",
+   "titolo": "Il modello della torre di controllo del budget",
+   "testo": "Il modello proposto da Housel si basa sull'idea che il risparmio non debba essere finalizzato all'acquisto di un bene specifico, ma debba servire come margine di manovra contro l'imprevedibilità del futuro. A differenza dei piani finanziari rigidi che falliscono al primo shock sistemico, una percentuale elevata di capitale non allocato in investimenti rischiosi funge da ammortizzatore per la razionalità.\n\nPer applicare questo modello nelle decisioni di investimento, bisogna smettere di calcolare il rendimento atteso di ogni singolo euro e iniziare a valutare il rendimento in termini di libertà d'azione che quel denaro garantisce. Quando si valuta un'operazione straordinaria o un investimento immobiliare, la domanda chiave non è quanto renderà, ma quanta flessibilità residua lascerà alla struttura patrimoniale nel caso in cui lo scenario macroeconomico si deteriori improvvisamente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "sd20d0367fe444f7c",
+   "tipo": "schema",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera del 1987",
+   "titolo": "I quattro filtri per l'allocazione del capitale",
+   "testo": "Warren Buffett descrive un processo rigoroso e sequenziale per decidere dove allocare ogni dollaro generato dalle aziende controllate. Questo schema impedisce che la liquidità venga sprecata in investimenti marginali solo perché il denaro è disponibile in cassa.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Investimento interno al business originario superiore al ",
+     "d": ""
+    },
+    {
+     "t": "2. Acquisizione di nuove aziende con vantaggi competitivi du",
+     "d": ""
+    },
+    {
+     "t": "3. Riacquisto di azioni proprie al di sotto del valore intri",
+     "d": ""
+    },
+    {
+     "t": "4. Distribuzione dei dividendi agli azionistiPagamento diret",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "sd73d08447beabb42",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 10",
+   "titolo": "L'illusione della mano calda e la memoria selettiva",
+   "testo": "Daniel Kahneman analizza come la mente umana tenda a vedere schemi e regolarità causali anche là dove esistono solo fluttuazioni casuali o cicliche. Nel contesto finanziario, questo errore cognitivo porta a considerare la serie positiva di risultati di un gestore come prova inequivocabile di un talento straordinario, sottovalutando il peso della fortuna e della congiuntura favorevole.\n\nPer difendersi da questo bias durante la selezione dei partner finanziari o dei fondi di investimento, è necessario pretendere serie storiche estese che coprano cicli economici avversi differenti. La vera competenza si riconosce nella gestione delle fasi di ribasso e nella coerenza del processo decisionale, non nei rendimenti eccezionali ottenuti durante i mercati rialzisti generalizzati.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s97de322efdfd457a",
+   "tipo": "domanda",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 23",
+   "titolo": "Stai valutando l'operazione con i dati reali o con la narrazione?",
+   "testo": "Kahneman dimostra che il nostro cervello adora le storie coerenti e semplici, pronte a scartare i dettagli noiosi o contraddittori pur di far quadrare una tesi. Quando prendi una decisione strategica complessa, quanto spazio stai dedicando all'analisi fredda dei dati statistici di base rispetto alla fascinazione per il racconto convincente di chi ti propone l'investimento?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s4ae87d136eb1882d",
+   "tipo": "idea",
+   "libro": "L'ostacolo è la via",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 6",
+   "titolo": "La scomposizione radicale della crisi complessa",
+   "testo": "Ryan Holiday spiega che di fronte a un problema monumentale che paralizza l'azione, la mente subisce il contraccolpo della complessità e reagisce con il panico o con l'attesa passiva. La strategia stoica consiste nell'isolare i singoli elementi che compongono l'ostacolo, separando ciò che dipende direttamente dalle nostre decisioni da ciò che è fuori dal nostro controllo, per affrontare i singoli frammenti uno alla volta.\n\nQuesta scomposizione chirurgica si applica direttamente alla gestione di crisi aziendali o contenziosi patrimoniali complessi. Invece di subire la pressione di un quadro normativo o finanziario avverso nella sua interezza, il professionista scompone la criticità in micro-obiettivi operativi immediati, trasformando una situazione di blocco totale in un piano di lavoro sequenziale e sostenibile.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "sa726d2e3ca108609",
+   "tipo": "modello",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "Il modello della separazione totale dei compiti relazionali",
+   "testo": "Il modello adleriano stabilisce che ogni conflitto interpersonale nasce dalla violazione di un confine fondamentale: pretendere di risolvere i problemi degli altri o permettere agli altri di interferire nei nostri compiti decisionali. Nel lavoro e nella gestione dei rapporti di fiducia, la sofferenza emotiva sorge quando cerchiamo l'approvazione altrui o ci assumiamo la responsabilità delle aspettative non nostre.\n\nApplicare questo modello significa definire con precisione chirurgica quale sia il proprio compito all'interno di una trattativa o di un comitato direttivo. Il professionista fornisce la migliore analisi tecnica e persegue la strategia corretta, ma riconosce che la decisione finale, l'interpretazione e il giudizio altrui appartengono esclusivamente alla sfera d'azione della controparte, liberandosi così da ansie e aspettative paralizzanti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s837076faece44c2e",
+   "tipo": "domanda",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Capitolo 4",
+   "titolo": "Stai guidando la tua strategia per convinzione o per paura del giudizio?",
+   "testo": "Kishimi e Koga mostrano come la ricerca costante del riconoscimento sociale sia una forma mascherata di sottomissione alle aspettative altrui, che impedisce lo sviluppo di una vera autonomia professionale. Quante delle tue scelte di portafoglio, di posizionamento o di carriera sono state guidate dal desiderio autentico di crescita e quante dal timore di non essere compreso o approvato dalla tua cerchia?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "sd1d6451586bffe73",
+   "tipo": "schema",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il protocollo di conversione delle risorse in valore",
+   "testo": "Peter Drucker spiega che l'efficacia non è una dote innata ma una disciplina sistematica che si compone di pratiche ripetibili. Questo schema definisce i passaggi operativi per trasformare la conoscenza specialistica in un impatto reale sui risultati aziendali, evitando la dispersione energetica tipica del lavoro puramente operativo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Registrazione del tempo disponibile",
+     "d": ""
+    },
+    {
+     "t": "Definizione del contributo unico",
+     "d": ""
+    },
+    {
+     "t": "Costruzione sui punti di forza",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "se982b9c8698b9eee",
+   "tipo": "bias",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 5",
+   "titolo": "La trappola della falsa memoria statistica",
+   "testo": "Gli investitori tendono a ricordare con estrema vividezza i successi eccezionali del passato, attribuendoli a una presunta abilità di selezione dei titoli, mentre rimuovono sistematicamente le perdite e i periodi di sottoperformance. Burton Malkiel mostra come questo meccanismo psicologico alimenti la presunzione di poter battere il mercato a lungo termine, spingendo verso una gestione attiva costosa e inefficiente.\n\nNel contesto della gestione patrimoniale, questo bias si manifesta quando un cliente o un gestore giustifica una strategia speculativa basandosi su un singolo exploit passato. La difesa consiste nell'ancorarsi a dati oggettivi di lungo periodo e nell'adottare un portafoglio diversificato a basse commissioni, che neutralizza l'illusione della superiorità analitica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "sa07e5758eab03230",
+   "tipo": "idea",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Parte 2, Capitolo 1",
+   "titolo": "Il principio della calamita e dell'interesse altrui",
+   "testo": "Dale Carnegie sostiene che per conquistare la fiducia e la cooperazione delle persone bisogna smettere di parlare di ciò che interessa a noi e concentrarci esclusivamente sui desideri, sulle paure e sulle ambizioni dell'interlocutore. Nel libro viene illustrato come i grandi negoziatori e leader ottengano consenso non attraverso la forza argomentativa o la logica ferrea, ma facendo sentire l'altra persona importante e compresa nel profondo.\n\nApplicare questo principio nella gestione di un family office o in una trattativa complessa significa ribaltare la prospettiva: invece di presentare un servizio finanziario elencandone i vantaggi tecnici, bisogna partire dai progetti di vita, dalla protezione della famiglia e dalle vere priorità del cliente. Solo allineando la proposta agli interessi altrui si ottiene un'adesione autentica e duratura.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s8b7dfea436fd5d2f",
+   "tipo": "modello",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Principio 3",
+   "titolo": "Il modello di mitigazione del rischio operativo",
+   "testo": "Jocko Willink e Leif Babin presentano un modello mentale derivato dalle operazioni di combattimento dei Navy SEAL per eliminare i punti di fallimento in qualsiasi organizzazione complessa. Di fronte a un obiettivo ambizioso o a una potenziale crisi, il leader deve semplificare drasticamente i piani, decentrare il comando delegando l'esecuzione ai livelli inferiori e mantenere la responsabilità totale di ogni esito, senza cercare alibi.\n\nQuesto modello si applica perfettamente alla gestione dei rischi in un portafoglio d'investimento o nella governance di un patrimonio familiare. Invece di creare strategie burocratiche e farraginose, si definiscono linee guida semplici, si responsabilizzano i singoli gestori operativi e si accetta la responsabilità integrale degli errori di allocazione, trasformando ogni criticità in un'occasione di apprendimento strutturato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s4ba3b59a43c2176d",
+   "tipo": "schema",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "I quattro stadi del passaggio generazionale della ricchezza",
+   "testo": "James E. Hughes Jr. delinea un percorso evolutivo strutturato per accompagnare le famiglie imprenditoriali nella trasmissione del patrimonio senza distruggere il capitale umano dei discendenti. Questo schema mostra come la ricchezza finanziaria debba essere convertita tempestivamente in capitale intellettuale e sociale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Consapevolezza del capostipite",
+     "d": ""
+    },
+    {
+     "t": "Creazione del capitale intellettuale",
+     "d": ""
+    },
+    {
+     "t": "Condivisione della governance",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s649e9ad730641be3",
+   "tipo": "domanda",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 3",
+   "titolo": "Quale attività operativa stai compiendo per pura abitudine?",
+   "testo": "Questa domanda nasce dalla rigorosa analisi della diagnosi del tempo direzionale di Peter Drucker. I manager più brillanti sprecano spesso le giornate in riunioni inutili e pratiche burocratiche solo perché sono state fatte per anni, dimenticando il criterio del contributo reale. Quali compiti attuali potresti eliminare oggi stesso senza che nessuno se ne accorga?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s5a6a4ec875ef506b",
+   "tipo": "idea",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 12",
+   "titolo": "La superiorità strutturale della strategia Core-Satellite",
+   "testo": "Burton Malkiel dimostra che cercare di battere il mercato selezionando singoli titoli o affidandosi a gestori attivi ad alto costo è un gioco a somma negativa. La soluzione ottimale consiste nell'adottare un portafoglio core-satellite: un nucleo solido e a bassissimo costo investito in indici globali ampi, affiancato da una piccola componente satellitare dedicata a strategie tattiche o opportunità specifiche.\n\nNel wealth management avanzato, questo approccio permette di blindare la stabilità patrimoniale a lungo termine azzerando i costi superflui, pur mantenendo la flessibilità necessaria per cogliere trend di mercato mirati. È la sintesi perfetta tra rigore accademico e pragmatismo operativo nella gestione dei grandi capitali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
+  },
+  {
+   "id": "s48875747cbf9a7de",
+   "tipo": "bias",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 1",
+   "titolo": "Il bias della delega morale e dello scaricabarile",
+   "testo": "I leader mediocri tendono ad attribuire i fallimenti della squadra a fattori esterni, alla scarsa competenza dei collaboratori o alla sfortuna, assolvendosi da ogni colpa. Jocko Willink dimostra che questo atteggiamento distrugge la cultura aziendale, paralizza l'iniziativa e garantisce il ripetersi degli stessi errori operativi.\n\nNella gestione di un team o di un progetto di investimento complesso, il leader deve invece praticare la proprietà totale. Se un obiettivo non viene raggiunto, la causa primaria risiede nella carenza di istruzioni chiare o di controllo da parte del vertice. Assumersi la responsabilità totale è l'unico modo per riottenere il controllo e correggere immediatamente la rotta.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T02:01:21.512875+00:00"
   }
  ],
  "shorts": [
