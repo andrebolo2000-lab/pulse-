@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "ca9d253faf8c81eb",
+   "t": "mercati",
+   "time": "2026-12-19T06:18:00+00:00",
+   "tier": "testata",
+   "src": "Money.it",
+   "url": "https://www.money.it/dove-mettere-la-liquidita-con-i-tassi-bce-al-275-conti-deposito-bot-e-btp-a-confronto",
+   "conferme": [
+    "Money.it"
+   ],
+   "links": [
+    {
+     "s": "Money.it",
+     "u": "https://www.money.it/dove-mettere-la-liquidita-con-i-tassi-bce-al-275-conti-deposito-bot-e-btp-a-confronto"
+    }
+   ],
+   "big": "2,75%",
+   "kick": "Tassi BCE",
+   "title": "Liquidità: confronto tra conti deposito, BOT e BTP con tassi BCE al 2,75%",
+   "punti": [
+    "I conti deposito vincolati si allineano a rendimenti del 4% lordo dopo i rialzi BCE",
+    "Confronto aperto tra strumenti di liquidità: conti deposito, conti remunerati e titoli di Stato",
+    "Valutazione della redditività al netto della tassazione applicabile e dell'imposta di bollo"
+   ],
+   "sunto": "L'adeguamento della politica monetaria con i tassi fissati al 2,75% dalla BCE sta modificando la gestione della tesoreria e della liquidità. I conti deposito vincolati raggiungono ora offerte nell'ordine del 4% lordo, imponendo un riesame delle allocazioni di breve periodo rispetto alle emissioni governative.\n\nPer una corretta pianificazione patrimoniale, l'analisi richiede di valutare il rendimento effettivo al netto del prelievo fiscale e dell'imposta di bollo, confrontando i depositi con BOT e BTP a breve scadenza, oltre che con i conti correnti remunerati.",
+   "cosa": "L'adeguamento della politica monetaria con i tassi fissati al 2,75% dalla BCE sta modificando la gestione della tesoreria e della liquidità. I conti deposito vincolati raggiungono ora offerte nell'ordine del 4% lordo, imponendo un riesame delle allocazioni di breve periodo rispetto alle emissioni governative.",
+   "perche": "",
+   "concetto": {
+    "termine": "Conto deposito vincolatoId: 0, 34, 37, 32, 10, 14,",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Dove mettere la liquidità con i tassi BCE al 2,75%, conti deposito, BOT e BTP a confronto",
+   "ai": true
+  },
+  {
    "id": "c1fae4c59616ffc9",
    "t": "legale",
    "time": "2026-12-19T05:30:47+00:00",
@@ -7973,42 +8009,6 @@
    "cap": "",
    "orig_title": "Exit tax persone fisiche: calcolo, minusvalenze e dubbi sul pagamento – Seconda parte",
    "ai": true
-  },
-  {
-   "id": "37f84565b4164221",
-   "t": "mondo",
-   "time": "2026-12-17T05:01:25.436842+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte"
-    }
-   ],
-   "big": "340 mln $",
-   "kick": "Partecipazione in ZTE",
-   "title": "Cina: la statale CXMT investe 340 milioni di dollari nel gruppo ZTE",
-   "punti": [
-    "CXMT rileverà 147,9 milioni di azioni ZTE classe H a 17,87 HKD per azione con sconto del 5%.",
-    "L'operazione vale circa 340 milioni di dollari e corrisponde al 3,09% del totale azioni ZTE.",
-    "L'alleanza rafforza la catena domestica cinese per le memorie DRAM e i server statali."
-   ],
-   "sunto": "Il produttore cinese di semiconduttori CXMT, sostenuto dallo Stato, ha annunciato l'acquisizione di una partecipazione del 3,09% nel fornitore di apparecchiature per telecomunicazioni 5G ZTE, per un corrispettivo equivalente a circa 340 milioni di dollari (2,6 miliardi di dollari di Hong Kong).\n\nL'operazione avverrà mediante la sottoscrizione, tramite una controllata con sede a Hong Kong, di 147.944.377 azioni ordinarie di classe H di nuova emissione al prezzo di 17,87 dollari di Hong Kong per azione, valore che riflette uno sconto del 5% rispetto alle quotazioni di mercato. Il collocamento rappresenta circa il 19,58% del capitale quotato a Hong Kong di ZTE, quotata anche a Shenzhen.\n\nSecondo gli analisti di Citi, l'accordo rafforza la resilienza della filiera produttiva domestica cinese collegando la produzione di memorie DRAM allo sviluppo di server per carrier di telecomunicazione e apparati governativi, pur potendo generare una temporanea pressione diluitiva sui titoli H-shares.",
-   "cosa": "Il produttore cinese di semiconduttori CXMT, sostenuto dallo Stato, ha annunciato l'acquisizione di una partecipazione del 3,09% nel fornitore di apparecchiature per telecomunicazioni 5G ZTE, per un corrispettivo equivalente a circa 340 milioni di dollari (2,6 miliardi di dollari di Hong Kong).",
-   "perche": "",
-   "concetto": {
-    "termine": "H-Shares e azionariato cinese. Titoli di società i",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "China's CXMT to buy 3% stake in telecom supplier ZTE",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8427,8 +8427,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 47028.19,
-   "ch": 5.04
+   "v": 47033.17,
+   "ch": 5.05
   },
   {
    "n": "T-Note 10a",
@@ -8436,19 +8436,17 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-19T06:01:13.587907+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-19T07:01:24.759437+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.7-flash",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest"
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10113,144 +10111,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s941bdaec030027db",
-   "tipo": "bias",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 5",
-   "titolo": "La distorsione della narrazione retrospettiva",
-   "testo": "La mente umana ha un bisogno viscerale di imporre un ordine causale agli eventi passati, soprattutto dopo che si è verificata una crisi o un crollo di mercato. Questa distorsione cognitiva ci porta a credere che il futuro sia prevedibile basandoci sulla storia recente, interpretando il caos e l'imprevedibile come una sequenza logica e inevitabile di cause ed effetti. Quando analizziamo un fallimento aziendale o un crollo borsistico ex post, tendiamo a evidenziare solo i segnali che confermano la nostra tesi, ignorando il rumore di fondo e l'immensa quantità di falsi segnali.\n\nPer difendersi da questo bias nei processi decisionali di un family office, occorre rifiutare i report di analisi che spiegano il passato con eccessiva perfezione geometrica. Una strategia patrimoniale solida non deve essere giustificata da narrazioni coerenti ma fragili, bensì deve essere in grado di resistere a eventi totalmente avulsi da qualsiasi schema storico noto, accettando l'intrinseca opacità del futuro senza inventare spiegazioni consolatorie.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T01:01:10.897806+00:00"
-  },
-  {
-   "id": "s4a88c795b34074c0",
-   "tipo": "modello",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 11",
-   "titolo": "Il principio di asimmetria tra errore e successo",
-   "testo": "Il modello si basa sull'idea che in ambienti complessi i risultati non sono lineari rispetto alle decisioni assunte. Esistono situazioni in cui il potenziale guadagno è limitato e noto, mentre la perdita potenziale è illimitata e catastrofica, e viceversa. Taleb evidenzia come la maggior parte dei modelli finanziari tradizionali ignori questa profonda asimmetria, focalizzandosi unicamente sulla probabilità media di un evento anziché sul costo reale della sua magnitudo estrema.\n\nNella gestione del patrimonio di una famiglia o di un portafoglio di investimenti complessi, questo modello impone di eliminare ogni esposizione a rischi di rottura, anche se la probabilità che si verifichino è minima. Piuttosto che cercare rendimenti marginali incrementali che espongono a crolli sistemici, bisogna strutturare la posizione in modo da trarre vantaggio dalle turbolenze estreme, proteggendo il capitale principale attraverso una rigorosa asimmetria positiva.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T01:01:10.897806+00:00"
-  },
-  {
-   "id": "s216950c548e05a06",
-   "tipo": "idea",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 3",
-   "titolo": "Il valore strategico dell'alternanza di contesti",
-   "testo": "David Epstein dimostra attraverso ampie ricerche che i professionisti di maggior successo nei campi complessi non sono coloro che si sono specializzati fin dall'infanzia, ma chi ha attraversato una fase prolungata di campionamento e sperimentazione in settori diversi. Questa ampiezza di vedute non è una perdita di tempo, bensì la costruzione di un repertorio di modelli mentali trasversali. Chi possiede un 'range' elevato riesce a trasferire analogie concettuali da un settore all'altro, trovando soluzioni che lo specialista intrappolato nel proprio orticello non può neppure concepire.\n\nNel contesto del private banking e della consulenza patrimoniale, questo principio suggerisce di non affidarsi unicamente a esperti verticali su singole asset class. La vera visione strategica nasce dall'integrazione di competenze apparentemente distanti – dalla psicologia comportamentale alla geopolitica, dalla giurisprudenza alla gestione industriale – per anticipare scenari che richiedono una sintesi multidisciplinare.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T01:01:10.897806+00:00"
-  },
-  {
-   "id": "sa312a1ded0cca221",
-   "tipo": "schema",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 7",
-   "titolo": "Il percorso di apprendimento per analogie strutturali",
-   "testo": "Epstein spiega come i professionisti più agili affrontino problemi inediti non applicando regole mnemoniche, ma estraendo la struttura profonda di un problema noto per applicarla a un dominio completamente differente. Ecco il framework operativo per sviluppare questa competenza nei team complessi.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Isolamento del nucleo logico del problema attuale tralascian",
-     "d": ""
-    },
-    {
-     "t": "Ricerca di un dominio completamente estraneo in cui sia già ",
-     "d": ""
-    },
-    {
-     "t": "Estrazione del principio di funzionamento e traduzione dell'",
-     "d": ""
-    },
-    {
-     "t": "Test controllato della soluzione trasversale per verificare ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-13T01:01:10.897806+00:00"
-  },
-  {
-   "id": "s4762773123aa5cd3",
-   "tipo": "idea",
-   "libro": "L'ostacolo è la via",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "La scomposizione analitica del blocco operativo",
-   "testo": "Ryan Holiday spiega che quando ci troviamo di fronte a una crisi apparentemente insormontabile, la nostra mente tende a percepirla come un blocco monolitico e invalicabile. La chiave stoica consiste nel dissezionare l'evento avverso nei suoi singoli componenti oggettivi, separando la realtà dei fatti dalle nostre proiezioni emotive di frustrazione e impotenza. Una volta ridotto l'ostacolo in frammenti misurabili, esso perde la sua aura minacciosa e si trasforma in una mera lista di problemi tecnici da risolvere uno alla volta.\n\nNel governo di un'impresa o nella gestione di una complessa ristrutturazione patrimoniale in momenti di turbolenza normativa o di mercato, questo approccio impedisce il panico. Invece di domandarsi perché la sfortuna si sia abbattuta sul proprio portafoglio, il leader scompone l'emergenza in azioni sequenziali immediate, trasformando la pressione esterna in un rigoroso piano di esecuzione passo dopo passo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T01:01:10.897806+00:00"
-  },
-  {
-   "id": "sed0a528429871754",
-   "tipo": "schema",
-   "libro": "High Output Management",
-   "autore": "Andrew Grove",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "Il protocollo di misurazione della leva manageriale",
-   "testo": "Andrew Grove definisce la produttività di un manager non attraverso il suo lavoro personale, ma tramite la produzione combinata dell'organizzazione e dei team di cui è responsabile. Per aumentare la leva operativa bisogna applicare un metodo rigoroso di misurazione e intervento.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Identificazione delle attività del team che generano il magg",
-     "d": ""
-    },
-    {
-     "t": "Implementazione di indicatori anticipatori capaci di segnala",
-     "d": ""
-    },
-    {
-     "t": "Intervento mirato attraverso deleghe basate sul livello di f",
-     "d": ""
-    },
-    {
-     "t": "Verifica periodica dei risultati tramite feedback basati sui",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-13T01:01:10.897806+00:00"
-  },
-  {
-   "id": "s7388ce2f02167b5d",
-   "tipo": "modello",
-   "libro": "High Output Management",
-   "autore": "Andrew Grove",
-   "tema": "leadership",
-   "rif": "Capitolo 11",
-   "titolo": "La gestione della maturità del collaboratore nella delega",
-   "testo": "Il modello di Grove stabilisce che non esiste uno stile di leadership universale ed efficace per ogni situazione. Il grado di controllo e la frequenza del monitoraggio devono essere direttamente correlati al livello di maturità del collaboratore rispetto a quel singolo compito, definito come Task-Relevant Maturity (TRM), che unisce competenza tecnica ed esperienza pratica.\n\nQuesto modello è cruciale nella gestione di un family office o di un team di wealth management: delegare un'attività complessa a una risorsa con bassa maturità specifica senza un sistema di controllo stretto porta inevitabilmente al disastro, così come esercitare una micro-gestione soffocante su un professionista senior ad alta maturità demotiva il talento. La leadership efficiente adatta il proprio comportamento dinamicamente allo specifico livello di competenza verificata sul campo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T01:01:10.897806+00:00"
-  },
-  {
-   "id": "s87642606d5809a9d",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 1",
-   "titolo": "La proprietà esclusiva del tempo interiore",
-   "testo": "Seneca ricorda a Lucilio che la nostra esistenza appartiene veramente a noi solo quando impariamo a sottrarla alle usurpazioni altrui. La maggior parte degli uomini non difende i propri confini patrimoniali con la stessa cura con cui svende le proprie ore a chiunque avanzi una pretesa. Riconoscere che il tempo è l'unica risorsa non replicabile trasforma radicalmente ogni decisione strategica.",
-   "citazione": "Non c'è nessuno che ti cederà le sue ricchezze, ma a quanti ciascuno di noi distribuisce la propria vita! Ti comporti come un tirchio quando si tratta di beni materiali, ma sei uno spendaccione imperdonabile quando si tratta del tempo, l'unica cosa in cui sarebbe saggio essere taccagni.",
-   "passi": [],
-   "time": "2026-12-13T02:01:17.929919+00:00"
-  },
   {
    "id": "scb1bfe10e84fcb87",
    "tipo": "schema",
@@ -25948,6 +25808,127 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-19T06:01:13.587907+00:00"
+  },
+  {
+   "id": "s15c2f74150b53f7e",
+   "tipo": "modello",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 9",
+   "titolo": "La ridondanza come margine di errore strategico",
+   "testo": "Nei sistemi complessi, l'efficienza estrema è il principale nemico della sopravvivenza. Nassim Nicholas Taleb spiega che eliminare ogni spreco, come fanno le aziende che tagliano tutte le riserve per massimizzare il rendimento a breve termine, rende la struttura fragile di fronte a imprevisti inevitabili. La ridondanza non è uno spreco inutile, ma un ammortizzatore strutturale, l'equivalente di una ruota di scorta o di un capitale di riserva che non genera profitto immediato ma impedisce il collasso quando le condizioni si deteriorano improvvisamente.\n\nNel contesto della gestione patrimoniale e della direzione aziendale, applicare questo modello significa smettere di ottimizzare ogni singola risorsa al millimetro. Mantenere una percentuale di liquidità non allocata, avere doppi ruoli critici coperti o disporre di linee di credito non utilizzate non è inefficienza: è il prezzo da pagare per garantire che un evento anomalo, un cigno nero economico o una crisi geopolitica non compromettano la continuità operativa e la protezione del capitale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T07:01:24.759437+00:00"
+  },
+  {
+   "id": "sd9448049fde7aeb5",
+   "tipo": "schema",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il ciclo di transizione dall'apprendimento alla maestria",
+   "testo": "Robert Greene delinea il percorso evolutivo che ogni professionista deve compiere per superare la fase meccanica e raggiungere l'intuizione superiore nel proprio campo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Tirocinio passivo e silenzioso",
+     "d": ""
+    },
+    {
+     "t": "Assorbimento delle regole",
+     "d": ""
+    },
+    {
+     "t": "Tirocinio attivo e pratica",
+     "d": ""
+    },
+    {
+     "t": "Superamento delle regole",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-19T07:01:24.759437+00:00"
+  },
+  {
+   "id": "se3b64d4994a7dfca",
+   "tipo": "citazione",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 1",
+   "titolo": "Il valore inestimabile della proprietà del proprio tempo",
+   "testo": "Seneca ricorda a Lucilio che la risorsa più scarsa e mal gestita dagli uomini è il tempo. Mentre ci preoccupiamo di difendere i nostri beni materiali da usurpatori e controversie legali, distribuiamo con estrema leggerezza le nostre ore a chiunque le richieda, sprecando l'unica vera ricchezza che possediamo. Applicare questa massima oggi significa applicare un filtro spietato agli impegni, alle riunioni inutili e alle richieste esterne, considerando ogni interruzione come un furto di capitale vitale.",
+   "citazione": "Non abbiamo poco tempo, ma ne perdiamo molto.",
+   "passi": [],
+   "time": "2026-12-19T07:01:24.759437+00:00"
+  },
+  {
+   "id": "sb68ef8ec89104623",
+   "tipo": "bias",
+   "libro": "Never Split the Difference",
+   "autore": "Chris Voss",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "La fallacia emotiva del compromesso paritetico",
+   "testo": "Chris Voss smonta uno dei dogmi più diffusi nella trattativa: l'idea che incontrarsi a metà strada sia sempre la soluzione più equa e saggia. Nella realtà negoziale, la ricerca del compromesso è spesso guidata dalla paura del conflitto e dal bisogno psicologico di chiudere la pratica rapidamente, portando a soluzioni che scontentano entrambe le parti e distruggono il valore economico dell'accordo.\n\nPer difendersi da questo errore cognitivo, occorre accettare che alcune trattative non richiedono una simmetria superficiale ma una decostruzione profonda delle variabili in gioco. Invece di cedere sulla cifra o sulle condizioni per quieto vivere, bisogna usare domande calibrate per esplorare le reali leve della controparte, rifiutando la via di mezzo quando questa rappresenta semplicemente il peggior compromesso possibile per i propri interessi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T07:01:24.759437+00:00"
+  },
+  {
+   "id": "sdccff4c378d608af",
+   "tipo": "idea",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Il differenziale economico della concentrazione assoluta",
+   "testo": "Cal Newport sostiene che la capacità di eseguire un lavoro cognitivo profondo e senza distrazioni sta diventando rapidamente una delle risorse più rare e preziosissime dell'economia moderna. In un mercato dominato dalla reattività costante, dalle email e dalle notifiche, chi riesce a isolarsi per ore e produrre risultati di altissimo livello sviluppa un vantaggio competitivo inattaccabile, simile a un monopolio basato sulla qualità e sulla complessità dell'output.\n\nPer applicare questo principio nella gestione di investimenti complessi o nella direzione di un family office, è necessario istituire blocchi di tempo blindati in cui ogni comunicazione esterna viene interrotta. La profondità cognitiva permette di analizzare scenari patrimoniali articolati che i concorrenti, perennemente distratti dalla superficialità operativa, non riescono neppure a comprendere o a prezzare correttamente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T07:01:24.759437+00:00"
+  },
+  {
+   "id": "s00c3b22c10502521",
+   "tipo": "domanda",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 4",
+   "titolo": "Cosa trarrebbe vantaggio da un errore o da una crisi inaspettata?",
+   "testo": "La maggior parte delle strutture professionali e dei portafogli finanziari è progettata unicamente per resistere ai colpi o per funzionare in condizioni di normalità. Taleb ribalta la prospettiva chiedendosi quali elementi della nostra strategia economica beneficerebbero direttamente del caos, della volatilità o di un errore di previsione. Ti stai proteggendo o stai costruendo un'asimmetria positiva?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T07:01:24.759437+00:00"
+  },
+  {
+   "id": "s0940d2a6b5790430",
+   "tipo": "idea",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "Il tirocinio funzionale e la subordinazione dell'ego",
+   "testo": "Robert Greene spiega che l'ostacolo principale all'apprendimento avanzato non è la difficoltà intrinseca della materia, ma l'ego del professionista che desidera apparire competente prima ancora di aver acquisito le basi reali. Nella fase iniziale della carriera o nell'approcciarsi a un nuovo settore economico, è indispensabile adottare un atteggiamento di totale umiltà ricettiva, subordinando il desiderio di protagonismo all'osservazione silenziosa dei maestri e delle dinamiche di campo.\n\nApplicare questo concetto significa accettare periodi di apparente retrocessione o di studio metodico senza cercare gratificazioni immediate. Chi guida un patrimonio o fonda un'impresa deve periodicamente tornare allo stato di apprendista privo di certezze, azzerando le proprie convinzioni pregresse per assorbire i meccanismi reali del mercato senza il filtro delle proprie illusioni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-19T07:01:24.759437+00:00"
+  },
+  {
+   "id": "sb94753eac60c44a8",
+   "tipo": "citazione",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 2",
+   "titolo": "La difesa rigorosa della sovranità interiore",
+   "testo": "Seneca ammonisce sul pericolo di svendere la propria autonomia mentale lasciandosi condizionare dai giudizi volubili della folla e dalle urgenze altrui. La vera libertà per il saggio non risiede nell'assenza di impegni, ma nella capacità di mantenere il controllo assoluto delle proprie motivazioni e del proprio baricentro interiore, indipendentemente dalle turbolenze del contesto esterno.",
+   "citazione": "Nessuno ti restituirà i tuoi anni, nessuno ti restituirà a te stesso.",
+   "passi": [],
+   "time": "2026-12-19T07:01:24.759437+00:00"
   }
  ],
  "shorts": [
