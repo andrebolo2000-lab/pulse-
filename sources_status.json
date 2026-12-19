@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-19T19:01:14.144990+00:00",
+ "updated": "2026-12-19T19:46:00.841771+00:00",
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
+  "gemini-3.8-flash: JSON non valido (Unterminated string starting at: line 1 column 918 (char 917))",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
@@ -261,19 +262,19 @@
    "ok": true,
    "items": 4,
    "entries": 15,
-   "ms": 823
+   "ms": 513
   },
   "bce_blog": {
    "ok": true,
    "items": 0,
    "entries": 15,
-   "ms": 821
+   "ms": 481
   },
   "fed": {
    "ok": true,
    "items": 3,
    "entries": 20,
-   "ms": 90
+   "ms": 128
   },
   "imf": {
    "ok": false,
@@ -283,61 +284,61 @@
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 3092
+   "ms": 2604
   },
   "gu": {
    "ok": true,
    "items": 22,
    "entries": 22,
-   "ms": 4833
+   "ms": 2922
   },
   "ansa": {
    "ok": true,
    "items": 31,
    "entries": 31,
-   "ms": 863
+   "ms": 1371
   },
   "sole_eco": {
    "ok": true,
-   "items": 8,
+   "items": 7,
    "entries": 12,
-   "ms": 1213
+   "ms": 638
   },
   "sole_fin": {
    "ok": true,
    "items": 6,
    "entries": 9,
-   "ms": 963
+   "ms": 608
   },
   "sole_norme": {
    "ok": true,
    "items": 7,
    "entries": 7,
-   "ms": 1255
+   "ms": 611
   },
   "corriere": {
    "ok": true,
    "items": 0,
    "entries": 23,
-   "ms": 673
+   "ms": 318
   },
   "repubblica": {
    "ok": true,
    "items": 25,
    "entries": 25,
-   "ms": 434
+   "ms": 482
   },
   "ilpost": {
    "ok": true,
-   "items": 2,
+   "items": 1,
    "entries": 10,
-   "ms": 196
+   "ms": 234
   },
   "infofiscale": {
    "ok": true,
    "items": 11,
    "entries": 19,
-   "ms": 1330
+   "ms": 1375
   },
   "wewealth": {
    "ok": false,
@@ -346,50 +347,50 @@
   "money": {
    "ok": true,
    "items": 39,
-   "entries": 76,
-   "ms": 1975
+   "entries": 77,
+   "ms": 1953
   },
   "ft_econ": {
    "ok": true,
    "items": 9,
    "entries": 25,
-   "ms": 321
+   "ms": 354
   },
   "ft_mkt": {
    "ok": true,
-   "items": 22,
+   "items": 21,
    "entries": 25,
-   "ms": 318
+   "ms": 347
   },
   "economist": {
    "ok": true,
    "items": 0,
    "entries": 300,
-   "ms": 162
+   "ms": 169
   },
   "wsj_mkt": {
    "ok": true,
    "items": 20,
    "entries": 61,
-   "ms": 114
+   "ms": 155
   },
   "marketwatch": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 97
+   "ms": 84
   },
   "cnbc_econ": {
    "ok": true,
    "items": 0,
    "entries": 30,
-   "ms": 138
+   "ms": 137
   },
   "bbc": {
    "ok": true,
    "items": 8,
    "entries": 49,
-   "ms": 188
+   "ms": 192
   },
   "guardian": {
    "ok": false,
@@ -399,61 +400,59 @@
    "ok": true,
    "items": 1,
    "entries": 20,
-   "ms": 173
+   "ms": 101
   },
   "boe": {
    "ok": true,
    "items": 7,
    "entries": 50,
-   "ms": 649
+   "ms": 466
   },
   "nyfed": {
    "ok": true,
    "items": 3,
    "entries": 100,
-   "ms": 998
+   "ms": 1047
   },
   "bis": {
    "ok": true,
    "items": 1,
    "entries": 7,
-   "ms": 2725
+   "ms": 2230
   },
   "eu_comm": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 617
+   "ms": 764
   },
   "consob": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1540
+   "ms": 1669
   },
   "esma": {
    "ok": true,
    "items": 6,
    "entries": 10,
-   "ms": 427
+   "ms": 367
   },
   "morningstar": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1917
+   "ms": 1762
   },
   "bluerating": {
    "ok": true,
-   "items": 26,
+   "items": 24,
    "entries": 30,
-   "ms": 420
+   "ms": 447
   },
   "commtelematico": {
-   "ok": true,
-   "items": 2,
-   "entries": 10,
-   "ms": 2789
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.commercialistatelematico.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.commercialistatelematico.com', po"
   },
   "wealthbriefing": {
    "ok": false,
@@ -463,59 +462,57 @@
    "ok": true,
    "items": 4,
    "entries": 30,
-   "ms": 167
+   "ms": 188
   },
   "investing_it": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 364
+   "ms": 213
   },
   "politico_eu": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 490
+   "ms": 408
   },
   "euronews": {
-   "ok": true,
-   "items": 5,
-   "entries": 50,
-   "ms": 230
+   "ok": false,
+   "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business"
   },
   "nikkei": {
    "ok": true,
    "items": 6,
    "entries": 50,
-   "ms": 113
+   "ms": 166
   },
   "schroders": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1051
+   "ms": 900
   },
   "ark": {
    "ok": true,
    "items": 0,
    "entries": 10,
-   "ms": 634
+   "ms": 703
   },
   "lavoce": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='lavoce.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lavoce.info', port=443) at 0x7feb98f14440>, 'Connection t"
+   "error": "HTTPSConnectionPool(host='lavoce.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lavoce.info', port=443) at 0x7f4d744f4230>, 'Connection t"
   },
   "ocpi": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 865
+   "ms": 797
   },
   "phastidio": {
    "ok": true,
    "items": 3,
    "entries": 10,
-   "ms": 268
+   "ms": 265
   },
   "bruegel": {
    "ok": false,
@@ -525,25 +522,25 @@
    "ok": true,
    "items": 9,
    "entries": 50,
-   "ms": 145
+   "ms": 179
   },
   "piie": {
    "ok": true,
    "items": 7,
    "entries": 10,
-   "ms": 179
+   "ms": 143
   },
   "brookings": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1144
+   "ms": 584
   },
   "ispi": {
    "ok": true,
    "items": 0,
    "entries": 2,
-   "ms": 990
+   "ms": 930
   },
   "tooze": {
    "ok": false,
@@ -557,25 +554,25 @@
    "ok": true,
    "items": 2,
    "entries": 20,
-   "ms": 492
+   "ms": 720
   },
   "apricitas": {
    "ok": true,
    "items": 0,
    "entries": 20,
-   "ms": 534
+   "ms": 656
   },
   "overshoot": {
    "ok": true,
    "items": 1,
    "entries": 20,
-   "ms": 327
+   "ms": 344
   },
   "calcrisk": {
    "ok": true,
    "items": 0,
    "entries": 25,
-   "ms": 541
+   "ms": 676
   },
   "klement": {
    "ok": false,
@@ -589,187 +586,187 @@
    "ok": true,
    "items": 15,
    "entries": 15,
-   "ms": 305
+   "ms": 514
   },
   "gn_succ": {
    "ok": true,
    "items": 28,
    "entries": 58,
-   "ms": 507
+   "ms": 499
   },
   "gn_trust": {
    "ok": true,
-   "items": 18,
-   "entries": 59,
-   "ms": 25238
+   "items": 22,
+   "entries": 61,
+   "ms": 410
   },
   "gn_fisco": {
    "ok": true,
    "items": 5,
-   "entries": 15,
-   "ms": 301
+   "entries": 16,
+   "ms": 298
   },
   "gn_manovra": {
    "ok": true,
    "items": 33,
-   "entries": 52,
-   "ms": 476
+   "entries": 51,
+   "ms": 399
   },
   "gn_reuters": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 560
+   "ms": 483
   },
   "gn_bloomberg": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 517
+   "ms": 504
   },
   "gn_wealth": {
    "ok": true,
    "items": 29,
-   "entries": 65,
-   "ms": 463
+   "entries": 64,
+   "ms": 733
   },
   "gn_bdi": {
    "ok": true,
    "items": 40,
    "entries": 68,
-   "ms": 410
+   "ms": 464
   },
   "gn_mef": {
    "ok": true,
-   "items": 31,
-   "entries": 36,
-   "ms": 359
+   "items": 32,
+   "entries": 37,
+   "ms": 339
   },
   "gn_consob": {
    "ok": true,
-   "items": 24,
-   "entries": 48,
-   "ms": 394
+   "items": 23,
+   "entries": 49,
+   "ms": 369
   },
   "gn_ft": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 477
+   "ms": 469
   },
   "gn_sole": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 606
+   "ms": 527
   },
   "gn_famoffice": {
    "ok": true,
-   "items": 19,
+   "items": 18,
    "entries": 100,
-   "ms": 462
+   "ms": 508
   },
   "gn_holding": {
    "ok": true,
    "items": 0,
    "entries": 6,
-   "ms": 351
+   "ms": 373
   },
   "gn_crs": {
    "ok": true,
    "items": 28,
    "entries": 100,
-   "ms": 537
+   "ms": 460
   },
   "gn_immobili": {
    "ok": true,
-   "items": 31,
+   "items": 30,
    "entries": 57,
-   "ms": 470
+   "ms": 414
   },
   "gn_blackrock": {
    "ok": true,
    "items": 40,
-   "entries": 46,
-   "ms": 350
+   "entries": 44,
+   "ms": 334
   },
   "gn_gs": {
    "ok": true,
-   "items": 36,
-   "entries": 36,
-   "ms": 405
+   "items": 35,
+   "entries": 35,
+   "ms": 372
   },
   "gn_jpm": {
    "ok": true,
    "items": 40,
    "entries": 42,
-   "ms": 417
+   "ms": 372
   },
   "gn_ms": {
    "ok": true,
    "items": 40,
    "entries": 49,
-   "ms": 427
+   "ms": 355
   },
   "gn_pimco": {
    "ok": true,
-   "items": 27,
-   "entries": 46,
-   "ms": 1029
+   "items": 28,
+   "entries": 47,
+   "ms": 395
   },
   "gn_ubs": {
    "ok": true,
-   "items": 17,
+   "items": 16,
    "entries": 20,
-   "ms": 310
+   "ms": 274
   },
   "gn_amundi": {
    "ok": true,
    "items": 5,
    "entries": 6,
-   "ms": 341
+   "ms": 288
   },
   "gn_bofa": {
    "ok": true,
-   "items": 26,
+   "items": 25,
    "entries": 55,
-   "ms": 381
+   "ms": 421
   },
   "elerian": {
    "ok": true,
    "items": 15,
    "entries": 15,
-   "ms": 382
+   "ms": 285
   },
   "gn_ufficiali": {
    "ok": true,
    "items": 38,
    "entries": 100,
-   "ms": 484
+   "ms": 386
   },
   "gn_bce_fmi": {
    "ok": true,
    "items": 18,
    "entries": 100,
-   "ms": 400
+   "ms": 425
   },
   "gn_it_fin": {
    "ok": true,
-   "items": 39,
+   "items": 38,
    "entries": 100,
-   "ms": 524
+   "ms": 491
   },
   "gn_it_legal": {
    "ok": true,
-   "items": 23,
+   "items": 18,
    "entries": 100,
-   "ms": 578
+   "ms": 456
   },
   "gn_wealth_int": {
    "ok": true,
    "items": 1,
    "entries": 16,
-   "ms": 379
+   "ms": 239
   },
   "r_combo": {
    "ok": false,
