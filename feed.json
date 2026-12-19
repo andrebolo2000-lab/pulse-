@@ -8419,8 +8419,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 47042.33,
-   "ch": 2.93
+   "v": 47124.4,
+   "ch": 3.11
   },
   {
    "n": "T-Note 10a",
@@ -8428,13 +8428,16 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-19T22:01:15.288910+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-19T22:57:38.250768+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "AI ok con gemini-3.8-flash"
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
