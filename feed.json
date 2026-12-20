@@ -8398,8 +8398,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46419.86,
-   "ch": 1.57
+   "v": 46487.93,
+   "ch": -1.19
   },
   {
    "n": "T-Note 10a",
@@ -8407,17 +8407,19 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-20T07:01:18.961418+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-20T08:01:19.349709+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1273))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1053))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1053))",
+  "AI ok con gemini-3.8-flash",
+  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
+  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
+  "gemini-flash-latest: 503, riprovo",
+  "AI ok con gemini-flash-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10034,140 +10036,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sdea4ec07b52ecb05",
-   "tipo": "modello",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo Il Barbell",
-   "titolo": "La strategia Barbell per proteggere il patrimonio estremo",
-   "testo": "Nassim Nicholas Taleb propone il modello Barbell per affrontare l'incertezza radicale e gli eventi a bassissima probabilità ma a impatto catastrofico. Invece di adottare un profilo di rischio moderato e uniforme che si rivela fragile di fronte agli shock sistemici, la strategia consiste nell'evitare completamente la via di mezzo e polarizzare le risorse agli opposti: una percentuale massiccia, pari al novanta percento o più, viene custodita in asset hyper-sicuri immuni al fallimento, mentre il restante dieci percento viene allocato in investimenti altamente speculativi e asimmetrici.\n\nQuesto modello mentale si applica brillantemente alla strutturazione dei grandi patrimoni familiari. La parte sicura garantisce la sopravvivenza perpetua della dinastia o dell'impresa, mentre la componente speculativa permette di catturare i rari Cigni Neri positivi senza rischiare mai la rovina. La chiave è l'assenza totale di esposizione al rischio medio, che Taleb definisce il più pericoloso perché ingannevole.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T00:48:30.179082+00:00"
-  },
-  {
-   "id": "sd2a50435cf4e8b1d",
-   "tipo": "schema",
-   "libro": "L'arte del negoziato (Getting to Yes)",
-   "autore": "Roger Fisher e William Ury",
-   "tema": "negoziazione",
-   "rif": "Capitolo 4",
-   "titolo": "Il protocollo per costruire e blindare la propria BATNA",
-   "testo": "Roger Fisher e William Ury spiegano che la protezione più forte in qualsiasi trattativa complessa non è la forza della propria posizione, ma la qualità della propria BATNA (Best Alternative to a Negotiated Agreement). Senza un'alternativa solida al di fuori del tavolo negoziale, si è costantemente vulnerabili alla pressione della controparte. Ecco i passi operativi per definire e rafforzare la propria alternativa prima di avviare il confronto.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Elencare tutte le azioni pratiche che si possono intraprende",
-     "d": ""
-    },
-    {
-     "t": "Migliorare e sviluppare le opzioni più promettenti trasforma",
-     "d": ""
-    },
-    {
-     "t": "Calcolare il valore reale della migliore alternativa individ",
-     "d": ""
-    },
-    {
-     "t": "Verificare costantemente durante il negoziato che la propost",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-14T00:48:30.179082+00:00"
-  },
-  {
-   "id": "s5d227acc689e8781",
-   "tipo": "idea",
-   "libro": "$100M Offers",
-   "autore": "Alex Hormozi",
-   "tema": "marketing",
-   "rif": "Capitolo Valore",
-   "titolo": "Il principio del divario asimmetrico tra costo di produzione e valore percepito",
-   "testo": "Alex Hormozi sostiene che la redditività straordinaria di un'offerta non risiede nel ridurre i costi per praticare prezzi bassi, ma nell'amplificare esponenzialmente il valore percepito dal cliente mantenendo bassi i costi marginali di erogazione. Quando il valore stimato dal destinatario supera di dieci o venti volte il prezzo richiesto, la transazione smette di essere percepita come una spesa e diventa un investimento ovvio e privo di attrito.\n\nNel contesto dei servizi di consulenza patrimoniale di alto livello, questo principio significa strutturare soluzioni che risolvono problemi critici del cliente, come la protezione successoria o l'ottimizzazione fiscale complessa, generando benefici finanziari immensi a fronte di un costo di erogazione scalabile per lo studio. Chi padroneggia questa asimmetria non subisce la concorrenza sul prezzo perché sposta il confronto su un piano di valore inarrivabile per gli altri.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T00:48:30.179082+00:00"
-  },
-  {
-   "id": "s737450f3ef377971",
-   "tipo": "domanda",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 3",
-   "titolo": "Quale attività non urgente ma trasformativa stai costantemente rimandando?",
-   "testo": "Questa riflessione nasce dal modello del Quadrante II di Stephen Covey, dedicato alle attività importanti ma non urgenti come la pianificazione strategica, la governance patrimoniale e la cura delle relazioni chiave. Perché i professionisti di successo tendono a sacrificare sistematicamente queste azioni cruciali a favore delle emergenze quotidiane?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T00:48:30.179082+00:00"
-  },
-  {
-   "id": "s77b547916a3eb0eb",
-   "tipo": "idea",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Legge 1",
-   "titolo": "La legge della leadership: è meglio essere i primi nella mente che i migliori sul mercato",
-   "testo": "Al Ries e Jack Trout dimostrano che la strategia di marketing e posizionamento più potente non consiste nel dimostrare la superiorità qualitativa del proprio prodotto rispetto a quello dei concorrenti, ma nell'occupare per primi lo spazio concettuale nella mente del cliente potenziale. La mente umana è selettiva e satura di informazioni; tende a ricordare con estrema facilità chi ha inaugurato una categoria e a fare fatica immensa per memorizzare chi arriva secondo, anche se oggettivamente superiore per competenze o tecnologia.\n\nPer un professionista o un gestore di patrimoni, questo significa che tentare di competere dicendo di essere i più bravi o i più preparati è una strategia perdente e costosa. Il vantaggio competitivo duraturo si ottiene identificando o creando una nicchia specifica in cui essere indiscutibilmente i primi a offrire un determinato approccio, diventando così il punto di riferimento inossidabile per quella specifica esigenza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T00:48:30.179082+00:00"
-  },
-  {
-   "id": "sf26fd1a4fd0122df",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 1",
-   "titolo": "La proprietà esclusiva del tempo guadagnato",
-   "testo": "Seneca ricorda che la maggior parte della vita viene sprecata in azioni inutili o nel subire le richieste altrui, mentre pochissimo tempo appartiene davvero a chi lo vive. Per un professionista o un investitore, difendere questa sovranità significa smettere di barattare il proprio bene più prezioso per il consenso sociale o per urgenze altrui che non producono valore reale.",
-   "citazione": "Non abbiamo poco tempo, ma ne perdiamo molto. La vita è abbastanza lunga e concessa con grande generosità per compiere le cose più grandi, se fosse interamente ben impiegata.",
-   "passi": [],
-   "time": "2026-12-14T00:48:30.179082+00:00"
-  },
-  {
-   "id": "s1089eab708add37e",
-   "tipo": "modello",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "La regola della chiarezza verticale nei team",
-   "testo": "Sinek spiega che la struttura di un'organizzazione sana si regge sulla perfetta coincidenza tra il Perché, il Come e il Cosa. Quando si guida una struttura complessa, come un family office o un team di wealth management, la leadership deve prima comunicare la causa profonda e i valori immutabili, poi i processi operativi e infine i prodotti finanziari o i servizi erogati, evitando che la catena si spezzi alla base.\n\nApplicare questo modello a una trattativa o a una riorganizzazione aziendale significa ribaltare la comunicazione commerciale tradizionale: non partire mai dai rendimenti o dalle caratteristiche tecniche del servizio, ma dalla visione condivisa di protezione e crescita del patrimonio di famiglia, allineando ogni collaboratore alla stessa identica causa prima di firmare qualsiasi mandato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T00:48:30.179082+00:00"
-  },
-  {
-   "id": "s28d84536c4c8b534",
-   "tipo": "schema",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 5",
-   "titolo": "Il filtro stoico tra eventi e reazioni",
-   "testo": "Epitteto insegna che non sono i fatti esterni a turbare gli uomini, ma i giudizi che essi formulano su di essi. Questo framework operativo serve a disinnescare la volatilità emotiva durante momenti di crisi nei mercati o nelle relazioni professionali.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Isolare l'evento nudo e crudo dal giudizio morale immedia",
-     "d": ""
-    },
-    {
-     "t": "2. Verificare rigorosamente se il fatto accaduto rientra nel",
-     "d": ""
-    },
-    {
-     "t": "3. Rilasciare immediatamente il controllo su ogni variabile ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-14T00:48:30.179082+00:00"
-  },
   {
    "id": "s4a3dd61d251484d4",
    "tipo": "bias",
@@ -25800,9 +25668,152 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-20T07:01:18.961418+00:00"
+  },
+  {
+   "id": "sc203a21205b17cce",
+   "tipo": "citazione",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Paragrafo 3",
+   "titolo": "Confida in te stesso: la corda di ferro del genio",
+   "testo": "Emerson ci ricorda che la delega del giudizio è la prima causa del declino individuale. Nei contesti di vertice, la pressione a uniformarsi al parere degli esperti o all'orientamento dei mercati è fortissima. Tuttavia, il valore aggiunto di un leader o di un allocatore di capitali risiede proprio in quella visione originale che nessun comitato consultivo potrà mai generare per lui.",
+   "citazione": "Confida in te stesso: ogni cuore vibra su quella corda di ferro.",
+   "passi": [],
+   "time": "2026-12-20T08:01:19.349709+00:00"
+  },
+  {
+   "id": "s0232b53a083a7fbb",
+   "tipo": "schema",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 7",
+   "titolo": "I quattro pilastri dell'assemblea familiare annuale",
+   "testo": "Hughes propone una riunione periodica strutturata per preservare l'armonia e scongiurare la dispersione del patrimonio. Non serve a discutere rendimenti finanziari, ma a rinsaldare i legami e la missione comune tra generazioni diverse.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Riflessione identitaria condivisa sulla storia comune dinast",
+     "d": ""
+    },
+    {
+     "t": "Audizione trasparente e supporto attivo delle aspirazioni pe",
+     "d": ""
+    },
+    {
+     "t": "Rendicontazione trasparente del capitale sociale, delle atti",
+     "d": ""
+    },
+    {
+     "t": "Aggiornamento sintetico sullo stato fiduciario ed economico ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-20T08:01:19.349709+00:00"
+  },
+  {
+   "id": "s33cc9d4c76d4f53f",
+   "tipo": "idea",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 89",
+   "titolo": "Massima 89: conosci la tua dote precipua",
+   "testo": "Baltasar Gracián ammonisce che il più grande spreco strategico consiste nell'applicarsi a campi mediocri ignorando la propria eccellenza naturale. Ogni individuo possiede un talento sovrano: c'è chi eccelle nel discernimento rapido, chi nel rigore analitico, chi nell'eloquenza o nella calma imperturbabile durante le crisi. Chi non individua questa dote dominante coltiva fatiche sterili e ottiene successi effimeri, poiché lavora costantemente contro la propria inclinazione essenziale. Nelle organizzazioni complesse e nella gestione di grandi interessi, tentare di primeggiare in ogni ambito operativo è un errore fatale. Un grande investitore o un capo famiglia deve mappare con estrema lucidità la propria abilità distintiva, sia essa la negoziazione spietata o la visione strategica a lungo termine, e affidare all'esterno o a fiduciari specializzati tutto ciò che richiederebbe uno sforzo innaturale. La vera autorevolezza non nasce dalla versatilità artificiosa, ma dall'approfondimento instancabile del proprio punto di massima forza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T08:01:19.349709+00:00"
+  },
+  {
+   "id": "s9c7c33bc2f86391a",
+   "tipo": "bias",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Parte 4, Capitolo 2",
+   "titolo": "La trappola della correzione diretta e umiliante",
+   "testo": "Il bisogno di dimostrare apertamente l'errore dell'interlocutore per affermare la propria superiorità logica produce l'effetto opposto a quello sperato: innesca una chiusura difensiva immediata. Quando evidenziamo senza filtri l'inesattezza di un socio o di un collaboratore, colpiamo il suo orgoglio e la sua stima sociale, trasformando un confronto oggettivo in una battaglia di status. Nelle trattative delicate o nella gestione di consigli d'amministrazione, correggere pubblicamente un membro della famiglia o una controparte irrigidisce le posizioni e distrugge il clima negoziale. Per contrastare questa tendenza istintiva occorre separare l'errore dalla persona, formulando osservazioni ipotetiche o ponendo domande che permettano all'interlocutore di scoprire la discrepanza da solo, salvaguardando intatta la propria dignità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T08:01:19.349709+00:00"
+  },
+  {
+   "id": "s22d9afd20510036b",
+   "tipo": "citazione",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Capitolo 8",
+   "titolo": "Nessuno ti restituirà i tuoi anni perduti",
+   "testo": "Seneca ammonisce il lettore sulla disattenzione con cui concediamo porzioni della nostra vita a chiunque ce le chieda. Se custodiamo con avarizia il patrimonio monetario, siamo scandalosamente prodighi dell'unica risorsa non rinnovabile: il tempo. Riprendere il controllo delle proprie giornate significa smettere di assecondare impegni nati solo per soddisfare l'ambizione altrui.",
+   "citazione": "Nessuno ti restituirà i tuoi anni, nessuno ti renderà di nuovo a te stesso.",
+   "passi": [],
+   "time": "2026-12-20T08:01:19.349709+00:00"
+  },
+  {
+   "id": "sb90867eda138f65f",
+   "tipo": "modello",
+   "libro": "Family Wealth",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Il capitale sociale come rete protettiva della dinastia",
+   "testo": "Hughes definisce il capitale sociale come la capacità della famiglia di relazionarsi positivamente con la comunità circostante e di costruire reti di fiducia durature. Non si tratta semplicemente di spendere fondi in filantropia d'immagine, ma di integrare la dinastia all'interno del tessuto civico ed economico in modo che la comunità percepisca la sua prosperità come un beneficio collettivo e non come un privilegio predatorio. Nel governo dei patrimoni, applicare questo modello impone di valutare ogni investimento anche per il suo impatto relazionale e territoriale. Una famiglia che gode di rispetto sincero per il proprio contributo etico e civile costruisce una corazza intangibile contro i conflitti sociali, le aggressioni reputazionali e le ostilità politiche, trasformando il prestigio esterno in una reale salvaguardia intergenerazionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T08:01:19.349709+00:00"
+  },
+  {
+   "id": "s898104ed9e0f4f50",
+   "tipo": "schema",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 38",
+   "titolo": "Il protocollo della ritirata onorevole",
+   "testo": "Gracián teorizza l'importanza di abbandonare le imprese o i ruoli prima che la fortuna volga al declino. Saper uscire di scena con tempismo e decoro protegge la reputazione molto più di un trionfo ostinato fino all'esaurimento.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Riconoscimento precoce dei segnali di sazietà del contesto e",
+     "d": ""
+    },
+    {
+     "t": "Pianificazione discreta dell'uscita senza lasciare vuoti di ",
+     "d": ""
+    },
+    {
+     "t": "Chiusura definitiva dell'incarico trasformando l'uscita in u",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-20T08:01:19.349709+00:00"
+  },
+  {
+   "id": "s480ecffd15f136ea",
+   "tipo": "domanda",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Paragrafo 7",
+   "titolo": "A quale autorità esterna stai chiedendo il permesso di agire?",
+   "testo": "Emerson demolisce la deferenza verso i titoli, le istituzioni storiche e le opinioni consacrate dalla tradizione. Spesso i leader di successo rimangono paralizzati dall'approvazione di consessi accademici, associazioni di categoria o figure autorevoli del settore, rinunciando alla propria visione più autentica per non infrangere il cerimoniale dell'ortodossia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T08:01:19.349709+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yRZAlpx_wVqM",
+   "vid": "RZAlpx_wVqM",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Chi NON deve fare il fondo pensione",
+   "time": "2026-12-20T07:15:19+00:00"
+  },
   {
    "id": "yZrxZ5Ifjxxg",
    "vid": "ZrxZ5Ifjxxg",
@@ -27143,15 +27154,6 @@
    "lingua": "en",
    "title": "Has eyewitness memory gotten a bad reputation? #TEDTalks",
    "time": "2026-12-08T00:00:27+00:00"
-  },
-  {
-   "id": "y_Uy2aKxHG6I",
-   "vid": "_Uy2aKxHG6I",
-   "creator": "The Futur (Chris Do)",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "AI assisted web hosting. Hostinger makes it easier than ever.",
-   "time": "2026-12-07T21:27:13+00:00"
   }
  ]
 }
