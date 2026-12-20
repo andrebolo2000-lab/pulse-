@@ -8403,8 +8403,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46446.77,
-   "ch": -1.28
+   "v": 46585.37,
+   "ch": -0.98
   },
   {
    "n": "T-Note 10a",
@@ -8412,18 +8412,19 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-20T12:01:19.631413+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-20T13:02:33.402754+00:00",
+ "fonti_attive": 82,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: 503, riprovo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 995))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 995))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 995))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 995))",
+  "AI ok con gemini-3.8-flash"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10014,144 +10015,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sd6cb4004d3a34399",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 24",
-   "titolo": "Il bias della reciprocità e la sua influenza commerciale",
-   "testo": "Il bias della reciprocità descrive la nostra profonda riluttanza a rimanere in debito con gli altri, anche quando non abbiamo richiesto alcun favore. Rolf Dobelli evidenzia come questo meccanismo evolutivo venga sistematicamente sfruttato in contesti commerciali e relazionali. Ricevere un piccolo omaggio, un favore non sollecitato o persino un sorriso forzato attiva un senso di obbligo morale che spesso ci spinge a concedere molto di più in cambio, alterando la nostra capacità di giudizio razionale.\n\nNel contesto della gestione patrimoniale e delle trattative professionali, questo bias si manifesta quando consulenti o controparti offrono cortesie iniziali o analisi gratuite per condizionare le decisioni successive. Per difendersi, è necessario separare emotivamente il regalo o la cortesia dall'offerta commerciale sottostante, accettando l'omaggio senza sentirsi obbligati a contraccambiare con contratti, mandati o condizioni favorevoli non vantaggiose.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T03:01:22.473488+00:00"
-  },
-  {
-   "id": "s9286c5c77f29faef",
-   "tipo": "schema",
-   "libro": "L'arte del negoziato (Getting to Yes)",
-   "autore": "Roger Fisher e William Ury",
-   "tema": "negoziazione",
-   "rif": "Capitolo 2",
-   "titolo": "Il protocollo a quattro fasi per separare le persone dal problema",
-   "testo": "Fisher e Ury dimostrano che nei negoziati complessi le emozioni tendono a messe in \u001b[0mmischia con i contenuti oggettivi. Per evitare lo stallo, occorre trattare i problemi di relazione in modo indipendente dalle questioni di merito attraverso quattro azioni chiave.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Gestire la percezione altrui discutendone apertamente e s",
-     "d": ""
-    },
-    {
-     "t": "2. Emozionalità e sfogo: permettere all'altra parte di espri",
-     "d": ""
-    },
-    {
-     "t": "3. Comunicazione attiva: ascoltare attentamente senza interr",
-     "d": ""
-    },
-    {
-     "t": "4. Progettare il futuro: focalizzare l'energia congiunta sul",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-14T03:01:22.473488+00:00"
-  },
-  {
-   "id": "s21b8a427c8084fab",
-   "tipo": "idea",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 15",
-   "titolo": "La rivoluzione industriale come conversione energetica",
-   "testo": "Yuval Noah Harari spiega che la rivoluzione industriale non fu primariamente una svolta tecnologica legata a macchinari complessi, bensì una colossale transizione energetica. Prima del XIX secolo, l'umanità dipendeva quasi interamente dai flussi energetici annuali della superficie terrestre, catturati da piante, muscoli umani e animali. La scoperta e l'estrazione dei combustibili fossili hanno permesso agli umani di sfruttare immensi depositi di energia solare accumulata nel sottosuolo per milioni di anni, sbloccando una capacità produttiva senza precedenti.\n\nNel panorama degli investimenti e della pianificazione strategica di lungo periodo, comprendere questa dinamica significa riconoscere che la crescita economica moderna poggia su risorse finite e sulla capacità di innovazione tecnologica nel trovare nuove fonti. I family office e gli investitori istituzionali devono valutare la transizione energetica attuale non come un semplice tema etico, ma come la più grande riconfigurazione dei flussi di capitale e del rischio sistemico dalla prima rivoluzione industriale a oggi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T03:01:22.473488+00:00"
-  },
-  {
-   "id": "s7d41188549671dc4",
-   "tipo": "schema",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 4",
-   "titolo": "Il framework di comunicazione concreta contro l'astrazione",
-   "testo": "I fratelli Heath evidenziano come la tendenza naturale degli esperti sia quella di comunicare usando concetti astratti e gergo tecnico, che risultano invisibili e dimenticabili per il pubblico. Ecco il percorso per ancorare idee complesse alla realtà sensibile.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Identificare il concetto astratto o strategico che si des",
-     "d": ""
-    },
-    {
-     "t": "2. Tradurre la tesi in termini di azioni umane specifiche, i",
-     "d": ""
-    },
-    {
-     "t": "3. Introdurre immagini visive e sensoriali che permettano al",
-     "d": ""
-    },
-    {
-     "t": "4. Verificare che il messaggio mantenga la precisione concet",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-14T03:01:22.473488+00:00"
-  },
-  {
-   "id": "s8259718c09ab4f77",
-   "tipo": "modello",
-   "libro": "Antifragile",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 5",
-   "titolo": "Il modello della via negativa nella gestione del rischio",
-   "testo": "Nassim Nicholas Taleb sostiene che in contesti complessi e imprevedibili, il miglioramento si ottiene spesso sottraendo elementi nocivi piuttosto che aggiungendo nuove regole, strumenti o previsioni. La via negativa si fonda sul principio che sappiamo con molta più certezza cosa danneggia un sistema rispetto a ciò che lo avvantaggia nel lungo termine. Eliminare le vulnerabilità note è un'azione diretta, economica e priva degli effetti collaterali tipici delle soluzioni complesse.\n\nNell'allocazione dei patrimoni e nella strutturazione delle aziende di famiglia, questo modello si traduce nell'eliminazione sistematica dei punti di rottura: debiti superflui, controparti opache, concentrazioni di rischio e procedure burocratiche ridondanti. Invece di cercare il rendimento straordinario attraverso previsioni complesse, ci si concentra sul rimuovere ciò che potrebbe causare perdite catastrofiche in caso di cigno nero.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T03:01:22.473488+00:00"
-  },
-  {
-   "id": "sd8e23ee014acd348",
-   "tipo": "modello",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 68",
-   "titolo": "Il modello della prevenzione contro la risoluzione dei problemi",
-   "testo": "Rolf Dobelli analizza come la nostra specie tenda a premiare chi risolve crisi evidenti, ignorando chi evita brillantemente che tali crisi si verifichino. Il modello della prevenzione richiede di ribaltare questa prospettiva, istituendo barriere strutturali e protocolli di controllo preventivo che riducano al minimo la probabilità di errori catastrofici, anche a costo di sembrare eccessivamente prudenti o di rinunciare a guadagni speculativi a breve termine.\n\nNel contesto finanziario e della governance familiare, questo modello si applica creando regole di investimento rigide, mandati di gestione chiari e comitati di controllo indipendenti che impediscono decisioni impulsive durante le fasi di euforia o panico dei mercati. Il valore generato non appare nei bilanci sotto forma di guadagno straordinario, ma si manifesta nell'assenza di perdite devastanti nei momenti di stress sistemico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T03:01:22.473488+00:00"
-  },
-  {
-   "id": "s33ecf9a9879e53cd",
-   "tipo": "domanda",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 3",
-   "titolo": "Quali finzioni collettive governano le vostre scelte d'investimento?",
-   "testo": "Harari dimostra che gran parte delle strutture economiche e finanziarie moderne — dalle società per azioni alle valute fiat fino al concetto stesso di credito — non possiede alcuna realtà fisica, ma si fonda interamente su miti condivisi e finzioni giuridiche in cui tutti crediamo collettivamente. Quando valutiamo un'opportunità strategica, quanto siamo consapevoli del peso che le narrazioni sociali e la fiducia collettiva esercitano sui prezzi e sui mercati, indipendentemente dai fondamentali materiali?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T03:01:22.473488+00:00"
-  },
-  {
-   "id": "s4a780b49347d59a9",
-   "tipo": "idea",
-   "libro": "Antifragile",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 3",
-   "titolo": "L'asimmetria del rischio come fondamento della strategia",
-   "testo": "Nassim Nicholas Taleb definisce antifragile tutto ciò che trae beneficio dagli shock, dalla volatilità e dagli errori, purché l'esposizione al lato negativo sia limitata e quella al lato positivo sia illimitata. In un mondo dominato dall'imprevedibilità, cercare di prevedere il futuro è un esercizio fallimentare; la vera superiorità strategica consiste nel costruire strutture che guadagnano più di quanto perdono quando si verificano eventi estremi e inattesi.\n\nPer un family office o un investitore evoluto, questo principio sposta l'obiettivo dalla massimizzazione del rendimento atteso alla ricerca di payoff asimmetrici. Si tratta di strutturare il portafoglio e le partecipazioni industriali in modo tale che le perdite in caso di crisi siano circoscritte e prefissate, mentre le opportunità di guadagno derivanti da turbolenze di mercato o fallimenti altrui siano aperte e potenzialmente illimitate.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T03:01:22.473488+00:00"
-  },
   {
    "id": "s130fec8bd778ca20",
    "tipo": "bias",
@@ -25805,9 +25668,143 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-20T12:01:19.631413+00:00"
+  },
+  {
+   "id": "sdde70391b1c0ceec",
+   "tipo": "bias",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 6",
+   "titolo": "La miopia temporale: sacrificare il futuro per l'urgenza immediata",
+   "testo": "La miopia temporale è la tendenza innata a sovrastimare le informazioni immediate e a reagire istintivamente al presente ignorando le conseguenze di lungo termine. Robert Greene spiega che l'animale umano è biologicamente cablato per la sopravvivenza immediata, inducendoci a percepire le crisi o i guadagni correnti come assoluti e definitivi, perdendo la prospettiva strategica complessiva.\n\nPer difendersi da questo bias, occorre imporsi una deliberata sospensione dell'azione dinanzi all'urgenza emotiva: valutare l'evento non nella sua magnitudo istantanea ma all'interno di una sequenza temporale di cinque o dieci anni. In ambito patrimoniale, significa non smontare posizioni strategiche durante improvvise contrazioni di mercato o correzioni di liquidità guidate dal panico del momento.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T13:02:33.402754+00:00"
+  },
+  {
+   "id": "scc63f0d0d76eea32",
+   "tipo": "modello",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Parte 2: Life Principles",
+   "titolo": "La prospettiva della macchina: scindere progettista e operatore",
+   "testo": "Ray Dalio struttura l'intera gestione aziendale e patrimoniale attorno al modello della 'macchina': un'organizzazione complessa composta da persone e processi che producono risultati misurabili. In questo paradigma, il leader deve sdoppiare la propria identità mentale in due ruoli distinti: l'ingegnere che progetta e calibra il meccanismo dall'alto e l'operatore che agisce all'interno degli ingranaggi operativi.\n\nQuando gli obiettivi non vengono raggiunti, l'errore comune consiste nell'intensificare lo sforzo individuale. Il modello impone invece di salire di livello per diagnosticare la rottura strutturale: il problema risiede nelle capacità inadeguate della risorsa o nei protocolli operativi difettosi? Questa separazione fredda elimina il coinvolgimento dell'ego, consentendo di aggiustare l'architettura decisionale anziché subire l'inefficienza sistemica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T13:02:33.402754+00:00"
+  },
+  {
+   "id": "sfe1a96153de5e81c",
+   "tipo": "schema",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Parte 2: Life Principles",
+   "titolo": "Il protocollo in cinque passi per la diagnosi dei fallimenti",
+   "testo": "Ray Dalio sintetizza il progresso evolutivo in un ciclo metodologico e sequenziale. La regola fondamentale consiste nel non confondere mai le fasi: diagnosticare un difetto mentre si cercano soluzioni porta all'autoinganno.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Fissare obiettivi chiari e prioritari su cui non transigere ",
+     "d": ""
+    },
+    {
+     "t": "Identificare i problemi sistemici e non tollerarli sotto alc",
+     "d": ""
+    },
+    {
+     "t": "Diagnosticare le cause radice dei fallimenti analizzando fre",
+     "d": ""
+    },
+    {
+     "t": "Progettare un piano di intervento correttivo dettagliato del",
+     "d": ""
+    },
+    {
+     "t": "Eseguire i compiti stabiliti fino al completamento monitoran",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-20T13:02:33.402754+00:00"
+  },
+  {
+   "id": "s966c4fb2ff2406dc",
+   "tipo": "citazione",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 9",
+   "titolo": "La falsa amicizia fondata sull'utilità materiale",
+   "testo": "Seneca demolisce la concezione opportunistica delle relazioni umane e professionali. Nel contesto patrimoniale e di governance, circondarsi di consiglieri e alleati attratti solo dal capitale o dall'influenza espone alla rovina nel momento in cui l'utilità immediata viene meno.",
+   "citazione": "Chi ha cominciato a esserti amico per l'utile, cesserà di esserlo non appena l'utile verrà a mancare.",
+   "passi": [],
+   "time": "2026-12-20T13:02:33.402754+00:00"
+  },
+  {
+   "id": "s4b39aff950d56bf7",
+   "tipo": "idea",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 18",
+   "titolo": "Il distacco dai beni esteriori per governare la vera ricchezza",
+   "testo": "Seneca spiega a Lucilio che la schiavitù psicologica non deriva dalla quantità di beni posseduti, ma dalla paura di perderli e dall'attaccamento ansioso allo status patrimoniale. Chi identifica la propria stabilità interiore con i fasti esteriori non è proprietario delle proprie ricchezze, ma ne è posseduto, restando vulnerabile ai rovesci della fortuna e ai ricatti del potere.\n\nPer mantenere un dominio lucido sul patrimonio, lo stoico raccomanda di esercitarsi periodicamente alla privazione: sperimentare deliberatamente la frugalità per toccare con mano che la perdita del lusso non distrugge l'integrità dell'individuo. In una trattativa complessa o nella gestione di partecipazioni strategiche, questo distacco garantisce un potere negoziale inattaccabile, poiché libera il decisore dal timore viscerale del compromesso al ribasso o del fallimento temporaneo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T13:02:33.402754+00:00"
+  },
+  {
+   "id": "s751e21c28ae64512",
+   "tipo": "modello",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "La mente bidimensionale: preservare l'osservazione attiva",
+   "testo": "Robert Greene delinea il modello della 'mente bidimensionale' per descrivere lo stato di grazia cognitiva che separa il vero maestro dall'esecutore specializzato. La mente convenzionale si chiude rapidamente in schemi dogmatici e nozioni prefissate per ridurre la fatica cognitiva; la mente bidimensionale mantiene invece aperta la tensione tra il rigore tecnico acquisito e una perpetua curiosità empirica priva di giudizi affrettati.\n\nNell'allocazione di capitali e nel venture capital, questo modello impedisce di liquidare anomalie di mercato o tecnologie emergenti mediante schemi analitici del passato. Applicarlo significa sospendere volontariamente la presunzione di competenza acquisita dinanzi a fenomeni inediti, dedicando tempo all'esame capillare dei meccanismi operativi prima di trarre conclusioni o applicare formule preconfezionate.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T13:02:33.402754+00:00"
+  },
+  {
+   "id": "s573eaca7e99c1f05",
+   "tipo": "idea",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "La subordinazione strategica: accettare le regole prima di riformarle",
+   "testo": "Greene dimostra, attraverso le biografie di figure eccellenti come Leonardo da Vinci o Michael Faraday, che chi desidera rivoluzionare un dominio deve prima assoggettarsi interamente al codice normativo e alle gerarchie del settore. Ribellarsi prematuramente alle convenzioni di un ambiente produce rigetto e ostracismo; l'assimilazione silenziosa e scrupolosa delle tradizioni consente invece di comprendere i punti deboli strutturali del sistema.\n\nNel contesto degli assetti societari e dei passaggi generazionali, il leader emergente non impone modifiche violente nei primi cicli operativi. L'approccio vincente consiste nell'eseguire fedelmente i protocolli vigenti, accumulando autorevolezza e decodificando le dinamiche di potere interne prima di introdurre cambiamenti radicali nella governance.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T13:02:33.402754+00:00"
+  },
+  {
+   "id": "sf7e969f29c201cd7",
+   "tipo": "domanda",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 10",
+   "titolo": "Qual è l'unico progetto che rende superflui tutti gli altri?",
+   "testo": "Greg McKeown dimostra che la maggior parte delle persone di successo disperde enormi quantità di energia in direzioni multiple, producendo un progresso trascurabile in ciascuna di esse. Chiedersi quale sia la singola leva che moltiplica tutte le altre impedisce la dispersione del proprio capitale e delle risorse chiave su iniziative marginali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T13:02:33.402754+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "y6RdIif4IdPc",
+   "vid": "6RdIif4IdPc",
+   "creator": "The Bull (Riccardo Spada)",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Queste frasi hanno rovinato generazioni",
+   "time": "2026-12-20T12:05:36+00:00"
+  },
   {
    "id": "y-zPFGWNObSw",
    "vid": "-zPFGWNObSw",
@@ -27148,15 +27145,6 @@
    "lingua": "it",
    "title": "la mia paura per il sabatico",
    "time": "2026-12-08T16:01:01+00:00"
-  },
-  {
-   "id": "yEKHEoNrc8NE",
-   "vid": "EKHEoNrc8NE",
-   "creator": "Paolo Coletti",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "Non sai cosa regalare al tuo fidanzato?",
-   "time": "2026-12-08T11:44:56+00:00"
   }
  ]
 }
