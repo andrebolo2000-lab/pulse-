@@ -109,6 +109,42 @@
    "ai": true
   },
   {
+   "id": "2883e2fe206c647d",
+   "t": "fisco",
+   "time": "2026-12-20T00:00:00+00:00",
+   "tier": "testata",
+   "src": "Repubblica Economia",
+   "url": "https://www.repubblica.it/economia/2026/12/20/news/manovra_pensioni_quota_64_tasse_irpef_bollo_tutte_le_misure-425811893/?rss",
+   "conferme": [
+    "Repubblica Economia"
+   ],
+   "links": [
+    {
+     "s": "Repubblica Economia",
+     "u": "https://www.repubblica.it/economia/2026/12/20/news/manovra_pensioni_quota_64_tasse_irpef_bollo_tutte_le_misure-425811893/?rss"
+    }
+   ],
+   "big": "17 ore",
+   "kick": "Maratona in commissione",
+   "title": "Manovra, via libera in commissione: fiducia su Irpef, Quota 64 e bollo",
+   "punti": [
+    "Testo della manovra approvato in commissione Bilancio al termine di 17 ore di lavori.",
+    "Il governo intende blindare l'esame del provvedimento ponendo la fiducia alla Camera.",
+    "Nel pacchetto approvato rientrano il taglio dell'Irpef, il bollo e il canale di Quota 64."
+   ],
+   "sunto": "La commissione Bilancio della Camera ha approvato il testo definitivo della legge di bilancio al termine di una complessa maratona notturna durata 17 ore. Il testo licenziato giunge all'esame dell'Aula blindato dal governo, che ha annunciato l'intenzione di porre la questione di fiducia per blindare i passaggi parlamentari.\n\nTra i principali capitoli del provvedimento figurano la rimodulazione dell'Irpef, la revisione delle norme sul bollo e l'intervento previdenziale con Quota 64, definendo l'assetto delle entrate fiscali e della spesa pubblica per il prossimo anno.",
+   "cosa": "La commissione Bilancio della Camera ha approvato il testo definitivo della legge di bilancio al termine di una complessa maratona notturna durata 17 ore. Il testo licenziato giunge all'esame dell'Aula blindato dal governo, che ha annunciato l'intenzione di porre la questione di fiducia per blindare i passaggi parlamentari.",
+   "perche": "",
+   "concetto": {
+    "termine": "Questione di fiduciaclocking parliamentary tool in",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Manovra, da Quota 64 al taglio dell’Irpef fino al bollo: tutte le misure",
+   "ai": true
+  },
+  {
    "id": "95b442cf35e7ed1e",
    "t": "macro",
    "time": "2026-12-20T00:00:00+00:00",
@@ -7954,42 +7990,6 @@
    "cap": "",
    "orig_title": "JPMorgan Raises Year-End Institutional Buying Estimate to $140 Billion, S&P 500 May See Rebound",
    "ai": true
-  },
-  {
-   "id": "0335c3084eec9a9b",
-   "t": "fisco",
-   "time": "2026-12-18T05:04:09+00:00",
-   "tier": "testata",
-   "src": "Il Commercialista Telematico",
-   "url": "https://www.commercialistatelematico.com/articoli/2026/12/prima-casa-dichiarazione-falsa-vendita-termini.html",
-   "conferme": [
-    "Il Commercialista Telematico"
-   ],
-   "links": [
-    {
-     "s": "Il Commercialista Telematico",
-     "u": "https://www.commercialistatelematico.com/articoli/2026/12/prima-casa-dichiarazione-falsa-vendita-termini.html"
-    }
-   ],
-   "big": "2 anni",
-   "kick": "Agevolazione prima casa",
-   "title": "Cassazione: la vendita nei termini non sana la falsa dichiarazione",
-   "punti": [
-    "L'ordinanza n. 30524/2026 nega il beneficio in caso di dichiarazioni non veritiere",
-    "La vendita tempestiva dell'immobile preposseduto non sana il falso rogito",
-    "Neanche l'atto integrativo successivo all'avviso salva l'agevolazione"
-   ],
-   "sunto": "La Corte di Cassazione ha stabilito con l'ordinanza n. 30524/2026 che la vendita nei termini di un'abitazione preposseduta non sana automaticamente la dichiarazione non veritiera resa nel nuovo rogito per ottenere l'agevolazione prima casa.\n\nNel caso esaminato, i giudici hanno distinto tra la mendace dichiarazione di non possedere altri immobili e il tempestivo impegno ad alienare, negando efficacia sanante persino all'atto integrativo presentato dopo la notifica dell'avviso di liquidazione da parte del fisco.",
-   "cosa": "La Corte di Cassazione ha stabilito con l'ordinanza n. 30524/2026 che la vendita nei termini di un'abitazione preposseduta non sana automaticamente la dichiarazione non veritiera resa nel nuovo rogito per ottenere l'agevolazione prima casa.",
-   "perche": "",
-   "concetto": {
-    "termine": "Dichiarazione mendace nei requisiti di legge per l",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Prima casa: la vendita nei termini non sana la dichiarazione falsa",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8408,8 +8408,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46800.93,
-   "ch": 2.4
+   "v": 46262.66,
+   "ch": 1.22
   },
   {
    "n": "T-Note 10a",
@@ -8417,19 +8417,18 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-20T02:01:37.816082+00:00",
- "fonti_attive": 52,
+ "updated": "2026-12-20T03:01:11.512602+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
+  "gemini-3.8-flash: 503, riprovo",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 550))",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
+  "AI ok con gemini-flash-latest",
+  "AI ok con gemini-3.7-flash",
+  "AI ok con gemini-3.7-flash"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -10046,179 +10045,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s6b228ef58ccb2bc9",
-   "tipo": "citazione",
-   "libro": "Ricordi",
-   "autore": "Francesco Guicciardini",
-   "tema": "potere",
-   "rif": "Ricordo 28",
-   "titolo": "L'arte della prudenza e la gestione del segreto",
-   "testo": "L'autore sottolinea l'importanza capitale del silenzio e della riservatezza nelle decisioni strategiche, ricordando che ogni parola rivelata in anticipo offre ai concorrenti o agli avversari il vantaggio di neutralizzare le nostre mosse.\n\nNella gestione aziendale e nelle trattative riservate tra soci o eredi, la fuga di notizie o la condivisione prematura di intenzioni negoziali distrugge il vantaggio competitivo. La vera autorevolezza si dimostra agendo con discrezione e parlando solo a cose fatte, quando il risultato è ormai blindato.",
-   "citazione": "Chi sa tenere i segreti ha in mano i disegni degli altri e sa governare i casi suoi molto meglio di chi si scopre facilmente.",
-   "passi": [],
-   "time": "2026-12-13T11:01:12.535896+00:00"
-  },
-  {
-   "id": "sf340dca7d453c607",
-   "tipo": "idea",
-   "libro": "Nudge",
-   "autore": "Richard Thaler e Cass Sunstein",
-   "tema": "psicologia",
-   "rif": "Capitolo 4",
-   "titolo": "Il costo invisibile dell'eccesso di opzioni",
-   "testo": "Thaler e Sunstein evidenziano come un numero eccessivo di alternative non migliori affatto la qualità delle decisioni, ma provochi paralisi cognitiva, ansia e la tendenza a rifugiarsi nelle opzioni di default peggiori. Quando le persone si trovano di fronte a decine di fondi d'investimento simili o a innumerevoli clausole contrattuali, la sovrabbondanza informativa riduce la capacità di giudizio.\n\nNella strutturazione di portafogli complessi o nell'offerta di servizi di wealth management, la vera consulenza di valore non consiste nell'elencare mille prodotti, ma nel ridurre la complessità a poche opzioni curate, rigorosamente selezionate e dotate di default intelligenti che guidano il cliente verso la scelta più saggia senza sovraccaricarne l'attenzione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T11:01:12.535896+00:00"
-  },
-  {
-   "id": "s2765ae2d9e205fb2",
-   "tipo": "modello",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 15",
-   "titolo": "Il modello Net-Net per valutare la solvibilità estrema",
-   "testo": "Il modello Net-Current-Asset Value (NCAV) sviluppato da Benjamin Graham nasce come criterio di massima cautela contabile: stabilisce che un'impresa offre una protezione quasi inscalfibile solo se il suo valore di mercato è inferiore al valore dell'attivo circolante al netto di tutti i debiti, a breve e a lungo termine. In questa configurazione, l'investitore acquista le sole disponibilità liquide e i crediti a sconto, ottenendo l'intero apparato industriale, gli immobili e la capacità redditizia futura a costo zero.\n\nPer un family office o un allocatore di capitali, questo modello si traduce in un test di stress per le partecipazioni dirette e le acquisizioni aziendali. Anziché basarsi su multipli prospettici di utile o stime soggettive di flussi futuri, il decisore calcola il valore di liquidazione immediato dell'attivo tangibile. Se la struttura patrimoniale regge anche azzerando l'avviamento e i beni immateriali, l'investimento possiede un margine strutturale indipendente dalle fluttuazioni di mercato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T12:01:15.411081+00:00"
-  },
-  {
-   "id": "s7b19e945db1164bc",
-   "tipo": "bias",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 2",
-   "titolo": "Il bias del rendimento nominale di fronte all'erosione inflattiva",
-   "testo": "Il bias consiste nel confondere il rendimento nominale degli attivi a reddito fisso con la reale preservazione del capitale. Graham dimostra che un'obbligazione con cedola apparentemente generosa si trasforma sistematicamente in una perdita di potere d'acquisto quando l'inflazione e l'imposizione fiscale ne erodono la consistenza. Gli investitori credono erroneamente di trovarsi in una posizione difensiva solo perché il rimborso del capitale a scadenza è garantito contrattualmente, ignorando che la valuta restituita ha perso frazioni sostanziali del proprio valore d'acquisto reale.\n\nPer difendersi da questo inganno contabile nella gestione dei grandi patrimoni, il rendimento deve essere calcolato sempre al netto del tasso d'inflazione atteso e del carico tributario complessivo. La vera sicurezza difensiva non risiede nella certezza formale del rimborso monetario, ma nella quota di attivi produttivi capaci di adeguare i prezzi di vendita e mantenere intatta la redditività in contesti di svalutazione monetaria.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T12:01:15.411081+00:00"
-  },
-  {
-   "id": "sa19feff3fcd9558f",
-   "tipo": "idea",
-   "libro": "Le 48 leggi del potere",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Legge 16",
-   "titolo": "Legge 16: Usare l'assenza per accrescere rispetto e reputazione",
-   "testo": "Robert Greene evidenzia come la sovraesposizione riduca inevitabilmente il valore percepito di un individuo. Nella circolazione delle merci e del prestigio personale opera la medesima legge economica: più qualcosa è accessibile e onnipresente, minore diventa la sua stima. L'autore cita il caso storico di Deioces, fondatore dell'impero dei Medi, il quale, dopo essersi reso indispensabile come arbitro imparziale, si ritirò improvvisamente dalla vita pubblica; il vuoto generato provocò un'ondata di panico istituzionale e convinse il popolo a implorarlo di accettare la corona regale, concedendogli poteri assoluti che mai avrebbe ottenuto presidiando costantemente la piazza.\n\nNell'ambiente dei vertici aziendali e dei consigli d'amministrazione, rendersi sempre raggiungibili, partecipare a ogni comitato e intervenire su ogni dettaglio operativo svilisce l'autorevolezza strategica. Il leader patrimoniale deve sottrarsi sistematicamente alle discussioni ordinarie: la rarefazione calcolata degli interventi trasforma ogni apparizione in un evento e costringe le controparti a pesare le sue parole come decisioni definitive anziché come opinioni negoziabili.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T12:01:15.411081+00:00"
-  },
-  {
-   "id": "sd23d9c4c39c5127a",
-   "tipo": "domanda",
-   "libro": "Le 48 leggi del potere",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Legge 19",
-   "titolo": "Conosci davvero la natura psicologica di chi siede al tuo tavolo?",
-   "testo": "La diciannovesima legge avverte che il peggior errore relazionale è trattare ogni interlocutore con la medesima logica razionale. Esistono profili insicuri che celeranno il risentimento per anni, e avversari vendicativi che non perdonano l'umiliazione. Prima di avanzare una proposta o lanciare una sfida, hai profilato l'orgoglio del tuo interlocutore o stai proiettando su di lui la tua visione pragmatica?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T12:01:15.411081+00:00"
-  },
-  {
-   "id": "sdaf3a6aaf0c19b3f",
-   "tipo": "modello",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 7",
-   "titolo": "Il modello del contrappunto percettivo: posizionarsi per negazione",
-   "testo": "Nel modello di Ries e Trout, quando una categoria è dominata da un leader consolidato, tentare di presentarsi come una versione qualitativamente migliore è una formula perdente. La mente umana classifica per analogia o per contrapposizione. La strategia vincente consiste nel definire se stessi come l'alternativa esatta, agganciandosi alla notorietà del leader per spiegare cosa non si è: è il caso di 7-Up che, inventando il concetto di 'Uncola', è diventata la scelta naturale e immediata di chiunque rifiutasse una cola tradizionale.\n\nQuesto principio si applica con straordinaria efficacia nei servizi fiduciari e nel family office advisory. Anziché competere sullo stereotipo logorato dell'eccellenza gestionale a 360 gradi, conviene posizionarsi esplicitamente come il rovescio delle grandi banche universali: l'operatore senza prodotti di casa, senza retrocessioni e senza quote di vendita. Il posizionamento non nasce dall'elenco dei servizi offerti, ma dalla netta e visibile incompatibilità con il modello dominante.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T12:01:15.411081+00:00"
-  },
-  {
-   "id": "s068c91622f92b331",
-   "tipo": "schema",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 4",
-   "titolo": "Il Sinatra Test per validare una credibilità immediata",
-   "testo": "I fratelli Heath introducono il 'Sinatra Test', ispirato al principio 'se posso farcela lì, posso farcela ovunque'. Consiste nel rintracciare un unico standard di prova talmente probante da azzerare ogni scetticismo nella controparte, senza dover ricorrere a montagne di metriche o dati astratti.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Isolare il caso limite superato in passato carichi di comple",
-     "d": ""
-    },
-    {
-     "t": "Rendere trasparente il vincolo oggettivo affrontato senza en",
-     "d": ""
-    },
-    {
-     "t": "Chiudere l'inferenza logica dimostrando come la gestione di ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-13T12:01:15.411081+00:00"
-  },
-  {
-   "id": "s48e441be81403792",
-   "tipo": "citazione",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 15",
-   "titolo": "Il banchetto della vita e l'eleganza del distacco",
-   "testo": "Epitteto insegna ad accostarsi alle opportunità economiche e al prestigio senza avidità né ansia anticipatoria. Nelle trattative e negli investimenti, inseguire ciò che sfugge o pretendere in anticipo ciò che non è ancora maturo distrugge la lucidità strategica. Accogliere con misura ciò che arriva e lasciar andare ciò che passa senza turbamento è la sola garanzia di indipendenza interiore e superiorità negoziale.",
-   "citazione": "Ricordati che devi comportarti nella vita come a un banchetto. Ti viene portato intorno un piatto? Stendi la mano e prendine con garbo. Passa oltre? Non trattenerlo. Non viene ancora? Non allungare da lontano il desiderio, ma aspetta che giunga a te.",
-   "passi": [],
-   "time": "2026-12-13T12:01:15.411081+00:00"
-  },
-  {
-   "id": "sc57e98653309a615",
-   "tipo": "idea",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 17",
-   "titolo": "L'attore sul palcoscenico: impeccabilità nel ruolo assegnato",
-   "testo": "Epitteto paragona l'esistenza a una recita teatrale in cui all'individuo non spetta determinare la parte, ma soltanto recitarla con la massima maestria. Sia che l'autore della commedia ti assegni la sorte del ricco o dell'indigente, del magistrato o del semplice cittadino, il valore della persona risiede interamente nella dignità e nel rigore con cui interpreta il ruolo assegnato. Lamentarsi della brevità della propria scena o delle asperità del contesto è un errore di prospettiva, poiché la distribuzione delle circostanze esterne non rientra nella nostra giurisdizione.\n\nPer chi guida grandi patrimoni o coordina strutture societarie, questa postura elimina il logorio psicologico causato dai mutamenti di regime macroeconomico o geopolitico. Non possiamo decretare in quale ciclo economico operare né impedire le crisi di settore; possiamo unicamente governare con integrità, fermezza e totale assenza di autoinganno la nostra responsabilità fiduciaria di custodi del capitale nelle condizioni reali in cui ci troviamo a operare.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-13T12:01:15.411081+00:00"
-  },
-  {
-   "id": "s256f6493184700cf",
-   "tipo": "schema",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 2",
-   "titolo": "Il percorso di creazione della gratitudine familiare",
-   "testo": "Nel loro lavoro con le grandi famiglie, James E. Hughes Jr. e i coautori mostrano come il passaggio generazionale fallisca quando i beni vengono trasferiti come un obbligo anziché come un'opportunità. Questo framework descrive le quattro fasi attraverso cui una famiglia trasforma la ricchezza finanziaria in un legame di gratitudine e crescita reciproca.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Definizione dello scopo comune di famiglia e patrimonio o",
-     "d": ""
-    },
-    {
-     "t": "2. Sviluppo del capitale intellettuale attraverso l'educazio",
-     "d": ""
-    },
-    {
-     "t": "3. Condivisione della filantropia attiva come palestra prati",
-     "d": ""
-    },
-    {
-     "t": "4. Trasferimento graduale della governance e del potere deci",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-13T13:01:16.475597+00:00"
-  },
   {
    "id": "sb6890353a70436fd",
    "tipo": "idea",
@@ -25872,6 +25698,166 @@
     }
    ],
    "time": "2026-12-20T02:01:37.816082+00:00"
+  },
+  {
+   "id": "s02e48ed2658975e9",
+   "tipo": "idea",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Riconnettersi all'inclinazione primordiale per eccellere",
+   "testo": "Greene dimostra che il fondamento di ogni percorso di maestria risiede nel recupero della propria inclinazione primordiale, quell'attrazione viscerale manifestata nei primi anni di vita verso una determinata materia. Grandi figure storiche non hanno costruito la propria eccellenza su calcoli di convenienza estrinseca o mode passeggere, ma allineando la propria evoluzione a una predisposizione innata che nessun condizionamento sociale è riuscito a cancellare del tutto. Quando ci si allontana da questo nucleo originario per inseguire denaro immediato o approvazione, il lavoro diventa sterile e crolla la capacità di sopportare le inevitabili fasi di frustrazione.\n\nNel contesto patrimoniale e d'impresa, questa legge governa la scelta dei ruoli apicali e la focalizzazione strategica. Chi guida un family office o gestisce investimenti complessi ottiene rendimenti asimmetrici solo coltivando settori in cui possiede un'affinità quasi intuitiva. Delegare i compiti meramente conformisti e concentrare le proprie energie cognitive sull'inclinazione autentica è l'unico modo per sostenere lo sforzo decennale che la vera maestria richiede.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "sb55c1266c3d31f2b",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Capitolo 20",
+   "titolo": "L'offesa risiede nel giudizio e non nell'azione altrui",
+   "testo": "Epitteto ricorda che le provocazioni esterne non possiedono una carica offensiva intrinseca: è il nostro giudizio a trasformare un atto altrui in un danno. Nelle trattative patrimoniali aspre o nei passaggi generazionali conflittuali, comprendere che l'insulto riceve potere solo dal nostro assenso permette di mantenere una totale lucidità tattica, neutralizzando le manovre avversarie.",
+   "citazione": "Ricordati che non chi ti ingiuria o ti percuote ti offende, ma il giudizio che hai di costoro, ritenendo che ti offendano.",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "s87411deb06af3479",
+   "tipo": "idea",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "Mappare i tre livelli di non-clienti per creare domanda",
+   "testo": "Kim e Mauborgne forniscono uno schema analitico per sbloccare oceani blu guardando oltre i confini del proprio target tradizionale, esplorando tre cerchi concentrici di domanda potenziale finora trascurati dal settore.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "se8fef63cc561390d",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 28",
+   "titolo": "Il favore della vittoria e l'ingiustizia della sconfitta",
+   "testo": "Guicciardini smaschera l'illusione meritocratica nei contesti decisionali complessi: il giudizio umano attribuisce spontaneamente l'intero merito del successo a chiunque si trovi dalla parte vincente e imputa ogni colpa a chi soccombe, ignorando il ruolo della fortuna. Nelle dinamiche societarie e d'investimento, è un monito a non confondere il prestigio derivante da un ciclo favorevole con la reale competenza strategica, propria o dei propri alleati.",
+   "citazione": "Pregate Dio sempre di trovarvi dove si vince, perché vi è data laude di quelle cose ancora di che non avete parte alcuna; come pel contrario chi si trova dove si perde, è incolpato di infinite cose di che è inculpabilissimo.",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "s7adb955339ab8b9a",
+   "tipo": "idea",
+   "libro": "L'ostacolo è la via",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Parte 3: La Volontà",
+   "titolo": "Amor fati: trasformare l'inevitabile in carburante",
+   "testo": "Ryan Holiday recupera la nozione stoica di amor fati per chiarire che la rassegnazione passiva è controproducente quanto la rabbia cieca. Davanti a un evento imprevisto e irreversibile, recriminare dissipa lucidità operativa senza alterare lo stato delle cose. Il leader saggio non si limita a tollerare l'accaduto con stoica sopportazione: decide deliberatamente di accoglierlo come l'unica materia prima disponibile su cui costruire la propria risposta strategica.\n\nNel governo di patrimoni o nella gestione di crisi aziendali, un cambio normativo penalizzante o un crollo improvviso di mercato non vanno vissuti come ingiustizie subite. Riconoscere l'ineluttabile azzera l'attrito emotivo e permette di impiegare immediatamente ogni risorsa cognitiva per identificare i nuovi equilibri di forza. Chi abbraccia ciò che accade converte il vincolo in una spinta competitiva che coglie impreparati i concorrenti paralizzati dal rancore.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "s5992a0abdc4d3b9a",
+   "tipo": "modello",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Obiettivi di prestazione contro obiettivi di apprendimento",
+   "testo": "Il modello di Carol Dweck distingue nettamente tra chi agisce per convalidare la propria identità e chi opera per espandere le proprie capacità. Gli obiettivi di prestazione mirano a dimostrare intelligenza o superiorità, inducendo a evitare compiti incerti per paura di intaccare il proprio prestigio. Gli obiettivi di apprendimento, al contrario, considerano la padronanza come fine: l'errore non costituisce un verdetto sulle doti personali, ma un'informazione preziosa per ricalibrare la condotta.\n\nNelle decisioni di allocazione patrimoniale o nella guida di un family office, adottare obiettivi di apprendimento impedisce di nascondere perdite o ritardi sotto giustificazioni difensive. Il decisore interroga l'insuccesso per estrarre insight sui mercati, preferendo l'acquisizione di nuove competenze alla tutela miope di una reputazione di infallibilità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "s148cf0dec0486375",
+   "tipo": "idea",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 20",
+   "titolo": "La strategia dell'aggiramento: disarticolare senza scontrarsi",
+   "testo": "Nel modello strategico di Robert Greene, lo scontro frontale logora risorse e rinvigorisce la determinazione dell'avversario. La manovra aggirante permette di neutralizzare le difese colpendone i punti ciechi ed evitando l'attrito diretto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "sc52306d8f256ad9f",
+   "tipo": "bias",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "La trappola del plateau latente e la delusione iniziale",
+   "testo": "James Clear definisce il plateau del potenziale latente come lo scarto ingannevole tra l'aspettativa di un progresso lineare e la natura asimmetrica e differita dei risultati reali. Quando si implementa un nuovo sistema decisionale o una riorganizzazione, i benefici rimangono invisibili per lungo tempo: le energie impiegate sembrano vane, inducendo a interrompere il processo poco prima che si manifesti l'effetto moltiplicatore del rendimento composto.\n\nNelle trasformazioni di governance familiare o nell'adozione di rigorosi protocolli di risk management, i leader cadono spesso in questa valle della delusione. Abbandonare le riforme perché non generano dividendi immediati significa ignorare la meccanica delle abitudini: i grandi traguardi non scaturiscono da eventi isolati, ma dalla pressione costante esercitata fino al punto di svolta.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "s41d1aaa9b5e165dd",
+   "tipo": "idea",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 158",
+   "titolo": "La riputazione come fondamento del capitale immateriale",
+   "testo": "Francesco Guicciardini sottolinea che la reputazione non è un ornamento esteriore, ma una potenza pratica superiore persino alla disponibilità monetaria. Chi gode di stima e credito incondizionato riceve cooperazione spontanea, fiducia creditizia e accesso privilegiato a trattative esclusive, mentre chi ne è privo fatica in ogni negoziato pur disponendo di enormi capitali. Custodire il buon nome impone una disciplina rigorosa, poiché si edifica con anni di rettitudine ma può dissolversi per una singola leggerezza.\n\nPer chi amministra grandi patrimoni o tutela dinastie d'affari, questo principio possiede un valore strategico incalcolabile. Nei frangenti di contrazione della liquidità o di contenziosi complessi, l'integrità percepita vale più di qualunque clausola contrattuale. Cedervi per cogliere un utile immediato significa svendere l'asset più liquido e difendibile del proprio patrimonio.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "s4d55152b76604816",
+   "tipo": "domanda",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 5",
+   "titolo": "Stai cercando alleati che ti sfidano o cortigiani che ti rassicurano?",
+   "testo": "Carol Dweck evidenzia come i leader imprigionati nella mentalità fissa tendano a circondarsi di collaboratori ossequiosi che ne confermano lo status, allontanando chi dissente fino a compromettere la stabilità dell'intera organizzazione per salvaguardare il proprio ego.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-20T03:01:11.512602+00:00"
+  },
+  {
+   "id": "sbd92619f05f216ae",
+   "tipo": "schema",
+   "libro": "L'ostacolo è la via",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Parte 3: La Volontà",
+   "titolo": "I quattro pilastri stoici della disciplina della volontà",
+   "testo": "La volontà, per Ryan Holiday, è la facoltà interiore che resta sovrana quando l'azione perde efficacia e gli eventi esterni non possono essere piegati. Questo schema definisce la disciplina per costruire una fortezza mentale davanti a qualunque scenario avverso.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Prevedere lo scenario peggiore",
+     "d": ""
+    },
+    {
+     "t": "Circoscrivere la sfera di controllo",
+     "d": ""
+    },
+    {
+     "t": "Accogliere l'esito senza riserve",
+     "d": ""
+    },
+    {
+     "t": "Subordinare l'io al mandato istituzionale",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-20T03:01:11.512602+00:00"
   }
  ],
  "shorts": [
