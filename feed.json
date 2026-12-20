@@ -8398,8 +8398,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46348.04,
-   "ch": -1.49
+   "v": 46754.88,
+   "ch": -0.62
   },
   {
    "n": "T-Note 10a",
@@ -8407,14 +8407,19 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-20T16:01:16.002037+00:00",
+ "updated": "2026-12-20T17:01:21.803451+00:00",
  "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "AI ok con gemini-3.8-flash",
-  "AI ok con gemini-3.8-flash"
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 983))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 982))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 982))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 982))",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8426,6 +8431,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c6f27d45178f4e762",
+   "cat": "crescita",
+   "kind": "video",
+   "creator": "TED",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=U4C3aJNQ1wI",
+   "vid": "U4C3aJNQ1wI",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/U4C3aJNQ1wI/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-20T16:00:33+00:00",
+   "titolo": "Come gli agenti IA trasformeranno l'e-commerce",
+   "orig": "How AI Agents Could Change Online Shopping | Tom Gruber | TED",
+   "idea": "Le piattaforme centralizzate basate sulla pubblicità possono essere sostituite da un mercato di agenti IA decentralizzato.",
+   "sunto": "Sedici anni fa la creazione di Siri ha introdotto il concetto di un'intelligenza artificiale personale, un assistente che lavorava esclusivamente per l'utente, non vendeva nulla e poteva gestire le informazioni personali in modo sicuro. Oggi assistiamo a una nuova ondata di agenti IA che promettono di fare molte cose, ma il problema fondamentale risiede negli incentivi economici. Come ci ha insegnato l'esperienza dei social media, gli obiettivi delle piattaforme pubblicitarie guidano le raccomandazioni dell'IA: l'obiettivo è massimizzare l'intervallo di attenzione e spingere l'utente a cliccare sull'acquisto, indipendentemente dal benessere sociale o mentale della persona. Nel settore dell'e-commerce, quasi un trilione di dollari viene speso ogni anno in pubblicità, con due terzi online. Le piattaforme guadagnano dai venditori che pagano per la visibilità, creando distrazioni e sponsorizzazioni non verificate che raramente coincidono con i reali bisogni dell'utente.\n\nPer superare questo conflitto di interessi, Tom Gruber presenta un'alternativa radicale: un mercato di agenti IA decentralizzato, sviluppato in collaborazione con accademici di MIT e Harvard. In questo sistema, l'acquirente si affida a un \"buyer agent\" leggero, che risiede sul proprio dispositivo e opera unicamente per le sue esigenze. Allo stesso modo, i venditori utilizzano \"seller agent\" nel cloud per rappresentare i loro prodotti. Invece di piattaforme centralizzate come Amazon o Google, questi agenti si incontrano e comunicano direttamente attraverso canali sicuri e crittografati, in modo simile a una bacheca di annunci locali o a un sistema di DNS.\n\nIl processo di acquisto funziona come una sorta di \"speed dating\" digitale. L'agente dell'acquirente ricerca e negozia direttamente con gli agenti dei venditori, verificando l'autenticità e le caratteristiche del prodotto senza rivelare l'identità dell'utente. Vengono scambiate informazioni rilevanti come il budget, la gamma di prezzo, le distanze di percorrenza e le preferenze personali. Gli agenti negoziano persino sconti e termini di spedizione, creando un equilibrio in cui entrambe le parti traggono vantaggio: l'acquirente risparmia denaro e il venditore riduce i costi di inventario e promozione.\n\nQuesto approccio innovativo elimina la necessità di una piattaforma centrale per la scoperta dei prodotti, il supporto decisionale e le transazioni. La disponibilità dei cataloghi online garantisce che, finché i venditori partecipano, il mercato rimanga aperto ed equo sia per il primo sia per l'ultimo acquirente. Non c'è spazio per inserzioni",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c758bddfae5f44a30",
    "cat": "finanza",
@@ -25805,6 +25830,24 @@
  ],
  "shorts": [
   {
+   "id": "yFJNvZsb2eTU",
+   "vid": "FJNvZsb2eTU",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "SMARTWORKING: quanto si RISPARMIA?",
+   "time": "2026-12-20T17:00:10+00:00"
+  },
+  {
+   "id": "yTV2VFaA2y9o",
+   "vid": "TV2VFaA2y9o",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "Whether a purchase makes sense depends on the person and their context.",
+   "time": "2026-12-20T16:24:43+00:00"
+  },
+  {
    "id": "y6RdIif4IdPc",
    "vid": "6RdIif4IdPc",
    "creator": "The Bull (Riccardo Spada)",
@@ -27135,24 +27178,6 @@
    "lingua": "en",
    "title": "This 5-year-old has some burning questions about solar power for environmentalist Bill McKibben!",
    "time": "2026-12-08T16:30:01+00:00"
-  },
-  {
-   "id": "yoFdDKBZXDPU",
-   "vid": "oFdDKBZXDPU",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "Focus first on what people do, not why you think they do it.",
-   "time": "2026-12-08T16:24:50+00:00"
-  },
-  {
-   "id": "yij5V2N3H5Ks",
-   "vid": "ij5V2N3H5Ks",
-   "creator": "Mr. RIP",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "la mia paura per il sabatico",
-   "time": "2026-12-08T16:01:01+00:00"
   }
  ]
 }
