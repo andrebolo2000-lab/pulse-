@@ -8368,52 +8368,52 @@
   },
   {
    "n": "S&P 500",
-   "v": 7337.24,
-   "ch": 0.49
+   "v": 7334.49,
+   "ch": 0.45
   },
   {
    "n": "Nasdaq",
-   "v": 24957.46,
-   "ch": 0.28
+   "v": 24948.56,
+   "ch": 0.24
   },
   {
    "n": "EUR/USD",
-   "v": 1.0702,
-   "ch": -0.27
+   "v": 1.0704,
+   "ch": -0.25
   },
   {
    "n": "Oro $/oz",
-   "v": 3639.5,
-   "ch": -1.04
+   "v": 3637.5,
+   "ch": -1.1
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.1,
-   "ch": -2.13
+   "v": 88.31,
+   "ch": -1.9
   },
   {
    "n": "Bitcoin $",
-   "v": 44831.39,
-   "ch": -3.39
+   "v": 44722.03,
+   "ch": -3.63
   },
   {
    "n": "T-Note 10a",
-   "v": 5.02,
-   "ch": 0.74
+   "v": 5.01,
+   "ch": 0.68
   }
  ],
- "updated": "2026-12-21T18:01:29.270723+00:00",
+ "updated": "2026-12-21T19:01:28.224699+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "AI ok con gemini-flash-lite-latest",
-  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1151))",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -10005,137 +10005,9 @@
    "sunto": "Ron Johnson racconta il dietro le quinte della nascita degli Apple Store insieme a Steve Jobs, partendo dallo shock iniziale di passare dai centomila prodotti di Target a un catalogo di soli quattro articoli. Vengono svelati i criteri strategici nella scelta delle location, il design dei negozi e le lezioni apprese sull'esperienza cliente ispirate al settore alberghiero di lusso.\n\nVengono inoltre analizzati il rapporto di lavoro con Steve Jobs, la flessibilità strategica, la gestione dei talenti di altissimo livello e gli errori di valutazione compiuti successivamente nella gestione di JCPenney.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
-  },
-  {
-   "id": "c0deced105bc88fbf",
-   "cat": "tech",
-   "kind": "video",
-   "creator": "AI Explained",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-   "vid": "S402tNrNeg4",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-07T15:40:40+00:00",
-   "titolo": "L'intervento della NSA e la nuova fase di controllo dell'AI",
-   "orig": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-   "idea": "L'NSA e i laboratori AI discutono limiti e misurazioni per prevenire rischi esistenziali e superintelligenza.",
-   "sunto": "I modelli AI attuali oscillano tra incompetenza e grande capacità, spingendo la US National Security Agency a rivalutare la sicurezza della crittografia. Google, Anthropic e OpenAI hanno frenato le ricerche sensibili in crittografia e segmentato i laboratori su base need-to-know, mentre Anthropic è in una holding pattern da ottobre.\n\nIl timor principale non è che l'crittografia sia già stata violata, ma che i laboratori possano farlo con risorse di calcolo sufficienti. OpenAI e Anthropic riconoscono che il progresso matematico rende obsoleti i vecchi presupposti, portando l'NSA a rallentare la ricerca e i rilasci di modelli avanzati.\n\nSam Altman e Dario Amodei affrontano il tema del controllo umano sulla superintelligenza. OpenAI propone un limite al rapporto di intelligenza tra AI e umanità, mentre Amodei suggerisce periodi di attesa e limiti di capacità post-training (come l'Epoch Capabilities Index) per evitare una crescita incontrollata e autoreferenziale senza supervisione.\n\nL'uso della perplexity e del model IQ viene discusso come metrica di capacità, sebbene passibile di distorsioni e manipolazioni. La trasparenza dei laboratori nella condivisione di questi dati è vista come un passo cruciale ma raro, utile a stabilire standard di sicurezza condivisi.\n\nInfine, si analizzano i rischi legati a scenari offense-dominant e defense-dominant, e l'importanza di una cooperazione internazionale per bilanciare la sicurezza e la competitività globale, soprattutto nei confronti della Cina, evitando che la corsa all'AI superi i controlli necessari.",
-   "fonte_sunto": "video",
-   "livello": "avanzato",
-   "video_try": 1
   }
  ],
  "scorri": [
-  {
-   "id": "s0aefff776d15992a",
-   "tipo": "domanda",
-   "libro": "Principles",
-   "autore": "Ray Dalio",
-   "tema": "decisioni",
-   "rif": "Capitolo 2",
-   "titolo": "Stai proteggendo la tua opinione o stai cercando l'errore?",
-   "testo": "Ray Dalio insiste sul fatto che le persone intelligenti falliscono spesso perché scambiano il desiderio di avere ragione per il desiderio di scoprire come stanno realmente le cose. Quali prove concrete hai esaminato oggi che dimostrano la falsità della tua ipotesi di investimento più sicura?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T03:01:18.375988+00:00"
-  },
-  {
-   "id": "s14e23ec6c3319cf4",
-   "tipo": "idea",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte Terza",
-   "titolo": "La vulnerabilità strutturale del successo precoce",
-   "testo": "Ryan Holiday spiega che il primo grande successo professionale o finanziario rappresenta il momento più pericoloso per un operatore, poiché innesca un pericoloso senso di infallibilità personale. L'individuo smette di studiare, ignora i segnali di allarme del mercato e attribuisce al proprio talento straordinario ciò che spesso è stato il frutto di condizioni favorevoli o di una congiuntura fortunata.\n\nQuesta dinamica si osserva regolarmente nei gestori di fondi o negli imprenditori che, dopo una prima operazione eccellente, aumentano in modo sconsiderato la leva finanziaria o il rischio operativo. Per difendersi da questa deriva, occorre mantenere l'attitudine mentale dell'apprendista perpetuo, sottoponendo ogni nuova operazione agli stessi rigidi filtri di quando si era all'inizio della carriera.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T03:01:18.375988+00:00"
-  },
-  {
-   "id": "sb20d192c609b13ce",
-   "tipo": "modello",
-   "libro": "Thinking in Bets",
-   "autore": "Annie Duke",
-   "tema": "decisioni",
-   "rif": "Capitolo 1",
-   "titolo": "Il modello di separazione tra fortuna ed esecuzione",
-   "testo": "Annie Duke descrive come la mente umana tenda ad attribuire i successi alle proprie superiori capacità e gli insuccessi alla cattiva sorte, falsificando l'apprendimento continuo. Questo errore impedisce di correggere i difetti strutturali nel processo decisionale finché i mercati sono favorevoli.\n\nApplicare questo modello significa analizzare ogni operazione finanziaria o scelta aziendale chiedendosi se l'esito positivo sia derivato da un processo eccellente o da una botta di fortuna. Chi confonde la fortuna con la bravura durante i cicli economici rialzisti si espone inevitabilmente a perdite catastrofiche non appena le condizioni cambiano.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T03:01:18.375988+00:00"
-  },
-  {
-   "id": "s3997d89d0bd383b1",
-   "tipo": "citazione",
-   "libro": "Oracolo manuale e arte di prudenza",
-   "autore": "Baltasar Gracián",
-   "tema": "potere",
-   "rif": "Aforisma 121",
-   "titolo": "Saper perdere e salvare la dignità",
-   "testo": "Gracián ammonisce che perdere con stile e compostezza è spesso più vantaggioso che vincere con arroganza. Chi sa accettare un rovescio senza perdere la calma dimostra una superiorità d'animo che disarma gli avversari e preserva le risorse per la battaglia successiva. Oggi, nelle trattative complesse o nei conflitti societari, la reazione emotiva alla sconfitta parziale è il vero costo invisibile che distrugge la reputazione a lungo termine.",
-   "citazione": "Chi cede nella contesa non perde l'onore, ma lo raddoppia.",
-   "passi": [],
-   "time": "2026-12-15T03:01:18.375988+00:00"
-  },
-  {
-   "id": "s5b53049ba510dcf0",
-   "tipo": "schema",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 2",
-   "titolo": "Il ciclo evolutivo della finzione cooperativa",
-   "testo": "Harari spiega come l'Homo Sapiens abbia conquistato il pianeta non grazie alla forza fisica, ma attraverso la capacità unica di inventare e credere in entità astratte che abilitano la cooperazione tra estranei su scala globale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Mutazione cognitiva abilitante la finzione astratta di grupp",
-     "d": ""
-    },
-    {
-     "t": "Condivisione di un mito fondante tra tribù estranee",
-     "d": ""
-    },
-    {
-     "t": "Creazione di regole scritte e codici di condotta universali",
-     "d": ""
-    },
-    {
-     "t": "Nascita di istituzioni impersonali per la fiducia sistemica",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-15T03:01:18.375988+00:00"
-  },
-  {
-   "id": "sb3eef65e94b2d190",
-   "tipo": "modello",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 3",
-   "titolo": "Il modello del monopolio verticale e duraturo",
-   "testo": "Peter Thiel sostiene che la vera creazione di valore non deriva dalla competizione feroce nei mercati saturi, dove la lotta al margine azzera i profitti, ma dalla costruzione di un monopolio basato su un vantaggio tecnologico o strutturale inattaccabile. L'azienda verticale domina un mercato di nicchia specifico e scala progressivamente senza rivali diretti.\n\nNella gestione di un portafoglio di investimenti o nello sviluppo di un business, la domanda cruciale non è come battere la concorrenza esistente, ma come azzerarla completamente grazie a una tecnologia proprietaria o a un segreto industriale che nessun altro può replicare nel breve termine.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T03:01:18.375988+00:00"
-  },
-  {
-   "id": "s6aa372cc9a9a4a26",
-   "tipo": "bias",
-   "libro": "La psicologia dei soldi",
-   "autore": "Morgan Housel",
-   "tema": "investimenti",
-   "rif": "Capitolo 14",
-   "titolo": "Il bias della proiezione lineare del successo",
-   "testo": "Morgan Housel evidenzia come gli investitori tendano a giudicare le strategie finanziarie passate come una formula matematica infallibile, dimenticando che ogni epoca storica è dominata da cigni neri e variabili imprevedibili. Questo errore porta a sovrastimare la propria abilità nei mercati rialzisti e a sottovalutare il fattore della pura fortuna.\n\nPer difendersi da questo inganno cognitivo, occorre progettare piani finanziari che non dipendano da rendimenti eccezionali o lineari, ma che includano un margine di errore generoso, trattando la sopravvivenza economica come il KPI fondamentale di ogni allocazione patrimoniale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T03:01:18.375988+00:00"
-  },
   {
    "id": "sb78ae331d2e0eb65",
    "tipo": "schema",
@@ -25797,6 +25669,114 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-21T18:01:29.270723+00:00"
+  },
+  {
+   "id": "sd7add224fbad585d",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Capitolo 1",
+   "titolo": "La distinzione originaria e la serenità",
+   "testo": "Epitteto ci ricorda che le cose si dividono in due categorie: quelle che dipendono da noi e quelle che non dipendono da noi. Nel contesto della gestione patrimoniale e delle carriere di vertice, la maggior parte dell'ansia nasce dal tentativo di controllare la volatilità dei mercati o il giudizio altrui, che sono fuori dal nostro perimetro. Concentrare tutte le energie esclusivamente sui propri processi mentali e sulle proprie azioni libera risorse cognitive immense.",
+   "citazione": "Le cose sono in nostro potere e le cose non sono in nostro potere. In nostro potere sono l'opinione, il desiderio, l'avversione e, in una parola, tutte le nostre proprie azioni; non in nostro potere sono il corpo, i beni, la reputazione, i comandi e, in una parola, tutte le cose che non sono nostre proprie azioni.",
+   "passi": [],
+   "time": "2026-12-21T19:01:28.224699+00:00"
+  },
+  {
+   "id": "s949cd4bcc688423a",
+   "tipo": "modello",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera agli azionisti 1987",
+   "titolo": "Il modello del rendimento netto da reinvestimento",
+   "testo": "Warren Buffett analizza la capacità di un'azienda di generare valore non solo attraverso i profitti correnti, ma valutando con estrema precisione il tasso di rendimento sul capitale incrementale reinvestito. Se un'azienda guadagna il venti percento sul capitale investito e trattiene gli utili per reinvestirli a quel tasso, il valore intrinseco cresce in modo esponenziale. Al contrario, se trattiene capitale per destinarlo a progetti marginali, distrugge valore per gli azionisti.\n\nQuesto modello mentale si applica direttamente nella scelta di allocazione del capitale per holding di famiglia e investitori istituzionali. Prima di approvare un piano di reinvestimento o un'espansione aziendale, bisogna calcolare se il rendimento marginale supera il costo opportunità del capitale o se sarebbe più saggio distribuire i dividendi o riacquistare azioni proprie.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T19:01:28.224699+00:00"
+  },
+  {
+   "id": "s6f71918b1e639078",
+   "tipo": "schema",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 4",
+   "titolo": "Il protocollo di audit preventivo delle scommesse",
+   "testo": "Annie Duke suggerisce di strutturare qualsiasi decisione strategica complessa scomponendola in ipotesi verificabili prima di agire, evitando che l'esito finale falsi la valutazione ex-post.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Definizione dell'ipotesi di base e della posta in gioco real",
+     "d": ""
+    },
+    {
+     "t": "Esplicita enumerazione delle variabili esterne che non contr",
+     "d": ""
+    },
+    {
+     "t": "Assegnazione di probabilità numeriche iniziali a ciascuno sc",
+     "d": ""
+    },
+    {
+     "t": "Tracciamento formale del processo decisionale in un diario p",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-21T19:01:28.224699+00:00"
+  },
+  {
+   "id": "sefd29d3f6e95067c",
+   "tipo": "idea",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "La responsabilità esistenziale di fronte all'imprevisto",
+   "testo": "Viktor Frankl sostiene che l'essere umano non debba interrogarsi sul senso della propria vita in astratto, ma comprendere di essere colui a cui la vita rivolge una domanda continua. Ogni situazione critica, ogni crollo di mercato o crisi aziendale rappresenta una chiamata a cui rispondere attraverso l'azione responsabile e la dignità del comportamento.\n\nApplicato alla leadership e alla gestione di patrimoni complessi, questo principio trasforma la percezione della crisi: il leader non si chiede perché la situazione sia così difficile, ma si assume l'onere totale di decidere quale sia la risposta più integra ed efficace che la sua posizione richiede in quel preciso istante.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T19:01:28.224699+00:00"
+  },
+  {
+   "id": "s9d5dcafc35e77802",
+   "tipo": "bias",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Le 25 Standard Causes of Human Misjudgme",
+   "titolo": "La distorsione da disponibilità mentale e immediatezza",
+   "testo": "Charlie Munger spiega che la mente umana tende a sopravvalutare le informazioni facilmente accessibili, vivide o recenti, trascurando dati statistici fondamentali ma meno visibili. Nei mercati finanziari, questo errore cognitivo porta a inseguire i settori che hanno performato brillantemente negli ultimi mesi, dimenticando il rischio strutturale sottostante.\n\nPer difendersi da questa trappola, è necessario costruire barriere procedurali rigorose: imporre l'uso di dati storici di lungo periodo e consultare checklist che includano deliberatamente le informazioni silenziose o contrarian che il mercato sta ignorando in quel momento.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T19:01:28.224699+00:00"
+  },
+  {
+   "id": "s8ef25e31a7beb906",
+   "tipo": "idea",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera agli azionisti 2011",
+   "titolo": "La separazione tra oscillazione e valore reale",
+   "testo": "Warren Buffett insiste sul fatto che il prezzo di mercato di un'azienda quotata sia semplicemente un'informazione di servizio, utile solo se offre l'opportunità di comprare a sconto o vendere a premio rispetto al valore intrinseco. La volatilità giornaliera non altera la capacità intrinseca dell'azienda di generare flussi di cassa futuri.\n\nPer un family office o un investitore istituzionale, trattare la volatilità come un rischio anziché come una convenienza significa subire i mercati. La disciplina consiste nell'utilizzare le fluttuazioni emotive altrui come una leva operativa per acquisire asset di qualità a prezzi inferiori al loro valore reale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T19:01:28.224699+00:00"
+  },
+  {
+   "id": "sa321c77e3040f8b3",
+   "tipo": "modello",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Discorso sui modelli mentali elementari",
+   "titolo": "Il modello dei vantaggi combinatori cumulativi",
+   "testo": "Charlie Munger paragona la crescita di un grande affare o di una carriera straordinaria all'effetto di una reazione a catena, in cui diversi fattori positivi si combinano tra loro moltiplicandosi anziché semplicemente sommarsi. Un vantaggio competitivo iniziale si unisce a una reputazione impeccabile, a una struttura di costo rigida e a un capitale paziente, creando un fossato inattaccabile.\n\nNella gestione strategica degli investimenti, questo modello insegna a non cercare il singolo colpo di genio, ma a costruire un sistema in cui piccoli vantaggi in termini di fiscalità, governance, selezione degli asset e tempistica si potenziano reciprocamente nel corso dei decenni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T19:01:28.224699+00:00"
   }
  ],
  "shorts": [
