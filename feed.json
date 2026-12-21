@@ -8397,23 +8397,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0692,
-   "ch": -0.36
+   "v": 1.0689,
+   "ch": -0.39
   },
   {
    "n": "Oro $/oz",
-   "v": 3701.0,
-   "ch": 0.63
+   "v": 3690.8,
+   "ch": 0.35
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.0,
-   "ch": -2.24
+   "v": 88.33,
+   "ch": -1.88
   },
   {
    "n": "Bitcoin $",
-   "v": 45820.24,
-   "ch": -2.61
+   "v": 45874.2,
+   "ch": -2.49
   },
   {
    "n": "T-Note 10a",
@@ -8421,16 +8421,17 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-21T01:01:28.693189+00:00",
+ "updated": "2026-12-21T02:01:19.550906+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 989 (char 988))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 989 (char 988))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 989 (char 988))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 989 (char 988))",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -10024,200 +10025,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s842e7daa1bbea207",
-   "tipo": "schema",
-   "libro": "L'arte della guerra",
-   "autore": "Sun Tzu",
-   "tema": "potere",
-   "rif": "Capitolo 1",
-   "titolo": "Le cinque virtù fondamentali del leader strategico",
-   "testo": "Sun Tzu delinea le caratteristiche psicologiche imprescindibili che un comandante deve coltivare per guidare le truppe senza soccombere alla pressione delle circostanze avverse.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Saggezza per comprendere la realtà profonda delle situazi",
-     "d": ""
-    },
-    {
-     "t": "2. Credibilità e sincerità assoluta nei rapporti con i propr",
-     "d": ""
-    },
-    {
-     "t": "3. Benevolenza genuina verso il gruppo, intesa come cura aut",
-     "d": ""
-    },
-    {
-     "t": "4. Coraggio indomito per affrontare le decisioni difficili n",
-     "d": ""
-    },
-    {
-     "t": "5. Disciplina ferrea e rigore metodologico nell'applicazione",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-14T07:01:19.103802+00:00"
-  },
-  {
-   "id": "sa95772f739345f2e",
-   "tipo": "idea",
-   "libro": "High Output Management",
-   "autore": "Andrew Grove",
-   "tema": "leadership",
-   "rif": "Capitolo 2 Visualizza l'intero processo ",
-   "titolo": "Il protocollo del passo limitante per governare i flussi",
-   "testo": "Nella produzione industriale come nel lavoro direzionale, il ritmo dell'intero sistema è dettato dalla fase più lenta, costosa o rigida. Questo framework permette di strutturare qualsiasi progetto complesso attorno al suo vero fattore vincolante.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T08:01:17.619699+00:00"
-  },
-  {
-   "id": "sf31b0f6bac92deee",
-   "tipo": "schema",
-   "libro": "$100M Offers",
-   "autore": "Alex Hormozi",
-   "tema": "marketing",
-   "rif": "Capitolo 7",
-   "titolo": "Il ciclo di iterazione per trasformare i problemi in soluzioni",
-   "testo": "Nel costruire un'offerta fuori mercato, Alex Hormozi propone di non limitarsi a vendere una prestazione, ma di mappare minuziosamente ogni singolo ostacolo psicologico, logistico o finanziario del cliente prima di convertirlo in un elemento dell'offerta.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Censimento dei colli di bottiglia individuali e operativi pe",
-     "d": ""
-    },
-    {
-     "t": "Ogni singola frizione individuata viene ribaltata in forma p",
-     "d": ""
-    },
-    {
-     "t": "Per ogni soluzione individuata si formulano molteplici canal",
-     "d": ""
-    },
-    {
-     "t": "Vengono selezionati solo i veicoli a più alto valore percepi",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-14T09:01:26.201646+00:00"
-  },
-  {
-   "id": "sbf641d3177760f3f",
-   "tipo": "bias",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 4",
-   "titolo": "La trappola del tacchino induttivista",
-   "testo": "La fallacia dell'induzione ingenua consiste nel dedurre regole universali o garanzie di stabilità esclusivamente dall'osservazione del passato recente. Taleb riprende l'apologo del tacchino accudito con benevolenza per mille giorni: ogni giorno aggiuntivo di cibo e protezione sembra confermare statisticamente la generosità del proprietario, ma è precisamente il millunesimo giorno, alla vigilia del Ringraziamento, che l'illusione di sicurezza crolla irrevocabilmente.\n\nNelle decisioni di allocazione patrimoniale o nella gestione di family office, questo errore si traduce nell'affidarsi a serie storiche pluriennali prive di shock estremi, scambiando l'assenza di volatilità per assenza di rischio. Per proteggersi è doveroso azzerare la fiducia nelle distribuzioni gaussiane quando si opera in domini complessi e misurare la robustezza di una struttura non da quanto ha guadagnato nei periodi di calma, ma da come sopravvive a eventi mai registrati.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T09:01:26.201646+00:00"
-  },
-  {
-   "id": "s4d31d8b86c558e0b",
-   "tipo": "modello",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 19",
-   "titolo": "Il filtro della via negativa",
-   "testo": "Il modello della via negativa poggia sulla consapevolezza che la conoscenza di ciò che è sbagliato, dannoso o fragile è infinitamente più robusta e rigorosa della conoscenza di ciò che funziona. Nell'epistemologia di Taleb, sottrarre elementi fragili a un sistema produce un incremento di resilienza molto maggiore rispetto all'aggiunta di sofisticazioni o strategie predittive.\n\nNel contesto patrimoniale, questo modello impone di costruire le difese eliminando sistematicamente il rischio di rovina: azzerare la leva finanziaria occulta, rimuovere partner la cui reputazione presenti opacità contrattuali e liquidare asset non trasparenti. Invece di domandarsi quale investimento genererà il prossimo rendimento straordinario, l'investitore saggio si chiede quale vulnerabilità possa azzerare la continuità del capitale ed elimina preventivamente quella componente.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T09:01:26.201646+00:00"
-  },
-  {
-   "id": "s677e48f5cc89a6e3",
-   "tipo": "idea",
-   "libro": "Il piccolo libro dell'investimento",
-   "autore": "John C. Bogle",
-   "tema": "investimenti",
-   "rif": "Capitolo 2",
-   "titolo": "Il paradosso della somma sottrattiva nei mercati",
-   "testo": "John Bogle dimostra che, mentre l'economia aggregata e il sistema imprenditoriale operano a somma positiva grazie alla crescita degli utili e al reinvestimento del capitale, l'attività dei mercati finanziari intermediati si trasforma inevitabilmente in un gioco a somma negativa per gli investitori. L'intero rendimento lordo generato dalle imprese viene sistematicamente eroso da commissioni di consulenza, spese di trading, imposte e costi di intermediazione.\n\nSe il mercato azionario nel suo complesso produce un rendimento dell'otto percento, la collettività degli investitori incasserà esattamente quella cifra meno la somma complessiva delle parcelle pagate al settore finanziario. Più gli operatori cercano di sovraperformare attraverso compravendite frequenti, gestioni discrezionali e strutture complesse, maggiore è la percentuale di ricchezza che viene confiscata dagli intermediari a danno del titolare del patrimonio.\n\nLa salvaguardia del capitale passa pertanto da una radicale pulizia dei livelli di costo: sostituire veicoli attivi con strumenti indicizzati a replica passiva e bassissimo turnover non è una scelta di mediocrità, bensì la sola certezza aritmetica di trattenere la quasi totalità della ricchezza prodotta dall'economia reale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T09:01:26.201646+00:00"
-  },
-  {
-   "id": "sbd0f0322c60df342",
-   "tipo": "domanda",
-   "libro": "Il piccolo libro dell'investimento",
-   "autore": "John C. Bogle",
-   "tema": "investimenti",
-   "rif": "Capitolo 5",
-   "titolo": "Stai arricchendo il tuo patrimonio o il sistema dei tuoi intermediari?",
-   "testo": "Bogle ha dimostrato con rigore matematico che l'impatto cumulato dei costi di transazione e delle commissioni di gestione attiva drena spesso oltre la metà del valore reale creato da un portafoglio su un orizzonte di vent'anni. Prima di autorizzare complesse architetture di consulenza o rotazioni di portafoglio, verifica quanti punti base di rendimento netto stai cedendo a vuoto.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T09:01:26.201646+00:00"
-  },
-  {
-   "id": "s9d491d0f5add7de8",
-   "tipo": "idea",
-   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
-   "autore": "Warren Buffett",
-   "tema": "investimenti",
-   "rif": "Lettera del 2011",
-   "titolo": "La cannibalizzazione virtuosa attraverso i buyback",
-   "testo": "Nelle sue lettere, Warren Buffett chiarisce la rigorosa condizione finanziaria che rende un programma di riacquisto di azioni proprie realmente profittevole per gli azionisti: il prezzo di riacquisto sul mercato deve essere nettamente inferiore al valore intrinseco stimato dell'impresa. Se questa premessa viene rispettata, ogni euro speso per ritirare quote aumenta matematicamente il valore pro quota degli azionisti rimanenti, senza che questi debbano sborsare un solo centesimo o pagare tasse sul dividendo.\n\nAl contrario, effettuare buyback a multipli insostenibili o durante picchi ciclici del mercato – spesso guidati dall'intento miope del management di sostenere il valore delle stock option – distrugge valore in modo silente ma irreparabile. Il capitale aziendale deve essere allocato ai riacquisti solo quando rappresenta l'investimento più redditizio tra tutte le alternative disponibili al lordo del rischio.\n\nPer un family office o un consiglio di amministrazione, questo principio guida l'analisi delle partecipate: monitorare se i riacquisti di quote annunciati dai vertici rispondano a un'allocazione disciplinata del capitale sottovalutato oppure siano meri esercizi di finanza cosmetica pagati a danno della riserva liquida societaria.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T09:01:26.201646+00:00"
-  },
-  {
-   "id": "s2bd618f5258f0e55",
-   "tipo": "modello",
-   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
-   "autore": "Warren Buffett",
-   "tema": "investimenti",
-   "rif": "Lettera del 1986",
-   "titolo": "Il modello degli utili del proprietario rispetto all'utile netto",
-   "testo": "Il bilancio civilistico spesso deforma la reale capacità di cassa di un'azienda attraverso ammortamenti contabili convenzionali e variazioni temporanee di magazzino. Buffett introduce perciò il concetto di 'Owner Earnings', calcolato sommando all'utile netto gli ammortamenti e le altre partite non monetarie, ma sottraendo l'ammontare medio annuo di spese in conto capitale necessarie per mantenere la posizione competitiva e i volumi dell'attività.\n\nApplicare questo filtro significa non farsi abbagliare da società che mostrano profitti contabili in crescita ma richiedono massicce e continue iniezioni di capitale solo per non soccombere alla concorrenza tecnologica o produttiva. L'allocatore accorto investe unicamente su attività in cui la gran parte dei profitti può essere estratta liberamente ogni anno senza compromettere le operazioni correnti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T09:01:26.201646+00:00"
-  },
-  {
-   "id": "sc4c7cb120852bf4a",
-   "tipo": "idea",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Terza notte",
-   "titolo": "La distinzione tra giudizio di valore e relazione paritaria",
-   "testo": "Nel modello psicologico di derivazione adleriana, l'abitudine di elargire lodi e approvazione a collaboratori o figli nasconde un atteggiamento di superiorità gerarchica inconscia: l'elogio è l'atto con cui un soggetto in posizione di potere valuta chi si trova in una posizione subordinata. Tale dinamica crea dipendenza psicologica, alimentando il bisogno ossessivo di convalida esterna e soffocando la spinta all'autonomia decisionale.\n\nL'alternativa concreta non risiede nel biasimo o nell'indifferenza, bensì nell'instaurazione di relazioni orizzontali fondate sulla gratitudine e sul riconoscimento del contributo offerto. Invece di esprimere una sentenza con formule giudicanti come 'sei stato bravissimo', si manifesta l'impatto oggettivo dell'operato mediante espressioni di autentico ringraziamento come 'il tuo lavoro è stato determinante per chiudere questo passaggio'.\n\nNelle dinamiche di governance o di successione patrimoniale, sostituire l'approvazione paternalistica con la cooperazione tra pari responsabilizza la generazione subentrante. I giovani leader cessano di agire per compiacere i patriarchi o per timore del biasimo, concentrandosi unicamente sull'utilità oggettiva delle proprie scelte per il bene dell'impresa comune.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T09:01:26.201646+00:00"
-  },
-  {
-   "id": "sd881b17b30d7716e",
-   "tipo": "bias",
-   "libro": "Nudge",
-   "autore": "Richard Thaler e Cass Sunstein",
-   "tema": "psicologia",
-   "rif": "Capitolo 4",
-   "titolo": "Il bias dello spazio mentale limitato e la funzione d'uso",
-   "testo": "Richard Thaler e Cass Sunstein evidenziano come l'attenzione umana sia una risorsa scarsa e finita. Di fronte a cataloghi sterminati di opzioni, contratti complessi o portafogli d'investimento eccessivamente frammentati, il cervello adotta scorciatoie mentali che portano a decisioni superficiali o alla paralisi. Nel contesto della gestione patrimoniale, i clienti e i comitati d'investimento tendono a focalizzarsi solo sulle prime tre o quattro alternative presentate, ignorando le altre anche quando sono oggettivamente superiori.\n\nPer aggirare questo limite cognitivo, la strategia corretta non consiste nell'offrire più dati, ma nel ridurre la complessità attraverso un'architettura delle informazioni selettiva. Nella strutturazione di un'offerta per grandi patrimoni, bisogna presentare i veicoli di investimento isolando le opzioni chiave e aggregando i dettagli accessori in appendici consultabili solo su richiesta esplicita, preservando così lo spazio mentale decisionale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T10:01:20.015209+00:00"
-  },
-  {
-   "id": "sc3237fc88f802796",
-   "tipo": "idea",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 3",
-   "titolo": "La menzogna della concorrenza distruttiva nei mercati saturi",
-   "testo": "Peter Thiel sostiene che la competizione economica estrema sia una forza ideologica distruttiva anziché un motore di progresso. Le aziende intrappolate in mercati altamente competitivi lottano quotidianamente per la sopravvivenza marginale, azzerando i profitti e subordinando ogni visione a lungo termine alla mera contingenza operativa. Al contrario, le vere imprese di successo puntano deliberatamente al monopolio verticale, creando valore talmente unico e difendibile da rendere la concorrenza irrilevante.\n\nQuesta prospettiva ribalta l'approccio tradizionale al private equity e alla creazione di startup. Invece di cercare settori affollati dove primeggiare per efficienza operativa, l'imprenditore o l'investitore deve concentrarsi sulla conquista di una nicchia di mercato ristretta ma dominante, per poi espandersi sistematicamente. La redditività a lungo termine nasce dalla differenziazione radicale e non dall'imitazione ottimizzata dei concorrenti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-14T10:01:20.015209+00:00"
-  },
   {
    "id": "sb0f08744a111eeb6",
    "tipo": "modello",
@@ -25840,6 +25647,192 @@
     }
    ],
    "time": "2026-12-21T01:01:28.693189+00:00"
+  },
+  {
+   "id": "s02d2cea8facbe346",
+   "tipo": "idea",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 3",
+   "titolo": "La trasformazione dell'erede in amministratore",
+   "testo": "James E. Hughes Jr. spiega che tramandare ricchezza senza un percorso strutturato di crescita trasforma i discendenti in consumatori passivi anziché in custodi responsabili del patrimonio familiare. Il denaro ereditato senza uno scopo educativo diventa un fardello paralizzante che distrugge sia il capitale umano che quello finanziario nel giro di pochissime generazioni.\n\nNella gestione di un family office, questo principio si traduce nella creazione di percorsi formativi obbligatori per i giovani eredi prima di concedere loro accesso al controllo dei beni. Coinvolgere la nuova generazione in progetti filantropici condivisi o in comitati d'investimento simulati permette di sviluppare quella competenza e quella gratitudine necessarie per proteggere il patrimonio di famiglia nel lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "s5c954f33ac3c5662",
+   "tipo": "schema",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 12",
+   "titolo": "La strategia di accerchiamento psicologico",
+   "testo": "Robert Greene analizza come logorare un concorrente forte non attraverso lo scontro frontale, ma stringendo progressivamente il suo spazio di manovra e isolandolo dai suoi alleati chiave nel mercato.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Mappatura minuziosa delle alleanze commerciali e dei part",
+     "d": ""
+    },
+    {
+     "t": "2. Offerta di condizioni vantaggiose ai partner periferici p",
+     "d": ""
+    },
+    {
+     "t": "3. Occupazione sistematica dei segmenti di nicchia adiacenti",
+     "d": ""
+    },
+    {
+     "t": "4. Pressione costante e invisibile fino al collasso della ca",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "se5e18fd154f354f8",
+   "tipo": "bias",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Lezioni sulla psicologia dell'errore uma",
+   "titolo": "La distorsione da disponibilità mentale",
+   "testo": "Charlie Munger ammonisce contro la tendenza del cervello a sovrastimare il valore delle informazioni più facilmente accessibili o recenti nella memoria, ignorando dati statistici più ampi ma meno evidenti. Questo errore cognitivo porta a decisioni di investimento avventate basate su notizie di mercato eclatanti anziché su un'analisi fondamentale rigorosa e di lungo periodo.\n\nPer difendersi da questo bias, occorre imporre una fase di pausa e ricerca attiva di dati storici contrari prima di approvare qualsiasi operazione patrimoniale importante. L'uso di checklist strutturate costringe il professionista a valutare anche i fattori invisibili che non fanno notizia ma che determinano la reale solidità di un asset.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "s4405283b9977d7e6",
+   "tipo": "modello",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Abitudine 7",
+   "titolo": "Il modello di equilibrio P/CP nel patrimonio",
+   "testo": "Stephen Covey spiega che la vera efficacia richiede un bilanciamento costante tra la produzione di risultati immediati (P) e la cura della capacità produttiva (CP). Se si spremono le risorse senza investire nel loro mantenimento, il sistema collassa inesorabilmente.\n\nNell'amministrazione di grandi patrimoni familiari, questo modello si applica evitando di estrarre valore a breve termine da un'azienda di famiglia a discapito dell'innovazione e del capitale umano. Proteggere la capacità produttiva significa investire continuamente nella governance, nella formazione degli eredi e nella manutenzione delle relazioni strategiche.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "s7316a946eb869894",
+   "tipo": "domanda",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Introduzione",
+   "titolo": "Stai dando la colpa al mercato o al tuo piano?",
+   "testo": "Quando un investimento fallisce o una trattativa cruciale salta, qual è il tuo primo pensiero? Jocko Willink ricorda che finché cerchi fattori esterni da colpire, non hai il controllo. La leadership richiede di assumersi la totale responsabilità del risultato, anche quando le variabili macroeconomiche sono palesemente sfavorevoli.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "s9671c20d3098d59d",
+   "tipo": "schema",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "Le tre fasi della trasformazione del capitale",
+   "testo": "James E. Hughes Jr. delinea il percorso evolutivo che una famiglia benestante deve compiere per evitare la dispersione della ricchezza attraverso le generazioni tramite un modello di transizione strutturato.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Accumulazione iniziale del capitale finanziario da parte ",
+     "d": ""
+    },
+    {
+     "t": "2. Conversione del capitale finanziario in capitale intellet",
+     "d": ""
+    },
+    {
+     "t": "3. Consolidamento del capitale umano e sociale attraverso la",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "sbfbc117819a8c35b",
+   "tipo": "idea",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Discorso sulla conoscenza pratica elemen",
+   "titolo": "La forza dirompente della combinatoria",
+   "testo": "Charlie Munger sostiene che la vera genialità decisionale non nasce dalla conoscenza specialistica di un solo settore, ma dalla combinazione sinergica di modelli mentali provenienti da discipline diverse, come la psicologia, l'economia, la fisica e la biologia. Quando più fattori positivi o negativi agiscono contemporaneamente nella stessa direzione, il risultato non è una semplice somma algebrica, ma un effetto esponenziale travolgente.\n\nNel lavoro di un family office, affidarsi a un unico punto di vista finanziario è un errore strategico grave. Integrare competenze legali, fiscali, psicologiche e di dinamica familiare permette di cogliere rischi nascosti e opportunità straordinarie che sfuggono completamente a chi analizza i problemi con una lente disciplinare unidirezionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "s752f8e7a21d6c5fc",
+   "tipo": "bias",
+   "libro": "L'arte di pensare chiaramente",
+   "autore": "Rolf Dobelli",
+   "tema": "decisioni",
+   "rif": "Capitolo 11",
+   "titolo": "Il bias della disponibilità e le stime di rischio",
+   "testo": "Il bias della disponibilità ci porta a valutare la probabilità di un evento in base alla facilità con cui ci viene in mente un esempio specifico. Rolf Dobelli spiega che immagini drammatiche, recenti o fortemente emotive occupano la nostra memoria a lungo termine con più forza rispetto ai dati statistici freddi e oggettivi. Di conseguenza, un investitore spaventato da un crollo borsistico recente tenderà a sovrastimare la probabilità di una nuova crisi imminente, liquidando il portafoglio in perdita.\n\nPer difendersi da questa distorsione cognitiva nei comitati d'investimento o nella gestione del patrimonio familiare, bisogna evitare di affidarsi alle impressioni del momento. È necessario imporre un processo basato su dati storici aggregati, statistiche di lungo periodo e pareri di soggetti non esposti all'emotività del momento, separando nettamente la vividezza di un ricordo dalla sua reale frequenza matematica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "s334b6d6581e9a217",
+   "tipo": "modello",
+   "libro": "Il cigno nero",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 14",
+   "titolo": "Il filtro della via negativa per la protezione",
+   "testo": "Nassim Nicholas Taleb sostiene che sia molto più facile e sicuro definire ciò che è errato o fragile piuttosto che prevedere con precisione ciò che accadrà nel futuro. La via negativa consiste nel concentrare gli sforzi sulla rimozione sistematica delle vulnerabilità e dei rischi di rovina anziché sulla ricerca spasmodica di rendimenti futuri incerti.\n\nApplicare questo modello a un family office significa eliminare preventivamente l'eccesso di leva finanziaria, disinvestire da asset illiquidi opachi e ridurre l'esposizione verso controparti fragili. Proteggere il patrimonio dalle perdite catastrofiche attraverso la sottrazione dei rischi superflui è la strategia più efficace per garantire la sopravvivenza e la prosperità generazionale a lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "sc9f53bc6969373cd",
+   "tipo": "idea",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Capitolo 3",
+   "titolo": "Il principio dell'interesse esclusivo dell'interlocutore",
+   "testo": "Dale Carnegie spiega che l'unico modo al mondo per influenzare il prossimo consiste nel parlare di ciò che l'altro desidera e nel mostrargli come ottenerlo. Gli esseri umani sono naturalmente motivati dai propri bisogni, dalle proprie ambizioni e dai propri problemi quotidiani. Insistere sulle nostre ragioni o sui nostri vantaggi in una trattativa complessa produce solo resistenza e chiusura difensiva da parte dell'altra parte.\n\nDurante una complessa negoziazione per il passaggio generazionale di un'azienda di famiglia o nella strutturazione di un accordo di investimento tra soci, il professionista deve spostare totalmente il focus sulle priorità e sulle preoccupazioni della controparte. Comprendere profondamente cosa spinge l'altro a decidere permette di costruire una soluzione in cui l'interlocutore vede realizzati i propri interessi primari.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "s0aad5dd04e0c9e36",
+   "tipo": "domanda",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 7",
+   "titolo": "Quale feedback critico stai evitando per proteggere il tuo ego?",
+   "testo": "Carol Dweck mostra come chi ha una mentalità fissa consideri le critiche non come informazioni utili per migliorare, ma come attacchi diretti al proprio valore personale. Di conseguenza, si tende a circondarsi di persone accondiscendenti e a evitare ogni giudizio severo.\n\nQuale parere scomodo o quale analisi indipendente sui tuoi investimenti o sulle tue decisioni strategiche stai ignorando per non ferire la tua autostima?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
+  },
+  {
+   "id": "sbda0366960c77a93",
+   "tipo": "bias",
+   "libro": "L'arte di pensare chiaramente",
+   "autore": "Rolf Dobelli",
+   "tema": "decisioni",
+   "rif": "Capitolo 6",
+   "titolo": "La fallacia dei costi irrecuperabili nei progetti",
+   "testo": "La fallacia dei costi irrecuperabili spinge le persone a continuare a investire tempo, denaro o risorse in un progetto fallimentare semplicemente perché in passato si è già speso molto. Rolf Dobelli sottolinea che i costi passati sono irrecuperabili e non dovrebbero mai influenzare le decisioni razionali sul futuro, le quali devono basarsi unicamente sui costi e sui benefici attuali.\n\nNei contesti di investimento o di gestione d'impresa, questo errore porta a mantenere posizioni in perdita o a finanziare divisioni aziendali decotte solo per giustificare le scelte fatte in precedenza. Un professionista rigoroso riconosce il momento di azzerare i costi passati, accettare la perdita e riallocare le risorse dove il rendimento futuro è realmente conveniente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T02:01:19.550906+00:00"
   }
  ],
  "shorts": [
