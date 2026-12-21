@@ -8382,23 +8382,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0683,
-   "ch": -0.44
+   "v": 1.0686,
+   "ch": -0.42
   },
   {
    "n": "Oro $/oz",
-   "v": 3683.1,
-   "ch": -1.38
+   "v": 3675.2,
+   "ch": -0.07
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.38,
-   "ch": -1.43
+   "v": 88.0,
+   "ch": -2.24
   },
   {
    "n": "Bitcoin $",
-   "v": 45603.89,
-   "ch": -3.07
+   "v": 45649.22,
+   "ch": -2.97
   },
   {
    "n": "T-Note 10a",
@@ -8406,18 +8406,18 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-21T05:01:19.149697+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-21T06:01:26.319297+00:00",
+ "fonti_attive": 83,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1227))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1227))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1227))",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -8430,6 +8430,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c08103fbab049fed0",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "The Bull (Riccardo Spada)",
+   "lingua": "it",
+   "url": "https://www.youtube.com/watch?v=md8GNIB1MIw",
+   "vid": "md8GNIB1MIw",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/md8GNIB1MIw/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-21T05:30:30+00:00",
+   "titolo": "Cosa c'è davvero dentro il tuo ETF con Matteo Andreetto di State Street",
+   "orig": "Cosa c'è davvero dentro il tuo ETF: con Matteo Andreetto di State Street",
+   "idea": "Il video svela i meccanismi interni degli ETF, spiegandone la nascita, il funzionamento, i vantaggi e i rischi.",
+   "sunto": "Il video, condotto da Riccardo Spada con ospite Matteo Andreetto (ex CEO di Stocks e ora in State Street), ripercorre la storia e l'evoluzione degli ETF, a partire dalla nascita del primo ETF statunitense nel gennaio 1993. Spada e Andreetto spiegano come l'idea iniziale, nata nei magazzini dove le ricevute di deposito passavano di mano in mano mentre la merce restava sullo scaffale, sia stata applicata alle azioni per creare un paniere acquistabile con un solo click. Viene analizzato il ruolo cruciale di State Street nella creazione e gestione di indici storici come lo S&P 500 e l'Euro Stoxx 50.\n\nIl nucleo centrale del colloquio si concentra sui meccanismi di mercato che regolano gli ETF. Andreetto spiega la differenza tra il trading sul mercato secondario e i processi di creazione e distruzione delle quote gestiti dai market maker e dagli authorized participant. Vengono descritti i due sistemi di compensazione (bid-ask spread e premio/sconto rispetto al Net Asset Value) che garantiscono liquidità continua e allineamento dei prezzi anche in condizioni di mercato avverse, come testato durante la crisi del 2020.\n\nLa discussione si sposta poi sugli ETF sull'oro e sulle differenze strutturali rispetto a quelli azionari. Andreetto e Spada esaminano il funzionamento dei contratti di oro fisico, le ricevute di deposito e i rischi di controparte associati agli ETF sintetici rispetto a quelli fisici, evidenziando le specificità della regolamentazione europea UCITS rispetto a quella americana.\n\nVengono affrontati i temi della diversificazione e dei criteri di selezione degli indici. Si discute di come i gestori definiscano le regole di inclusione e ponderazione, confrontando i panieri capitalizzati (market-cap weighted) con quelli equi-pesati (equal-weighted) e l'impatto dei grandi flussi di capitale su singoli titoli azionari come Nvidia o colossi tecnologici.\n\nIn chiusura, vengono forniti consigli pratici per gli investitori. Spada e Andreetto raccomandano di definire chiaramente i propri obiettivi di investimento prima di costruire un portafoglio diversificato con gli ETF, evitando decisioni impulsive guidate dalle notizie quotidiane e mantenendo una prospettiva di lungo termine.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c6f27d45178f4e762",
    "cat": "crescita",
@@ -9262,12 +9282,12 @@
    "thumb": "https://substackcdn.com/feed/podcast/10845/post/227884920/64a2ca03397ca76ca87bd45e67f9800f.jpg",
    "durata": "77 min",
    "time": "2026-12-13T13:31:59+00:00",
-   "titolo": "Cosa non cambia con l'IA nella gestione dei prodotti digitali | Jeff Patton",
+   "titolo": "Conversazione con Jeff Patton: cosa non sta cambiando con l'intelligenza artificiale",
    "orig": "A grounding conversation on what AI is not changing | Jeff Patton",
-   "idea": "I fondamentali del product management restano invariati e l'IA rischia solo di accelerare errori strategici.",
-   "sunto": "Jeff Patton, esperto di product management con oltre vent'anni di esperienza, analizza con Lenny Rachitsky ciò che l'intelligenza artificiale non sta cambiando nel mondo dello sviluppo prodotto. Sostiene che l'IA spesso permetta ai team di compiere errori stupidi con maggiore velocità, senza sostituire i fondamentali strategici e metodologici. Durante l'episodio vengono esaminati concetti chiave come la differenza critica tra output, outcome e impatto aziendale, i limiti di molte applicazioni basate sull'IA definite 'dancing bearware', e i motivi per cui la cultura di prodotto in molte organizzazioni rimane deficitaria.\n\nVengono inoltre ripercorse le origini dell'Agile e del paper sul waterfall, offrendo spunti pratici per ridefinire le storie utente e migliorare l'efficacia dei team tecnologici in aziende di ogni settore.",
+   "idea": "I fondamentali del product management restano immutati e l'AI spesso amplifica solo gli errori dei team.",
+   "sunto": "Jeff Patton, autore ed esperto di product management, discute con Lenny Rachitsky di cosa non cambia con l'avvento dell'intelligenza artificiale. L'intervista evidenzia come i team cadano spesso in una cultura di prodotto scadente focalizzata sull'output anziché sull'outcome e sull'impatto. Vengono analizzati i limiti di molti prodotti AI attuali, definiti 'dancing bearware', e si ribadisce che i principi cardine dello sviluppo e della gestione dei prodotti resistono al tempo e alle mode tecnologiche.",
    "fonte_sunto": "descrizione",
-   "livello": "intermedio"
+   "livello": "avanzato"
   },
   {
    "id": "c3f9d3338de8b8d69",
@@ -9968,120 +9988,9 @@
    "sunto": "L'episodio analizza i recenti allarmi lanciati dalle agenzie governative, inclusa la NSA, riguardo alle vulnerabilità dei sistemi di sicurezza informatica. Con l'evoluzione dell'intelligenza artificiale e del calcolo quantistico, la crittografia tradizionale rischia di diventare obsoleta, mettendo a rischio dati sensibili e sistemi finanziari. Intervistando il informatico Gorjan Alagic, vengono esaminati i meccanismi fondamentali della sicurezza digitale, le scoperte recenti che preoccupano gli esperti e le implicazioni per asset critici come le criptovalute. Un fronte comune di grandi aziende tecnologiche sostiene la transizione verso la crittografia post-quantistica.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
-  },
-  {
-   "id": "c1855406c6d350e6c",
-   "cat": "finanza",
-   "kind": "video",
-   "creator": "The Bull (Riccardo Spada)",
-   "lingua": "it",
-   "url": "https://www.youtube.com/watch?v=_vQMV6zwId4",
-   "vid": "_vQMV6zwId4",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/_vQMV6zwId4/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-07T05:30:16+00:00",
-   "titolo": "I soldi veri arrivano alla fine. Live con Ben Carlson",
-   "orig": "I soldi veri arrivano alla fine (se non scappi). Live con Ben Carlson",
-   "idea": "Per avere successo negli investimenti bisogna avere una mentalità a lungo termine, obiettivi chiari e regole per gestire le emozioni.",
-   "sunto": "Riccardo Spada intervista Ben Carlson, direttore di Institutional Asset Management presso Ritholtz Wealth Management, in un evento a Milano. Carlson presenta il suo libro \"Rischio e rendimento\" e spiega che investire deve essere visto come un processo e non come un gioco d'azzardo. Spesso si cerca di arricchirsi rapidamente come vincere alla lotteria, ma la finanza non è una soluzione immediata ai problemi della vita. Carlson cita la prima regola dell'interesse composto di Charlie Munger: \"La prima regola dell'interesse composto è di non interromperlo mai inutilmente\". L'interesse composto richiede tempo e pazienza, ma viviamo in un mondo in cui tutto è immediato grazie agli smartphone e nessuno ha più tempo di essere paziente. Quando si investe c'è molta tentazione di leggere i titoli dei giornali e seguire le notizie, ma Carlson nota che l'S&P 500 ha chiuso in rosso il 44% delle giornate dal 1950, eppure nessuno ha mai perso soldi investendo in azioni americane nel lungo termine.\n\nCarlson affronta il tema dell'avversione alle perdite, citando Daniel Kahneman, che ha dimostrato come le perdite facciano male il doppio rispetto a quanto i guadagni facciano stare bene. Carlson fa l'esempio di Andre Agassi che non riusciva a dimenticare le sconfitte anche dopo aver vinto. Spesso le persone commettono errori perché le emozioni sono coinvolte e le perdite in Borsa fanno più male. Sulle borse mondiali, Carlson mostra un grafico che evidenzia come il mercato azionario sia in rialzo nel 56% dei giorni di trading e in calo nel 44%, ma se si guarda a 10, 15 o 20 anni, il mercato azionario è raramente in calo.\n\nSi discute anche del concetto di bolla finanziaria, citando la bolla delle dot-com e il Giappone nel 1989. Carlson osserva che ogni bolla finanziaria nasce come una grande idea che va troppo oltre a causa delle emozioni umane e delle aspettative eccessive. L'intelligenza artificiale ha molte delle caratteristiche di una bolla, ma nessuno sa davvero quando siamo in una bolla. Per quanto riguarda l'inflazione, Carlson indica tre coperture: le azioni nel lungo termine, la casa (specialmente con un mutuo a tasso fisso) e il capitale umano.\n\nCarlson affronta il tema dell'Home Bias e del Reverse Home Bias, spiegando che ogni paese tende a investire molto nel proprio mercato azionario e nella propria valuta per sentirsi più sicuro, ma non c'è garanzia che gli Stati Uniti o l'Italia debbano essere i vincitori nel prossimo secolo. Carlson sottolinea l'importanza di diversificare per area geografica perché non sappiamo chi saranno i vincitori e i perdenti in futuro.",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
   }
  ],
  "scorri": [
-  {
-   "id": "sac28b58fc9bed212",
-   "tipo": "citazione",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 5",
-   "titolo": "Non le cose turbano gli uomini, ma i giudizi sulle cose",
-   "testo": "Questa celebre enunciazione di Epitteto costituisce il pilastro fondamentale della filosofia stoicaapplicata alla gestione degli affari e della vita. Significa che la volatilità dei mercati, una trattativa fallita o una crisi patrimoniale non hanno un valore intrinsecamente distruttivo; è il giudizio catastrofico che vi associamo a generare il panico.\n\nNel contesto della gestione patrimoniale odierna, questa massima insegna a separare rigorosamente i fatti oggettivi dalle opinioni emotive. Quando un investimento subisce una perdita temporanea, il professionista saggio non si fa travolgere dall'ansia, ma analizza la situazione con distacco clinico, concentrandosi esclusivamente sulle leve d'azione che rimangono sotto il proprio controllo.",
-   "citazione": "Non le cose turbano gli uomini, ma i giudizi che gli uomini formulano sulle cose.",
-   "passi": [],
-   "time": "2026-12-15T00:01:25.518908+00:00"
-  },
-  {
-   "id": "s2bf3412f58326153",
-   "tipo": "idea",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Parte Seconda",
-   "titolo": "Il framework di transizione dalla dipendenza all'interdipendenza",
-   "testo": "Stephen Covey delinea un percorso di maturità umana e professionale che si muove attraverso tre stadi progressivi. Questo framework serve a diagnosticare dove si bloccano i leader, i manager o gli eredi di un patrimonio familiare quando devono affrontare decisioni complesse e negoziazioni ad alto rischio.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T00:01:25.518908+00:00"
-  },
-  {
-   "id": "s1cd2c845bffabfbc",
-   "tipo": "modello",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 4",
-   "titolo": "Il modello di eliminazione e riduzione dei fattori di settore",
-   "testo": "Il modello richiede di sfidare le convenzioni di un intero settore industriale tracciando una matrice in cui si identificano i fattori dati per scontati dalla concorrenza. L'obiettivo è decidere quali elementi eliminare totalmente e quali ridurre drasticamente, abbassando al contempo la struttura dei costi per liberare risorse da investire su nuove dimensioni di valore.\n\nApplicato a un family office o a una società di consulenza patrimoniale, questo modello permette di smettere di rincorrere i concorrenti sui soliti servizi standardizzati. Invece di competere sui tassi di commissione o sulla gamma infinita di prodotti finanziari, il modello spinge a tagliare la burocrazia inutile e a creare un oceano blu focalizzato sull'educazione finanziaria avanzata della seconda generazione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T00:01:25.518908+00:00"
-  },
-  {
-   "id": "se1aad0f137694b6f",
-   "tipo": "idea",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo 18",
-   "titolo": "La necessità di saper entrare nel male quando richiesto",
-   "testo": "Machiavelli sostiene con estremo realismo politico che un gobernante ideale non può sopravvivere se si ostina a praticare esclusivamente la virtù astratta in un mondo dominato da attori spregiudicati. Poiché gli uomini non sono buoni e non mantengono la parola data, chi detiene il potere supremo o la gestione di un grande patrimonio deve possedere la flessibilità mentale per usare la severità e la forza quando la conservazione del sistema lo richiede.\n\nNella gestione moderna di grandi patrimoni familiari o nelle ristrutturazioni aziendali complesse, questo principio si traduce nella necessità di prendere decisioni impopolari ma vitali, come tagliare rami secchi, rimuovere manager inadeguati o fermare prestiti a familiari improduttivi. La debolezza mascherata da bontà conduce inevitabilmente alla dissoluzione del capitale accumulato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T00:01:25.518908+00:00"
-  },
-  {
-   "id": "s91ea9564cfa11f85",
-   "tipo": "domanda",
-   "libro": "Strangers in Paradise",
-   "autore": "James Grubman",
-   "tema": "patrimonio",
-   "rif": "Capitolo 6",
-   "titolo": "Quale ruolo di mediatore culturale stai subendo in famiglia?",
-   "testo": "Molti professionisti arricchiti o primi eredi si trovano a fare da ponte invisibile tra il mondo rigoroso dei genitori fondatori e il contesto sofisticato dei mercati globali. Questa posizione di cerniera genera un logoramento psicologico sottile. Quali aspettative e tensioni del vecchio mondo stai assorbendo senza averne la reale responsabilità?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T00:01:25.518908+00:00"
-  },
-  {
-   "id": "s170940574e642faf",
-   "tipo": "idea",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 1",
-   "titolo": "Il principio fondamentale del controllo e del non controllo",
-   "testo": "Epitteto divide nettamente la realtà in due categorie: ciò che dipende da noi (opinioni, desideri, avversioni, decisioni) e ciò che non dipende da noi (corpo, ricchezza, reputazione, cariche pubbliche). La sofferenza nasce unicamente dal tentativo di controllare ciò che per sua natura è instabile e soggetto al caso, mentre la vera libertà deriva dall'investire ogni energia esclusivamente sul proprio mondo interiore e sulle proprie scelte.\n\nNel settore degli investimenti e della gestione patrimoniale, questo principio stoico è l'antidoto definitivo al panico finanziario. Non possiamo controllare l'andamento dei mercati azionari, le decisioni geopolitiche o le tasse future; possiamo tuttavia controllare rigorosamente la nostra asset allocation strategica, la diversificazione del rischio e la disciplina con cui eseguiamo il nostro piano patrimoniale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T00:01:25.518908+00:00"
-  },
-  {
-   "id": "sb99f20b66f29ba0d",
-   "tipo": "modello",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 3",
-   "titolo": "La matrice della gestione del tempo nel Quadrante II",
-   "testo": "Il modello divide le attività umane in base a due assi: urgenza e importanza. Il Quadrante II raccoglie le attività importanti ma non urgenti, come la pianificazione strategica, la prevenzione dei conflitti familiari, la cura della salute e la formazione continua. È lo spazio in cui si genera il vero valore a lungo termine.\n\nNella vita di un professionista con grandi responsabilità patrimoniali, il pericolo costante è rimanere intrappolati nel Quadrante I (emergenze) o nel Quadrante III (interruzioni urgenti ma non importanti). Per applicare questo modello, bisogna blindare in agenda blocchi di tempo rigorosi dedicati esclusivamente alle attività del Quadrante II, rifiutando le distrazioni quotidiane.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-15T00:01:25.518908+00:00"
-  },
   {
    "id": "s1fe1c405458956d0",
    "tipo": "bias",
@@ -25781,9 +25690,109 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-21T05:01:19.149697+00:00"
+  },
+  {
+   "id": "s090b5cf2fad9bb7f",
+   "tipo": "citazione",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 25",
+   "titolo": "Massima 25: non mostrarti mai interamente prevedibile",
+   "testo": "Gracián ammonisce sul pericolo di lasciare che gli altri mappino completamente le nostre abitudini e i nostri comportamenti. Quando diventi perfettamente decifrabile, perdi ogni margine di manovra e potere contrattuale. Nella gestione patrimoniale e nelle trattative complesse, mantenere un grado misurato di imprevedibilità impedisce alle controparti di anticipare le tue mosse e di usarti come leva.",
+   "citazione": "Conserva sempre un margine di riserva con cui stupire gli altri, tenendo celati i tuoi veri impulsi.",
+   "passi": [],
+   "time": "2026-12-21T06:01:26.319297+00:00"
+  },
+  {
+   "id": "s1bf980b152d81a4a",
+   "tipo": "idea",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "La rinuncia all'illusione del controllo totale del tempo",
+   "testo": "Burkeman smonta l'idea che la gestione del tempo sia un problema di efficienza meccanica da risolvere con app e metodi di produttività spinti. Più cerchi di infilare cose nelle tue giornate, più aumenti l'ansia e la sensazione di inadeguatezza, perché il tempo a disposizione è strutturalmente limitato e finito.\n\nAccettare la propria finitezza significa smettere di pretendere di fare tutto e iniziare a fare scelte dolorose ma necessarie. Per un professionista significa dire di no a progetti marginali, clienti non allineati e investimenti di tempo a basso rendimento per proteggere l'attenzione sulle poche cose che contano davvero.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T06:01:26.319297+00:00"
+  },
+  {
+   "id": "s3c6187acef122a4f",
+   "tipo": "modello",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 3",
+   "titolo": "Il modello alchemico del valore percepito nei servizi",
+   "testo": "Sutherland spiega che la logica economica classica fallisce perché presume che le persone agiscano sempre in modo razionale. Il modello alchemico mostra che il valore di un servizio non risiede solo nella sua utilità funzionale, ma nel modo in cui viene incorniciato e percepito psicologicamente dal cliente.\n\nPer applicarlo nella consulenza patrimoniale o nei servizi di family office, devi smettere di competere solo sulle metriche oggettive o sui rendimenti numerici. Lavora sui segnali intangibili di affidabilità, sul design dell'esperienza e sulla riduzione dell'ansia del cliente attraverso rituali di comunicazione dedicati.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T06:01:26.319297+00:00"
+  },
+  {
+   "id": "sa031edb3958d5450",
+   "tipo": "bias",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 1",
+   "titolo": "Il bias del risultato nel giudicare le decisioni finanziarie",
+   "testo": "Il bias del risultato porta a valutare la bontà di una scelta strategica esclusivamente in base all'esito che ha prodotto. Se un investimento rischioso si rivela fortunato, tendiamo a etichettare il decisore come un genio, ignorando che il processo logico a monte era gravemente difettoso e ad alto rischio di rovina.\n\nQuesto errore distorce la crescita professionale impedendo di imparare dagli errori quando va bene e punendo il rigore quando la sfortuna colpisce. Per difenderti, devi valutare la qualità delle tue decisioni ex-ante, analizzando le informazioni disponibili al momento della scelta e isolando l'effetto della casualità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T06:01:26.319297+00:00"
+  },
+  {
+   "id": "s2fe6c23c3e31c798",
+   "tipo": "citazione",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 118",
+   "titolo": "Massima 118: non vivere di riflesso",
+   "testo": "Gracián mette in guardia contro la tentazione di basare la propria reputazione e le proprie scelte sulle opinioni o sulle mode altrui. Vivere di riflesso significa delegare la propria bussola interiore al giudizio della folla o dei concorrenti, perdendo autenticità e autorevolezza nei momenti critici.",
+   "citazione": "Fonda il tuo valore sulle tue qualità intrinseche e non sulla luce riflessa di chi ti precede.",
+   "passi": [],
+   "time": "2026-12-21T06:01:26.319297+00:00"
+  },
+  {
+   "id": "s4d39f8d382bd872e",
+   "tipo": "idea",
+   "libro": "Good to Great",
+   "autore": "Jim Collins",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "Il paradosso della tecnologia come amplificatore di volano",
+   "testo": "Collins scopre che le aziende eccellenti non usano mai la tecnologia come principale motore di innovazione o come scorciatoia per la svolta. La tecnologia, di per sé, non crea né distrugge la mediocrità; serve unicamente ad accelerare un volano che già gira grazie a una strategia solida e a una disciplina feroce.\n\nNel contesto degli investimenti e della gestione patrimoniale, questo significa che nessun software avanzato, algoritmo di trading o piattaforma digitale potrà mai salvare una strategia finanziaria priva di fondamento. Prima si definisce il metodo rigoroso, poi si scelgono gli strumenti tecnologici per amplificarlo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T06:01:26.319297+00:00"
+  },
+  {
+   "id": "sa4bd8475ab8bbcdd",
+   "tipo": "domanda",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "A quale futuro ideale stai sacrificando il tuo presente?",
+   "testo": "Questa domanda nasce dalla riflessione di Burkeman sulla sindrome della preparazione infinita, ovvero la tendenza a trattare il presente come un mero anticamera di un futuro in cui finalmente avremo tutto sotto controllo. Quali sacrifici attuali stiamo giustificando con la promessa di una quiete che non arriverà mai?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-21T06:01:26.319297+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yA3Z3db_3rFs",
+   "vid": "A3Z3db_3rFs",
+   "creator": "The Bull (Riccardo Spada)",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Cosa c'è davvero dentro il tuo ETF",
+   "time": "2026-12-21T05:31:25+00:00"
+  },
   {
    "id": "yUQaP_esV3qo",
    "vid": "UQaP_esV3qo",
@@ -27124,15 +27133,6 @@
    "lingua": "en",
    "title": "The team that gets better the fastest wins.",
    "time": "2026-12-09T00:24:30+00:00"
-  },
-  {
-   "id": "y6OaNijVeeE4",
-   "vid": "6OaNijVeeE4",
-   "creator": "TED",
-   "cat": "crescita",
-   "lingua": "en",
-   "title": "Can love really be unconditional? #TED",
-   "time": "2026-12-09T00:00:02+00:00"
   }
  ]
 }
