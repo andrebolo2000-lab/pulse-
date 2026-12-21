@@ -8352,59 +8352,59 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50345.52,
-   "ch": 1.15
+   "v": 50336.17,
+   "ch": 1.13
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6159.49,
-   "ch": 0.64
+   "v": 6160.26,
+   "ch": 0.65
   },
   {
    "n": "S&P 500",
-   "v": 7355.04,
-   "ch": 0.74
+   "v": 7324.66,
+   "ch": 0.32
   },
   {
    "n": "Nasdaq",
-   "v": 25016.56,
-   "ch": 0.52
+   "v": 24915.02,
+   "ch": 0.11
   },
   {
    "n": "EUR/USD",
-   "v": 1.0707,
-   "ch": -0.22
+   "v": 1.0697,
+   "ch": -0.31
   },
   {
    "n": "Oro $/oz",
-   "v": 3647.7,
-   "ch": -0.82
+   "v": 3644.9,
+   "ch": -0.9
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.22,
-   "ch": -2.0
+   "v": 88.19,
+   "ch": -2.03
   },
   {
    "n": "Bitcoin $",
-   "v": 45184.19,
-   "ch": -2.63
+   "v": 45133.77,
+   "ch": -2.74
   },
   {
    "n": "T-Note 10a",
-   "v": 5.02,
-   "ch": 0.82
+   "v": 5.01,
+   "ch": 0.68
   }
  ],
- "updated": "2026-12-21T16:01:40.637704+00:00",
- "fonti_attive": 84,
+ "updated": "2026-12-21T17:01:27.047130+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
@@ -25764,6 +25764,33 @@
  ],
  "shorts": [
   {
+   "id": "yG2A-eqQ9XjI",
+   "vid": "G2A-eqQ9XjI",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Fine del PNRR: l'Italia è pronta a camminare da SOLA?",
+   "time": "2026-12-21T17:00:01+00:00"
+  },
+  {
+   "id": "yXSe8C6V7dVk",
+   "vid": "XSe8C6V7dVk",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "How could I have known that at the time?",
+   "time": "2026-12-21T16:24:32+00:00"
+  },
+  {
+   "id": "yMfM_GQtFmDA",
+   "vid": "MfM_GQtFmDA",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "True Leaders Take Care of Others",
+   "time": "2026-12-21T16:02:14+00:00"
+  },
+  {
    "id": "yud0LX2t3Wug",
    "vid": "ud0LX2t3Wug",
    "creator": "Ali Abdaal",
@@ -27085,33 +27112,6 @@
    "lingua": "en",
    "title": "You can’t wish for both growth and comfort.",
    "time": "2026-12-10T08:26:34+00:00"
-  },
-  {
-   "id": "yfM6g2_ltkKk",
-   "vid": "fM6g2_ltkKk",
-   "creator": "The Bull (Riccardo Spada)",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "Perché non devi investire come Warren Buffett",
-   "time": "2026-12-10T05:31:26+00:00"
-  },
-  {
-   "id": "yvXUXeUyKHEo",
-   "vid": "vXUXeUyKHEo",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "It's the stack of skills that creates exceptional outcomes.",
-   "time": "2026-12-10T00:24:22+00:00"
-  },
-  {
-   "id": "yCv8kNDrTScc",
-   "vid": "Cv8kNDrTScc",
-   "creator": "Starting Finance",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "Perché i GIOVANI non vogliono gestire NEGOZI E RISTORANTI?",
-   "time": "2026-12-09T21:00:18+00:00"
   }
  ]
 }
