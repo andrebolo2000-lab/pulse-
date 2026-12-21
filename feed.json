@@ -8352,13 +8352,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50381.84,
-   "ch": 1.22
+   "v": 50360.92,
+   "ch": 1.18
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6174.02,
-   "ch": 0.87
+   "v": 6170.95,
+   "ch": 0.82
   },
   {
    "n": "S&P 500",
@@ -8372,43 +8372,43 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.071,
-   "ch": -0.19
+   "v": 1.0718,
+   "ch": -0.12
   },
   {
    "n": "Oro $/oz",
-   "v": 3651.4,
-   "ch": -0.72
+   "v": 3645.5,
+   "ch": -0.88
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.24,
-   "ch": -1.98
+   "v": 88.62,
+   "ch": -1.56
   },
   {
    "n": "Bitcoin $",
-   "v": 45063.41,
-   "ch": -2.89
+   "v": 45217.95,
+   "ch": -2.56
   },
   {
    "n": "T-Note 10a",
-   "v": 4.98,
-   "ch": 0.16
+   "v": 5.0,
+   "ch": 0.48
   }
  ],
- "updated": "2026-12-21T12:53:24.544285+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-21T14:01:27.542611+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 10 column 16 (char 433))",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8420,6 +8420,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "cde527cd8af42b5a9",
+   "cat": "psicologia",
+   "kind": "video",
+   "creator": "Huberman Lab",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=P6OZG0k3w_U",
+   "vid": "P6OZG0k3w_U",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/P6OZG0k3w_U/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-21T13:00:24+00:00",
+   "titolo": "Come i psichedelici cambiano il cervello con la neuroplasticità",
+   "orig": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+   "idea": "I farmaci psichedelici riaprono periodi critici di plasticità cerebrale, permettendo terapie più efficaci e durature.",
+   "sunto": "La dottoressa Gül Dölen spiega al professor Andrew Huberman che la tesi centrale sull'uso dei farmaci psichedelici è l'analogia con l'anestesia: proprio come quest'ultima ha rivoluzionato la chirurgia, i psichedelici trasformeranno la terapia clinica. La neuroplasticità, cioè la capacità del cervello di cambiare, può essere riattivata da molecole specifiche se associate a percorsi terapeutici mirati. La dottoressa Dölen discute come i neuro modulatori come dopamina e serotonina influenzino la motivazione e la neuroplasticità, sottolineando che in passato si è spesso sopravvalutata la dopamina a scapito della serotonina.\n\nNel laboratorio di ricerca, Dölen ha esplorato esperimenti di plasticità sociale nei topi e nei polpi, dimostrando che l'ossitocina e la serotonina regolano comportamenti complessi legati all'apprendimento sociale. Gli studi condotti con l' MDMA e la ketamina mostrano come questi composti agiscano riaprendo periodi critici di apprendimento, simili a quelli dell'infanzia, consentendo ai pazienti di superare traumi profondi e disturbi come il PTSD. La dottoressa evidenzia come l'effetto dei farmaci dipenda fortemente dal contesto (set and setting) e dalla terapia di supporto, evitando così interpretazioni semplicistiche puramente molecolari.\n\nNel corso del podcast, vengono citati dati scientifici e studi clinici, inclusi quelli sugli effetti dei farmaci psichedelici in pazienti con stroke e in modelli animali. La Dölen spiega che sostanze come l'ibogaina, la psilocibina e l'MDMA agiscono su diversi recettori cerebrali, influenzando la plasticità sinaptica e la rimodellazione della matrice extracellulare. Vengono presentati esempi pratici di studi clinici in corso, come il trial di fase 1 sull'uso della psilocibina per la riabilitazione post-stroke, che mostra miglioramenti motori significativi nei pazienti.\n\nLa discussione affronta anche i rischi associati all'uso non guidato dei psichedelici, ribadendo che queste sostanze non sono bacchette magiche ma strumenti potenti che richiedono un setting terapeutico rigoroso. Huberman e Dölen concordano sul fatto che l'integrazione tra neuroscienze, psicoterapia e tradizioni antiche sia fondamentale per comprendere e validare scientificamente l'efficacia di questi trattamenti, evitando derive commerciali o superficiali.\n\nIn conclusione, i due scienziati evidenziano che la ricerca sui psichedelici rappresenta una rivoluzione nella neuropsichiatria moderna. La capacità di riaprire finestre di plasticità offre nuove speranze per il trattamento di condizioni finora difficili da curare, come",
+   "fonte_sunto": "video",
+   "livello": "avanzato",
+   "video_try": 1
+  },
   {
    "id": "ce43d9486d8a7b229",
    "cat": "marketing",
@@ -9956,26 +9976,6 @@
    "orig": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
    "idea": "Le agenzie di sicurezza temono che i progressi dell'IA rendano vulnerabile la crittografia, spingendo a frenare la ricerca.",
    "sunto": "I modelli di IA attuali alternano prestazioni scarse a capacità sbalorditive. Questa imprevedibilità spinge la US National Security Agency (NSA) a temere che i sistemi di IA possano unire la crittografia che protegge internet. Su indicazione della NSA, Google, Anthropic e OpenAI hanno sospeso o limitato le ricerche sulla crittografia sensibile. Anthropic ha fermato i lavori a ottobre, mentre Google a novembre, adottando un approccio basato sul need-to-know.\n\nSecondo Axios, la preoccupazione principale non è che l'IA abbia già violato la crittografia, ma che possa farlo in futuro con risorse di calcolo sufficienti. Questo ha portato a rallentare la pubblicazione di modelli avanzati. Sam Altman di OpenAI e Dario Amodei di Anthropic discutono la necessità di un controllo umano e di limiti alla velocità di sviluppo dell'IA per evitare che i modelli superino le capacità umane senza garanzie di sicurezza.\n\nIl video analizza le metriche di progresso, come la 'perplexity' (il grado di sorpresa di un modello davanti al token successivo), utilizzata da OpenAI per valutare l'intelligenza dei modelli. Jacob Pachocki, Chief Scientist di OpenAI, ha pubblicato dati sulle prestazioni dei modelli da GPT-3.5 in poi, evidenziando come piccoli incrementi nella perplexity possano portare a scoperte inaspettate in matematica e altre discipline.\n\nTuttavia, Jared Kaplan di Anthropic evidenzia i limiti della perplexity e propone di combinare diversi indicatori, inclusi limiti sulla crescita computazionale e monitoraggi rigorosi della ricerca. La discussione si sposta sulla necessità di un equilibrio tra la corsa tecnologica globale, specialmente nei confronti della Cina, e la sicurezza strategica, sottolineando l'importanza di standard di sicurezza condivisi e supervisione esterna.",
-   "fonte_sunto": "video",
-   "livello": "avanzato",
-   "video_try": 1
-  },
-  {
-   "id": "c4fa88f0c72c19c3d",
-   "cat": "psicologia",
-   "kind": "video",
-   "creator": "Huberman Lab",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=2MVPbYbZ7ao",
-   "vid": "2MVPbYbZ7ao",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/2MVPbYbZ7ao/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-07T13:00:08+00:00",
-   "titolo": "Migliorare focus, apprendimento e creatività con la scienza",
-   "orig": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
-   "idea": "Il podcast esplora come funzionano attenzione, apprendimento, default mode network (DMN) e i metodi per gestirli efficacemente.",
-   "sunto": "Il professor Andrew Huberman ospita il dottor Vinod Menon, neuroscienziato cognitivo e professore a Stanford, per discutere dei meccanismi cerebrali legati all'attenzione, all'apprendimento e alla creatività. Menon spiega che circa il 70% del tempo da svegli gli esseri umani lo trascorrono pensando a se stessi in contesti sociali o relazionali, contrapponendo questo pensiero sociale a quello astratto. Vengono analizzati i circuiti cerebrali dell'attenzione, come la salience network che risponde a stimoli salienti interni ed esterni, e il Default Mode Network (DMN), attivo a riposo e fondamentale per la creatività, ma dannoso se iperattivo a causa di ruminazione negativa o depressione.\n\nDurante la conversazione, Huberman e Menon approfondiscono le sfide legate all'attenzione, come l'ADHD, e perché certi trattamenti farmacologici e comportamentali funzionano. Menon chiarisce che i circuiti cerebrali si attivano in risposta a stimoli personali rilevanti, distinguendo tra l'elaborazione di stimoli visivi e uditivi astratti rispetto a quelli socialmente o personalmente significativi. Si discute anche del ruolo delle notifiche e della tecnologia nel catturare l'attenzione e frammentare il focus, paragonando l'uso continuo dei social media a una distrazione costante che impedisce al cervello periodi di riflessione profonda.\n\nVengono esaminate le pratiche meditative e la capacità di regolare l'attenzione. Menon osserva che mentre alcune forme di meditazione orientate all'interno possono attivare il DMN, concentrarsi su stimoli esterni o sul flusso corporeo aiuta a modulare i circuiti dell'attenzione. Huberman e Menon discutono dell'importanza dell'idratazione e di strumenti come ROVR e device Jove per il benessere generale, collegando la salute fisica a quella cognitiva.\n\nVengono citate diverse ricerche e studi di neuroimmagine, inclusi lavori sull'inter-subject synchronization del linguaggio e studi di Stanford sulle reti neurali e sui deficit di attenzione. Menon sottolinea che l'essere umano ha una capacità limitata di elaborare informazioni in parallelo, per cui la gestione dell'attenzione richiede di passare da stati reattivi a stati riflessivi.\n\nIn conclusione, Huberman e Menon offrono spunti pratici su come migliorare il focus e l'apprendimento, evidenziando che l'attenzione è una competenza che si può coltivare attraverso la pratica costante e la riduzione delle distrazioni digitali. Huberman chiude ricordando ai listener l'importanza di iscriversi ai canali social del podcast e di supportare i sponsor come AG1 e Eight Sleep.",
    "fonte_sunto": "video",
    "livello": "avanzato",
    "video_try": 1
@@ -25764,6 +25764,15 @@
  ],
  "shorts": [
   {
+   "id": "yud0LX2t3Wug",
+   "vid": "ud0LX2t3Wug",
+   "creator": "Ali Abdaal",
+   "cat": "crescita",
+   "lingua": "en",
+   "title": "Link in description for 30 days free :)",
+   "time": "2026-12-21T13:00:35+00:00"
+  },
+  {
    "id": "yHba37_LHR4E",
    "vid": "Hba37_LHR4E",
    "creator": "Ali Abdaal",
@@ -27103,15 +27112,6 @@
    "lingua": "it",
    "title": "Perché i GIOVANI non vogliono gestire NEGOZI E RISTORANTI?",
    "time": "2026-12-09T21:00:18+00:00"
-  },
-  {
-   "id": "yOyC3KF8Q7AU",
-   "vid": "OyC3KF8Q7AU",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "State the facts and tell the truth.",
-   "time": "2026-12-09T16:24:41+00:00"
   }
  ]
 }
