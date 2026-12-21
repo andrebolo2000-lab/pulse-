@@ -8352,58 +8352,58 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50360.74,
-   "ch": 1.18
+   "v": 50345.52,
+   "ch": 1.15
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6160.89,
-   "ch": 0.66
+   "v": 6159.49,
+   "ch": 0.64
   },
   {
    "n": "S&P 500",
-   "v": 7327.96,
-   "ch": 0.36
+   "v": 7355.04,
+   "ch": 0.74
   },
   {
    "n": "Nasdaq",
-   "v": 24926.13,
-   "ch": 0.15
+   "v": 25016.56,
+   "ch": 0.52
   },
   {
    "n": "EUR/USD",
-   "v": 1.0714,
-   "ch": -0.16
+   "v": 1.0707,
+   "ch": -0.22
   },
   {
    "n": "Oro $/oz",
-   "v": 3642.6,
-   "ch": -0.96
+   "v": 3647.7,
+   "ch": -0.82
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.56,
-   "ch": -1.62
+   "v": 88.22,
+   "ch": -2.0
   },
   {
    "n": "Bitcoin $",
-   "v": 45094.47,
-   "ch": -2.83
+   "v": 45184.19,
+   "ch": -2.63
   },
   {
    "n": "T-Note 10a",
-   "v": 5.01,
-   "ch": 0.68
+   "v": 5.02,
+   "ch": 0.82
   }
  ],
- "updated": "2026-12-21T15:01:29.871065+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-21T16:01:40.637704+00:00",
+ "fonti_attive": 84,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
@@ -8420,6 +8420,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "cb78269e5d68357b6",
+   "cat": "marketing",
+   "kind": "video",
+   "creator": "The Futur (Chris Do)",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=Ymry9IDhxtY",
+   "vid": "Ymry9IDhxtY",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/Ymry9IDhxtY/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-21T15:38:59+00:00",
+   "titolo": "Perche le persone intelligenti falliscono nel personal branding",
+   "orig": "Why Smart People Fail at Personal Branding",
+   "idea": "Per avere successo nel personal branding bisogna trovare la propria voce autentica unendo verità e empatia.",
+   "sunto": "Chris Do spiega che molte persone cercano la perfezione nel piano, nei trend o nei contenuti, ma falliscono perché non sanno chi sono. Divide le persone in stupide (che agiscono senza piano ma ottengono risultati) e intelligenti (che analizzano troppo e soffrono di paralisi da analisi). Racconta la sua esperienza nel 2001, quando investì in un coach di nome Keir McLaren per sbloccare la sua azienda ferma a 2,2 milioni di dollari di fatturato e con un win ratio del 20% su progetti da oltre 200.000 dollari. McLaren gli insegnò a fare semplici domande ai clienti invece di indovinare le loro esigenze. La svolta arrivò applicando il concetto del \"potere di uno\": un solo master, una sola disciplina, un solo tipo di cliente e un solo canale.\n\nIl relatore sottolinea che per trovare la propria voce bisogna unire opinioni forti e vulnerabilità. Sostiene che un'opinione non è tale se nessuno è in disaccordo, citando il CEO di LinkedIn. Chris Do fa salire sul palco Neel e, scherzando, ne analizza i tratti definendolo contrarian, unfenced e dorky, mostrando come la coerenza e l'autenticità definiscano un brand personale unico e memorabile.\n\nPer definire il proprio stile di comunicazione, Chris Do consiglia di pensare a tre persone che ci conoscono bene e scrivere parole che userebbero per descriverci. La chiave della creatività sta nel saper creare senza giudicare, seguendo un percorso coerente e scegliendo la progressione rispetto alla perfezione.\n\nIl video si conclude ribadendo che bisogna trovare la propria voce autentica seguendo un solo insegnante, accettando di essere imperfetti e portando avanti messaggi forti ma accompagnati da empatia, per emergere nel proprio settore senza rincorrere l'approvazione di tutti.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "cde527cd8af42b5a9",
    "cat": "psicologia",
@@ -9959,26 +9979,6 @@
    "sunto": "Ron Johnson racconta il dietro le quinte della nascita degli Apple Store insieme a Steve Jobs, partendo dallo shock iniziale di passare dai centomila prodotti di Target a un catalogo di soli quattro articoli. Vengono svelati i criteri strategici nella scelta delle location, il design dei negozi e le lezioni apprese sull'esperienza cliente ispirate al settore alberghiero di lusso.\n\nVengono inoltre analizzati il rapporto di lavoro con Steve Jobs, la flessibilità strategica, la gestione dei talenti di altissimo livello e gli errori di valutazione compiuti successivamente nella gestione di JCPenney.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
-  },
-  {
-   "id": "c0deced105bc88fbf",
-   "cat": "tech",
-   "kind": "video",
-   "creator": "AI Explained",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-   "vid": "S402tNrNeg4",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-07T15:40:40+00:00",
-   "titolo": "L'intervento della NSA e la presa di coscienza USA sulla gravità dell'IA",
-   "orig": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-   "idea": "Le agenzie di sicurezza temono che i progressi dell'IA rendano vulnerabile la crittografia, spingendo a frenare la ricerca.",
-   "sunto": "I modelli di IA attuali alternano prestazioni scarse a capacità sbalorditive. Questa imprevedibilità spinge la US National Security Agency (NSA) a temere che i sistemi di IA possano unire la crittografia che protegge internet. Su indicazione della NSA, Google, Anthropic e OpenAI hanno sospeso o limitato le ricerche sulla crittografia sensibile. Anthropic ha fermato i lavori a ottobre, mentre Google a novembre, adottando un approccio basato sul need-to-know.\n\nSecondo Axios, la preoccupazione principale non è che l'IA abbia già violato la crittografia, ma che possa farlo in futuro con risorse di calcolo sufficienti. Questo ha portato a rallentare la pubblicazione di modelli avanzati. Sam Altman di OpenAI e Dario Amodei di Anthropic discutono la necessità di un controllo umano e di limiti alla velocità di sviluppo dell'IA per evitare che i modelli superino le capacità umane senza garanzie di sicurezza.\n\nIl video analizza le metriche di progresso, come la 'perplexity' (il grado di sorpresa di un modello davanti al token successivo), utilizzata da OpenAI per valutare l'intelligenza dei modelli. Jacob Pachocki, Chief Scientist di OpenAI, ha pubblicato dati sulle prestazioni dei modelli da GPT-3.5 in poi, evidenziando come piccoli incrementi nella perplexity possano portare a scoperte inaspettate in matematica e altre discipline.\n\nTuttavia, Jared Kaplan di Anthropic evidenzia i limiti della perplexity e propone di combinare diversi indicatori, inclusi limiti sulla crescita computazionale e monitoraggi rigorosi della ricerca. La discussione si sposta sulla necessità di un equilibrio tra la corsa tecnologica globale, specialmente nei confronti della Cina, e la sicurezza strategica, sottolineando l'importanza di standard di sicurezza condivisi e supervisione esterna.",
-   "fonte_sunto": "video",
-   "livello": "avanzato",
-   "video_try": 1
   }
  ],
  "scorri": [
