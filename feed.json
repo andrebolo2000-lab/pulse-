@@ -8386,13 +8386,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50678.53,
-   "ch": 0.68
+   "v": 50654.7,
+   "ch": 0.63
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6171.09,
-   "ch": 0.18
+   "v": 6170.97,
+   "ch": 0.17
   },
   {
    "n": "S&P 500",
@@ -8406,23 +8406,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0701,
-   "ch": 0.19
+   "v": 1.0696,
+   "ch": 0.14
   },
   {
    "n": "Oro $/oz",
-   "v": 3607.8,
-   "ch": -0.77
+   "v": 3603.9,
+   "ch": -0.88
   },
   {
    "n": "Petrolio Brent",
-   "v": 89.72,
-   "ch": -0.98
+   "v": 90.04,
+   "ch": -0.63
   },
   {
    "n": "Bitcoin $",
-   "v": 45297.97,
-   "ch": 0.7
+   "v": 45270.97,
+   "ch": 0.64
   },
   {
    "n": "T-Note 10a",
@@ -8430,18 +8430,18 @@
    "ch": 0.62
   }
  ],
- "updated": "2026-12-22T12:01:27.178959+00:00",
- "fonti_attive": 80,
+ "updated": "2026-12-22T12:35:57.621505+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1214))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1214))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1197))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1197))",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -8454,6 +8454,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c0e0b807050d45b89",
+   "cat": "leadership",
+   "kind": "podcast",
+   "creator": "HBR IdeaCast",
+   "lingua": "en",
+   "url": "https://hbr.org/podcast/2026/12/best-of-ideacast-the-right-way-to-form-new-habits",
+   "vid": null,
+   "audio": "https://audio.hbr.org/ideacast/20261218151224_547146-BestofIdeaCast_TheRightWaytoFormNewHabits.mp3",
+   "thumb": null,
+   "durata": "27 min",
+   "time": "2026-12-22T11:04:21+00:00",
+   "titolo": "Come costruire nuove abitudini e ottenere risultati concreti",
+   "orig": "Best of IdeaCast: The Right Way to Form New Habits",
+   "idea": "Le micro-abitudini quotidiane generano interesse composto, superando i grandi obiettivi astratti.",
+   "sunto": "In questo episodio, James Clear spiega perché il nostro approccio alla creazione di nuove abitudini e all'eliminazione di quelle vecchie è spesso errato. Invece di concentrarsi unicamente su obiettivi ambiziosi, bisogna focalizzarsi sui piccoli passi necessari lungo il percorso.\n\nSimile al risparmio finanziario, le abitudini accumulano interessi composti: migliorare dell'uno percento ogni giorno porta a trasformazioni significative nel lungo termine. Vengono presentate strategie pratiche applicabili sia in ambito lavorativo che personale per avanzare nella propria carriera.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
   {
    "id": "c4760ce5d5fe8298c",
    "cat": "marketing",
@@ -10017,19 +10036,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s4a89efc6e9acce24",
-   "tipo": "modello",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il sistema di sovrapposizione delle abitudini esistenti",
-   "testo": "Il modello dell'accumulazione di abitudini sfrutta i comportamenti automatici già radicati nella nostra quotidianità per ancorarvi nuovi comportamenti desiderati. James Clear dimostra che la mente umana crea collegamenti neurali solidi quando un'azione passata fa da innesco a una successiva. Invece di sperare nella motivazione estemporanea, si definisce una formula precisa: 'Dopo [abitudine attuale], farò [nuova abitudine]'. Questo riduce drasticamente l'energia mentale richiesta per iniziare.\n\nNel contesto professionale e patrimoniale, questo modello trasforma la gestione della complessità. Ad esempio, se un gestore o un professionista vuole introdurre l'analisi dei rischi geopolitici prima di ogni comitato di investimento, può agganciare questa nuova attività a un rituale fisso: 'Subito dopo aver bevuto il primo caffè in ufficio, aprirò il dossier macroeconomico'. Sfruttando la stabilità della routine precedente, il nuovo comportamento diventa inevitabile e costante nel tempo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
   {
    "id": "scfa197d74bbcfdb3",
    "tipo": "bias",
@@ -25769,6 +25775,19 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-22T12:01:27.178959+00:00"
+  },
+  {
+   "id": "sba4d9dea6222cff9",
+   "tipo": "idea",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 4",
+   "titolo": "La forza di un segreto industriale non detto",
+   "testo": "Peter Thiel sostiene che i mercati efficienti e la perfetta concorrenza precludono la possibilità di generare profitti straordinari. Per costruire un monopolio verticale duraturo bisogna invece partire da una premessa controcorrente: cercare e proteggere un segreto. I segreti sono verità nascoste sul funzionamento del mercato, sui bisogni insoddisfatti dei clienti o sulle inefficienze strutturali che gli altri operatori ignorano o danno per scontate.\n\nNel contesto degli investimenti e dello sviluppo aziendale, la ricerca di un segreto significa smettere di seguire il consenso generale e iniziare a interrogarsi su cosa la massa ritiene impossibile ma che invece è realizzabile grazie a nuove tecnologie o a un approccio radicalmente diverso. Chi individua un segreto e lo mette a sistema costruisce un vantaggio competitivo che non teme la concorrenza di prezzo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-22T12:35:57.621505+00:00"
   }
  ],
  "shorts": [
