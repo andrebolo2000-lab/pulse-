@@ -8381,13 +8381,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50632.81,
-   "ch": 0.59
+   "v": 50644.81,
+   "ch": 0.61
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6166.48,
-   "ch": 0.1
+   "v": 6164.46,
+   "ch": 0.07
   },
   {
    "n": "S&P 500",
@@ -8401,42 +8401,42 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0693,
-   "ch": 0.12
+   "v": 1.0697,
+   "ch": 0.15
   },
   {
    "n": "Oro $/oz",
-   "v": 3591.3,
-   "ch": -1.23
+   "v": 3597.6,
+   "ch": -1.05
   },
   {
    "n": "Petrolio Brent",
-   "v": 90.45,
-   "ch": -0.18
+   "v": 91.75,
+   "ch": 1.26
   },
   {
    "n": "Bitcoin $",
-   "v": 45136.06,
-   "ch": 0.34
+   "v": 45297.1,
+   "ch": 0.7
   },
   {
    "n": "T-Note 10a",
-   "v": 5.01,
-   "ch": 0.62
+   "v": 5.03,
+   "ch": 0.32
   }
  ],
- "updated": "2026-12-22T13:01:20.842277+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-22T14:01:31.694448+00:00",
+ "fonti_attive": 83,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -10050,144 +10050,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s4b6206ef57d04f40",
-   "tipo": "domanda",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Quale identità stai votando con le tue azioni odierne?",
-   "testo": "James Clear dimostra che ogni azione che compi è un voto per il tipo di persona che desideri diventare. I grandi cambiamenti non derivano da trasformazioni radicali estemporanee, ma dall'accumulo costante di micro-decisioni coerenti con una nuova identità personale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
-  {
-   "id": "se35107bf7194875c",
-   "tipo": "modello",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 8",
-   "titolo": "Il modello operativo di difesa contro la volatilità",
-   "testo": "Benjamin Graham modella il comportamento dell'investitore saggio attraverso la figura metaforica di Mister Mercato, un socio d'affari imprevedibile che ogni giorno si presenta offrendo di comprare o vendere quote a prezzi che oscillano tra l'euforia ingiustificata e il panico depressivo. Il modello richiede di considerare le fluttuazioni giornaliere non come un verdetto sul valore reale dell'azienda, ma come una semplice opportunità commerciale da accettare o ignorare.\n\nApplicare questo modello nella gestione dei grandi patrimoni significa smettere di farsi condizionare dalle analisi di breve termine dei media finanziari. Il professionista patrimoniale usa la liquidità non per inseguire i trend del momento, ma per acquistare valore quando il mercato, preda dell'emotività, svende asset solidi a prezzi inferiori al loro margine di sicurezza intrinseco.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
-  {
-   "id": "s79f7474fe6bb9f83",
-   "tipo": "schema",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Parte Seconda",
-   "titolo": "Il metodo di sradicamento metodico dei difetti",
-   "testo": "Benjamin Franklin descrive un sistema rigoroso per il perfezionamento morale e professionale basato sull'analisi sequenziale e mirata delle singole virtù, affrontandone una alla volta per settimane.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Elenco dei requisiti critici",
-     "d": ""
-    },
-    {
-     "t": "Focus ciclico settimanale",
-     "d": ""
-    },
-    {
-     "t": "Registrazione giornaliera degli errori",
-     "d": ""
-    },
-    {
-     "t": "Valutazione statistica dei progressi",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
-  {
-   "id": "s0c221bad28bb20b3",
-   "tipo": "idea",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 3",
-   "titolo": "La persistenza dei monopoli tecnologici nascosti",
-   "testo": "Peter Thiel sostiene che le aziende di grande valore sfuggono alla competizione globale operando come monopoli legittimi, capaci di godere di margini operativi straordinari e di una protezione strutturale a lungo termine. A differenza di quanto raccontano i manuali di economia classica, che esaltano i mercati perfettamente concorrenziali come ideali di efficienza, l'autore dimostra che la concorrenza azzera i profitti e costringe le imprese alla mera sopravvivenza operativa.\n\nNel contesto della gestione patrimoniale e degli investimenti di lungo periodo, questo principio suggerisce di cercare aziende che detengono segreti industriali o brevetti inespugnabili anziché inseguire il settore più affollato del momento. Un portafoglio solido non si costruisce diversificando su commodity o su settori a bassissima barriera d'ingresso, ma identificando l'unica realtà capace di dominare un micro-mercato specifico e di espandersi progressivamente senza temere la pressione dei concorrenti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
-  {
-   "id": "sdc964f1504e1fe79",
-   "tipo": "schema",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "Capitolo 2",
-   "titolo": "Il protocollo operativo del feedback immediato",
-   "testo": "Kim Scott dimostra che rimandare le correzioni operative per paura di offendere i collaboratori erode la qualità del lavoro e danneggia irreparabilmente il rapporto fiduciario nel tempo. Questo framework strutturato consente di intervenire subito senza generare risentimento.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Contesto immediato e specifico dei fatti osservati di person",
-     "d": ""
-    },
-    {
-     "t": "Espressione chiara e diretta dell'impatto oggettivo che quel",
-     "d": ""
-    },
-    {
-     "t": "Ascolto attivo della prospettiva altrui per comprendere le m",
-     "d": ""
-    },
-    {
-     "t": "Definizione congiunta e condivisa dell'azione correttiva da ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
-  {
-   "id": "see2c5d2d33590656",
-   "tipo": "modello",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 4",
-   "titolo": "Il superamento del giudizio attraverso la separazione dei compiti",
-   "testo": "Il modello adleriano elaborato da Ichiro Kishimi parte da un presupposto radicale: ogni sofferenza relazionale nasce dall'interferenza nei compiti altrui o dal permesso concesso agli altri di interferire nei nostri. L'individuo maturo comprende che il giudizio altrui appartiene esclusivamente alla sfera di responsabilità di chi lo formula e non deve in alcun modo condizionare le proprie scelte strategiche o professionali.\n\nNell'operatività quotidiana con clienti esigenti, partner o familiari, questo significa assumersi la totale responsabilità delle proprie decisioni accettando il rischio calcolato di non piacere a tutti. Quando un investitore o un manager smette di cercare la convalida sociale universale, guadagna una lucidità decisionale ineguagliabile, liberandosi dal peso logorante delle aspettative esterne e concentrandosi unicamente sul valore reale generato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
-  {
-   "id": "s3e556d43351de26e",
-   "tipo": "citazione",
-   "libro": "Oracolo manuale e arte di prudenza",
-   "autore": "Baltasar Gracián",
-   "tema": "potere",
-   "rif": "Aforisma 112",
-   "titolo": "La gestione strategica della stima e del mistero",
-   "testo": "Baltasar Gracián sottolinea qui l'importanza fondamentale di non esaurire mai la curiosità altrui e di mantenere una salutare distanza strategica. Svelarsi completamente azzera il fascino e riduce il potere contrattuale in qualsiasi trattativa di rilievo.\n\nApplicare oggi questo principio in ambito professionale significa evitare la sovraesposizione informativa e la trasparenza fine a se stessa. Nelle negoziazioni complesse o nella gestione di grandi patrimoni, mantenere una riserva di mistero e non mostrare mai simultaneamente tutte le proprie leve o intenzioni garantisce un vantaggio psicologico duraturo sulla controparte.",
-   "citazione": "Lasciarsi desiderare è prudenza; non farsi mai conoscere del tutto accresce la stima.",
-   "passi": [],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
-  {
-   "id": "saf1a1613b20d4f6f",
-   "tipo": "bias",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il bias dell'infallibilità dopo la prima grande vittoria",
-   "testo": "Ryan Holiday analizza la pericolosa tendenza psicologica che spinge chi ha ottenuto un successo straordinario a ritenere che ogni mossa futura sarà automaticamente coronata dalla stessa fortuna. Questo errore di valutazione nasce dalla convinzione errata che il merito personale coincida con l'assenza di rischi di mercato o con la propria immunità dagli errori strategici.\n\nNei patrimoni di famiglia e nella gestione degli investimenti, questo bias si manifesta quando un'operazione fortunata viene scambiata per genialità sistematica, portando a ignorare i segnali di allarme macroeconomici. Per difendersi è necessario istituire comitati di controllo indipendenti e adottare protocolli di revisione post-investimento basati unicamente sui dati oggettivi e non sulle convinzioni personali maturate in passato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T04:01:30.206755+00:00"
-  },
   {
    "id": "s4a3a9845c88132fc",
    "tipo": "modello",
@@ -25819,6 +25681,123 @@
     }
    ],
    "time": "2026-12-22T13:01:20.842277+00:00"
+  },
+  {
+   "id": "s8df40ac5da15b91a",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 19",
+   "titolo": "L'illusione di comprensione nei mercati",
+   "testo": "Daniel Kahneman spiega come la nostra mente tenda a costruire narrazioni coerenti basate su una quantità limitata di informazioni, creando una falsa percezione di prevedibilità del futuro. Quando un fondo o un gestore ottiene risultati straordinari per qualche anno, tendiamo a ignorare il ruolo della fortuna e a sovrastimare le competenze individuali, scambiando il successo passato per una legge infallibile.\n\nNel lavoro dei family office e nella gestione dei grandi patrimoni, questo errore si traduce nell'affidarsi a strategie che hanno funzionato in contesti macroeconomici irripetibili. Per difendersi da questa distorsione cognitiva, occorre separare rigorosamente il processo decisionale dall'esito dell'operazione, valutando la solidità strutturale di un investimento a prescindere dai ritorni di breve periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-22T14:01:31.694448+00:00"
+  },
+  {
+   "id": "s0519108b872058bd",
+   "tipo": "schema",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 3",
+   "titolo": "Le tre fasi del capitale familiare integrato",
+   "testo": "James E. Hughes Jr. delinea il percorso attraverso cui una famiglia longeva preserva il proprio patrimonio trasformando la ricchezza finanziaria in capitale umano e intellettuale duraturo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Capitale finanziario e risorse di base dal patrimonio storic",
+     "d": ""
+    },
+    {
+     "t": "Capitale umano attraverso la cura delle competenze e del ben",
+     "d": ""
+    },
+    {
+     "t": "Capitale intellettuale con la condivisione di valori e gover",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-22T14:01:31.694448+00:00"
+  },
+  {
+   "id": "s1ce47865a1c4df78",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Sezione 5",
+   "titolo": "La distinzione originaria e la libertà interiore",
+   "testo": "Epitteto ricorda che la sofferenza e l'ansia non derivano dagli eventi esterni, ma dal giudizio che noi diamo su di essi. Applicare questa regola oggi significa smettere di sprecare energia nel tentativo di controllare la volatilità dei mercati o le decisioni altrui, concentrando ogni risorsa esclusivamente sulle proprie azioni e sulla propria integrità professionale.",
+   "citazione": "Non sono le cose che turbano gli uomini, ma i giudizi sulle cose.",
+   "passi": [],
+   "time": "2026-12-22T14:01:31.694448+00:00"
+  },
+  {
+   "id": "s5a590e83a564f245",
+   "tipo": "modello",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 12",
+   "titolo": "La strategia del centro di gravità nella negoziazione",
+   "testo": "Robert Greene evidenzia come in ogni conflitto o complessa trattativa esista un punto nevralgico, un perno che regge l'intera posizione della controparte. Colpire o proteggere questo centro di gravità significa determinare l'esito dell'intera contesa senza disperdere energie su questioni marginali o tattiche difensive superflue.\n\nNell'ambito delle operazioni straordinarie o delle divisioni patrimoniali complesse, identificare il vero interesse critico della controparte permette di superare gli stalli negoziali. Invece di cedere su ogni singola richiesta, si indirizza la trattativa direttamente sul nodo centrale che sblocca l'accordo strategico.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-22T14:01:31.694448+00:00"
+  },
+  {
+   "id": "sf7e4eda63c01acd5",
+   "tipo": "idea",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il costo invisibile del contesto frammentato",
+   "testo": "Cal Newport dimostra che passare continuamente da un'attività superficiale all'altra lascia residui di attenzione che riducono drasticamente la capacità di pensiero complesso e la qualità delle decisioni critiche. Chi gestisce grandi patrimoni o team complessi cade spesso nella trappola di considerarsi efficiente perché risponde in tempo reale a ogni stimolo, sacrificando però la profondità analitica necessaria per individuare i veri rischi strutturali.\n\nPer proteggere il proprio rendimento cognitivo, occorre riservare blocchi di tempo rigorosamente isolati da qualsiasi distrazione digitale o relazionale. Solo attraverso sessioni ininterrotte di lavoro profondo è possibile elaborare strategie di investimento sofisticate e prevenire errori costosi generati dalla fretta.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-22T14:01:31.694448+00:00"
+  },
+  {
+   "id": "s3e33ba5f5f9a3cab",
+   "tipo": "domanda",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 24",
+   "titolo": "Stai confondendo la coerenza della storia con la realtà?",
+   "testo": "Quando analizzi un piano di investimento o un progetto strategico, ti stai lasciando sedurre dalla perfezione narrativa della presentazione o stai verificando la fragilità statistica dei dati sottostanti?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-22T14:01:31.694448+00:00"
+  },
+  {
+   "id": "sf687fa48e15344b2",
+   "tipo": "idea",
+   "libro": "The Cycle of the Gift",
+   "autore": "James E. Hughes Jr.",
+   "tema": "patrimonio",
+   "rif": "Capitolo 5",
+   "titolo": "La distinzione fondamentale tra erede e amministratore",
+   "testo": "James E. Hughes Jr. sottolinea che la sopravvivenza multigenerazionale di un patrimonio familiare dipende dalla capacità di fare evolvere la percezione dei discendenti da semplici beneficiari passivi a custodi responsabili della ricchezza. Se la nuova generazione viene educata solo a consumare o a mantenere senza comprendere il senso del valore, il capitale è destinato a dissolversi nel giro di poche decadi.\n\nNella pianificazione successoria dei family office, questo principio impone di affiancare alla struttura legale dei trust un percorso mirato di formazione e responsabilizzazione. La vera eredità non è la somma trasferita, ma la competenza e la gratitudine con cui la famiglia gestisce il proprio ruolo nella società.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-22T14:01:31.694448+00:00"
+  },
+  {
+   "id": "s48e441be81403792",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Sezione 15",
+   "titolo": "Il banchetto della vita e l'eleganza del distacco",
+   "testo": "Epitteto utilizza la metafora del banchetto per insegnare la moderazione e l'indipendenza emotiva di fronte alle opportunità e alle perdite della vita. Applicare questo insegnamento nella gestione degli affari significa mantenere la lucidità sia nei momenti di grande euforia dei mercati sia durante le fasi di correzione severa, senza farsi travolgere dall'avidità o dal panico.",
+   "citazione": "Ricordati che devi comportarti come a un banchetto.",
+   "passi": [],
+   "time": "2026-12-22T14:01:31.694448+00:00"
   }
  ],
  "shorts": [
