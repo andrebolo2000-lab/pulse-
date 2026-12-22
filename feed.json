@@ -8381,63 +8381,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 50644.81,
-   "ch": 0.61
+   "v": 50698.7,
+   "ch": 0.72
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6164.46,
-   "ch": 0.07
+   "v": 6170.81,
+   "ch": 0.17
   },
   {
    "n": "S&P 500",
-   "v": 7349.16,
-   "ch": 0.66
+   "v": 7296.79,
+   "ch": -0.71
   },
   {
    "n": "Nasdaq",
-   "v": 25017.28,
-   "ch": 0.52
+   "v": 24672.73,
+   "ch": -1.38
   },
   {
    "n": "EUR/USD",
-   "v": 1.0697,
-   "ch": 0.15
+   "v": 1.0716,
+   "ch": 0.33
   },
   {
    "n": "Oro $/oz",
-   "v": 3597.6,
-   "ch": -1.05
+   "v": 3624.0,
+   "ch": -0.33
   },
   {
    "n": "Petrolio Brent",
-   "v": 91.75,
-   "ch": 1.26
+   "v": 90.9,
+   "ch": 0.32
   },
   {
    "n": "Bitcoin $",
-   "v": 45297.1,
-   "ch": 0.7
+   "v": 45463.96,
+   "ch": 1.07
   },
   {
    "n": "T-Note 10a",
-   "v": 5.03,
-   "ch": 0.32
+   "v": 5.01,
+   "ch": -0.06
   }
  ],
- "updated": "2026-12-22T14:01:31.694448+00:00",
- "fonti_attive": 83,
+ "updated": "2026-12-22T15:01:27.044287+00:00",
+ "fonti_attive": 80,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite"
+  "AI ok con gemini-flash-lite-latest",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8449,6 +8449,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c552225c31ffd3908",
+   "cat": "leadership",
+   "kind": "video",
+   "creator": "Simon Sinek",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=6wu4ABO06bI",
+   "vid": "6wu4ABO06bI",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/6wu4ABO06bI/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-22T15:00:27+00:00",
+   "titolo": "Leadership senza carica: cosa impariamo da Anthony Norman",
+   "orig": "How to Lead When You're Not in Charge | Jury Duty Star Anthony Norman",
+   "idea": "Essere un buon compagno di squadra, autentico e gentile, trasforma la cultura aziendale.",
+   "sunto": "Simon Sinek e l'ospite Anthony Norman discutono del concetto di leadership diffusa, esplorando l'idea che la gentilezza e l'autenticità siano leve fondamentali per cambiare positivamente i luoghi di lavoro, indipendentemente dalla propria posizione gerarchica.\n\nAnthony Norman condivide la sua esperienza surreale come unico partecipante reale nel reality show \"Jury Duty\" e successivamente in \"Company Retreat\". Racconta di essersi trovato in una situazione complessa dove tutti gli altri attori fingevano, eppure la sua autenticità e il desiderio di fare la cosa giusta hanno creato un effetto a catena, migliorando l'attitudine dei colleghi e salvando persino i posti di lavoro.\n\nSinek analizza come la società moderna tenda a premiare il successo materiale e la competizione spietata a discapito dell'empatia. Tuttavia, Norman sostiene che il rispetto verso il prossimo debba essere incondizionato e che la gentilezza e la competitività possano coesistere, purché la prima rimanga la priorità etica.\n\nVengono analizzati esempi concreti di come l'umiltà e la cura per gli altri abbiano un costo personale, ma che alla fine questo prezzo sia ampiamente ripagato dalla creazione di comunità forti, basate sulla fiducia reciproca e sulla responsabilità condivisa.\n\nIn conclusione, Sinek e Norman concordano sul fatto che la leadership autentica non richieda titoli o ruoli formali. Essere presenti, osservare e trattare le persone con rispetto e gentilezza è sufficiente per generare un impatto duraturo e significativo nella vita di chi ci circonda.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c3fc94692c659cfa4",
    "cat": "finanza",
@@ -9166,10 +9186,10 @@
    "thumb": "https://megaphone-images.spotifycdn.com/podcasts/64a24ab6-f816-11f1-be11-1ba15cf52c8d/image/3cb27088f46c05c4374aaf7542760e60.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "durata": "121 min",
    "time": "2026-12-15T13:00:00+00:00",
-   "titolo": "Todd Combs su Berkshire, investimenti in AI e la ricostruzione industriale",
+   "titolo": "Todd Combs: investire con Buffett, Anthropic e industria",
    "orig": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
-   "idea": "Il prezzo è l'ultima diligenza e gli investimenti in IA richiedono una visione strategica sul valore a lungo termine.",
-   "sunto": "Todd Combs, gestore con quindici anni di esperienza accanto a Warren Buffett a Berkshire Hathaway e attuale responsabile dello Strategic Investment Group di JPMorgan, analizza i criteri fondamentali degli investimenti ad alto impatto. Condivide retroscena sulle strategie di portafoglio, sul concetto che il prezzo corretto sostituisce l'analisi complessa e sul percorso che lo ha portato a sostenere Anthropic. Vengono inoltre esaminati aneddoti storici con Elon Musk e Charlie Munger e le nuove iniziative a supporto dei fondatori impegnati nella reindustrializzazione americana.\n\nLa discussione approfondisce il passaggio da Berkshire alla gestione degli investimenti strategici in JPMorgan, evidenziando come cambino i parametri di valutazione del rischio e delle opportunità quando si finanziano tecnologie di frontiera come l'intelligenza artificiale. Un confronto diretto tra la disciplina classica del value investing e le esigenze di portafoglio moderne.",
+   "idea": "Lezioni di investimento e gestione del capitale da 15 anni trascorsi accanto a Warren Buffett in Berkshire Hathaway.",
+   "sunto": "Todd Combs condivide retroscena e strategie di investimento maturate accanto a Warren Buffett e nella guida dello Strategic Investment Group di JPMorgan. Vengono trattati concetti chiave come la filosofia secondo cui il prezzo è la vera due diligence e il ragionamento dietro investimenti tech di rilievo come Anthropic.\n\nVengono inoltre rievocati aneddoti storici, tra cui il confronto tra Elon Musk e Charlie Munger su BYD, offrendo una prospettiva avanzata sull'allocazione del capitale, la valutazione del rischio e il supporto a fondatori focalizzati sulla ricostruzione dell'industria.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
   },
@@ -10007,46 +10027,6 @@
    "sunto": "L'episodio analizza le dinamiche anomale del rendimento dei titoli di Stato USA a 10 anni, salito a livelli record che non si registravano da vent'anni. Essendo il benchmark primario per il costo del debito a lungo termine (inclusi mutui e finanziamenti), questo tasso rappresenta uno dei barometri più affidabili per la traiettoria macroeconomica globale. Vengono approfondite le principali teorie economiche dietro tale rialzo e cosa questo numero preannuncia per il prossimo decennio dell'economia.",
    "fonte_sunto": "descrizione",
    "livello": "intermedio"
-  },
-  {
-   "id": "c2c3137c25d02c759",
-   "cat": "leadership",
-   "kind": "video",
-   "creator": "Simon Sinek",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=bFIR7s_TNzI",
-   "vid": "bFIR7s_TNzI",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/bFIR7s_TNzI/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-08T15:00:37+00:00",
-   "titolo": "Gestire la crisi: cosa insegnano i centralinisti del 911 sulla leadership",
-   "orig": "What Crisis Response Teaches Us About Leading People | Former 911 Dispatcher Chela Cottrell",
-   "idea": "Simon Sinek intervista Chela Cottrell sulle lezioni di leadership e gestione dello stress apprese lavorando come dispatcher del 911.",
-   "sunto": "Simon Sinek apre la conversazione introducendo il tema della calma sotto pressione, focalizzandosi sui dispatcher del 911 e su come riescano a mantenere la lucidità mentre il mondo attorno a loro collassa. Sinek riflette su cosa significhi scegliere questa professione e sulla necessità di apprendere tecniche di gestione dello stress non solo per se stessi, ma per guidare gli altri nei momenti critici. Viene presentato l'ospite, Chela Cottrell, vice direttore dell'ufficio dello sceriffo della contea di Placer ed ex dispatcher con ventiquattro anni di esperienza.\n\nChela Cottrell racconta il proprio percorso formativo e professionale, spiegando come sia passata da sogni letterari all'incontro con le comunità rurali e le dinamiche di banda. Descrive il momento di svolta in cui, visitando una centrale di polizia, scoprì il ruolo dei dispatcher, colpiti dalla mole di lavoro, dalla gestione simultanea di decine di chiamate e dalla necessità di azzerare il panico per trasmettere sicurezza alle vittime. Vengono citate le sfide quotidiane legate alla gestione di situazioni drammatiche, come violenze domestiche e ostaggi, e l'importanza del tono di voce, dell'inflection e della scelta delle parole come strumenti di vita o di morte.\n\nLa discussione si sposta sulle specificità della cultura di polizia e sulla percezione pubblica del lavoro dei professionisti non uniformati, definiti come professional staff, che includono dispatcher, tecnici dei registri e investigatori sulla scena del crimine. Sinek e Cottrell analizzano le differenze tra il lavoro sul campo e quello operativo dietro le quinte, sottolineando come la leadership nella polizia sia spesso ancorata a gerarchie tradizionali e necessiti di una profonda modernizzazione basata sull'ascolto e sull'empatia.\n\nVengono affrontati argomenti delicati come la gestione dei dati personali, il dibattito sui sistemi di lettura delle targhe (ALPR) e la privacy dei cittadini, paragonando le preoccupazioni legate alla sorveglianza governativa con l'accettazione acritica delle tecnologie commerciali. Cottrell e Sinek concordano sul fatto che il problema reale risieda nei modelli di business e nella centralizzazione della proprietà dei dati, piuttosto che nell'uso degli strumenti tecnologici in sé.\n\nIn conclusione, Chela Cottrell condivide riflessioni sulla leadership e sulla gestione del morale all'interno delle organizzazioni, citando la definizione di Ron Zallin secondo cui il morale non è felicità, ma uno scopo condiviso. Viene evidenziata l'importanza di costruire una cultura basata su valori comuni, feedback",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
-  },
-  {
-   "id": "c27c55bb4269e962e",
-   "cat": "psicologia",
-   "kind": "video",
-   "creator": "Big Think",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=vlJgNKa8qUM",
-   "vid": "vlJgNKa8qUM",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/vlJgNKa8qUM/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-08T14:00:32+00:00",
-   "titolo": "Rapporre la scienza al centro: come ripensare il modello di business biotech",
-   "orig": "The science exists. The business model didn’t — until now. | Neil Kumar",
-   "idea": "Nonostante i progressi scientifici, la ricerca sulle malattie rare è sottofinanziata per mancanza di modelli di business.",
-   "sunto": "Il fondatore e CEO di BridgeBio, Neil Kumar, apre la discussione evidenziando un paradosso nel mondo scientifico: l'efficienza della ricerca e sviluppo farmaceutica sta diminuendo drasticamente. Sebbene aumenti la scoperta di geni patogeni, la capacità di sviluppare medicinali approvati per le malattie rare rimane estremamente bassa, con solo il 5% di queste condizioni che dispone di terapie approvate. Kumar sottolinea tre tendenze rivoluzionarie che dovrebbero cambiare questo scenario: il sequenziamento genomico sempre più economico, la disponibilità di dati sugli esiti clinici e lo sviluppo di nuove strategie di trattamento come la terapia genica e l'editing genetico.\n\nNonostante queste opportunità, la ricerca affronta un grave problema di finanziamento. Le malattie rare colpiscono un numero limitato di pazienti, il che spinge i finanziatori tradizionali a ignorare migliaia di condizioni genetiche ritenute non abbastanza redditizie. Kumar critica il dogma della grande industria farmaceutica, focalizzata unicamente su blockbuster da miliardi di dollari, lasciando un immenso vuoto clinico ed economico. La mancanza di un modello di business sostenibile per mercati più piccoli ostacola lo sviluppo di cure vitali per migliaia di bambini.\n\nPer superare questo ostacolo, BridgeBio adotta un modello operativo innovativo chiamato 'Minimum Viable Corporation'. L'azienda suddivide il portafoglio in affiliazione separate, ciascuna concentrata su un singolo programma di sviluppo di farmaci, collegato a una struttura centrale che fornisce capacità generiche come finanza e produzione clinica. Questo approccio riduce il rischio e aumenta la probabilità di successo clinico, superando le medie del settore e dimostrando che è possibile commercializzare terapie anche per mercati ristretti.\n\nGuardando al futuro, Kumar si dice ottimista riguardo alla cosiddetta 'età d'oro' della biologia, caratterizzata da progressi esponenziali nella comprensione del genoma. Prevede che nei prossimi dieci anni il numero di farmaci approvati per le malattie rare raddoppierà, grazie anche a innovazioni come il sequenziamento neonatale che permetterà diagnosi precoci alla nascita. La sfida principale non è tecnologica o scientifica, ma riguarda la capacità di progettare modelli aziendali sostenibili che diano priorità alla vita umana indipendentemente dalle dimensioni del mercato.",
-   "fonte_sunto": "video",
-   "livello": "avanzato",
-   "video_try": 1
   }
  ],
  "scorri": [
