@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "bccd4990981767b7",
+   "t": "mercati",
+   "time": "2026-12-23T00:01:37+00:00",
+   "tier": "testata",
+   "src": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "conferme": [
+    "BBC Business"
+   ],
+   "links": [
+    {
+     "s": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "big": "-18%",
+   "kick": "Prezzi TV tra 2021 e 2025",
+   "title": "Perché i prezzi dei televisori continuano a battere l'inflazione al ribasso",
+   "punti": [
+    "I prezzi globali dei televisori sono calati del 18% in media tra il 2021 e il 2025.",
+    "Nello stesso periodo, la dimensione media dello schermo è aumentata dell'8%.",
+    "Il modello di business è cambiato: i ricavi derivano dai dati sulle abitudini di visione."
+   ],
+   "sunto": "Mentre la maggior parte dei beni subisce rincari, i televisori continuano a offrire un valore migliore agli acquirenti, con prezzi in calo del 18% in media a livello globale tra il 2021 e il 2025. Nel frattempo, la dimensione media dello schermo è cresciuta dell'8%, permettendo ai consumatori di ottenere schermi più grandi a parità o minore spesa.\n\nQuesto fenomeno si spiega con l'evoluzione del modello di business del settore. Le aziende e i rivenditori operano con margini ridotti sulla vendita dell'apparecchio, puntando invece a monetizzare attraverso la raccolta di dati sulle abitudini di visione degli utenti. Tuttavia, gli esperti avvertono che questo trend di svalutazione e convenienza potrebbe non durare indefinitamente di fronte alle pressioni inflazionistiche.",
+   "cosa": "Mentre la maggior parte dei beni subisce rincari, i televisori continuano a offrire un valore migliore agli acquirenti, con prezzi in calo del 18% in media a livello globale tra il 2021 e il 2025. Nel frattempo, la dimensione media dello schermo è cresciuta dell'8%, permettendo ai consumatori di ottenere schermi più grandi a parità o minore spesa.",
+   "perche": "",
+   "concetto": {
+    "termine": "Commoditisation (Commerciabilità indifferenziata g",
+    "spiegazione": ""
+   },
+   "impatto": "basso",
+   "cap": "",
+   "orig_title": "Why TV prices are beating inflation",
+   "ai": true
+  },
+  {
    "id": "130eaddf8452159c",
    "t": "fisco",
    "time": "2026-12-22T23:00:00+00:00",
@@ -7985,42 +8021,6 @@
    "cap": "",
    "orig_title": "South Korea's Holding Company Inheritance Tax Valuations May Shift Under Next Year's Decree",
    "ai": true
-  },
-  {
-   "id": "0b5afcd995256d73",
-   "t": "mercati",
-   "time": "2026-12-21T05:25:00+00:00",
-   "tier": "esperto",
-   "src": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OY0NwWGFiamxxalkxZUFqeEhSU2owTW5wZVkyTFNmNjhmd0xhU0c2Uk9xX21KSnp2VVlwdjBpeHpONWFuaHNlZkJuMmVuZHpuS09zeVdXMjk2UE1lMFJTOGVUdWY3aUhXR3h6cHhTeFlfN3BaV1E?oc=5",
-   "conferme": [
-    "BigGo Finance"
-   ],
-   "links": [
-    {
-     "s": "BigGo Finance",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OY0NwWGFiamxxalkxZUFqeEhSU2owTW5wZVkyTFNmNjhmd0xhU0c2Uk9xX21KSnp2VVlwdjBpeHpONWFuaHNlZkJuMmVuZHpuS09zeVdXMjk2UE1lMFJTOGVUdWY3aUhXR3h6cHhTeFlfN3BaV1E?oc=5"
-    }
-   ],
-   "big": "3,8 mld $",
-   "kick": "Afflussi passivi",
-   "title": "Per Goldman Sachs in arrivo 3,8 miliardi di dollari di flussi passivi sull'oro",
-   "punti": [
-    "Stime di Goldman Sachs sul prossimo rebalancing annuale degli indici di commodity.",
-    "Previsti circa 3,8 miliardi di dollari di flussi passivi in entrata sull'oro a gennaio.",
-    "L'operazione riflette l'aggiustamento periodico dei portafogli dei fondi indicizzati."
-   ],
-   "sunto": "In base alle stime diffuse da Goldman Sachs in vista del prossimo rebalancing annuale degli indici di riferimento delle materie prime, il mercato dell'oro si prepara a ricevere flussi finanziari passivi per circa 3,8 miliardi di dollari nel corso del mese di gennaio.\n\nQuesto imponente afflusso di capitale deriva dalla ribilanciatura periodica dei fondi d'investimento e dei prodotti replicanti che adeguano le proprie quote ai parametri ufficiali degli indici globali, confermando l'attrattiva del metallo prezioso nei portafogli istituzionali.",
-   "cosa": "In base alle stime diffuse da Goldman Sachs in vista del prossimo rebalancing annuale degli indici di riferimento delle materie prime, il mercato dell'oro si prepara a ricevere flussi finanziari passivi per circa 3,8 miliardi di dollari nel corso del mese di gennaio.",
-   "perche": "",
-   "concetto": {
-    "termine": "Rebalancing di indice (ribilanciamento): operazion",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Commodity Index Annual Rebalancing Nears: Goldman Sachs Estimates About $3.8 Billion in Passive Inflows Into Gold in January",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8414,8 +8414,8 @@
   },
   {
    "n": "S&P 500",
-   "v": 7318.07,
-   "ch": -0.42
+   "v": 7349.16,
+   "ch": 0.66
   },
   {
    "n": "Nasdaq",
@@ -8424,23 +8424,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0705,
+   "v": 1.0704,
    "ch": -0.02
   },
   {
    "n": "Oro $/oz",
-   "v": 3620.2,
-   "ch": -0.43
+   "v": 3619.2,
+   "ch": -0.46
   },
   {
    "n": "Petrolio Brent",
-   "v": 91.35,
-   "ch": 0.82
+   "v": 91.31,
+   "ch": 0.77
   },
   {
    "n": "Bitcoin $",
-   "v": 47914.32,
-   "ch": 6.51
+   "v": 47606.75,
+   "ch": 5.83
   },
   {
    "n": "T-Note 10a",
@@ -8448,17 +8448,17 @@
    "ch": 0.02
   }
  ],
- "updated": "2026-12-23T00:01:28.470815+00:00",
+ "updated": "2026-12-23T00:24:15.540185+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 1251 (char 1250))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 1251 (char 1250))",
+  "AI ok con gemini-flash-lite-latest",
   "gemini-3.5-flash-lite: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
   "gemini-flash-lite-latest: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
-  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -8490,7 +8490,7 @@
    "sunto": "L'episodio affronta la pianificazione patrimoniale e finanziaria rispondendo a quesiti pratici sulla gestione della ricchezza. Vengono analizzate le strategie fiscali efficienti in vista del 2027 e la determinazione della quota di asset sicuri da mantenere durante la fase di pensionamento.\n\nSi approfondisce inoltre il confronto tra strumenti di risparmio specifici, come i conti Trump e i piani 529, e si valuta la convenienza matematica tra l'estinzione anticipata del mutuo o dei prestiti studenteschi rispetto all'investimento diretto sul mercato azionario, considerando l'impatto dei tassi di interesse elevati.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato",
-   "video_try": 1
+   "video_try": 2
   },
   {
    "id": "c552225c31ffd3908",
@@ -10092,226 +10092,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s60a36308b036dc2f",
-   "tipo": "modello",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Capitolo 1: Aspirazione",
-   "titolo": "Il modello del lavoro silenzioso e anonimo",
-   "testo": "Ryan Holiday descrive la fase di costruzione come un periodo in cui l'energia deve essere concentrata esclusivamente sull'esecuzione e sull'apprendimento, rifuggendo dal bisogno di validazione sociale o di visibilità prematura che distoglie l'attenzione dagli obiettivi reali.\n\nApplicare questo modello significa investire tempo nello studio approfondito dei mercati o nella ristrutturazione silenziosa delle holding di famiglia senza la necessità di comunicare ogni mossa sui media, lasciando che siano i risultati patrimoniali concreti a parlare nel lungo termine.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T06:01:29.690163+00:00"
-  },
-  {
-   "id": "sd5a46aa6ae25c406",
-   "tipo": "modello",
-   "libro": "High Output Management",
-   "autore": "Andrew Grove",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "Il modello della leva produttiva tramite la formazione",
-   "testo": "Andrew Grove dimostra che la formazione del personale rappresenta la singola attività a più alto ritorno sull'investimento che un manager possa intraprendere. Se un programma formativo richiede dodici ore del tempo di un manager ma migliora permanentemente del uno per cento la produttività di venti subordinati per gli anni a venire, l'impatto cumulativo sulla produzione totale dell'organizzazione è monumentale.\n\nNel contesto della gestione di un family office o di una struttura finanziaria complessa, dedicare tempo alla formazione tecnica e strategica del team non è un costo operativo secondario, ma la principale leva di scalabilità. Significa trasformare ogni collaboratore in un moltiplicatore di valore, riducendo la necessità di supervisione diretta e aumentando la qualità delle decisioni di investimento.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T07:01:22.475748+00:00"
-  },
-  {
-   "id": "s5b06f96077f9c7ea",
-   "tipo": "bias",
-   "libro": "Never Split the Difference",
-   "autore": "Chris Voss",
-   "tema": "negoziazione",
-   "rif": "Capitolo 2",
-   "titolo": "La trappola psicologica del bisogno di approvazione",
-   "testo": "Chris Voss evidenzia come il desiderio innato di essere accettati e di evitare il conflitto diretto spinga i negoziatori a fare concessioni non necessarie e ad accettare accordi sfavorevoli pur di chiudere la trattativa in modo amichevole. Questo impulso emotivo offusca la razionalità economica e trasforma il professionista in un soggetto vulnerabile a controparti più aggressive.\n\nNella gestione di grandi patrimoni o nelle trattative societarie, la ricerca del consenso a tutti i costi costa milioni. La difesa consiste nel separare l'approvazione personale dal risultato commerciale, accettando che una negoziazione efficace richieda tensione e che l'obiettivo non è piacere alla controparte, ma tutuledare rigorosamente gli interessi del proprio mandato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T07:01:22.475748+00:00"
-  },
-  {
-   "id": "s89b71c8b19ce5c9f",
-   "tipo": "idea",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 4",
-   "titolo": "La distinzione strutturale tra manipolazione e ispirazione",
-   "testo": "Simon Sinek sostiene che la stragrande maggioranza delle aziende guida i comportamenti di clienti e dipendenti attraverso leve estrinseche come sconti, promozioni, pressioni temporanee o promesse di guadagno rapido. Queste tattiche rientrano nella sfera della manipolazione perché generano transazioni a breve termine ma non costruiscono alcuna fedeltà strutturale nel lungo periodo.\n\nPer un family office o una società di investimento, fondare la relazione con i clienti su sconti commissionali o promesse di performance contingenti significa attrarre capitali fragili. Ispirare attraverso il perché significa invece attrarre investitori che condividono la stessa visione del rischio, della protezione patrimoniale e della generazione di valore generazionale, garantendo stabilità nei momenti di crisi dei mercati.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T07:01:22.475748+00:00"
-  },
-  {
-   "id": "s0eb686d0c97ec3d3",
-   "tipo": "schema",
-   "libro": "Essenzialismo",
-   "autore": "Greg McKeown",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il protocollo di protezione dell'energia vitale",
-   "testo": "Greg McKeown propone un metodo sistematico per difendere il proprio tempo e la propria attenzione dalle richieste esterne che diluiscono il potenziale professionale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Isolamento strategico dal rumore quotidiano per la riflessio",
-     "d": ""
-    },
-    {
-     "t": "Esplorazione selettiva delle opportunità tramite criteri rig",
-     "d": ""
-    },
-    {
-     "t": "Eliminazione spietata di tutto ciò che non contribuisce al n",
-     "d": ""
-    },
-    {
-     "t": "Esecuzione senza attriti attraverso sistemi automatizzati ch",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-16T07:01:22.475748+00:00"
-  },
-  {
-   "id": "s7cf80844ade2c7b6",
-   "tipo": "modello",
-   "libro": "Pensieri lenti e veloci",
-   "autore": "Daniel Kahneman",
-   "tema": "psicologia",
-   "rif": "Capitolo 19",
-   "titolo": "Il framework di protezione contro il bias del senno di poi",
-   "testo": "Daniel Kahneman spiega che il cervello umano tende a riscrivere la storia dopo che un evento si è verificato, convincendosi che il risultato fosse ampiamente prevedibile fin dall'inizio. Questo fenomeno distorce la valutazione delle decisioni passate, portando a premiare la fortuna e a punire la corretta gestione del rischio quando i mercati si muovono in modo inatteso.\n\nNella gestione di portafogli patrimoniali, cadere in questo errore significa giudicare la bontà di una strategia di investimento unicamente in base all'esito contingente anziché alla qualità del processo decisionale ex-ante. Per neutralizzarlo, occorre registrare per iscritto le ipotesi e le motivazioni di ogni scelta prima che l'esito sia noto, valutando poi il team sulla coerenza del processo e non sulla casualità dei rendimenti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T07:01:22.475748+00:00"
-  },
-  {
-   "id": "s05ccd962cc4991fa",
-   "tipo": "idea",
-   "libro": "High Output Management",
-   "autore": "Andrew Grove",
-   "tema": "leadership",
-   "rif": "Capitolo 5",
-   "titolo": "La gestione dei colli di bottiglia nei processi complessi",
-   "testo": "Andrew Grove dimostra che in qualsiasi flusso di lavoro produttivo o decisionale la capacità complessiva dell'intero sistema è determinata esclusivamente dal suo punto più lento. Ottimizzare le fasi successive che godono già di margine operativo superfluo è un esercizio inutile che consuma risorse senza incrementare la produzione finale.\n\nNell'ambito delle strutture di wealth management, questo principio si applica all'analisi dei processi di delibera del credito, di onboarding dei clienti o di reporting patrimoniale. Identificare e potenziare il singolo passaggio che blocca il flusso operativo permette di moltiplicare la velocità e l'efficienza dell'intera organizzazione senza aumentare i costi fissi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T07:01:22.475748+00:00"
-  },
-  {
-   "id": "sfa433fcb395b3547",
-   "tipo": "modello",
-   "libro": "Never Split the Difference",
-   "autore": "Chris Voss",
-   "tema": "negoziazione",
-   "rif": "Capitolo 7",
-   "titolo": "Il modello di decostruzione delle false alternative",
-   "testo": "Chris Voss analizza come le controparti negoziali utilizzino spesso opzioni apparentemente esaustive ma strutturate per costringere a scegliere tra due soluzioni che avvantaggiano esclusivamente loro. Accettare i termini di una finta dicotomia significa abdicare al proprio potere contrattuale.\n\nNel contesto delle operazioni straordinarie o della strutturazione di grandi mandati fiduciari, la risposta corretta non consiste nel scegliere un'opzione peggiore dell'altra, ma nell'utilizzare domande calibrate che ridefiniscano il perimetro del problema, costringendo la controparte a proporre una terza via che rispetti i parametri di sicurezza e rendimento stabiliti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T07:01:22.475748+00:00"
-  },
-  {
-   "id": "s5e87155e72e135e3",
-   "tipo": "domanda",
-   "libro": "Essenzialismo",
-   "autore": "Greg McKeown",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "Qual è il limite oltre il quale il successo diventa il motore del fallimento?",
-   "testo": "Greg McKeown interroga il professionista sulla tendenza a dire sempre di sì a causa dei risultati passati, trasformando le opportunità in un fardello di impegni dispersivi. Questa domanda forza una revisione radicale dell'agenda per eliminare il superfluo prima che la complessità superi la capacità di controllo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T07:01:22.475748+00:00"
-  },
-  {
-   "id": "sa71f3c0751c8c4b7",
-   "tipo": "modello",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "Il modello del rendimento composto nelle relazioni e nella reputazione",
-   "testo": "Naval spiega che quasi tutti i grandi ritorni nella vita derivano dall'interesse composto: non solo negli investimenti finanziari, ma soprattutto nelle relazioni, nella fiducia e nella reputazione. Nel lungo periodo, lavorare per decenni con le medesime persone ad alta integrità crea una leva implicita dove la frizione negoziale si azzera e le opportunità migliori arrivano senza attrito.\n\nNel wealth management o nel private equity, questo significa rifiutare mandati o partnership con controparti discutibili anche a fronte di commissioni immediate generose. Chi massimizza il profitto transazionale distrugge l'effetto valanga della reputazione: l'integrità inflessibile è un asset a crescita esponenziale che i concorrenti opportunisti non possono replicare.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T08:01:35.502055+00:00"
-  },
-  {
-   "id": "sdf09e4e67f77c376",
-   "tipo": "domanda",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "Rifiuteresti questo affare se non potessi lavorarci per dieci anni?",
-   "testo": "Naval applica una regola binaria per azzerare il sovraccarico decisionale: se non vedi te stesso collaborare con una persona o investire su un progetto per i prossimi dieci anni, allora la risposta per domani mattina è no. Nei mandati strategici, quanti impegni assumi per inerzia, compromettendo il tuo orizzonte più profondo?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T08:01:35.502055+00:00"
-  },
-  {
-   "id": "s8a632d8cddb1767f",
-   "tipo": "schema",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Regola 4",
-   "titolo": "Il protocollo per lo svuotamento programmato della superficialità",
-   "testo": "Newport propone di quantificare e limitare rigidamente il lavoro superficiale per difendere il capitale cognitivo. Ecco come impostare una barriera operativa contro le attività a basso valore aggiunto che frammentano le giornate dei decisori.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Audit del coefficiente cognitivo per attività occupata e rip",
-     "d": ""
-    },
-    {
-     "t": "Audit del coefficiente cognitivo della mansione ordinaria sv",
-     "d": ""
-    },
-    {
-     "t": "Fissazione del tetto massimo di ore dedicate alla superficia",
-     "d": ""
-    },
-    {
-     "t": "Pianificazione a blocchi chiusi nel calendario settimanale. ",
-     "d": ""
-    },
-    {
-     "t": "Spegnimento graduale delle comunicazioni asincrone senza fil",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-16T08:01:35.502055+00:00"
-  },
-  {
-   "id": "s95c5e8d91e10eb0d",
-   "tipo": "idea",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Introduzione",
-   "titolo": "L'ipotesi artigianale contro la tirannia della metrica visibile",
-   "testo": "Newport evidenzia una distorsione fondamentale dell'economia della conoscenza: in assenza di indicatori chiari sulla produttività del singolo, i professionisti ripiegano su una metrica visiva industriale, mostrando occupazione costante tramite risposte immediate e presenza digitale. La profondità intellettuale richiede invece lunghi intervalli di riflessione silenziosa che all'apparenza sembrano inattività.\n\nPer chi governa asset allocation complesse o partecipazioni industriali, confondere la reattività frenetica con l'efficacia strategica è rovinoso. Una decisione di portafoglio eccellente maturata dopo giorni di studio produce milioni di valore aggiunto; rispondere a cento messaggi al giorno regala un'illusione di efficienza, ma intacca la lucidità critica e produce solo rumore operativo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T08:01:35.502055+00:00"
-  },
-  {
-   "id": "sa96339924ee71dfb",
-   "tipo": "idea",
-   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
-   "autore": "Warren Buffett",
-   "tema": "investimenti",
-   "rif": "Lettera agli azionisti del 1983",
-   "titolo": "La distinzione tra capitale investito e capitale contabile",
-   "testo": "Nelle sue lettere, Buffett chiarisce come l'utile contabile e il rendimento sul patrimonio netto (ROE) possano ingannare gravemente se non depurati dall'indebitamento e da manovre di bilancio. La vera grandezza economica di un'impresa risiede nella capacità di generare flussi di cassa liberi crescenti richiedendo pochissimo capitale incrementale reinvestito per sostenere tale espansione, come dimostrato dalla redditività storica di See's Candies.\n\nNell'analisi di un'acquisizione societaria o di un private investment, non bisogna inseguire aziende che crescono solo divorando liquidità per comprare nuovi impianti o magazzino. La stella polare di un allocatore è individuare modelli con un forte fossato difensivo, capaci di aumentare i prezzi senza perdere volumi e di distribuire la quasi totalità della cassa prodotta agli azionisti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T08:01:35.502055+00:00"
-  },
   {
    "id": "s63eb1bed5dfce637",
    "tipo": "schema",
@@ -25895,6 +25675,248 @@
     }
    ],
    "time": "2026-12-23T00:01:28.470815+00:00"
+  },
+  {
+   "id": "sa2611d566c42ec7f",
+   "tipo": "idea",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 3",
+   "titolo": "Il segreto della durabilità aziendale nei flussi di cassa",
+   "testo": "Peter Thiel sostiene che il valore di un'impresa è il valore di tutti i flussi di cassa futuri attualizzati. La caratteristica principale delle aziende di successo che costruiscono monopoli verticali è che la maggior parte del loro valore si concentra negli anni a venire, spesso a distanza di dieci o quindici anni. Al contrario, le aziende che competono in mercati saturi e perfettamente concorrenziali generano profitti immediati ma effimeri, bruciando risorse nel breve periodo senza costruire un vero vantaggio competitivo strutturale.\n\nNel contesto della gestione patrimoniale e degli investimenti di lungo periodo, questo principio impone di valutare le aziende non per i dividendi trimestrali o per la crescita di fatturato a breve, ma per la capacità di generare flussi di cassa differiti e difendibili. Quando si analizzano opportunità di investimento per un family office, bisogna cercare quei rari business capaci di eludere la pressione competitiva e mantenere il controllo del proprio mercato nel lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "sc12c18abe7b0b3fa",
+   "tipo": "modello",
+   "libro": "Good to Great",
+   "autore": "Jim Collins",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "Il modello del volano per la costruzione del successo",
+   "testo": "Jim Collins dimostra che le grandi trasformazioni aziendali non avvengono mai grazie a una svolta spettacolare, a un evento unico o a una singola decisione rivoluzionaria. Al contrario, il successo duraturo assomiglia a un pesante volano: un disco enorme che richiede uno sforzo immane per compiere il primo giro, ma che accumula quantità crescenti di slancio cinetico a ogni rotazione successiva, finché il movimento diventa inarrestabile.\n\nQuesto modello si applica direttamente alla costruzione della reputazione e della stabilità di un family office o di una holding di famiglia. Ogni scelta disciplinata, ogni investimento coerente con il Concetto del Riccio e ogni allocazione rigorosa del capitale rappresentano una spinta sul volano. All'inizio i risultati sembrano invisibili, ma la combinazione cumulativa nel corso degli anni crea un vantaggio competitivo insormontabile per chiunque cerchi di imitarvi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s48575f8105d6cc04",
+   "tipo": "schema",
+   "libro": "Range",
+   "autore": "David Epstein",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello di apprendimento per campionamento esteso",
+   "testo": "David Epstein analizza come i professionisti più brillanti nei contesti complessi e imprevedibili non siano quelli che si sono specializzati fin dall'infanzia, ma quelli che hanno attraversato una lunga fase iniziale di campionamento e sperimentazione in ambiti diversi prima di convergere sulla propria specializzazione definitiva.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Fase di esplorazione aperta alla varietà dei domini cognitiv",
+     "d": ""
+    },
+    {
+     "t": "Accumulo di competenze trasversali apparentemente non colleg",
+     "d": ""
+    },
+    {
+     "t": "Identificazione della compatibilità strategica ottimale tra ",
+     "d": ""
+    },
+    {
+     "t": "Convergenza mirata e applicazione intensiva delle competenze",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s528190f11f469bea",
+   "tipo": "idea",
+   "libro": "Sapiens",
+   "autore": "Yuval Noah Harari",
+   "tema": "storia",
+   "rif": "Capitolo 16",
+   "titolo": "Il capitale come scommessa fiduciaria sul futuro economico",
+   "testo": "Yuval Noah Harari descrive l'ascesa del capitalismo moderno non come un semplice sistema di contabilità, ma come una rivoluzione basata sulla fiducia nell'avvenire. Per la prima volta nella storia umana, la gente ha accettato l'idea che la produzione futura sarà più ricca e abbondante di quella attuale. Questo ha permesso di inventare il credito, consentendo di mobilitare risorse in anticipo per finanziare scoperte, imprese e infrastrutture che ancora non esistono.\n\nNel mondo della finanza e della gestione dei grandi patrimoni, comprendere questa radice antropologica è fondamentale. Ogni investimento di capitale a lungo termine è, in ultima analisi, un atto di fede istituzionalizzata nella capacità della specie umana di continuare a cooperare, innovare e generare valore economico superiore negli anni a venire.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "se815066b9e969e59",
+   "tipo": "schema",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "I quattro tratti strutturali per identificare un monopolio",
+   "testo": "Peter Thiel delinea i requisiti fondamentali che permettono a un'impresa di uscire dalla concorrenza distruttiva e di dominare stabilmente il proprio mercato di riferimento nel lungo termine.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Tecnologia proprietaria che offre un miglioramento almeno di",
+     "d": ""
+    },
+    {
+     "t": "Effetti di rete sistemici che rendono il servizio esponenzia",
+     "d": ""
+    },
+    {
+     "t": "Economie di scala strutturali che riducono i costi unitari a",
+     "d": ""
+    },
+    {
+     "t": "Marchio e branding aziendale fortificato da una cultura inte",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s3224e78ade219441",
+   "tipo": "domanda",
+   "libro": "Good to Great",
+   "autore": "Jim Collins",
+   "tema": "leadership",
+   "rif": "Capitolo 6",
+   "titolo": "Quali attività smetteresti immediatamente di fare se dovessi scegliere?",
+   "testo": "Jim Collins evidenzia che la vera grandezza organizzativa non deriva quasi mai dall'aggiungere nuove iniziative, prodotti o complessità, ma dalla spietata disciplina di eliminare tutto ciò che non rientra nel proprio Concetto del Riccio. Quali rami secchi del tuo portafoglio, della tua azienda o della tua operatività quotidiana stai ancora coltivando solo per inerzia o abitudine?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s62f05136e73153d6",
+   "tipo": "bias",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 11",
+   "titolo": "Il bias del controllo illusorio e la fragilità del potere",
+   "testo": "Robert Greene evidenzia come gli individui potenti o di successo cadano spesso nella trappola di credere di poter dominare ogni variabile esterna, dimenticando che la complessità umana e sistemica non risponde interamente alla volontà razionale. Quando si accumula capitale o si gestiscono patrimoni importanti, questo bias spinge a ignorare i segnali deboli del mercato o delle relazioni, attribuendo i successi passati alla propria infallibilità anziché a condizioni favorevoli contingenti. La convinzione di poter prevedere e controllare ogni mossa altrui crea una pericolosa cecità di fronte agli imprevisti.\n\nPer difendersi da questa distorsione cognitiva, occorre coltivare un sano distacco strategico e ammettere sistematicamente i propri margini di ignoranza. Nella gestione di un family office o di investimenti complessi, significa introdurre procedure di stress-test che mettono in discussione le proprie tesi di investimento, ascoltare attivamente i pareri dissidenti dei collaboratori e accettare che la resilienza di un portafoglio deriva dalla flessibilità e dalla diversificazione, non dall'illusione di un controllo centralizzato e assoluto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "sd3eb6e448c771c91",
+   "tipo": "schema",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "Il framework per analizzare i non-clienti del mercato",
+   "testo": "W. Chan Kim e Renée Mauborgne dimostrano che la vera crescita patrimoniale e imprenditoriale non nasce dalla lotta serrata contro i concorrenti nei mercati esistenti, ma dall'esplorazione sistematica dei non-clienti, ovvero coloro che oggi rifiutano o ignorano l'offerta del settore.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Primo livello: i quasi-clienti d'oro, pronti ad abbandonare ",
+     "d": ""
+    },
+    {
+     "t": "Secondo livello: i clienti refrattari, che conoscono le opzi",
+     "d": ""
+    },
+    {
+     "t": "Terzo livello: i clienti inesplorati, che non hanno mai pres",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s7869506f6d649e10",
+   "tipo": "idea",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Abitudine 7",
+   "titolo": "Il principio del miglioramento continuo attraverso la spirale ascendente",
+   "testo": "Stephen Covey spiega che la crescita personale e professionale non è un percorso lineare che si conclude una volta applicate le prime sette regole, ma un processo ricorsivo di apprendimento, impegno e azione che si sviluppa su una spirale ascendente. Ogni volta che passiamo attraverso le diverse dimensioni dell'essere — fisica, spirituale, mentale ed emozionale — eleviamo la nostra consapevolezza e la nostra capacità di generare valore per noi stessi e per gli altri. Chi si ferma al livello raggiunto decade inevitabilmente nella rigidità.\n\nNel contesto della gestione patrimoniale e della leadership, questo principio si traduce nella necessità di investire costantemente nella propria formazione e nel proprio equilibrio interiore, evitando il logoramento da stress. Un leader o un investitore di successo non si affida alle competenze acquisite in passato, ma rinnova continuamente il proprio capitale umano attraverso cicli regolari di riflessione strategica e rigenerazione delle energie.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s5219c5754e13c1fb",
+   "tipo": "modello",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Sezione Ricchezza",
+   "titolo": "Il modello di accumulo del giudizio basato sull'autonomia intellettuale",
+   "testo": "Naval Ravikant sostiene che nel mondo moderno il lavoro ripetitivo e l'esecuzione pura vengono costantemente svalutati dalla tecnologia e dall'automazione, mentre il giudizio strategico diventa la risorsa più preziosa in assoluto. Il giudizio comprende la capacità di comprendere le conseguenze a lungo termine delle proprie azioni, di prendere decisioni corrette in condizioni di alta incertezza e di sapere esattamente dove allocare le risorse per ottenere il massimo rendimento asimmetrico.\n\nPer applicare questo modello nella pratica professionale e finanziaria, bisogna disimparare l'ossessione per le ore lavorate e concentrarsi sulla qualità delle decisioni. Quando valuti un'opportunità di investimento o una partnership strategica, chiediti se stai usando schemi mentali originali o se stai semplicemente seguendo il consenso del mercato. Proteggere il proprio tempo per leggere, pensare e affinare i propri modelli mentali non è un lusso, ma l'attività a più alto rendimento possibile.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s433b7d970086717e",
+   "tipo": "schema",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 4",
+   "titolo": "Il framework concreto per eliminare l'astrazione verbale",
+   "testo": "Chip e Dan Heath mostrano che il nemico principale della memorabilità e della comprensione di un'idea complessa è l'eccesso di linguaggio astratto, amato dai professionisti ma incomprensibile per il pubblico o per i clienti.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Radicare l'idea nel mondo sensoriale umano utilizzando immag",
+     "d": ""
+    },
+    {
+     "t": "Tradurre i dati finanziari o strategici complessi in esempi ",
+     "d": ""
+    },
+    {
+     "t": "Verificare che il messaggio possa essere visualizzato mental",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "sce4478ec12b743a2",
+   "tipo": "domanda",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 14",
+   "titolo": "Quali motivazioni inconsce guidano le tue reazioni di fronte alle critiche?",
+   "testo": "Robert Greene spiega che la nostra prima reazione di fronte a un'osservazione critica o a un disaccordo professionale è spesso di natura difensiva e viscerale, guidata dall'ego ferito piuttosto che da un'analisi oggettiva della situazione. Ti sei mai fermato a osservare se il tuo fastidio nasce da un effettivo errore altrui o dalla paura che la tua immagine pubblica venga compromessa?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s84b8322d4484d7c7",
+   "tipo": "idea",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 2",
+   "titolo": "La ristrutturazione della catena del valore senza la pressione dei concorrenti",
+   "testo": "W. Chan Kim e Renée Mauborgne evidenziano che la ricerca di un oceano blu richiede il coraggio di rompere i compromessi tradizionali imposti dal settore di appartenenza. Spesso le aziende accettano supinamente che per aumentare il valore offerto al cliente sia necessario incrementare proporzionalmente i costi operativi, rimanendo intrappolate in una competizione basata sui margini ridotti. L'innovazione di valore consiste invece nel ridefinire simultaneamente i confini aziendali per abbassare i costi eliminando elementi superflui e, al contempo, alzare il valore creando fattori inediti.\n\nApplicare questa visione nella gestione di un'impresa o di un portafoglio di investimenti significa smettere di inseguire i benchmark di settore e interrogarsi su quali servizi o prodotti nessuno sta offrendo perché considerati impossibili da realizzare a costi sostenibili. Ridefinire la catena del valore permette di intercettare segmenti di mercato interamente nuovi, generando flussi di cassa protetti da barriere naturali contro la concorrenza tradizionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
+  },
+  {
+   "id": "s8cc171aa12309b47",
+   "tipo": "modello",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Abitudine 5",
+   "titolo": "Il modello di comunicazione empatica per sbloccare i conflitti complessi",
+   "testo": "Stephen Covey dimostra che la radice di quasi tutti i fallimenti nelle trattative complesse o nei passaggi generazionali familiari risiede nella tendenza a voler essere prima compresi che a comprendere. La comunicazione inefficace si basa su risposte automatiche: autobiografiche, giudicanti o consigliate prematuramente, che spingono l'interlocutore a chiudersi in difesa anziché ad aprirsi alla collaborazione.\n\nIl modello richiede di praticare l'ascolto empatico profondo, riflettendo non solo le parole ma anche i sentimenti dell'altra persona, prima di avanzare qualsiasi proposta o soluzione. In una trattativa patrimoniale o nella gestione di soci in disaccordo, applicare questo modello disinnesca le resistenze emotive, permette di individuare i veri interessi sottostanti e crea le condizioni ottimali per raggiungere accordi stabili e duraturi basati sulla logica del vantaggio reciproco.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T00:24:15.540185+00:00"
   }
  ],
  "shorts": [
