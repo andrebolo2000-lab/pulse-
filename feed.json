@@ -8415,32 +8415,32 @@
   {
    "n": "S&P 500",
    "v": 7318.07,
-   "ch": -0.42
+   "ch": 0.23
   },
   {
    "n": "Nasdaq",
    "v": 24745.98,
-   "ch": -1.08
+   "ch": -0.57
   },
   {
    "n": "EUR/USD",
-   "v": 1.0691,
-   "ch": -0.15
+   "v": 1.0684,
+   "ch": -0.21
   },
   {
    "n": "Oro $/oz",
-   "v": 3612.1,
-   "ch": 0.13
+   "v": 3597.1,
+   "ch": -1.07
   },
   {
    "n": "Petrolio Brent",
-   "v": 90.69,
-   "ch": -3.42
+   "v": 90.67,
+   "ch": 0.07
   },
   {
    "n": "Bitcoin $",
-   "v": 46941.73,
-   "ch": 4.35
+   "v": 47191.06,
+   "ch": 4.91
   },
   {
    "n": "T-Note 10a",
@@ -8448,16 +8448,17 @@
    "ch": 0.02
   }
  ],
- "updated": "2026-12-23T04:01:29.039179+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-23T05:01:38.396685+00:00",
+ "fonti_attive": 83,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1215))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1206))",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1272))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 1 column 981 (char 980))",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -10111,123 +10112,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s592316f3bd0b5638",
-   "tipo": "citazione",
-   "libro": "Fiducia in se stessi",
-   "autore": "Ralph Waldo Emerson",
-   "tema": "crescita",
-   "rif": "Saggio sulla Fiducia in se stessi",
-   "titolo": "La coerenza sciocca come rifugio delle menti mediocri",
-   "testo": "Ralph Waldo Emerson attacca frontalmente il culto della coerenza a tutti i costi, dimostrando che l'ossessione di dover giustificare oggi ciò che si è detto ieri è la tomba dell'evoluzione intellettuale. La vera integrità non consiste nel ripetere dogmi passati, ma nell'essere fedeli alla verità che si percepisce nel presente, anche se contraddice apertamente il proprio percorso precedente.\n\nNel mondo professionale e degli investimenti, questo principio libera dal peso di difendere tesi di portafoglio o visioni strategiche superate dai fatti. Cambiare idea di fronte a evidenze nuove non è debolezza o incoerenza, ma il segno distintivo di un pensatore lucido e indipendente che anteprende la realtà al proprio ego.",
-   "citazione": "La coerenza sciocca è lo spauracchio delle menti piccine.",
-   "passi": [],
-   "time": "2026-12-16T20:02:01.906160+00:00"
-  },
-  {
-   "id": "sc0cd26c5992e69c7",
-   "tipo": "idea",
-   "libro": "Superforecasting",
-   "autore": "Philip Tetlock",
-   "tema": "decisioni",
-   "rif": "Capitolo 6",
-   "titolo": "La superiorità della previsione granulare rispetto alla previsione binaria",
-   "testo": "I cattivi analisti tendono a ragionare in termini binari o macroscopici, dicendo che un mercato crollerà o che un'operazione andrà sicuramente bene. Philip Tetlock dimostra che la precisione predittiva migliora esponenzialmente quando si usano percentuali sfumate e granulari, come stimare un evento al 65% anziché al 70%, obbligando la mente a monitorare continuamente i micro-segnali che variano lo scenario.\n\nNell'allocazione dei patrimoni e nelle scelte di family office, abbandonare le certezze dogmatiche permette di costruire portafogli flessibili e resilienti. Quantificare i rischi con decimali e percentuali precise costringe a pesare le scommesse finanziarie con il rigore del vero professionista.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T20:02:01.906160+00:00"
-  },
-  {
-   "id": "sd56ce0bd814c729a",
-   "tipo": "bias",
-   "libro": "Poor Charlie's Almanack",
-   "autore": "Charlie Munger",
-   "tema": "decisioni",
-   "rif": "I 25 standard causes of human misjudgmen",
-   "titolo": "La distorsione da reazione sproporzionata alla privazione",
-   "testo": "Charlie Munger evidenzia come gli esseri umani reagiscano in modo visceralmente esagerato alla perdita reale o potenziale di qualcosa che possiedono o che si aspettavano di ottenere. Questo bias cognitivo spinge a compiere errori finanziari catastrofici pur di difendere una posizione in perdita o per recuperare un terreno ceduto, trasformando un piccolo danno in una tragedia patrimoniale.\n\nNei momenti di ribasso dei mercati o di contrazione economica, la reazione alla privazione acceca il giudizio e spinge a vendere sui minimi per paura di perdere ulteriormente. Riconoscere questo meccanismo permette di fermarsi, respirare e valutare le decisioni di portafoglio con distacco clinico, immunizzandosi contro il panico emotivo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-16T20:02:01.906160+00:00"
-  },
-  {
-   "id": "s3c63afbf1c1e567d",
-   "tipo": "modello",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello della cicuta di Darwin: disconfermare le proprie idee",
-   "testo": "Charles Darwin applicava un metodo rigoroso per proteggersi dal bias di conferma: ogni volta che si imbatteva in un'osservazione o in un'ipotesi che contraddiceva la sua teoria, si sforzava di annotarla e ricordarla entro trenta minuti. La mente umana tende naturalmente a dimenticare o scartare le informazioni che non si allineano con le convinzioni esistenti. Darwin trasformò questo limite biologico in un vantaggio competitivo attraverso una regola sistematica di ricerca attiva del dissenso.\n\nNel contesto degli investimenti e della gestione patrimoniale, questo modello si traduce nell'obbligo di cercare attivamente i punti di debolezza della propria tesi prima di allocare capitale. Quando si valuta un'acquisizione o un asset, il professionista dovrebbe redigere un documento in cui elenca esattamente quali condizioni smentirebbero la bontà dell'investimento, trasformando il dubbio in un rigoroso strumento di controllo del rischio.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-17T00:01:28.016776+00:00"
-  },
-  {
-   "id": "s67a0afbb70dfa18f",
-   "tipo": "idea",
-   "libro": "Perché le nazioni falliscono",
-   "autore": "Daron Acemoglu e James Robinson",
-   "tema": "storia",
-   "rif": "Capitolo 4",
-   "titolo": "La persistenza storica delle istituzioni estrattive",
-   "testo": "Gli autori dimostrano che la povertà delle nazioni non deriva da fattori geografici, culturali o climatici, ma dalla natura delle sue istituzioni politiche ed economiche. Quando un sistema nasce con basi estrattive - progettate per estrarre risorse da una maggioranza a favore di una ristretta élite - tende a perpetuarsi nel tempo attraverso generazioni, anche quando cambiano i governi o i leader formali. Il potere economico genera potere politico, che a sua volta protegge le rendite economiche in un circolo chiuso che soffoca l'innovazione e la mobilità sociale.\n\nQuesta dinamica spiega perché molte economie emergenti o mercati di frontiera falliscono nonostante l'abbondanza di materie prime. Per un family office, comprendere questo principio significa valutare il rischio istituzionale non solo in base alla stabilità apparente di un governo, ma analizzando la concentrazione del potere e la presenza di monopoli protetti che possono espropriare il valore nel lungo termine attraverso cambi normativi improvvisi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-17T00:01:28.016776+00:00"
-  },
-  {
-   "id": "s59fb83817a293919",
-   "tipo": "bias",
-   "libro": "Le leggi della natura umana",
-   "autore": "Robert Greene",
-   "tema": "psicologia",
-   "rif": "Legge 11",
-   "titolo": "Il bias della cieca sottomissione all'autorità carismatica",
-   "testo": "Robert Greene analizza come le persone tendano a sospendere il proprio giudizio critico di fronte a leader dotati di forte carisma e sicurezza apparente. Questo errore psicologico nasce dal bisogno infantile di trovare una figura protettiva e autorevole a cui delegare la responsabilità delle scelte complesse. Chi esercita il potere sfrutta questa dinamica proiettando un'immagine di infallibilità che impedisce ai collaboratori e agli investitori di sollevare dubbi legittimi, portando spesso a catastrofi organizzative o finanziarie.\n\nNella gestione di team di alto livello e nella governance di grandi patrimoni, questo bias si manifesta quando i soci o i clienti accettano decisioni di investimento senza un'analisi indipendente, solo perché presentate da un leader carismatico. La difesa consiste nell'istituzionalizzare il dissenso formale e nel separare lo stile comunicativo di un amministratore dalla verifica oggettiva dei dati finanziari.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-17T00:01:28.016776+00:00"
-  },
-  {
-   "id": "sba11f06f9d57d129",
-   "tipo": "schema",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 7",
-   "titolo": "Protocollo di transizione dalla difesa dell'Io all'apprendimento",
-   "testo": "Carol Dweck mostra come la mentalità fissa trasformi ogni errore in una minaccia per l'identità personale, attivando meccanismi di difesa e negazione. Per superare questa trappola cognitiva e sviluppare una mentalità di crescita, è necessario seguire un processo strutturato in quattro fasi che riconnette la fatica e l'errore al miglioramento delle competenze.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Riconoscere l'attivazione difensiva",
-     "d": ""
-    },
-    {
-     "t": "2. Ridefinire il feedback negativo",
-     "d": ""
-    },
-    {
-     "t": "3. Identificare il processo mancante",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-17T00:01:28.016776+00:00"
-  },
-  {
-   "id": "se6dfe813f71e13b7",
-   "tipo": "idea",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 3",
-   "titolo": "Il vantaggio competitivo dell'esperienza ad ampio raggio",
-   "testo": "David Epstein contesta il dogma della specializzazione precoce, dimostrando che nei contesti complessi, imprevedibili e interconnessi, i professionisti con una formazione multidisciplinare superano sistematicamente gli esperti iper-specializzati. Chi accumula esperienze in ambiti diversi sviluppa la capacità di trasferire modelli mentali da un settore all'altro, cogliendo analogie strutturali che sfuggono a chi ha osservato il mondo attraverso una sola lente disciplinare.\n\nNel settore finanziario e nella consulenza patrimoniale, questo principio spiega perché i migliori strateghi non sono necessariamente analisti focalizzati su un singolo strumento, ma generalisti capaci di connettere geopolitica, psicologia comportamentale, tecnologia ed economia. Coltivare un ampio spettro di interessi non è una distrazione, ma la chiave per anticipare i cambiamenti strutturali del mercato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-17T00:01:28.016776+00:00"
-  },
   {
    "id": "se9df076547ea01cf",
    "tipo": "domanda",
@@ -25869,6 +25753,123 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-23T04:01:29.039179+00:00"
+  },
+  {
+   "id": "sa500af85090234b8",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo XVIII",
+   "titolo": "La volpe e il leone",
+   "testo": "Machiavelli spiega che il governante non può affidarsi solo alla forza bruta o solo all'astuzia. Il leone non sa difendersi dalle reti, la volpe non sa difendersi dai lupi. Serve la natura di entrambi per governare con successo in contesti complessi e ostili.",
+   "citazione": "Bisogna adunque essere volpe a conoscere i lacci, e leone a sbigottire i lupi.",
+   "passi": [],
+   "time": "2026-12-23T05:01:38.396685+00:00"
+  },
+  {
+   "id": "s4cbc98503568b468",
+   "tipo": "modello",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo Ricchezza",
+   "titolo": "Il modello dei quattro pilastri della ricchezza",
+   "testo": "Naval scompone la creazione di ricchezza in quattro fattori cumulativi: accountability, specificità, leva e giudizio. L'accountability permette di assumersi rischi personali per ottenere equity; la specificità valorizza le proprie attitudini naturali irriproducibili; la leva moltiplica il lavoro tramite codice, media, capitale o persone; infine il giudizio guida l'allocazione delle risorse.\n\nNel lavoro di un family office o nella gestione patrimoniale, applicare questo modello significa smettere di scambiare tempo per denaro. Non serve lavorare più ore, ma aumentare la leva e la qualità del proprio giudizio strategico sugli investimenti a lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T05:01:38.396685+00:00"
+  },
+  {
+   "id": "s328b9d0f21b0276d",
+   "tipo": "idea",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 89",
+   "titolo": "Conoscere la propria dote precipua",
+   "testo": "Gracián sostiene che ogni persona possiede un talento dominante, un'inclinazione naturale superiore che definisce la sua vera forza distintiva. Spesso però la vanità o le pressioni sociali spingono a imitare gli altri, disperdendo le energie in campi dove si è mediocri.\n\nNel mondo degli investimenti e della leadership, focalizzarsi sulla propria competenza chiave è vitale. Che si tratti di analisi fondamentale, di gestione delle relazioni con i clienti o di visione strategica, bisogna concentrare il capitale e il tempo sul proprio vantaggio competitivo unico, delegando tutto il resto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T05:01:38.396685+00:00"
+  },
+  {
+   "id": "sf8f264a1ba235070",
+   "tipo": "bias",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo Libertà",
+   "titolo": "Il bias del successo passato come oracolo",
+   "testo": "Housel evidenzia come le persone tendano a prendere decisioni finanziarie basandosi sulle condizioni economiche del momento in cui hanno vissuto le esperienze più formative. Questo crea un errore di prospettiva: si scambia una strategia legata a un contesto irripetibile per una regola universale.\n\nNella gestione dei patrimoni familiari, questo bias porta a ripetere allocazioni di portafoglio obsolete o a sottovalutare i cambiamenti strutturali dei mercati. Per difendersi occorre separare l'esito fortunato di una scelta passata dalla qualità oggettiva del processo decisionale adottato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T05:01:38.396685+00:00"
+  },
+  {
+   "id": "s855b21a46198fb5e",
+   "tipo": "schema",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 1",
+   "titolo": "Il protocollo di verifica delle priorità",
+   "testo": "Seneca insegna che la maggior parte della nostra vita viene spesa male facendo cose inutili o subendo le urgenze altrui. Serve un metodo rigoroso per valutare ogni impegno prima di accettarlo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Isolare l'azione essenziale",
+     "d": ""
+    },
+    {
+     "t": "2. Stimare il costo temporale",
+     "d": ""
+    },
+    {
+     "t": "3. Esercitare il rifiuto",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-23T05:01:38.396685+00:00"
+  },
+  {
+   "id": "s1343e65b6ef0a105",
+   "tipo": "domanda",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo XXV",
+   "titolo": "Stai controllando gli eventi o subendo la corrente?",
+   "testo": "Machiavelli paragona la fortuna a un fiume in piena che distrugge campi e case quando gli uomini non hanno costruito argini in tempo di bonaccia. Ti stai preparando ai momenti di crisi patrimoniale e geopolitica quando tutto va bene, o speri semplicemente che la corrente ti sia favorevole?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T05:01:38.396685+00:00"
+  },
+  {
+   "id": "s1f79633adda065ce",
+   "tipo": "idea",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Capitolo Giudizio",
+   "titolo": "Il giudizio supera l'esecuzione",
+   "testo": "Nell'economia moderna, l'esecuzione è diventata una commodity delegabile grazie all'automazione e ai team globali. Ciò che conta davvero è il giudizio: la direzione che si sceglie di prendere, la capacità di prevedere le conseguenze a lungo termine e la gestione del rischio nelle decisioni critiche.\n\nPer un professionista patrimoniale o un investitore, questo significa che dedicare tempo alla lettura, alla riflessione e alla costruzione di modelli mentali solidi produce ritorni esponenzialmente superiori rispetto al semplice lavoro operativo quotidiano.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-23T05:01:38.396685+00:00"
+  },
+  {
+   "id": "s0a0d35d15e2435d9",
+   "tipo": "citazione",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 134",
+   "titolo": "La riserva del mistero",
+   "testo": "Gracián avverte che mostrarsi completamente trasparenti e accessibili riduce il rispetto e la stima che gli altri nutrono per noi. Mantenere una saggia riserva protegge la propria autorevolezza nelle trattative.\n\nNei negoziati complessi e nella gestione di grandi patrimoni, rivelare subito tutte le proprie intenzioni o condizioni indebolisce la posizione contrattuale. Il silenzio e la misura creano un perimetro di autorevolezza che orienta le dinamiche a proprio favore.",
+   "citazione": "Non aprire mai interamente te stesso; serba sempre una riserva di mistero.",
+   "passi": [],
+   "time": "2026-12-23T05:01:38.396685+00:00"
   }
  ],
  "shorts": [
