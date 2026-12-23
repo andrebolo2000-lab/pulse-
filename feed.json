@@ -8398,41 +8398,41 @@
   },
   {
    "n": "S&P 500",
-   "v": 7334.57,
-   "ch": -0.2
+   "v": 7348.34,
+   "ch": -0.01
   },
   {
    "n": "Nasdaq",
-   "v": 24840.88,
-   "ch": -0.71
+   "v": 24913.88,
+   "ch": -0.41
   },
   {
    "n": "EUR/USD",
-   "v": 1.0676,
-   "ch": -0.29
+   "v": 1.0678,
+   "ch": -0.27
   },
   {
    "n": "Oro $/oz",
-   "v": 3603.8,
-   "ch": -0.1
+   "v": 3622.7,
+   "ch": 0.43
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.7,
-   "ch": -5.54
+   "v": 88.54,
+   "ch": -5.71
   },
   {
    "n": "Bitcoin $",
-   "v": 46790.21,
-   "ch": -2.49
+   "v": 46839.14,
+   "ch": -2.38
   },
   {
    "n": "T-Note 10a",
-   "v": 5.04,
-   "ch": 0.6
+   "v": 5.02,
+   "ch": 0.28
   }
  ],
- "updated": "2026-12-23T17:01:27.444060+00:00",
+ "updated": "2026-12-23T18:01:18.024705+00:00",
  "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
@@ -8444,7 +8444,7 @@
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -25835,6 +25835,33 @@
  ],
  "shorts": [
   {
+   "id": "yNZLpqoGB0NQ",
+   "vid": "NZLpqoGB0NQ",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "I rilevatori AI possono sbagliare anche con testi umani",
+   "time": "2026-12-23T17:30:32+00:00"
+  },
+  {
+   "id": "ylLmAtD0sBGo",
+   "vid": "lLmAtD0sBGo",
+   "creator": "The Futur (Chris Do)",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "Are you worth following? #personalbranding",
+   "time": "2026-12-23T17:18:12+00:00"
+  },
+  {
+   "id": "yztllMl2QX4Q",
+   "vid": "ztllMl2QX4Q",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Perché l’ARGENTINA è finita in RECESSIONE?",
+   "time": "2026-12-23T17:00:04+00:00"
+  },
+  {
    "id": "y7_YlLG3OzmI",
    "vid": "7_YlLG3OzmI",
    "creator": "Alex Hormozi",
@@ -27156,33 +27183,6 @@
    "lingua": "en",
    "title": "Learn. To. Sell.",
    "time": "2026-12-12T08:24:24+00:00"
-  },
-  {
-   "id": "y-xuNQcZBtV4",
-   "vid": "-xuNQcZBtV4",
-   "creator": "Paolo Coletti",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "La surroga conviene?",
-   "time": "2026-12-12T07:30:38+00:00"
-  },
-  {
-   "id": "ymbihPEibFgk",
-   "vid": "mbihPEibFgk",
-   "creator": "The Compound",
-   "cat": "finanza",
-   "lingua": "en",
-   "title": "Stock Pickers, Are We Having Fun Yet?",
-   "time": "2026-12-12T01:14:43+00:00"
-  },
-  {
-   "id": "yOfE-cibNmCQ",
-   "vid": "OfE-cibNmCQ",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "Do these four walls work without you?",
-   "time": "2026-12-12T00:24:35+00:00"
   }
  ]
 }
