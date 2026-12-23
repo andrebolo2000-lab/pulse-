@@ -8393,63 +8393,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51157.21,
-   "ch": 1.63
+   "v": 51277.49,
+   "ch": 1.87
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6233.05,
-   "ch": 1.18
+   "v": 6256.27,
+   "ch": 1.56
   },
   {
    "n": "S&P 500",
-   "v": 7318.07,
-   "ch": 0.23
+   "v": 7339.02,
+   "ch": -0.14
   },
   {
    "n": "Nasdaq",
-   "v": 24745.98,
-   "ch": -0.57
+   "v": 24872.08,
+   "ch": -0.58
   },
   {
    "n": "EUR/USD",
-   "v": 1.0671,
-   "ch": -0.33
+   "v": 1.0669,
+   "ch": -0.35
   },
   {
    "n": "Oro $/oz",
-   "v": 3597.2,
-   "ch": -0.28
+   "v": 3595.0,
+   "ch": -0.34
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.98,
-   "ch": -5.24
+   "v": 88.3,
+   "ch": -5.96
   },
   {
    "n": "Bitcoin $",
-   "v": 46864.39,
-   "ch": -2.33
+   "v": 46669.79,
+   "ch": -2.74
   },
   {
    "n": "T-Note 10a",
    "v": 5.02,
-   "ch": 0.2
+   "ch": 0.28
   }
  ],
- "updated": "2026-12-23T14:01:23.512942+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-23T15:01:23.314014+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
