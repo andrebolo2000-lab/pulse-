@@ -8381,7 +8381,7 @@
   {
    "n": "Euro Stoxx 50",
    "v": 6241.5,
-   "ch": 1.11
+   "ch": 0.0
   },
   {
    "n": "S&P 500",
@@ -8395,23 +8395,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0689,
-   "ch": -0.13
+   "v": 1.0678,
+   "ch": -0.23
   },
   {
    "n": "Oro $/oz",
-   "v": 3672.2,
-   "ch": 1.48
+   "v": 3673.1,
+   "ch": 1.51
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.83,
-   "ch": -3.11
+   "v": 87.99,
+   "ch": -2.93
   },
   {
    "n": "Bitcoin $",
-   "v": 47895.57,
-   "ch": 1.91
+   "v": 48069.23,
+   "ch": 2.28
   },
   {
    "n": "T-Note 10a",
@@ -8419,18 +8419,18 @@
    "ch": 0.34
   }
  ],
- "updated": "2026-12-24T08:01:23.324563+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-24T09:01:27.919453+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-latest: 503, riprovo",
-  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1184))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -8443,6 +8443,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c31cfe2802d78b60c",
+   "cat": "finanza",
+   "kind": "podcast",
+   "creator": "Odd Lots (Bloomberg)",
+   "lingua": "en",
+   "url": "https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media",
+   "vid": null,
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/24bffb37-1230-4bf7-b34b-b529013285e3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "thumb": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
+   "durata": "29 min",
+   "time": "2026-12-24T09:00:00+00:00",
+   "titolo": "Come Pablo Torre ha rivoluzionato il giornalismo d'inchiesta e i media sportivi",
+   "orig": "How Pablo Torre Transformed Sports Media",
+   "idea": "L'evoluzione del giornalismo d'inchiesta in un business mediale innovativo e redditizio.",
+   "sunto": "In questo episodio registrato dal vivo a New York, il podcast ospita Pablo Torre per discutere di come abbia trasformato il giornalismo sportivo e d'inchiesta attraverso il suo format 'Pablo Torre Finds Out'. Vengono analizzati i metodi per rendere l'investigazione finanziaria un evento coinvolgente, ispirandosi persino ai video di unboxing. Si parla inoltre della creazione di un nuovo business incentrato sulle inchieste, degli investimenti nella ricerca giornalistica e di come il suo lavoro lo abbia portato a trattare argomenti complessi come il credito privato e le assicurazioni, dimostrando la versatilità e la sostenibilità economica di un'informazione approfondita e indipendente.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
   {
    "id": "c6b39937aa1dac288",
    "cat": "finanza",
@@ -8457,11 +8476,11 @@
    "time": "2026-12-24T06:00:05+00:00",
    "titolo": "E se la libertà finanziaria ti togliesse ancora più tempo libero?",
    "orig": "E se la libertà finanziaria ti togliesse ANCORA PIÙ tempo libero?",
-   "idea": "Il paradosso del FIRE: accumulare capitale non garantisce automaticamente la gestione autonoma del proprio tempo.",
-   "sunto": "Il video analizza il mito del possesso del proprio tempo in relazione alla libertà finanziaria, partendo da riflessioni e discussioni tratte da piattaforme come Of Dollars and Data e Reddit. Spesso la ricerca ossessiva dell'indipendenza economica rischia di generare nuove complessità e vincoli anziché la tanto agognata autonomia temporale. Vengono esaminati i falsi miti legati al risparmio estremo e all'accumulo di capitale, sottolineando l'importanza di costruire prima lo stile di vita desiderato e solo dopo pianificare il percorso finanziario per sostenerlo.",
-   "fonte_sunto": "descrizione",
+   "idea": "Il mito di possedere il proprio tempo lavorando per se stessi e le reali dinamiche della ricchezza e del tempo libero.",
+   "sunto": "Mr. RIP analizza l'articolo \"The Myth of Owning Your Time\" di Nick Maggiulli, focalizzandosi sul falso mito secondo cui lavorare per se stessi garantisca flessibilità illimitata e controllo del tempo. Secondo l'autore, sebbene essere titolari di un'attività permetta di \"guidare il gioco\", emergono nuove e pressanti richieste da parte di clienti, fornitori e dipendenti, rendendo la gestione del tempo spesso più complessa rispetto al lavoro dipendente.\n\nIl relatore riflette sul concetto di opzionalità e sul paradosso per cui le persone di successo, pur avendo teoricamente il controllo sul proprio calendario, finiscono per essere estremamente impegnate e oberate di richieste. Citando statistiche storiche del National Bureau of Economic Research e studi della Harvard Business Review, si evidenzia come oggi i lavoratori con i redditi più alti tendano a lavorare molte più ore rispetto ai decenni passati e rispetto alle fasce a basso reddito, invertendo il trend storico della \"leisure class\".\n\nViene sottolineato che il tempo non è come il denaro: non può essere accumulato né trasferito dopo la morte; le ore inutilizzate sono perse per sempre. Di conseguenza, chi possiede l'opzione di avere tempo libero spesso sceglie di non utilizzarlo, dedicandosi intensamente al lavoro per raggiungere obiettivi superiori.\n\nMr. RIP condivide riflessioni personali sulla figura del workaholic e sul proprio stile di vita, notando come molti professionisti di successo si sentano estraniati dalla vita familiare e sociale, arrivando persino a desiderare di continuare a lavorare in età avanzata. Il possesso del tempo è considerato un mito, poiché ogni scelta di valore richiede il sacrificio di tempo e un compromesso.\n\nIn conclusione, l'articolo suggerisce di smettere di inseguire un'illusoria libertà di tempo totale e di focalizzarsi invece sulla costruzione di una vita i cui compromessi siano accettabili. Mr. RIP apprezza l'approccio di Maggiulli, pur evidenziando come la ricerca di un equilibrio tra impegni lavorativi e personali resti una sfida complessa e inevitabile.",
+   "fonte_sunto": "video",
    "livello": "intermedio",
-   "video_try": 1
+   "video_try": 2
   },
   {
    "id": "c96030736fdf942c7",
@@ -9985,119 +10004,9 @@
    "sunto": "Conversazione con Bobby Barnes, Head of Quantitative Index Solutions di Fidelity ed ex ingegnere NASA, sull'approccio scientifico all'asset management. Vengono confrontati gli investimenti quantitativi e fondamentali, analizzando la ricerca di segnali predittivi di performance. Si discute della persistenza dei premi di rischio, del ruolo delle sorprese sugli utili come driver della performance fattoriale, e delle metodologie per combinare i fattori riducendo i rischi non intenzionali nel portafoglio.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
-  },
-  {
-   "id": "c4aa5f878048e245c",
-   "cat": "finanza",
-   "kind": "podcast",
-   "creator": "Odd Lots (Bloomberg)",
-   "lingua": "en",
-   "url": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
-   "vid": null,
-   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/587b26f7-970f-4b72-90db-b51b0142968b/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-   "thumb": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
-   "durata": "44 min",
-   "time": "2026-12-10T09:00:00+00:00",
-   "titolo": "Come tracciare l'inflazione con dati alternativi secondo Bloomberg Economics",
-   "orig": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
-   "idea": "Un nuovo indice di prezzo basato su dati alternativi offre una visione dettagliata e tempestiva dell'inflazione.",
-   "sunto": "Il podcast analizza il Bloomberg Price Project, un indice innovativo creato dal team di Bloomberg Economics per monitorare l'inflazione sfruttando fonti di dati alternative come sondaggi USDA, transazioni di veicoli, annunci di affitti e acquisti di software e hardware. Vengono esaminati i dettagli sulla costruzione del modello, il confronto con i dati ufficiali del CPI, il concetto di edonica e lo stato attuale del Bureau of Labor Statistics. La discussione offre spunti avanzati sull'analisi macroeconomica e sulle metriche di prezzo per investitori e gestori patrimoniali.",
-   "fonte_sunto": "descrizione",
-   "livello": "avanzato"
   }
  ],
  "scorri": [
-  {
-   "id": "s50cdb026fe766376",
-   "tipo": "bias",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 2",
-   "titolo": "La falata del riconoscimento e del giudizio sociale",
-   "testo": "Kishimi e Koga analizzano l'errore psicologico di condurre la propria esistenza e le proprie scelte professionali con l'obiettivo costante di ottenere l'approvazione altrui. Secondo la psicologia adleriana, cercare l'elogio significa mettersi in una posizione di dipendenza relazionale in cui si vive per soddisfare le aspettative degli altri anziché seguire i propri compiti esistenziali autentici.\n\nQuesto bias si manifesta chiaramente quando un professionista o un investitore prende decisioni strategiche per compiacere il mercato, i colleghi o la famiglia anziché seguire un piano rigoroso e indipendente. Per difendersi è necessario applicare la separazione dei compiti, distinguendo ciò che compete al proprio giudizio da ciò che appartiene alle aspettative esterne, ritrovando la libertà d'azione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T01:01:32.988379+00:00"
-  },
-  {
-   "id": "s4d3df740429defb8",
-   "tipo": "citazione",
-   "libro": "Pensieri (A se stesso)",
-   "autore": "Marco Aurelio",
-   "tema": "stoicismo",
-   "rif": "Libro IV",
-   "titolo": "La cittadella interiore contro il rumore del mondo",
-   "testo": "Marco Aurelio ricorda a se stesso che la mente umana possiede un rifugio inespugnabile dove nessun evento esterno, giudizio o turbolenza può penetrare se non attraverso il consenso del proprio giudizio interiore. Questa affermazione sottolinea che la sofferenza e l'agitazione non derivano dai fatti oggettivi della vita o dei mercati, ma unicamente dall'opinione che ce ne facciamo.\n\nNel contesto professionale e patrimoniale odierno, questa massima serve a mantenere la lucidità durante le crisi economiche o le pressioni esterne. Anche quando la volatilità dei mercati o le contingenze geopolitiche creano panico generale, la decisione di rimanere fermi e razionali dipende interamente dalla costruzione di una solida disciplina mentale e di una prospettiva di lungo periodo.",
-   "citazione": "Entra in te stesso: l'interno è la sorgente del bene, che può sempre zampillare se tu continui a scavare.",
-   "passi": [],
-   "time": "2026-12-18T01:01:32.988379+00:00"
-  },
-  {
-   "id": "s97737996ee6a4440",
-   "tipo": "domanda",
-   "libro": "Il piccolo libro dell'investimento",
-   "autore": "John C. Bogle",
-   "tema": "investimenti",
-   "rif": "Capitolo 6",
-   "titolo": "Stai acquistando la realtà matematica o la speranza attiva?",
-   "testo": "Questa riflessione nasce dall'analisi spietata di Bogle sui tentativi dei fondi a gestione attiva di battere i mercati attraverso la selezione dei titoli. La domanda interroga direttamente l'investitore sul fatto se stia pagando alte commissioni per inseguire la pia illusione di un gestore geniale o se stia accettando la saggia e redditizia realtà matematica della cattura dell'intero mercato globale a costo quasi zero.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T01:01:32.988379+00:00"
-  },
-  {
-   "id": "s420fd5f5fa1e442f",
-   "tipo": "modello",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 3",
-   "titolo": "Il modello adleriano della separazione dei compiti",
-   "testo": "Il modello descritto da Kishimi e Koga stabilisce che ogni conflitto interpersonale e ogni ansia da prestazione nascono dall'interferenza nei compiti altrui. Secondo questo approccio, bisogna identificare con chiarezza di chi sia la responsabilità finale di una determinata decisione e smettere di preoccuparsi di ciò che gli altri pensano o si aspettano che noi facciamo.\n\nNella gestione dei rapporti familiari complessi, nella governance dei passaggi patrimoniali o nelle trattative d'affari, questo modello permette di eliminare il logorio emotivo. Quando ci si concentra unicamente sui propri doveri senza pretendere di controllare le reazioni altrui, si acquisisce un'autorità decisionale lucida, autorevole ed esente da condizionamenti psicologici esterni.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T01:01:32.988379+00:00"
-  },
-  {
-   "id": "sbc303bdfe8e46eb5",
-   "tipo": "idea",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 15",
-   "titolo": "La fragilità delle stime statistiche nelle code",
-   "testo": "Nassim Nicholas Taleb spiega che nei domini dominati dall'Estremistan, come i mercati finanziari, le medie e le deviazioni standard calcolate sui dati storici perdono ogni valore predittivo. Gli eventi rari ma di magnitudo estrema non seguono una distribuzione normale gaussiana, ma una curva di tipo frattale o a legge di potenza. Questo significa che la storia passata non offre alcuna garanzia di protezione contro i cigni neri negativi, poiché il campione osservato è sempre insufficiente a catturare la reale variabilità del sistema.\n\nNel contesto della gestione patrimoniale e delle decisioni di investimento, affidarsi a modelli di rischio basati sulla volatilità storica è un grave errore strategico. Un family office non deve costruire i portafogli assumendo che la normalità statistica prevalga, ma deve accettare l'incognita radicale. Proteggere i capitali significa non dipendere dalle previsioni econometriche, ma strutturare la liquidità e le coperture in modo da resistere a crolli sistemici che i modelli quantitativi consideravano statisticamente impossibili.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T02:01:22.179134+00:00"
-  },
-  {
-   "id": "safb4d35f062eff1f",
-   "tipo": "bias",
-   "libro": "Le leggi della natura umana",
-   "autore": "Robert Greene",
-   "tema": "psicologia",
-   "rif": "Legge 3",
-   "titolo": "Il bias della mascherata sociale e del conformismo",
-   "testo": "Robert Greene evidenzia come la maggior parte delle persone si muova all'interno della società indossando una maschera protettiva che cela le vere motivazioni, le insicurezze profonde e l'aggressività latente. Il bisogno di appartenenza e il conformismo spingono gli individui ad adottare le opinioni del gruppo, sopprimendo il pensiero critico per evitare il conflitto o l'isolamento. Chi governa patrimoni o guida organizzazioni complesse cade spesso nell'errore di prendere per autentiche le manifestazioni di lealtà superficiali, scambiando l'armonia di facciata per coesione reale.\n\nPer difendersi da questo inganno, occorre sviluppare un distacco emotivo e osservare i comportamenti non verbali, le incongruenze tra le parole e le azioni, e le reazioni durante le crisi. Nelle negoziazioni complesse o nella selezione di partner commerciali, non bisogna mai valutare le persone in base a ciò che dichiarano di essere, ma attraverso l'analisi spassionata dei loro interessi economici e della loro storia passata in situazioni di pressione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T02:01:22.179134+00:00"
-  },
-  {
-   "id": "sa69da86bef754dbb",
-   "tipo": "idea",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello del tirocinio sociale e dell'intelligenza pratica",
-   "testo": "Robert Greene descrive la fase del tirocinio in cui l'individuo deve uscire dai libri per comprendere le dinamiche umane e politiche che muovono il mondo reale, sviluppando l'intelligenza pratica necessaria per eccellere.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T02:01:22.179134+00:00"
-  },
   {
    "id": "s8b53cd112e799001",
    "tipo": "modello",
@@ -25861,9 +25770,152 @@
     }
    ],
    "time": "2026-12-24T08:01:23.324563+00:00"
+  },
+  {
+   "id": "s2d1d7dee5826faf8",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "L'effetto alone e la distorsione del giudizio globale",
+   "testo": "L'effetto alone è la tendenza a lasciarci influenzare da una singola caratteristica positiva o negativa di una persona o di un'azienda per dedurne erroneamente il giudizio complessivo. Kahneman spiega che amiamo la coerenza e saltiamo subito alle conclusioni quando incontriamo un tratto dominante, che sia l'aspetto fisico, la parlantina o un singolo trimestre di bilancio eccezionale. Se un CEO appare carismatico, tendiamo a considerarlo automaticamente visionario, competente e persino etico, ignorando dati oggettivi che smentiscono questa percezione.\n\nNel contesto del private banking e degli investimenti, questo bias porta a valutare un fondo o un gestore basandosi esclusivamente su una fase di forte rendimento storico o sulla simpatia personale, sottovalutando la qualità della governance o la consistenza del processo di rischio. Per difendersi occorre disaggregare la valutazione in criteri indipendenti e ponderati prima di incontrare il gestore o di analizzare il veicolo finanziario.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T09:01:27.919453+00:00"
+  },
+  {
+   "id": "s20f23d25fd4b9c12",
+   "tipo": "schema",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 6",
+   "titolo": "Il protocollo di briefing per prevenire il fallimento",
+   "testo": "Jocko Willink e Leif Babin spiegano che ogni operazione complessa fallisce spesso a monte, a causa di briefing carenti o ambigui. Questo framework operativo serve a garantire che tutto il team comprenda perfettamente la missione, i rischi e le alternative prima di agire.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Semplificare l'obiettivo centrale della missione senza usare",
+     "d": ""
+    },
+    {
+     "t": "Identificare con precisione i rischi maggiori, definendo i p",
+     "d": ""
+    },
+    {
+     "t": "Delegare la pianificazione tattica ai livelli inferiori per ",
+     "d": ""
+    },
+    {
+     "t": "Verificare la comprensione facendo ripetere il piano ai lead",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-24T09:01:27.919453+00:00"
+  },
+  {
+   "id": "s192972f5948f3061",
+   "tipo": "idea",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 4",
+   "titolo": "Il valore intrinseco come ancora contro l'euforia",
+   "testo": "Howard Marks sostiene che la chiave del successo a lungo termine non consiste nell'individuare asset destinati a crescere all'infinito, ma nel calcolare con rigore il valore intrinseco di un'azienda e comprarla con un ampio margine di sicurezza rispetto al prezzo di mercato. La maggior parte degli investitori si lascia sedurre dalla narrazione della crescita futura, pagando valutazioni folli che incorporano già ogni aspettativa positiva, azzerando così il potenziale di rendimento reale e amplificando il rischio di perdita permanente.\n\nNella gestione di un patrimonio familiare, questo principio impone di trattare ogni allocazione non come una scommessa sul futuro della tecnologia o del settore, ma come un'operazione matematica basata sui flussi di cassa reali e sulla protezione del capitale. Acquistare un asset eccellente a un prezzo sbagliato equivale a un pessimo investimento, così come comprare un asset mediocre a prezzo stracciato può rivelarsi altamente profittevole grazie al margine di sicurezza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T09:01:27.919453+00:00"
+  },
+  {
+   "id": "s1939bfb43023b8e3",
+   "tipo": "modello",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Parte 2 - Sezione Lavorare per principi",
+   "titolo": "Il modello dei voti ponderati per la credibilità",
+   "testo": "Ray Dalio osserva che in qualsiasi gruppo decisionale non tutte le opinioni hanno lo stesso peso, perché la democrazia pura in contesti complessi porta spesso a decisioni mediocri guidate dalla retorica anziché dalla competenza. Per superare questo limite, il modello della credibilità ponderata richiede di assegnare un peso diverso ai voti dei partecipanti in base a due requisiti dimostrabili: aver già risolto con successo problemi simili in passato ed essere in grado di spiegare logicamente il nesso causale del proprio ragionamento.\n\nQuesto approccio trasforma il disaccordo in un motore di sintesi anziché in un conflitto di ego. Nelle decisioni di investimento di un family office, per esempio, il parere sulla gestione del rischio di un socio che ha superato tre grandi crisi di mercato peserà proporzionalmente di più rispetto a quello di un membro junior brillante ma privo di cicli storici vissuti in prima persona.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T09:01:27.919453+00:00"
+  },
+  {
+   "id": "sf2af831a5a61d625",
+   "tipo": "bias",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 2",
+   "titolo": "La trappola della focalizzazione sulle posizioni fisse",
+   "testo": "Fisher e Ury spiegano che nei negoziati complessi le parti tendono a irrigidirsi su posizioni dichiarate all'inizio, come una cifra economica precisa o una clausola contrattuale rigida. Questo comportamento trasforma la trattativa in una gara di forza o di orgoglio, dove ogni concessione viene vissuta come una sconfitta e la soluzione creativa scompare. La radice del bias sta nel confondere ciò che una parte chiede (la posizione) con il motivo profondo per cui lo chiede (l'interesse).\n\nQuando si negozia l'acquisizione di un'azienda o la divisione di un patrimonio di famiglia, fermarsi alla posizione iniziale impedisce di vedere che dietro richieste apparentemente inconciliabili si celano bisogni complementari, come la liquidità immediata per una parte e la continuità gestionale per l'altra. Spostare il focus dagli aut aut alle reali motivazioni permette di inventare opzioni che soddisfano entrambe le parti senza compromessi dolorosi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T09:01:27.919453+00:00"
+  },
+  {
+   "id": "s186f8c1fbb3eac3b",
+   "tipo": "idea",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "La supremazia della missione e l'eliminazione dell'ego",
+   "testo": "Jocko Willink e Leif Babin affermano che il più grande ostacolo all'efficacia di un'organizzazione non è la concorrenza esterna o la complessità del mercato, ma l'ego dei singoli leader. Quando l'orgoglio personale, il desiderio di avere ragione o la preoccupazione per il proprio status superano l'obiettivo comune, le informazioni vengono trattenute, i feedback negativi ignorati e i problemi di coordinamento scaricati sugli altri reparti.\n\nNel contesto della leadership aziendale e patrimoniale, la supremazia della missione significa che nessun ruolo, dipartimento o opinione personale è intoccabile di fronte alla necessità di far funzionare il sistema. Un leader che pratica la proprietà totale accetta senza alibi la responsabilità degli errori del proprio team, rinunciando al bisogno di difendere la propria immagine per concentrarsi unicamente sul risultato finale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T09:01:27.919453+00:00"
+  },
+  {
+   "id": "s42304acf2702a66c",
+   "tipo": "schema",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 12",
+   "titolo": "Il protocollo per costruire un margine di sicurezza",
+   "testo": "Howard Marks ripete che il futuro è imprevedibile e l'unico modo per sopravvivere agli errori di stima consiste nell'inserire un buffer strutturale in ogni decisione finanziaria. Questo schema definisce i passaggi operativi per calcolare il margine di sicurezza nei mercati complessi.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Stimare il valore intrinseco dell'asset basandosi sui fondam",
+     "d": ""
+    },
+    {
+     "t": "Acquistare l'asset esclusivamente quando il prezzo di mercat",
+     "d": ""
+    },
+    {
+     "t": "Accettare la possibilità che le previsioni siano errate, dim",
+     "d": ""
+    },
+    {
+     "t": "Mantenere la disciplina di portafoglio anche quando l'eufori",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-24T09:01:27.919453+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yUqdcyNo5YKg",
+   "vid": "UqdcyNo5YKg",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "If I could tell my 22-year-old self one thing about sales: Stop trying to convince people who can’t",
+   "time": "2026-12-24T08:24:24+00:00"
+  },
+  {
+   "id": "y8AoRIsGTzNc",
+   "vid": "8AoRIsGTzNc",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Le modifiche al testo possono alterare la firma AI",
+   "time": "2026-12-24T08:00:37+00:00"
+  },
   {
    "id": "yGQoH7GojINk",
    "vid": "GQoH7GojINk",
@@ -27195,24 +27247,6 @@
    "lingua": "it",
    "title": "L'intelligenza artificiale ci rende mediocri?",
    "time": "2026-12-12T16:31:54+00:00"
-  },
-  {
-   "id": "yy1WghyQ34ys",
-   "vid": "y1WghyQ34ys",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "Don't reach out to one person and decide it doesn't work.",
-   "time": "2026-12-12T16:24:27+00:00"
-  },
-  {
-   "id": "yvLYUxnZI3LY",
-   "vid": "vLYUxnZI3LY",
-   "creator": "Rick DuFer",
-   "cat": "psicologia",
-   "lingua": "it",
-   "title": "IL RITORNO DELLE MONOGRAFIE?!? #rickdufer #filosofia",
-   "time": "2026-12-12T09:27:56+00:00"
   }
  ]
 }
