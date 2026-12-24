@@ -8380,42 +8380,42 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0699,
-   "ch": -0.04
+   "v": 1.0703,
+   "ch": 0.0
   },
   {
    "n": "Oro $/oz",
-   "v": 3651.8,
-   "ch": 0.92
+   "v": 3658.5,
+   "ch": 1.1
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.03,
-   "ch": -2.89
+   "v": 87.72,
+   "ch": -3.23
   },
   {
    "n": "Bitcoin $",
-   "v": 48566.16,
-   "ch": 3.33
+   "v": 48435.97,
+   "ch": 3.06
   },
   {
    "n": "T-Note 10a",
    "v": 5.03,
-   "ch": 0.34
+   "ch": 0.0
   }
  ],
- "updated": "2026-12-24T13:01:23.374603+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-24T14:01:20.640960+00:00",
+ "fonti_attive": 76,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.7-flash: 503, riprovo",
-  "AI ok con gemini-3.7-flash",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1346))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1346))",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -8428,6 +8428,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c9c592692fd5275d6",
+   "cat": "psicologia",
+   "kind": "video",
+   "creator": "Huberman Lab",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=MOSVyWCCFnQ",
+   "vid": "MOSVyWCCFnQ",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/MOSVyWCCFnQ/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-24T13:00:17+00:00",
+   "titolo": "La psicologia della persistenza e della performance a lungo termine",
+   "orig": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+   "idea": "Tony Hawk racconta le basi neuroscientifiche del successo: passione, resilienza e costanza nel tempo.",
+   "sunto": "Il neuroscienziato Andrew Huberman intervista il leggendario skater Tony Hawk per esplorare i meccanismi mentali, fisici e motivazionali che portano al successo a lungo termine in una disciplina complessa come lo skateboard. Si discute di come la passione per un'attività insolita possa diventare un motore di vita e di come la perseveranza e la gestione degli infortuni siano cruciali per mantenere la progressione nel tempo.\n\nTony Hawk ricorda la sua infanzia e l'incontro con lo skateboard, descrivendolo come una folgorazione immediata che superava qualsiasi altro sport tradizionale. All'epoca lo skateboarding era una moda passeggera e non offriva alcuna certezza economica; tuttavia, la spinta personale e il piacere di inventare nuovi trick erano talmente forti da guidarlo senza la necessità di un guadagno immediato o di aspettative esterne.\n\nLa discussione si sposta sulla longevità atletica e sui momenti difficili, inclusi gravi infortuni come la frattura del femore. Hawk spiega come la motivazione profonda e la disciplina lo abbiano spinto a tornare sulla tavola nonostante il dolore e il parere contrario dei medici. Sottolinea come la riabilitazione richieda non solo un recupero fisico, ma un vero e proprio riallineamento mentale e psicologico.\n\nVengono analizzati i metodi di apprendimento e visualizzazione: Hawk descrive come scomponga i trick complessi e utilizzi stati di dormiveglia o riflessione per ideare nuove manovre. Spiega che la dedizione metodica e la ripetizione costante sono gli strumenti principali per superare i blocchi mentali e fisici.\n\nInfine, Hawk parla del suo impegno filantropico attraverso la The Skatepark Project, fondazione dedicata alla costruzione di skatepark in aree svantaggiate per offrire alle nuove generazioni le opportunità che lui non aveva. L'intervista si chiude con riflessioni sulla maturità, sull'importanza di rimanere disponibili per la famiglia e sulla gratitudine per una carriera straordinaria.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c69e66b31b8eb3161",
    "cat": "finanza",
@@ -9914,110 +9934,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s1aa546ac9ee760b0",
-   "tipo": "citazione",
-   "libro": "Ricordi",
-   "autore": "Francesco Guicciardini",
-   "tema": "potere",
-   "rif": "Ricordo 110",
-   "titolo": "La prudenza e la fallacia del giudizio storico",
-   "testo": "Francesco Guicciardini ci ricorda che la realtà umana è troppo complessa e mutevole per essere ingabbiata in regole rigide o previsioni matematiche. Applicata oggi, questa massima ammonisce chi gestisce grandi patrimoni contro l'eccessiva fiducia nei modelli econometrici che replicano il passato ignorando l'imprevedibilità del presente.",
-   "citazione": "È gran pericolo governarsi con gli esempi passati, se non si distinguono le diversità che sono in loro.",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "sd3355a3c593b650f",
-   "tipo": "domanda",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 4",
-   "titolo": "Quale valore psicologico stai ignorando nel tuo servizio?",
-   "testo": "Rory Sutherland dimostra che la maggior parte dei problemi commerciali non richiede soluzioni logiche o ingegneristiche, ma un cambio di percezione psicologica. Quale aspetto apparentemente irrazionale o emotivo del tuo servizio stai trascurando, affidandoti solo a freddi numeri e tabelle di rendimento?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "sbd85e08dcc101331",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 32",
-   "titolo": "Il bias della desiderabilità sociale nelle decisioni",
-   "testo": "Rolf Dobelli spiega come le persone tendano a comportarsi o a scegliere non in base ai propri reali obiettivi, ma in funzione di ciò che appare socialmente accettabile o ammirevole agli occhi degli altri. Nei comitati d'investimento o nelle riunioni di famiglia, questo errore spinge a sostenere progetti rischiosi o inefficaci solo per conformismo o per paura di sembrare poco ambiziosi.\n\nPer neutralizzare questo bias, è necessario introdurre procedure di voto anonimo o analisi scritte preliminari prima della discussione aperta. Consentire ai decisori di esprimere il proprio dissenso senza la pressione del giudizio collettivo permette di far emergere criticità fondamentali che altrimenti verrebbero nascoste per quieto vivere.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "s1284bc855d2a7b61",
-   "tipo": "idea",
-   "libro": "Good to Great",
-   "autore": "Jim Collins",
-   "tema": "leadership",
-   "rif": "Capitolo 5",
-   "titolo": "La trappola della burocrazia come compenso alla mediocrità",
-   "testo": "Jim Collins osserva che le aziende mediocri ricorrono a rigidi sistemi di controllo, codici di condotta e apparati burocratici per tentare di arginare il caos generato da collaboratori non all'altezza. Questa combinazione di persone non adatte e regole ferree crea un clima soffocante che allontana i talenti migliori e trasforma l'organizzazione in una macchina difensiva, incapace di innovare o di affrontare la realtà dei mercati in evoluzione. Più le regole aumentano, più l'autonomia si riduce, in un circolo vizioso che penalizza i risultati a lungo termine.\n\nNel contesto della gestione patrimoniale e delle strutture di family office, questo principio si traduce nella gestione del personale e dei consulenti esterni. Introdurre procedure di conformità e micro-management per rimediare a una scarsa competenza o a un disallineamento valoriale dei collaboratori fallisce sempre. La soluzione non è irrigidire la struttura con ulteriori controlli formali, ma applicare una rigorosa selezione iniziale, inserendo professionisti di altissimo livello che non necessitano di supervisione costante per operare con eccellenza e integrità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "s293232a11d503408",
-   "tipo": "idea",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 3 dal saggio originale sull'ere",
-   "titolo": "Le tre fasi evolutive del capitale intellettuale familiare",
-   "testo": "Charles W. Collier delinea il percorso attraverso cui una famiglia imprenditoriale deve coltivare il proprio patrimonio immateriale per evitare la dispersione delle ricchezze materiali attraverso le generazioni.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "sc674affa6876a42c",
-   "tipo": "modello",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 7",
-   "titolo": "Il filtro decisionale del perché nelle alleanze strategiche",
-   "testo": "Simon Sinek dimostra che le partnership di lungo termine non si fondano su accordi commerciali vantaggiosi o sulla convergenza di interessi contingenti, ma sulla condivisione profonda dello scopo ultimo. Quando due entità operano partendo dallo stesso perché, la gestione dei momenti di crisi economica o di disallineamento operativo diventa estremamente fluida, poiché la direzione di fondo non è in discussione. Al contrario, collaborazioni basate unicamente sul ritorno economico immediato tendono a dissolversi non appena il mercato muta e la pressione competitiva aumenta.\n\nNella definizione di joint venture, investimenti di private equity o accordi di co-investimento tra famiglie, questo modello impone di verificare preventivamente il movente valoriale dei partner. Prima di analizzare i numeri del business plan o la struttura delle commissioni, occorre interrogarsi sul motivo per cui l'altra parte persegue quel determinato obiettivo. Se lo scopo è esclusivamente speculativo, il rischio di frizioni strategiche al primo imprevisto è elevatissimo; se esiste una visione comune, la resilienza dell'accordo si moltiplica esponenzialmente.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "s4d5723f20db420f4",
-   "tipo": "bias",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Modello 4",
-   "titolo": "Il bias di conferma nelle tesi d'investimento complesse",
-   "testo": "Il bias di conferma spinge gli investitori a ricercare selettivamente dati, analisi e pareri che convalidino una tesi d'investimento già adottata, ignorando o svalutando sistematicamente qualsiasi segnale di allarme o evidenza contraria. Shane Parrish evidenzia come questo errore cognitivo sia particolarmente pericoloso nei mercati complessi, dove la convinzione iniziale viene scambiata per certezza oggettiva, accecando il decisore rispetto ai cambiamenti strutturali del contesto economico e portandolo a mantenere posizioni in perdita ben oltre il limite della razionalità.\n\nPer neutralizzare questa distorsione nei comitati di investimento o nelle decisioni patrimoniali, è necessario formalizzare un protocollo di falsificazione preventiva. Prima di deliberare un'allocazione significativa di capitale, bisogna nominare esplicitamente un soggetto con il compito di smontare la tesi, cercando argomentazioni rigorose e dati oggettivi che dimostrino perché quell'operazione fallirà. Solo sopravvivendo a un test di stress confutativo severo, la decisione d'investimento può considerarsi sufficientemente solida per essere eseguita.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "s59f8c24f29c84bb8",
-   "tipo": "idea",
-   "libro": "Essenzialismo",
-   "autore": "Greg McKeown",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "Il protocollo di eliminazione radicale delle attività a basso impatto",
-   "testo": "Greg McKeown propone un metodo rigoroso per liberare risorse mentali e operative dai progetti marginali, focalizzandosi unicamente su ciò che produce un valore trasformativo reale nel lungo termine.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
   {
    "id": "s5b3547b88ff66549",
    "tipo": "domanda",
@@ -25798,9 +25714,135 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-24T13:01:23.374603+00:00"
+  },
+  {
+   "id": "s332323a623bf8dd8",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 1",
+   "titolo": "La fatica e la solitudine del decidere",
+   "testo": "Chi governa o gestisce grandi patrimoni si trova spesso a dover scegliere in assenza di certezze assolute, guidato solo dal proprio giudizio. Guicciardini sottolinea come il peso della decisione ricada interamente su chi ha la responsabilità finale, rendendo vano il rimpianto per i consigli altrui non richiesti o non compresi a fondo.",
+   "citazione": "Gli uomini non sanno giudicare delle cose se non per il fine; il che è fallacissimo, perché molte volte una deliberazione prudente ha avuto cattivo successo, e una imprudente ha avuto buon fine.",
+   "passi": [],
+   "time": "2026-12-24T14:01:20.640960+00:00"
+  },
+  {
+   "id": "sef7f037e0919264f",
+   "tipo": "modello",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 19",
+   "titolo": "Il modello di allocazione flessibile 50-50",
+   "testo": "Benjamin Graham proponeva un modello di scomposizione del portafoglio tra azioni e obbligazioni che non superasse mai il limite del 75% e non scendesse sotto il 25% per ciascuna asset class. L'obiettivo è eliminare la tentazione di inseguire i massimi di mercato, ribilanciando periodicamente la quota azionaria quando i prezzi scendono e quella obbligazionaria quando salgono.\n\nNella gestione di un patrimonio familiare, questo modello impedisce alla paura o all'euforia di dettare i tempi delle vendite e degli acquisti. Stabilire una soglia rigida di ribilanciamento permette di comprare valore quando il mercato corregge e di mettere fieno in cascina quando le valutazioni diventano eccessive.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T14:01:20.640960+00:00"
+  },
+  {
+   "id": "s26f499d7ffb7fa41",
+   "tipo": "schema",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il metodo del piano settimanale per le virtù",
+   "testo": "Franklin sviluppò un sistema rigoroso per monitorare la propria condotta morale e professionale, affrontando una singola virtù alla volta per periodi ciclici.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Focus mirato su una virtù alla volta per un'intera settimana",
+     "d": ""
+    },
+    {
+     "t": "Tracciamento serale in un apposito registro di ogni singola ",
+     "d": ""
+    },
+    {
+     "t": "Rotazione ciclica delle tredici virtù lungo l'arco dell'anno",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-24T14:01:20.640960+00:00"
+  },
+  {
+   "id": "s161d29f52a4d6761",
+   "tipo": "idea",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 4",
+   "titolo": "La fragilità nascosta dell'ottimizzazione estrema",
+   "testo": "Taleb spiega che i sistemi progettati per essere perfettamente efficienti perdono ogni margine di tolleranza nei confronti degli eventi inattesi. Quando si elimina ogni spreco, ogni ridondanza e ogni riserva di capacità operativa per massimizzare il rendimento a breve termine, si rende la struttura estremamente vulnerabile al minimo scossone imprevisto.\n\nNel contesto della gestione aziendale o patrimoniale, inseguire l'efficienza assoluta significa spesso tagliare i costi di protezione e le riserve di liquidità. Un portafoglio o un'azienda che non possiedono slack (risorse in eccesso) collassano alla prima crisi sistemica, dimostrando che un certo livello di presunto spreco è in realtà il prezzo della sopravvivenza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T14:01:20.640960+00:00"
+  },
+  {
+   "id": "s0f4c6ff532217891",
+   "tipo": "modello",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 1",
+   "titolo": "Il framework SUCCESs per comunicare strategie complesse",
+   "testo": "Gli autori dimostrano che le idee destinate a durare e a guidare l'azione condividono sei tratti fondamentali: semplicità, inattesa sorpresa, concretezza, credibilità, emozione e narrazione. Il modello serve a tradurre concetti finanziari o industriali astratti in messaggi che i clienti o i soci comprendono e ricordano immediatamente senza sforzo.\n\nQuando si presenta una complessa strategia di investimento a un comitato o a una famiglia, l'uso di esempi concreti e di una narrazione lineare batte qualsiasi report tecnico densamente infarcito di gergo. Rendere l'idea semplice e inattesa attiva l'attenzione e azzera le resistenze cognitive.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T14:01:20.640960+00:00"
+  },
+  {
+   "id": "s6c6eb760d23529f1",
+   "tipo": "bias",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 8",
+   "titolo": "La trappola della proiezione lineare degli utili",
+   "testo": "Gli investitori tendono a credere che un'azienda che ha mostrato crescite straordinarie negli ultimi anni continuerà a farlo con lo stesso ritmo indefinitamente nel futuro. Questo errore cognitivo porta a pagare prezzi ingiustificatamente alti per titoli che hanno già espresso il meglio del loro potenziale ciclico o competitivo.\n\nPer difendersi da questo bias, occorre separare la qualità intrinseca dell'azienda dal prezzo pagato per acquisirne le quote. Un'ottima azienda acquistata a un prezzo che sconta una crescita irrealistica si trasforma inevitabilmente in un pessimo investimento, confermando la regola aurea di Graham.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T14:01:20.640960+00:00"
+  },
+  {
+   "id": "s1286e0362b31bfd8",
+   "tipo": "domanda",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "Qual è il ritorno effettivo del tuo tempo investito?",
+   "testo": "Franklin considerava il tempo come la risorsa più preziosa e non rinnovabile, calcolando ogni attività in base al valore reale che produceva a lungo termine. Quali attività della tua giornata lavorativa assorbono energie preziose senza generare alcun ritorno patrimoniale, reputazionale o strategico?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T14:01:20.640960+00:00"
+  },
+  {
+   "id": "s75d63e69b30992f2",
+   "tipo": "modello",
+   "libro": "Antifragile",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 12",
+   "titolo": "La Barbell Strategy applicata alla protezione del patrimonio",
+   "testo": "La strategia del bilanciere consiste nell'evitare totalmente le soluzioni intermedie, considerate ingannevolmente sicure, per combinare invece due estremi opposti: una percentuale altissima di sicurezza totale e una piccola quota di rischio asimmetrico e speculativo.\n\nNel patrimonio familiare, questo modello si traduce nel mantenere la quasi totalità del capitale in asset blindati e liquidi, destinando una frazione minima a investimenti altamente speculativi o venture ad altissimo potenziale. In questo modo si elimina il rischio di rovina totale pur mantenendo la possibilità di catturare enormi upside derivanti da eventi eccezionali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T14:01:20.640960+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yq4X__yTya6E",
+   "vid": "q4X__yTya6E",
+   "creator": "The Bull (Riccardo Spada)",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Ti chiederanno dove mettere i soldi: a Natale rispondi così",
+   "time": "2026-12-24T13:48:10+00:00"
+  },
   {
    "id": "ypsIGuVHQugY",
    "vid": "psIGuVHQugY",
@@ -27141,15 +27183,6 @@
    "lingua": "en",
    "title": "You Don't Practice Winning; You Practice the PLAYS",
    "time": "2026-12-12T21:01:03+00:00"
-  },
-  {
-   "id": "yRLorR8Fq8-Q",
-   "vid": "RLorR8Fq8-Q",
-   "creator": "The Futur (Chris Do)",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "How to hack audience attention",
-   "time": "2026-12-12T17:55:49+00:00"
   }
  ]
 }
