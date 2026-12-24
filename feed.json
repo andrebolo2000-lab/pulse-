@@ -8395,23 +8395,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0678,
-   "ch": -0.23
+   "v": 1.0685,
+   "ch": -0.17
   },
   {
    "n": "Oro $/oz",
-   "v": 3673.1,
-   "ch": 1.51
+   "v": 3669.1,
+   "ch": 1.4
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.99,
-   "ch": -2.93
+   "v": 87.86,
+   "ch": -3.08
   },
   {
    "n": "Bitcoin $",
-   "v": 48069.23,
-   "ch": 2.28
+   "v": 48186.26,
+   "ch": 2.53
   },
   {
    "n": "T-Note 10a",
@@ -8419,19 +8419,19 @@
    "ch": 0.34
   }
  ],
- "updated": "2026-12-24T09:01:27.919453+00:00",
- "fonti_attive": 77,
+ "updated": "2026-12-24T10:01:42.346450+00:00",
+ "fonti_attive": 52,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1184))",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
   "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8443,6 +8443,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c69e66b31b8eb3161",
+   "cat": "finanza",
+   "kind": "podcast",
+   "creator": "Rational Reminder",
+   "lingua": "en",
+   "url": "https://rationalreminder.libsyn.com/the-retirement-risks-canadians-arent-planning-for-pierre-carl-michaud-441",
+   "vid": null,
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/rationalreminder/RRP_-_EP.441_Pierre-Carl_Michaud_-_AUDIO_V1.mp3?dest-id=763774",
+   "thumb": null,
+   "durata": "73 min",
+   "time": "2026-12-24T09:30:00+00:00",
+   "titolo": "I rischi nascosti della pensione e la gestione della longevità",
+   "orig": "The Retirement Risks Canadians Aren't Planning For (Pierre-Carl Michaud) | #441",
+   "idea": "Le famiglie affrontano rischi finanziari legati all'età, alla salute e alla decumulation che richiedono nuove strategie.",
+   "sunto": "In questo episodio, Ben Felix e Dan Bortolotti ospitano Pierre-Carl Michaud, professore di economia applicata a HEC Montréal, per analizzare come le famiglie affrontano i rischi finanziari dell'invecchiamento. Vengono esaminati la longevità, i costi dell'assistenza a lungo termine, la volatilità del reddito e l'impatto sulla salute. La conversazione esplora i cambiamenti strutturali nei sistemi pensionistici, evidenziando la crescente dipendenza dai risparmi personali e il valore dei programmi pubblici indicizzati all'inflazione come le pensioni statali.\n\nNella seconda parte, il podcast approfondisce le sfide della fase di decumulo del capitale, i limiti e i pregiudizi della consulenza finanziaria e la difficoltà di stimare la propria aspettativa di vita. Vengono discussi i fattori di rischio legati alla salute e alla pianificazione ereditaria, offrendo spunti avanzati per professionisti e investitori orientati alla protezione patrimoniale e alla gestione previdenziale di lungo termine.",
+   "fonte_sunto": "descrizione",
+   "livello": "avanzato"
+  },
   {
    "id": "c31cfe2802d78b60c",
    "cat": "finanza",
