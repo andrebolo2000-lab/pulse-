@@ -8370,53 +8370,53 @@
   },
   {
    "n": "S&P 500",
-   "v": 7378.44,
-   "ch": 0.82
+   "v": 7426.01,
+   "ch": 0.64
   },
   {
    "n": "Nasdaq",
-   "v": 25028.96,
-   "ch": 1.14
+   "v": 25225.2,
+   "ch": 0.78
   },
   {
    "n": "EUR/USD",
-   "v": 1.0703,
-   "ch": 0.0
+   "v": 1.0718,
+   "ch": 0.14
   },
   {
    "n": "Oro $/oz",
-   "v": 3658.5,
-   "ch": 1.1
+   "v": 3652.5,
+   "ch": 0.94
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.72,
-   "ch": -3.23
+   "v": 87.79,
+   "ch": -3.15
   },
   {
    "n": "Bitcoin $",
-   "v": 48435.97,
-   "ch": 3.06
+   "v": 49265.15,
+   "ch": 4.82
   },
   {
    "n": "T-Note 10a",
    "v": 5.03,
-   "ch": 0.0
+   "ch": 0.04
   }
  ],
- "updated": "2026-12-24T14:01:20.640960+00:00",
- "fonti_attive": 76,
+ "updated": "2026-12-24T15:01:21.243179+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1097))",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1346))",
-  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1346))",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9165,12 +9165,12 @@
    "thumb": null,
    "durata": "30 min",
    "time": "2026-12-17T12:03:20+00:00",
-   "titolo": "Reinventare le infrastrutture nell'era dell'IA con Kate Johnson di Lumen",
+   "titolo": "Rinnovare le infrastrutture per l'era dell'IA con Kate Johnson",
    "orig": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
-   "idea": "Guidare il cambiamento aziendale su scala e creare vantaggi competitivi duraturi nell'era dell'intelligenza artificiale.",
-   "sunto": "Registrato dal vivo durante l'Innovation Summit di Harvard Business Review, questo episodio speciale vede protagonista Kate Johnson, CEO di Lumen Technologies, in conversazione con Adi Ignatius. L'intervista si concentra sulle strategie per guidare trasformazioni aziendali su vasta scala e sulla costruzione di partnership strategiche.\n\nVengono affrontate le sfide legate all'innovazione rapida, al ripensamento dei processi organizzativi nell'era dell'intelligenza artificiale e alla traduzione concreta di nuove tecnologie in risultati di business misurabili.",
+   "idea": "Come guidare il cambiamento aziendale su scala e creare vantaggi competitivi duraturi nell'era dell'intelligenza artificiale.",
+   "sunto": "Registrato dal vivo all'Innovation Summit di Harvard Business Review, questo episodio speciale vede protagonista Kate Johnson, CEO di Lumen Technologies, in conversazione con Adi Ignatius. La discussione si concentra su come guidare la trasformazione aziendale su vasta scala, stringere partnership strategiche efficaci e costruire un vantaggio competitivo duraturo in un panorama tecnologico in rapida evoluzione.\n\nL'intervista esamina le strategie adottate dai leader d'impresa per innovare rapidamente, ripensare i modelli operativi organizzativi in risposta all'avvento dell'intelligenza artificiale e tradurre con successo nuove idee e tecnologie in risultati di business concreti.",
    "fonte_sunto": "descrizione",
-   "livello": "intermedio"
+   "livello": "avanzato"
   },
   {
    "id": "cadff2124b4f2903f",
@@ -9934,45 +9934,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s5b3547b88ff66549",
-   "tipo": "domanda",
-   "libro": "Good to Great",
-   "autore": "Jim Collins",
-   "tema": "leadership",
-   "rif": "Capitolo 4",
-   "titolo": "Stai guidando l'azienda basandoti sulle speranze o sui fatti brutali?",
-   "testo": "Jim Collins dimostra che le grandi aziende si distinguono non per l'assenza di difficoltà, ma per la capacità di guardare in faccia la realtà più dura senza perdere la fede nel traguardo. Quali dati scomodi del tuo mercato stai ignorando per quieto vivere?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "sae042bb7bbcc2750",
-   "tipo": "idea",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 1",
-   "titolo": "Il patrimonio come strumento di sviluppo del capitale umano",
-   "testo": "Charles W. Collier ribalta la prospettiva tradizionale del passaggio generazionale, sostenendo che la vera ricchezza non risiede nei beni materiali custoditi nel trust o nelle partecipazioni societarie, ma nella capacità della famiglia di sviluppare il potenziale umano dei discendenti. Se l'obiettivo principale è unicamente proteggere il capitale finanziario dalla tassazione o dalla dispersione, senza preparare gli eredi a gestire la complessità e la responsabilità del privilegio, il patrimonio diventerà inevitabilmente un fattore di dissoluzione anziché di crescita.\n\nNell'operatività di un family office, questo principio trasforma la pianificazione successoria da un esercizio contabile a un percorso educativo e formativo strutturato. Significa subordinare la distribuzione delle risorse finanziarie al raggiungimento di traguardi di maturità personale, professionale e sociale da parte dei giovani membri della famiglia, garantendo che il capitale serva a finanziare l'autonomia e la generazione di valore, anziché alimentare la dipendenza passiva.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "sbb04bd5aa6bdd6ac",
-   "tipo": "modello",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Modello 2",
-   "titolo": "Il modello dell'inversione per la gestione dei rischi di portafoglio",
-   "testo": "L'inversione è un modello mentale che consiste nell'affrontare un problema partendo dal suo esito peggiore possibile, risalendo a ritroso per identificare le cause che lo hanno provocato. Invece di domandarsi come ottenere un rendimento eccezionale, l'approccio impone di chiedersi cosa bisognerebbe fare esattamente per distruggere completamente il patrimonio nel minor tempo possibile. Questo ribaltamento di prospettiva permette di mettere a nudo le vulnerabilità strutturali e i rischi nascosti che l'analisi ottimistica dei rendimenti tende solitamente a trascurare.\n\nNell'asset allocation di un portafoglio patrimoniale complesso, applicare l'inversione significa testare la resilienza delle strategie contro scenari estremi di inflazione, crisi di liquidità o shock geopolitici. Individuare in anticipo i punti di rottura attraverso questo esercizio difensivo consente di inserire correttivi protettivi prima che gli eventi avversi si manifestino, garantendo la sopravvivenza finanziaria della famiglia anche nelle fasi di maggiore turbolenza dei mercati globali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
   {
    "id": "s658299ac7b0eb66e",
    "tipo": "schema",
@@ -25831,9 +25792,75 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-24T14:01:20.640960+00:00"
+  },
+  {
+   "id": "sf8c9fb89f82d3d0e",
+   "tipo": "citazione",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro III",
+   "titolo": "La proprietà inalienabile del tempo interiore",
+   "testo": "Marco Aurelio ricorda a se stesso che l'esistenza si consuma in un istante infinitesimale, l'ora presente. Spesso nei family office si vive nell'ansia della proiezione decennale o nella gestione dell'emergenza contingente. Questa riflessione invita a considerare che l'unico capitale realmente amministrabile è il presente, liberandosi dall'angoscia del futuro e dal rimpianto del passato.",
+   "citazione": "Ricordati che l'uomo non vive che questo presente, che è un punto quasi invisibile; tutto il resto è o passato o incerto.",
+   "passi": [],
+   "time": "2026-12-24T15:01:21.243179+00:00"
+  },
+  {
+   "id": "s770d46a18a79eb82",
+   "tipo": "idea",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "rif": "Capitolo 3",
+   "titolo": "Il costo invisibile della transizione di classe e identitaria",
+   "testo": "James Grubman analizza la complessa realtà psicologica di chi attraversa una rapida mobilità patrimoniale, passando da contesti di modeste origini a posizioni di grande ricchezza. Questo percorso non è solo economico, ma comporta una profonda migrazione culturale. L'individuo sperimenta spesso un senso di estraneità e di colpa, poiché i codici appresi nella famiglia d'origine entrano in rotta di collisione con le aspettative e le regole non scritte del nuovo mondo finanziario e sociale.\n\nNel lavoro con i clienti privati, comprendere questo fenomeno permette di decodificare comportamenti apparentemente irrazionali, come l'esitazione a investire o il senso di colpa nella gestione della successione. La ricchezza non gestita sul piano identitario genera ansia cronica; il consulente o il gestore illuminato deve riconoscere che dietro ogni portafoglio complesso si cela una storia di adattamento culturale che richiede delicatezza e competenza relazionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T15:01:21.243179+00:00"
+  },
+  {
+   "id": "s4ddca5101dfda353",
+   "tipo": "modello",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello del mentore ombra e dell'assimilazione tacita",
+   "testo": "Robert Greene evidenzia che la conoscenza teorica è insufficiente per raggiungere l'eccellenza in qualsiasi disciplina complessa. Il modello richiede l'osservazione ravvicinata e silenziosa di un professionista esperto, carpendo non ciò che viene esplicitamente insegnato, ma i modelli mentali sottostanti, le micro-decisioni e il modo in cui il maestro gestisce l'incertezza e la pressione sotto stress.\n\nPer applicare questo modello nella crescita professionale, occorre affiancare i decisori più esperti nei momenti critici delle trattative o nella gestione delle crisi di portafoglio, annotando i pattern comportamentali invisibili ai manuali. L'obiettivo non è l'imitazione stilistica, ma l'interiorizzazione profonda dei criteri di giudizio che permettono di agire con prontezza quando la complessità supera la teoria.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T15:01:21.243179+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "ynJdxD-p3DhU",
+   "vid": "nJdxD-p3DhU",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "What Is the Cost? | Simon Sinek + Anthony Norman of Jury Duty Presents: Company Retreat",
+   "time": "2026-12-24T15:01:31+00:00"
+  },
+  {
+   "id": "y2tH4zMez_U4",
+   "vid": "2tH4zMez_U4",
+   "creator": "The Compound",
+   "cat": "finanza",
+   "lingua": "en",
+   "title": "AI Created a Daughter and Organized a Wedding",
+   "time": "2026-12-24T14:12:13+00:00"
+  },
+  {
+   "id": "ye51gawxgAt0",
+   "vid": "e51gawxgAt0",
+   "creator": "The School of Life",
+   "cat": "psicologia",
+   "lingua": "en",
+   "title": "Donald Winicott",
+   "time": "2026-12-24T14:00:00+00:00"
+  },
   {
    "id": "yq4X__yTya6E",
    "vid": "q4X__yTya6E",
@@ -27156,33 +27183,6 @@
    "lingua": "en",
    "title": "In a world of infinite AI labor and intelligence, the last valuable thing a human will get paid to",
    "time": "2026-12-13T08:24:23+00:00"
-  },
-  {
-   "id": "yBbcEy764IUs",
-   "vid": "BbcEy764IUs",
-   "creator": "The Futur (Chris Do)",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "Stop Trying to Make Original Content",
-   "time": "2026-12-13T01:19:45+00:00"
-  },
-  {
-   "id": "yvopNJmlwhF0",
-   "vid": "vopNJmlwhF0",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "No one wants to buy software, but everyone wants their problems to go away.",
-   "time": "2026-12-13T00:24:29+00:00"
-  },
-  {
-   "id": "y5qu9tTFyfYE",
-   "vid": "5qu9tTFyfYE",
-   "creator": "Simon Sinek",
-   "cat": "leadership",
-   "lingua": "en",
-   "title": "You Don't Practice Winning; You Practice the PLAYS",
-   "time": "2026-12-12T21:01:03+00:00"
   }
  ]
 }
