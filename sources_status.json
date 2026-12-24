@@ -1,64 +1,93 @@
 {
- "updated": "2026-12-24T07:01:22.691913+00:00",
+ "updated": "2026-12-24T08:01:23.324563+00:00",
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1049))",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1052))",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-latest: 503, riprovo",
+  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-latest: 503, riprovo",
+  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-latest: 503, riprovo",
+  "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_log": [
   "shorts: 150",
-  "creator ok 25/48, contenuti nuovi 0",
-  "cresci: 0 nuovi, 79 totali"
+  "creator ok 47/48, contenuti nuovi 1",
+  "sunto video non riuscito: Mr. RIP - E se la libertà finanziaria ti togliesse ancora pi",
+  "cresci: 1 nuovi, 80 totali"
  ],
  "scorri_log": [
-  "scorri: +7 card (oggi 98)",
+  "scorri: +8 card (oggi 106)",
   "scorri totale: 1000"
  ],
  "creators": {
   "Ben Felix": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCDXTQ8nWmx_EhZ2v-kp7"
+   "ok": true,
+   "items": 0,
+   "shorts": 0
   },
   "Patrick Boyle": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCASM0cgfkJxQ1ICmRilf"
+   "ok": true,
+   "items": 2,
+   "shorts": 0
   },
   "The Plain Bagel": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCFCEuCsyWP0YkP3CZ3Mr"
+   "ok": true,
+   "items": 2,
+   "shorts": 0
   },
   "Money & Macro": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCCKpicnIwBP3VPxBAZWD"
+   "ok": true,
+   "items": 2,
+   "shorts": 0
   },
   "Aswath Damodaran": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCLvnJL8htRR1T9cbScca"
+   "ok": true,
+   "items": 1,
+   "shorts": 0
   },
   "The Compound": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBRpqrzuuqE8TZcWw75J"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Mr. RIP": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBOtZaVafz_5OmUrqJAV"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Paolo Coletti": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCCnqSU06KXxGvPESASof"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Starting Finance": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBahpZUV9wGy0ZdiVL2r"
+   "ok": true,
+   "items": 1,
+   "shorts": 3
   },
   "The Bull (Riccardo Spada)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCNp1e5n6rlnfm5aWbHe3"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "The Bull podcast": {
    "ok": true,
@@ -106,20 +135,24 @@
    "shorts": 0
   },
   "Huberman Lab": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC2D2CMWXMOVWx7giW1n3"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "The School of Life": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC7IcJI8PUf5Z3zKxnZvT"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Big Think": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCvQECJukTDE2i6aCoMnS"
+   "ok": true,
+   "items": 2,
+   "shorts": 0
   },
   "Rick DuFer": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKoFUWEIFF33-92tBA0C"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Seth Godin": {
    "ok": true,
@@ -137,12 +170,14 @@
    "shorts": 3
   },
   "The Futur (Chris Do)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC-b3c7kxa5vU-bnmaROg"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Marco Montemagno": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCetdXbZA2XFp5Z2EmoF6"
+   "ok": true,
+   "items": 1,
+   "shorts": 0
   },
   "Lenny's Podcast": {
    "ok": false,
@@ -164,8 +199,9 @@
    "shorts": 0
   },
   "Simon Sinek": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCPmfPl-BsCd3wmE8i45L"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Founders (David Senra)": {
    "ok": true,
@@ -178,8 +214,9 @@
    "shorts": 0
   },
   "Ali Abdaal": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCoOae5nYA7VqaXzerajD"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Cal Newport (Deep Questions)": {
    "ok": true,
@@ -187,8 +224,9 @@
    "shorts": 0
   },
   "TED": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCAuUUnT6oDeKwE6v1NGQ"
+   "ok": true,
+   "items": 2,
+   "shorts": 3
   },
   "Farnam Street": {
    "ok": true,
@@ -211,16 +249,19 @@
    "shorts": 0
   },
   "Two Minute Papers": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nv"
+   "ok": true,
+   "items": 2,
+   "shorts": 0
   },
   "Nova Lectio": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRCWJCFoZUvkkWzIqzfB"
+   "ok": true,
+   "items": 2,
+   "shorts": 1
   },
   "Caspian Report": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCwnKziETDbHJtx78nIkf"
+   "ok": true,
+   "items": 2,
+   "shorts": 0
   },
   "Globo (Il Post)": {
    "ok": true,
@@ -243,19 +284,19 @@
    "ok": true,
    "items": 4,
    "entries": 15,
-   "ms": 400
+   "ms": 539
   },
   "bce_blog": {
    "ok": true,
    "items": 1,
    "entries": 15,
-   "ms": 392
+   "ms": 533
   },
   "fed": {
    "ok": true,
    "items": 1,
    "entries": 20,
-   "ms": 90
+   "ms": 79
   },
   "imf": {
    "ok": false,
@@ -263,61 +304,61 @@
   },
   "istat": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.istat.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.istat.it', port=443) at 0x7f48b551b8f0>, 'Connection"
+   "error": "HTTPSConnectionPool(host='www.istat.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.istat.it', port=443) at 0x7f8dc689b7a0>, 'Connection"
   },
   "gu": {
    "ok": true,
    "items": 21,
    "entries": 21,
-   "ms": 2906
+   "ms": 3684
   },
   "ansa": {
    "ok": true,
    "items": 40,
-   "entries": 48,
-   "ms": 1486
+   "entries": 47,
+   "ms": 1319
   },
   "sole_eco": {
    "ok": true,
    "items": 12,
    "entries": 12,
-   "ms": 651
+   "ms": 1055
   },
   "sole_fin": {
    "ok": true,
    "items": 3,
    "entries": 9,
-   "ms": 912
+   "ms": 1061
   },
   "sole_norme": {
    "ok": true,
    "items": 6,
    "entries": 6,
-   "ms": 655
+   "ms": 1093
   },
   "corriere": {
    "ok": true,
    "items": 0,
    "entries": 23,
-   "ms": 676
+   "ms": 795
   },
   "repubblica": {
    "ok": true,
    "items": 25,
    "entries": 25,
-   "ms": 487
+   "ms": 278
   },
   "ilpost": {
    "ok": true,
    "items": 2,
    "entries": 10,
-   "ms": 206
+   "ms": 204
   },
   "infofiscale": {
    "ok": true,
-   "items": 5,
-   "entries": 15,
-   "ms": 974
+   "items": 6,
+   "entries": 16,
+   "ms": 1311
   },
   "wewealth": {
    "ok": false,
@@ -327,49 +368,49 @@
    "ok": true,
    "items": 36,
    "entries": 117,
-   "ms": 3513
+   "ms": 3731
   },
   "ft_econ": {
    "ok": true,
    "items": 11,
    "entries": 25,
-   "ms": 319
+   "ms": 305
   },
   "ft_mkt": {
    "ok": true,
-   "items": 16,
+   "items": 17,
    "entries": 25,
-   "ms": 324
+   "ms": 307
   },
   "economist": {
    "ok": true,
    "items": 0,
    "entries": 300,
-   "ms": 187
+   "ms": 221
   },
   "wsj_mkt": {
    "ok": true,
    "items": 26,
    "entries": 61,
-   "ms": 142
+   "ms": 81
   },
   "marketwatch": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 110
+   "ms": 118
   },
   "cnbc_econ": {
    "ok": true,
    "items": 3,
    "entries": 30,
-   "ms": 105
+   "ms": 131
   },
   "bbc": {
    "ok": true,
    "items": 9,
    "entries": 50,
-   "ms": 181
+   "ms": 125
   },
   "guardian": {
    "ok": false,
@@ -379,61 +420,61 @@
    "ok": true,
    "items": 3,
    "entries": 20,
-   "ms": 293
+   "ms": 66
   },
   "boe": {
    "ok": true,
    "items": 3,
    "entries": 50,
-   "ms": 466
+   "ms": 617
   },
   "nyfed": {
    "ok": true,
    "items": 1,
    "entries": 100,
-   "ms": 1687
+   "ms": 1674
   },
   "bis": {
    "ok": true,
    "items": 0,
    "entries": 7,
-   "ms": 489
+   "ms": 665
   },
   "eu_comm": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 584
+   "ms": 626
   },
   "consob": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1600
+   "ms": 2258
   },
   "esma": {
    "ok": true,
    "items": 6,
    "entries": 10,
-   "ms": 491
+   "ms": 408
   },
   "morningstar": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 2952
+   "ms": 2760
   },
   "bluerating": {
    "ok": true,
-   "items": 21,
+   "items": 23,
    "entries": 30,
-   "ms": 915
+   "ms": 842
   },
   "commtelematico": {
    "ok": true,
    "items": 8,
    "entries": 10,
-   "ms": 3047
+   "ms": 3253
   },
   "wealthbriefing": {
    "ok": false,
@@ -449,7 +490,7 @@
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 198
+   "ms": 244
   },
   "politico_eu": {
    "ok": false,
@@ -457,45 +498,45 @@
   },
   "euronews": {
    "ok": true,
-   "items": 4,
+   "items": 5,
    "entries": 50,
-   "ms": 338
+   "ms": 190
   },
   "nikkei": {
    "ok": true,
    "items": 6,
    "entries": 50,
-   "ms": 264
+   "ms": 277
   },
   "schroders": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1227
+   "ms": 1118
   },
   "ark": {
    "ok": true,
    "items": 0,
    "entries": 10,
-   "ms": 686
+   "ms": 903
   },
   "lavoce": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 2137
+   "ms": 2461
   },
   "ocpi": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 968
+   "ms": 1265
   },
   "phastidio": {
    "ok": true,
    "items": 2,
    "entries": 10,
-   "ms": 389
+   "ms": 278
   },
   "bruegel": {
    "ok": false,
@@ -505,25 +546,25 @@
    "ok": true,
    "items": 8,
    "entries": 50,
-   "ms": 392
+   "ms": 446
   },
   "piie": {
    "ok": true,
    "items": 5,
    "entries": 10,
-   "ms": 281
+   "ms": 215
   },
   "brookings": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1170
+   "ms": 1275
   },
   "ispi": {
    "ok": true,
    "items": 0,
    "entries": 2,
-   "ms": 1075
+   "ms": 1116
   },
   "tooze": {
    "ok": false,
@@ -537,25 +578,25 @@
    "ok": true,
    "items": 3,
    "entries": 20,
-   "ms": 1406
+   "ms": 1308
   },
   "apricitas": {
    "ok": true,
    "items": 0,
    "entries": 20,
-   "ms": 1468
+   "ms": 707
   },
   "overshoot": {
    "ok": true,
    "items": 0,
    "entries": 20,
-   "ms": 765
+   "ms": 978
   },
   "calcrisk": {
    "ok": true,
    "items": 0,
    "entries": 25,
-   "ms": 610
+   "ms": 656
   },
   "klement": {
    "ok": false,
@@ -569,115 +610,115 @@
    "ok": true,
    "items": 15,
    "entries": 15,
-   "ms": 651
+   "ms": 264
   },
   "gn_succ": {
    "ok": true,
-   "items": 21,
+   "items": 20,
    "entries": 71,
-   "ms": 438
+   "ms": 508
   },
   "gn_trust": {
    "ok": true,
-   "items": 21,
-   "entries": 60,
-   "ms": 413
+   "items": 24,
+   "entries": 62,
+   "ms": 8944
   },
   "gn_fisco": {
    "ok": true,
    "items": 13,
-   "entries": 26,
-   "ms": 333
+   "entries": 24,
+   "ms": 293
   },
   "gn_manovra": {
    "ok": true,
-   "items": 31,
-   "entries": 53,
-   "ms": 8923
+   "items": 32,
+   "entries": 51,
+   "ms": 340
   },
   "gn_reuters": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 486
+   "ms": 476
   },
   "gn_bloomberg": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 526
+   "ms": 566
   },
   "gn_wealth": {
    "ok": true,
    "items": 15,
-   "entries": 73,
-   "ms": 541
+   "entries": 71,
+   "ms": 572
   },
   "gn_bdi": {
    "ok": true,
-   "items": 40,
-   "entries": 40,
-   "ms": 333
+   "items": 37,
+   "entries": 37,
+   "ms": 307
   },
   "gn_mef": {
    "ok": true,
    "items": 13,
-   "entries": 16,
-   "ms": 299
+   "entries": 15,
+   "ms": 259
   },
   "gn_consob": {
    "ok": true,
-   "items": 15,
-   "entries": 67,
-   "ms": 422
+   "items": 14,
+   "entries": 65,
+   "ms": 497
   },
   "gn_ft": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 454
+   "ms": 602
   },
   "gn_sole": {
    "ok": true,
    "items": 39,
    "entries": 100,
-   "ms": 470
+   "ms": 423
   },
   "gn_famoffice": {
    "ok": true,
-   "items": 27,
+   "items": 25,
    "entries": 100,
-   "ms": 480
+   "ms": 551
   },
   "gn_holding": {
    "ok": true,
    "items": 6,
    "entries": 14,
-   "ms": 410
+   "ms": 265
   },
   "gn_crs": {
    "ok": true,
-   "items": 5,
-   "entries": 44,
-   "ms": 373
+   "items": 8,
+   "entries": 41,
+   "ms": 304
   },
   "gn_immobili": {
    "ok": true,
-   "items": 30,
-   "entries": 60,
-   "ms": 435
+   "items": 31,
+   "entries": 59,
+   "ms": 475
   },
   "gn_blackrock": {
    "ok": true,
    "items": 40,
-   "entries": 51,
-   "ms": 383
+   "entries": 50,
+   "ms": 306
   },
   "gn_gs": {
    "ok": true,
-   "items": 24,
-   "entries": 24,
-   "ms": 306
+   "items": 23,
+   "entries": 23,
+   "ms": 273
   },
   "gn_jpm": {
    "ok": true,
@@ -688,68 +729,68 @@
   "gn_ms": {
    "ok": true,
    "items": 40,
-   "entries": 48,
-   "ms": 740
+   "entries": 44,
+   "ms": 322
   },
   "gn_pimco": {
    "ok": true,
-   "items": 34,
-   "entries": 42,
-   "ms": 417
+   "items": 35,
+   "entries": 43,
+   "ms": 359
   },
   "gn_ubs": {
    "ok": true,
    "items": 6,
    "entries": 6,
-   "ms": 255
+   "ms": 236
   },
   "gn_amundi": {
    "ok": true,
    "items": 5,
    "entries": 5,
-   "ms": 302
+   "ms": 277
   },
   "gn_bofa": {
    "ok": true,
-   "items": 37,
+   "items": 36,
    "entries": 47,
-   "ms": 418
+   "ms": 370
   },
   "elerian": {
    "ok": true,
-   "items": 39,
-   "entries": 39,
-   "ms": 304
+   "items": 38,
+   "entries": 38,
+   "ms": 289
   },
   "gn_ufficiali": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 506
+   "ms": 438
   },
   "gn_bce_fmi": {
    "ok": true,
-   "items": 24,
-   "entries": 98,
-   "ms": 456
+   "items": 26,
+   "entries": 85,
+   "ms": 376
   },
   "gn_it_fin": {
    "ok": true,
    "items": 40,
    "entries": 100,
-   "ms": 463
+   "ms": 474
   },
   "gn_it_legal": {
    "ok": true,
-   "items": 23,
+   "items": 28,
    "entries": 100,
-   "ms": 572
+   "ms": 483
   },
   "gn_wealth_int": {
    "ok": true,
    "items": 2,
    "entries": 10,
-   "ms": 286
+   "ms": 267
   },
   "r_combo": {
    "ok": false,
