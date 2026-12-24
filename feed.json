@@ -8380,23 +8380,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0697,
-   "ch": -0.06
+   "v": 1.0699,
+   "ch": -0.04
   },
   {
    "n": "Oro $/oz",
-   "v": 3654.6,
-   "ch": 0.99
+   "v": 3651.8,
+   "ch": 0.92
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.96,
-   "ch": -2.97
+   "v": 88.03,
+   "ch": -2.89
   },
   {
    "n": "Bitcoin $",
-   "v": 48318.38,
-   "ch": 2.81
+   "v": 48566.16,
+   "ch": 3.33
   },
   {
    "n": "T-Note 10a",
@@ -8404,19 +8404,19 @@
    "ch": 0.34
   }
  ],
- "updated": "2026-12-24T12:20:11.739688+00:00",
+ "updated": "2026-12-24T13:01:23.374603+00:00",
  "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: 503, riprovo",
+  "AI ok con gemini-3.7-flash",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest"
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9911,169 +9911,9 @@
    "fonte_sunto": "video",
    "livello": "intermedio",
    "video_try": 1
-  },
-  {
-   "id": "c868e2d5e4659d61d",
-   "cat": "psicologia",
-   "kind": "video",
-   "creator": "Huberman Lab",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=XViYVrtQgYo",
-   "vid": "XViYVrtQgYo",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/XViYVrtQgYo/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-10T13:00:18+00:00",
-   "titolo": "La scienza della meditazione: neuroscienze e pratiche efficaci",
-   "orig": "Essentials: The Science of Meditation & Effective Meditation Practices",
-   "idea": "L'episodio esplora la scienza della meditazione, spiegando come influisce sul cervello e sul corpo per migliorare salute e performance.",
-   "sunto": "Il professor Andrew Huberman introduce l'episodio di \"Huberman Lab Essentials\" dedicato alla meditazione, spiegando come essa modifichi il cervello e il corpo e come l'efficacia dipenda dalla scelta della pratica corretta. Huberman esamina le basi biologiche e le aree cerebrali attivate durante la meditazione, descrivendo l'importanza di adattare le pratiche agli obiettivi individuali. La meditazione non è un'attività monolitica e gli studi scientifici dimostrano i benefici multipli legati a una pratica regolare, un tempo sottovalutati dalla scienza occidentale rispetto ad altre culture.\n\nHuberman approfondisce le aree cerebrali chiave coinvolte nella meditazione, come la corteccia prefrontale dorsolaterale sinistra, l'insula e la corteccia cingolata anteriore. Queste aree lavorano insieme per interpretare i segnali corporei, come il battito cardiaco e la respirazione. Spiega come la meditazione sposti la percezione dall'esterocettività (stimoli esterni) all'interocettività (sensazioni interne), alterando l'attività neurale e migliorando la consapevolezza e la gestione dello stress.\n\nNel contesto scientifico, Huberman cita studi importanti, inclusi quelli sul \"Default Mode Network\" e ricerche condotte su migliaia di adulti che dimostrano come la mente errante sia associata a una minore felicità rispetto alla focalizzazione sul momento presente. Evidenzia che la meditazione e la consapevolezza sono tra i predittori più forti di benessere, migliorando la concentrazione e riducendo lo stress e l'ansia.\n\nVengono descritte diverse tecniche di meditazione e respirazione, come lo yoga nidra e la non-sleep deep rest (NSDR), che aiutano a ripristinare i livelli di dopamina e a ridurre il cortisolo. Huberman spiega come variare la durata e il tipo di respirazione (ispirazioni ed espirazioni) influisca sullo stato di allerta o di calma del sistema nervoso, offrendo strumenti pratici per modulare la propria fisiologia.\n\nIn conclusione, Huberman consiglia di scegliere pratiche di meditazione basate sulla costanza e sulla capacità di intercettare i propri bisogni corporei e mentali. Suggerisce di iniziare con sessioni brevi, come tre minuti, e di aumentare gradualmente il tempo per massimizzare i benefici sul sonno, sull'umore e sulla performance cognitiva, integrando la meditazione nella routine quotidiana in modo sostenibile.",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
-  },
-  {
-   "id": "cd7d9b5efc8f029b2",
-   "cat": "finanza",
-   "kind": "podcast",
-   "creator": "Invest Like the Best",
-   "lingua": "en",
-   "url": "https://colossus.com/episode/the-efficiency-frontier/",
-   "vid": null,
-   "audio": "https://traffic.megaphone.fm/CLS9020335976.mp3",
-   "thumb": "https://megaphone-images.spotifycdn.com/podcasts/e01de2ae-f45b-11f1-9cb4-ebfea97a7852/image/59710b5d453593671a244db037a444d1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "durata": "94 min",
-   "time": "2026-12-10T13:00:00+00:00",
-   "titolo": "Insegnare all'AI a imparare come gli umani con Ben e Asher Spector",
-   "orig": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
-   "idea": "I modelli di AI attuali sono meno efficienti degli umani; colmare questo divario sbloccherà la robotica.",
-   "sunto": "Ospiti del podcast sono Ben e Asher Spector, fondatori di Flapping Airplanes. Il laboratorio punta a superare l'idea che l'intelligenza artificiale sia solo una corsa alla potenza di calcolo computazionale.\n\nVengono analizzati i motivi per cui i modelli attuali sono migliaia di volte meno efficienti rispetto agli esseri umani in termini di dati. Ridurre questo divario potrebbe sbloccare un mercato della robotica stimato in diecimila miliardi di dollari. La discussione tocca anche l'uso di megakernel per ottimizzare l'efficienza delle GPU.",
-   "fonte_sunto": "descrizione",
-   "livello": "avanzato"
   }
  ],
  "scorri": [
-  {
-   "id": "s5c3f68c0aa98b2df",
-   "tipo": "idea",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 6",
-   "titolo": "La banca dei ricordi collettivi e la scrittura",
-   "testo": "Yuval Noah Harari spiega che con la nascita delle società complesse la quantità di dati da elaborare ha superato la capacità biologica del cervello umano. Per risolvere questo limite, i sumeri hanno inventato la scrittura e il sistema numerico parziale, non per registrare la letteratura o la poesia, ma per gestire le tasse, i debiti e le scorte dei magazzini statali. La scrittura è nata come tecnologia di archiviazione burocratica e fiscale, creando una realtà intersoggettiva basata su segni impressi nell'argilla che vincolavano intere popolazioni.\n\nNel contesto patrimoniale e finanziario odierno, questo principio si traduce nella necessità di sistemi di reporting e governance rigorosi. Un family office non può basarsi sulla memoria orale o sulla fiducia informale quando gestisce patrimoni complessi distribuiti su più giurisdizioni. Come i sumeri inventarono le tavolette per superare i limiti cognitivi, i professionisti moderni devono digitalizzare e strutturare i dati patrimoniali per evitare il collasso informativo nelle dinamiche di successione e investimento.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T03:01:20.796161+00:00"
-  },
-  {
-   "id": "s2668e5cd224976d4",
-   "tipo": "schema",
-   "libro": "Extreme Ownership",
-   "autore": "Jocko Willink e Leif Babin",
-   "tema": "leadership",
-   "rif": "Capitolo 5",
-   "titolo": "Il protocollo di mitigazione del rischio operativo",
-   "testo": "Jocko Willink e Leif Babin insegnano che nei teatri operativi complessi il rischio non si elimina, ma si gestisce attraverso una scomposizione sistematica prima dell'esecuzione sul campo.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Analisi della missione primaria e secondaria del piano strat",
-     "d": ""
-    },
-    {
-     "t": "Identificazione preventiva dei fattori critici di fallimento",
-     "d": ""
-    },
-    {
-     "t": "Sviluppo di piani di contingenza dettagliati per ogni scenar",
-     "d": ""
-    },
-    {
-     "t": "Semplificazione degli ordini operativi per garantire la comp",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-18T03:01:20.796161+00:00"
-  },
-  {
-   "id": "safd72ce3e349da3d",
-   "tipo": "modello",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 4",
-   "titolo": "Il modello della realtà intersoggettiva nei mercati finanziari",
-   "testo": "Yuval Noah Harari descrive la realtà intersoggettiva come quel fenomeno che esiste nella mente condivisa di milioni di persone e la cui sopravvivenza dipende dalla fede collettiva. Le religioni, gli stati e il denaro non hanno una realtà fisica oggettiva, ma esercitano un potere immenso perché tutti continuano a credere nella loro validità e nelle regole che stabiliscono.\n\nNel settore finanziario, questo modello spiega la formazione delle bolle speculative e il valore dei titoli azionari. Il prezzo di un'azione o la valutazione di un'azienda non riflettono solo beni materiali tangibili, ma una fitta rete di aspettative e finzioni collettive condivise dagli investitori. Comprendere la natura intersoggettiva del denaro permette al gestore patrimoniale di leggere le dinamiche di mercato con maggiore distacco critico, anticipando i cambi di sentiment.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T03:01:20.796161+00:00"
-  },
-  {
-   "id": "s1e3d400530306ded",
-   "tipo": "idea",
-   "libro": "Extreme Ownership",
-   "autore": "Jocko Willink e Leif Babin",
-   "tema": "leadership",
-   "rif": "Capitolo 7",
-   "titolo": "La supremazia della missione rispetto all'ego personale",
-   "testo": "Jocko Willink e Leif Babin dimostrano che sul campo la più grande minaccia al successo di una squadra è l'ego del singolo leader. Quando un dirigente o un comandante antepone la propria vanità, il desiderio di avere ragione o la paura di ammettere un errore alla riuscita della missione collettiva, il team fallisce inevitabilmente a causa di incomprensioni e ripicche interne.\n\nNel contesto della gestione di patrimoni familiari complessi, questo principio regola i rapporti tra consulenti, eredi e gestori esterni. Spesso le dispute sui mandati di gestione o sulla governance familiare nascono da guerre di ego tra professionisti o membri della famiglia. Adottare la supremazia della missione significa subordinare ogni preferenza personale alla tutela e alla crescita a lungo termine del patrimonio affidato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T03:01:20.796161+00:00"
-  },
-  {
-   "id": "se7bf987f6a639fe8",
-   "tipo": "idea",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 2",
-   "titolo": "Il valore della magia estetica nei servizi finanziari",
-   "testo": "Rory Sutherland spiega che i problemi umani non sono sempre risolvibili con la logica economica standard, perché la percezione batte la realtà oggettiva. Quando un servizio è intangibile, come la gestione patrimoniale, la forma esteriore, il design e i rituali di accoglienza non sono orpelli superflui, ma segnali fondamentali che plasmano la fiducia del cliente. La logica ci spinge a tagliare i costi superflui, ignorando che l'estetica e la cura dei dettagli invisibili sono esattamente ciò che giustifica tariffe elevate.\n\nApplicato oggi alla gestione di un family office, questo significa che curare l'esperienza visiva e sensoriale di un incontro non serve a fare scena, ma a ridurre l'ansia del cliente ben prima che analizzi i rendimenti finanziari. Investire in un'interfaccia impeccabile o in una location prestigiosa altera la percezione del rischio e rassicura il patrimonio familiare meglio di mille grafici di performance.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "s3f3b19b7c5b22860",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 14",
-   "titolo": "Il bias del rischio zero e la sua follia strategica",
-   "testo": "Rolf Dobelli analizza la tendenza irrazionale degli individui a pagare qualsiasi prezzo per azzerare completamente un rischio minimo, anziché ridurre drasticamente rischi ben più grandi ma complessi. Questo errore cognitivo porta a sprecare risorse preziose per eliminare un pericolo marginale, lasciando scoperte le vere vulnerabilità sistemiche. Nei mercati finanziari, la ricerca ossessiva della certezza assoluta spinge gli investitori a liquidare posizioni eccellenti o a sottoscrivere polizze antieconomiche.\n\nPer difendersi da questo bias in ambito patrimoniale, bisogna smettere di cercare la garanzia totale e accettare che ogni decisione comporta un residuo di incertezza. Quando si valuta un investimento o una ristrutturazione societaria, occorre calcolare il costo reale dell'eliminazione totale del rischio: spesso scoprirete che il prezzo della certezza è superiore al danno potenziale del rischio stesso.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "s1a5a33f19097daff",
-   "tipo": "idea",
-   "libro": "Nudge",
-   "autore": "Richard Thaler e Cass Sunstein",
-   "tema": "psicologia",
-   "rif": "Capitolo 5",
-   "titolo": "Il framework di sblocco delle decisioni complesse",
-   "testo": "Richard Thaler e Cass Sunstein descrivono come strutturare un processo decisionale quando i clienti o i familiari sono paralizzati dall'eccesso di opzioni. Ecco i 4 passi per guidare la scelta senza imporre obblighi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
-  {
-   "id": "s01e528ba5d35cd61",
-   "tipo": "modello",
-   "libro": "Strangers in Paradise",
-   "autore": "James Grubman",
-   "tema": "patrimonio",
-   "rif": "Capitolo 7",
-   "titolo": "Il modello di negoziazione tra lealtà familiare e status",
-   "testo": "James Grubman mappa il conflitto interiore di chi scala la piramide sociale e si ritrova a vivere tra due mondi culturali differenti. Il modello evidenzia come il patrimonio acquisito non generi solo vantaggi materiali, ma rompa i codici di lealtà verso la famiglia d'origine, creando un senso costante di inadeguatezza e colpa.\n\nPer applicare questo modello in una consulenza patrimoniale avanzata, bisogna comprendere che la resistenza a gestire o investire grandi somme non è incompetenza tecnica, ma un blocco identitario. Aiutare il cliente significa validare la sua storia, separando il valore della sua identità originaria dalle nuove responsabilità finanziarie che si trova a guidare.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T04:01:25.977078+00:00"
-  },
   {
    "id": "s1aa546ac9ee760b0",
    "tipo": "citazione",
@@ -25837,6 +25677,127 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-24T12:20:11.739688+00:00"
+  },
+  {
+   "id": "sdee830b05a49b79e",
+   "tipo": "idea",
+   "libro": "Il cigno nero",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 4",
+   "titolo": "La fragilità sistemica dell'ottimizzazione estrema",
+   "testo": "Taleb spiega che i sistemi moderni, guidati da un'ossessività contabile per l'efficienza e l'eliminazione di ogni riserva o inefficienza apparente, diventano incredibilmente fragili di fronte agli eventi estremi. Quando un'azienda o un portafoglio finanziario taglia ogni margine operativo superfluo per massimizzare il rendimento a breve termine, rimuove gli ammortizzatori naturali che assorbono gli shock. Paradossalmente, l'efficienza estrema non crea stabilità, ma accumula tensione nascosta che si scarica catastroficamente al primo evento imprevisto.\n\nNella gestione di un patrimonio familiare o nella pianificazione strategica aziendale, questa idea impone di rivalutare il concetto di spreco. Quella che i fogli di Excel definiscono una riserva di liquidità inefficiente o una diversificazione apparentemente costosa e ridondante è in realtà la polizza assicurativa fondamentale per sopravpicere ai cigni neri. Mantenere capacità produttiva inutilizzata e asset non correlati non è un errore di gestione, ma il prezzo necessario per non dipendere dalla continuità della fortuna.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T13:01:23.374603+00:00"
+  },
+  {
+   "id": "s5b91cfef7eaf3d79",
+   "tipo": "modello",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello alchemico del valore psicologico vs logico",
+   "testo": "Rory Sutherland dimostra che i problemi umani e commerciali non si risolvono quasi mai con la sola logica economica o ingegneristica, perché il cervello umano risponde a stimoli contestuali, estetici e psicologici profondi. Quando ci affidiamo unicamente a soluzioni razionali, ignoriamo il modo in cui le persone percepiscono realmente il valore, finendo per competere su margini decrescenti anziché sulla differenziazione percettiva.\n\nApplicare questo modello significa smettere di giustificare un servizio di wealth management o una proposta commerciale unicamente attraverso fogli di calcolo basati su tassi, commissioni e performance matematiche. Bisogna invece intervenire sui segnali di cura invisibili, sull'architettura della scelta e sul framing della comunicazione, trasformando un servizio finanziario complesso in un'esperienza di totale rassicurazione psicologica per il cliente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T13:01:23.374603+00:00"
+  },
+  {
+   "id": "s093f9c104e04b5f8",
+   "tipo": "idea",
+   "libro": "Sapiens",
+   "autore": "Yuval Noah Harari",
+   "tema": "storia",
+   "rif": "Capitolo 8",
+   "titolo": "La finzione monetaria come fiducia universale",
+   "testo": "Harari evidenzia che il denaro non è una realtà materiale ma la forma più potente di finzione intersoggettiva mai creata dall'umanità. Una banconota o una cifra digitale sul conto non hanno alcun valore intrinseco in termini biologici o fisici; valgono esclusivamente perché milioni di sconosciuti condividono la medesima credenza collettiva nella loro futura convertibilità. La moneta è il sistema di fiducia reciproca più scalabile che sia mai esistito.\n\nNel contesto dei mercati finanziari e della protezione patrimoniale, comprendere questa natura fittizia del denaro permette di guardare oltre le fluttuazioni contingenti delle valute e degli asset. Significa riconoscere che la stabilità finanziaria globale poggia su una narrazione condivisa e che la perdita di fiducia collettiva in un sistema creditizio o sovrano può azzerare in pochi istanti secoli di accumulazione materiale basata unicamente su convenzioni astratte.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T13:01:23.374603+00:00"
+  },
+  {
+   "id": "s9e0b1532abaf4341",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Capitolo 5",
+   "titolo": "Non le cose turbano gli uomini, ma i giudizi",
+   "testo": "Epitteto ci ricorda che la sofferenza e l'agitazione non derivano mai dagli eventi esterni, per quanto drammatici o imprevedibili essi siano, ma esclusivamente dal giudizio e dall'opinione che noi formuliamo su di essi. Gli eventi sono neutri; siamo noi a caricarli di valore negativo attraverso le nostre interpretazioni.\n\nUsare questa massima nella gestione patrimoniale e professionale significa separare immediatamente la volatilità dei mercati o una crisi aziendale dalla propria lucidità mentale. Quando un investimento subisce una perdita improvvisa, il panico non nasce dal mercato in calo, ma dal giudizio catastrofico che la nostra mente associa a quell'evento. Dominare la reazione significa mantenere il controllo strategico quando gli altri cedono all'emotività.",
+   "citazione": "Non le cose turbano gli uomini, ma i giudizi sulle cose.",
+   "passi": [],
+   "time": "2026-12-24T13:01:23.374603+00:00"
+  },
+  {
+   "id": "s526bc912f46391c6",
+   "tipo": "schema",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "I quattro requisiti per costruire un monopolio duraturo",
+   "testo": "Thiel spiega che le aziende di maggior successo non competono nei mercati esistenti schiacciando la concorrenza, ma creano monopoli verticali attraverso quattro caratteristiche strutturali precise che rendono la loro offerta inreplicabile.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Tecnologia proprietaria tesa a offrire un miglioramento alme",
+     "d": ""
+    },
+    {
+     "t": "Effetti di rete capaci di rendere il servizio esponenzialmen",
+     "d": ""
+    },
+    {
+     "t": "Economie di scala strutturali che consentono all'azienda di ",
+     "d": ""
+    },
+    {
+     "t": "Brand branding e posizionamento di mercato protetto da barri",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-24T13:01:23.374603+00:00"
+  },
+  {
+   "id": "s653543cbd7ce5f7e",
+   "tipo": "bias",
+   "libro": "Il cigno nero",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 7",
+   "titolo": "La fallacia ludica dei modelli statistici da casinò",
+   "testo": "La fallacia ludica consiste nell'errore fondamentale di trasferire le regole semplificate, i rischi misurabili e le probabilità calcolabili dei giochi d'azzardo o dei casinò nel mondo reale, che è invece dominato da dinamiche complesse, incertezza radicale e asimmetrie non lineari. Nei giochi da casinò tutte le possibili sorprese sono note in anticipo dal banco; nei mercati finanziari e nella vita reale, le variabili nascoste e i rischi estremi non possono essere recensiti in un modello probabilistico.\n\nQuesto errore cognitivo porta investitori e gestori a confidare ciecamente in modelli VaR e simulazioni storiche che funzionano perfettamente nei periodi di calma apparente ma falliscono miseramente durante gli shock sistemici. Per difendersi occorre smettere di confondere l'assenza di rischio nei dati passati con la sicurezza matematica del futuro, accettando che la realtà non ha un regolamento prefissato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T13:01:23.374603+00:00"
+  },
+  {
+   "id": "sc30933f898e3d82d",
+   "tipo": "idea",
+   "libro": "Alchemy",
+   "autore": "Rory Sutherland",
+   "tema": "marketing",
+   "rif": "Capitolo 6",
+   "titolo": "Il paradosso della segnalazione costosa nei servizi di lusso",
+   "testo": "Sutherland spiega che in un mercato saturo di opzioni digitali e standardizzate, il valore di un brand o di un professionista non è determinato unicamente dall'efficacia funzionale del servizio offerto, ma dalla capacità di emettere segnali di costo apparentemente irrazionali. Spendere risorse in elementi estetici, cerimoniali o strutturali che non migliorano direttamente la prestazione tecnica costituisce in realtà la prova più inequivocabile di stabilità, affidabilità e impegno a lungo termine verso il cliente.\n\nPer un family office o un professionista di alto livello, questo principio ribalta la ricerca ossidata dell'economicità operativa. Dimostrare di investire in infrastrutture fisiche di prestigio, in riservatezza impeccabile e in dettagli formali non necessari dal punto di vista algoritmico rappresenta il segnale di fiducia definitivo per attrarre patrimoni complessi che rifuggono la mera efficienza digitale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T13:01:23.374603+00:00"
+  },
+  {
+   "id": "s10f57206e529e48e",
+   "tipo": "domanda",
+   "libro": "Sapiens",
+   "autore": "Yuval Noah Harari",
+   "tema": "storia",
+   "rif": "Capitolo 6",
+   "titolo": "Quali finzioni collettive governano le vostre decisioni?",
+   "testo": "Harari dimostra che gran parte delle strutture economiche, legali e finanziarie in cui operiamo quotidianamente non possiede alcuna consistenza fisica biologica, ma si fonda unicamente su credenze collettive accettate e tramandate senza discussione. Se la finzione condivisa svanisce, svanisce istantaneamente anche il valore dell'istituzione.\n\nTi sei mai chiesto quali dogmi invisibili del sistema finanziario o aziendale stai seguendo ciecamente solo perché 'si è sempre fatto così', senza verificarne la reale tenuta strutturale di fronte a un cambiamento epocale?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-24T13:01:23.374603+00:00"
   }
  ],
  "shorts": [
