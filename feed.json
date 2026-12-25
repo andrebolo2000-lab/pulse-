@@ -8376,8 +8376,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49439.73,
-   "ch": 0.51
+   "v": 49448.65,
+   "ch": 0.53
   },
   {
    "n": "T-Note 10a",
@@ -8385,15 +8385,18 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-25T20:01:14.834817+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-25T21:01:16.261643+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1450))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1450))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1275))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1277))",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -8406,6 +8409,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c5da4eb7b00f82a0d",
+   "cat": "finanza",
+   "kind": "podcast",
+   "creator": "Planet Money",
+   "lingua": "en",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6090506/wonderful-life-bank-run-movie-club",
+   "vid": null,
+   "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720",
+   "thumb": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F71%2Fc6%2F1d3f93474f479c4fb12521b94b25%2F00e1b75a-9d32-461f-97da-a15e2e9f2cea.jpg",
+   "durata": "24 min",
+   "time": "2026-12-25T21:00:00+00:00",
+   "titolo": "Il film economico definitivo: analisi di It's A Wonderful Life",
+   "orig": "The most economic holiday movie (Classic)",
+   "idea": "Un'analisi economica del classico cinematografico del 1946 e del funzionamento dei Building and Loan.",
+   "sunto": "I conduttori di Planet Money analizzano il film cult 'La vita è meravigliosa' attraverso una lente economica e finanziaria. Vengono affrontati temi concreti come gli aggiustamenti dell'indice dei prezzi al consumo (CPI), l'impatto della scadenza del copyright sulla popolarità della pellicola e il funzionamento storico delle istituzioni di credito immobiliare note come 'Building and Loan', offrendo una prospettiva originale su concetti economici fondamentali applicati alla cultura popolare.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio"
+  },
   {
    "id": "ceb8fe4423f5547d3",
    "cat": "finanza",
