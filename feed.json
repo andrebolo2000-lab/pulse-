@@ -8362,8 +8362,8 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0711,
-   "ch": 0.34
+   "v": 1.0716,
+   "ch": 0.39
   },
   {
    "n": "Oro $/oz",
@@ -8377,8 +8377,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49702.45,
-   "ch": 5.75
+   "v": 49749.88,
+   "ch": 1.14
   },
   {
    "n": "T-Note 10a",
@@ -8386,19 +8386,19 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-25T07:01:21.102295+00:00",
+ "updated": "2026-12-25T08:01:19.066373+00:00",
  "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest"
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 509))",
+  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 31 column 6 (char 4011))"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
