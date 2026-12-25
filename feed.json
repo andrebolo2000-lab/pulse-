@@ -8390,8 +8390,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49522.17,
-   "ch": 5.37
+   "v": 49275.4,
+   "ch": 4.84
   },
   {
    "n": "T-Note 10a",
@@ -8399,18 +8399,18 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-25T02:01:19.335502+00:00",
+ "updated": "2026-12-25T03:01:15.855392+00:00",
  "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 1 column 1446 (char 1445))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1562))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1457))",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 552))",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -9851,201 +9851,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s42e9a1c4892d298f",
-   "tipo": "schema",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "Il modello bitorre per la concentrazione profonda",
-   "testo": "Cal Newport presenta questo modello per dividere nettamente la vita quotidiana in due modalità distinte: periodi di isolamento totale dedicati esclusivamente al lavoro cognitivo di alto livello e periodi aperti a ogni interazione e superficialità operativa.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Definire con precisione chirurgica i blocchi temporali setti",
-     "d": ""
-    },
-    {
-     "t": "Isolarsi fisicamente e digitalmente durante la finestra temp",
-     "d": ""
-    },
-    {
-     "t": "Abbandonare l'isolamento al termine del blocco ed evadere co",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-18T12:01:24.205779+00:00"
-  },
-  {
-   "id": "s003cd81deb43e76f",
-   "tipo": "bias",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "Capitolo 1",
-   "titolo": "Il bias della falsa gentilezza nei consigli di amministrazione",
-   "testo": "Kim Scott analizza la tendenza diffusa nei CDA a evitare il conflitto diretto per mantenere un'armonia di facciata che danneggia gravemente il patrimonio aziendale. Quando i membri del board evitano di segnalare gli errori di un amministratore delegato per non guastare i rapporti, scivolano nella rovina empatica, sacrificando la performance economica sull'altare di una cortesia tossica e sterile.\n\nPer uscire da questa dinamica distruttiva, occorre separare l'affetto o il rispetto personale per l'individuo dalla spietata onestà intellettuale richiesta dall'analisi strategica. Dire la verita scomoda in modo diretto dimostra cura reale per il futuro dell'organizzazione e per la crescita professionale del singolo dirigente coinvolto.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T12:01:24.205779+00:00"
-  },
-  {
-   "id": "s4247a8f02a31be99",
-   "tipo": "modello",
-   "libro": "L'ostacolo è la via",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello stoico di percezione e azione autonoma",
-   "testo": "Ryan Holiday mostra come la filosofia stoica affronti le crisi patrimoniali e aziendali attraverso un processo mentale rigoroso: ripulire la situazione da ogni giudizio emotivo catastrofico per ridurla a fatti nudi e crudi, sui quali agire immediatamente con precisione chirurgica.\n\nNel contesto degli investimenti o della gestione di un family office, quando un mercato crolla o un'operazione salta, la priorità assoluta è disattivare il panico collettivo. Isolare il problema specifico permette di trasformare l'avversità in un vantaggio competitivo inatteso, sfruttando la vulnerabilità altrui generata dalla stessa crisi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T12:01:24.205779+00:00"
-  },
-  {
-   "id": "s78ddd67e3517f7fe",
-   "tipo": "modello",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 7",
-   "titolo": "Il modello della concentrazione del fuoco",
-   "testo": "Simon Sinek spiega che il successo di lungo termine non deriva dal disperdere le risorse su mille iniziative parallele, ma dal concentrare ogni energia sul punto focale definito dal proprio scopo originario. Quando una struttura complessa o un'azienda perde la rotta, la causa risiede quasi sempre nella frammentazione degli sforzi operativi, guidati dalla ricerca del profitto immediato anziché dalla fedeltà alla causa.\n\nNella gestione di patrimoni familiari o di organizzazioni complesse, questo modello si traduce nel rifiutare investimenti o partnership che, pur offrendo ritorni finanziari allettanti, non rispecchiano il nucleo valoriale dell'impresa. Concentrare il fuoco significa dire no a tutto ciò che non alimenta direttamente il perché profondo della propria esistenza professionale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T14:01:55.977039+00:00"
-  },
-  {
-   "id": "s9a0d21528dcda4d6",
-   "tipo": "idea",
-   "libro": "Quattromila settimane",
-   "autore": "Oliver Burkeman",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "La radicale accettazione della finitezza operativa",
-   "testo": "Oliver Burkeman smonta l'illusione contemporanea secondo cui, attraverso un'organizzazione ferrea e strumenti digitali avanzati, sia possibile completare ogni compito e azzerare la lista delle cose da fare. L'autore dimostra che più ci sforziamo di diventare efficienti, più il carico di lavoro aumenta, intrappolandoci in una spirale di ansia costante. La radice del benessere non sta nel fare di più, ma nell'accettare lucidamente che la maggior parte delle cose rimarrà inevitabilmente incompiuta.\n\nPer un professionista di alto livello, questo significa smettere di rincorrere la giornata perfetta e iniziare a operare scelte dolorose ma necessarie. Scegliere di abbandonare progetti marginali non è un fallimento, ma l'atto strategico fondamentale per dedicare attenzione assoluta e intransigente alle poche attività che generano davvero valore duraturo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T14:01:55.977039+00:00"
-  },
-  {
-   "id": "s997f8449b34ff2d3",
-   "tipo": "bias",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte Seconda",
-   "titolo": "Il bias della celebrazione prematura",
-   "testo": "Ryan Holiday evidenzia come il più grande pericolo per un professionista non sia il fallimento iniziale, ma il successo precoce. Quando i primi risultati arrivano, l'ego tende a convincerci che la nostra genialità sia l'unica variabile in gioco, oscurando il ruolo della fortuna, del contesto e del lavoro altrui. Questo errore cognitivo porta a interrompere lo studio, a trascurare i dettagli e ad assumere rischi finanziari o strategici ingiustificati.\n\nPer difendersi da questo meccanismo distruttivo, occorre mantenere la disciplina dello studente anche dopo aver raggiunto posizioni di vertice o chiuso grandi operazioni. La cura maniacale dell'anonimato operativo e la revisione critica dei propri errori, soprattutto dopo una vittoria, sono gli unici antidoti efficaci contro il delirio di onnipotenza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T14:01:55.977039+00:00"
-  },
-  {
-   "id": "s51608b032130694f",
-   "tipo": "schema",
-   "libro": "La cosa più importante",
-   "autore": "Howard Marks",
-   "tema": "investimenti",
-   "rif": "Capitolo 8",
-   "titolo": "Il protocollo di analisi del margine di sicurezza",
-   "testo": "Howard Marks spiega che il futuro è intrinsecamente imprevedibile e che il vero investitore non cerca di indovinare lo scenario macroeconomico perfetto, ma costruisce una struttura difensiva solida contro l'errore di calcolo.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Stima del valore intrinseco spaziale e temporale dell'asset ",
-     "d": ""
-    },
-    {
-     "t": "Acquisto rigoroso unicamente a un prezzo che incorpori uno s",
-     "d": ""
-    },
-    {
-     "t": "Valutazione costante della resilienza del portafoglio in cas",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-18T14:01:55.977039+00:00"
-  },
-  {
-   "id": "se370c8c1e09e8e19",
-   "tipo": "modello",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello d'identità basato sui micro-voti",
-   "testo": "James Clear ribalta il concetto tradizionale di crescita personale, sostenendo che i cambiamenti duraturi non derivano dal concentrarsi sugli obiettivi da raggiungere, ma dal ridefinire la propria identità profonda attraverso piccoli comportamenti quotidiani. Ogni azione compiuta funziona come un voto espresso a favore della persona che decidiamo di diventare. Se agisci come un dilettante, rafforzerai l'identità del dilettante, indipendentemente dai traguardi dichiarati.\n\nNel contesto della gestione patrimoniale e della leadership strategica, questo significa che la reputazione di affidabilità e visione non si costruisce con proclami formali, ma con la coerenza invisibile e quotidiana nelle piccole decisioni operative. Ogni scelta rigorosa consolida l'architettura della propria autorità professionale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T14:01:55.977039+00:00"
-  },
-  {
-   "id": "s22e40035d5463155",
-   "tipo": "domanda",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 5",
-   "titolo": "Qual è la transazione che hai accettato pur sapendo che violava i tuoi valori?",
-   "testo": "Simon Sinek dimostra che la leva basata sulla manipolazione commerciale, sugli incentivi economici a breve termine e sulla pressione psicologica genera transazioni, ma distrugge la fiducia di lungo periodo. Quando accetti un accordo solo per convenienza numerica, stai compromettendo la coerenza del tuo sistema.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T14:01:55.977039+00:00"
-  },
-  {
-   "id": "s06921ccf6f04ac97",
-   "tipo": "idea",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "La forza di un marchio personale autentico",
-   "testo": "Naval Ravikant sostiene che nell'era di Internet chiunque puo scalare la propria reputazione diventando unico anziche cercare di essere il migliore in qualcosa. Essere il migliore implica una competizione a somma zero dove il vincitore prende tutto ed e costantemente sotto pressione. Essere se stessi significa invece azzerare la concorrenza perche nessuno potra mai replicare esattamente la combinazione unica dei tuoi interessi, delle tue esperienze e delle tue competenze.\n\nNel contesto professionale dei family office e della gestione patrimoniale, questo principio si traduce nell'abbandonare l'approccio generalista e standardizzato. Un consulente o un gestore che pubblica analisi approfondite e originali basate sulla propria visione del mercato attrae clienti allineati senza dover fare prospecting attivo. La chiave e la trasparenza radicale: condividere il proprio pensiero in modo pubblico crea un filtro naturale che respinge i clienti non adatti e attira grandi patrimoni che cercano esattamente quella specifica competenza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T15:01:31.370752+00:00"
-  },
-  {
-   "id": "s3f60b3300890fc0e",
-   "tipo": "modello",
-   "libro": "Le leggi della natura umana",
-   "autore": "Robert Greene",
-   "tema": "psicologia",
-   "rif": "Legge 3",
-   "titolo": "La matrice per smascherare il narcisismo nascosto",
-   "testo": "Robert Greene analizza come le persone affette da un narcisismo profondo e fragile sappiano indossare maschere affascinanti per ingraziarsi i leader e i decisori, salvo poi rivelarsi distruttive per le organizzazioni quando ottengono potere. Il modello consiste nell'osservare non cio che le persone dicono quando ricevono lodi, ma come reagiscono alle piccole critiche, ai ritardi o ai rifiuti.\n\nNella gestione di team complessi o nella selezione di partner strategici per operazioni di finanza straordinaria, applicare questo modello evita di affidare ruoli chiave a individui che antepongono costantemente il proprio ego agli interessi collettivi. Chi reagisce con rabbia sproporzionata a un feedback oggettivo rivela una fragilità strutturale che, in un momento di crisi finanziaria o di tensione aziendale, puo compromettere l'intera stabilità del patrimonio.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T15:01:31.370752+00:00"
-  },
-  {
-   "id": "sfbe53a052cf1f9ae",
-   "tipo": "idea",
-   "libro": "La psicologia dei soldi",
-   "autore": "Morgan Housel",
-   "tema": "investimenti",
-   "rif": "Capitolo 12",
-   "titolo": "La riserva di liquidità come strumento di indipendenza",
-   "testo": "Morgan Housel sostiene che la metrica piu importante della ricchezza non e il rendimento medio degli investimenti, ma il livello di controllo che possiedi sul tuo tempo. Avere una liquidità abbondante e apparentemente inefficiente non serve a massimizzare i profitti a breve termine, ma a comprare la liberta di dire di no a compromessi indesiderati, a trattative svantaggiose o a pressioni esterne nei momenti di crisi economica.\n\nPer un family office o un investitore evoluto, accumulare capitale non protetto da un'alta flessibilità finanziaria equivale a costruire una fortezza senza vie di fuga. La vera solidità patrimoniale risiede nella capacità di assorbire shock di mercato imprevisti senza essere costretti a liquidare asset strategici nel momento peggiore, trasformando la liquidità da costo opportunità a polizza di sopravvivenza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T15:01:31.370752+00:00"
-  },
-  {
-   "id": "sf31926411c566f16",
-   "tipo": "domanda",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Cosa faresti gratis per la tua insaziabile curiosità?",
-   "testo": "Naval Ravikant invita a riflettere sulla propria attività professionale chiedendosi quale sia quel compito che svolgeresti con dedizione totale anche senza alcuna remunerazione economica iniziale. La risposta a questa domanda indica l'area in cui risiede la tua specifica competenza, ovvero quell'insieme di attitudini naturali che per te sono un gioco ma che per gli altri rappresentano un lavoro faticoso.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-18T15:01:31.370752+00:00"
-  },
   {
    "id": "s1561fe44d3e42910",
    "tipo": "schema",
@@ -25739,6 +25544,243 @@
     }
    ],
    "time": "2026-12-25T02:01:19.335502+00:00"
+  },
+  {
+   "id": "sb3e0c0792d47f392",
+   "tipo": "schema",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 6",
+   "titolo": "Il protocollo di gestione delle riunioni basato sui risultati",
+   "testo": "Drucker spiega che le riunioni sono per loro natura un sintomo di inefficienza organizzativa: si fanno perché le persone non lavorano insieme in modo coordinato. Quando sono necessarie, devono avere un obiettivo tassativo legato a un contributo specifico e non a una discussione generica.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Definire l'output atteso prima di convocare la riunione e",
+     "d": ""
+    },
+    {
+     "t": "2. Aprire la seduta dichiarando l'unico argomento all'ordine",
+     "d": ""
+    },
+    {
+     "t": "3. Costringere i partecipanti a focalizzarsi esclusivamente ",
+     "d": ""
+    },
+    {
+     "t": "4. Concludere legando ogni punto discusso a un responsabile ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "s6e7802a0c2620ad9",
+   "tipo": "bias",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Lezioni sulla psicologia dell'errato giu",
+   "titolo": "Il bias da distorsione per associazione dolorosa o piacevole",
+   "testo": "Charlie Munger spiega che la mente umana tende a valutare la realtà in base alle associazioni emotive passate, giudicando un'informazione non per il suo valore intrinseco ma per il piacere o il dolore associati a esperienze simili. Questo errore porta i professionisti a odiare idee valide solo perché presentate da un rivale o ad amare investimenti disastrosi perché legati a un ricordo affettivo o a un iniziale successo fortunato. Nella gestione patrimoniale, questo bias spinge a ignorare dati di mercato oggettivi quando contraddicono una tesi a cui ci si è legati emotivamente.\n\nPer difendersi da questa distorsione cognitiva, è necessario separare rigorosamente il merito della questione dalla fonte e dalla propria storia personale. Prima di prendere una decisione finanziaria o strategica critica, occorre sottoporre l'analisi al vaglio di terze parti disinteressate e abituarsi a cercare attivamente la validità nei dati grezzi, indipendentemente dal fatto che confermino o smentiscano le convinzioni passate o le simpatie personali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "sd354ef5c508d69d2",
+   "tipo": "idea",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Sezione Pricing",
+   "titolo": "Il framework di ottimizzazione del prezzo tramite il valore percepito",
+   "testo": "Alex Hormozi sostiene che la maggior parte dei professionisti sbaglia strategia cercando di competere sul prezzo più basso, ignorando che un prezzo elevato è spesso il più potente indicatore di qualità e il miglior filtro per attrarre clienti eccellenti. Il valore percepito di un'offerta non dipende dai costi di produzione o dalle ore impiegate, ma dal divario asimmetrico tra il risultato promesso e lo sforzo richiesto al cliente per ottenerlo. Più l'offerta azzera gli ostacoli e garantisce il risultato desiderato, più il prezzo può essere moltiplicato senza incontrare resistenza.\n\nApplicare questo principio nella consulenza patrimoniale o nei servizi per family office significa smettere di tariffare a ore o a prestazione marginale, strutturando invece pacchetti ad alto valore incentrati sulla risoluzione di problemi critici e sulla protezione del patrimonio. Quando si articola chiaramente il costo del non agire e si rimuove ogni attrito percepito attraverso garanzie e bonus strategici, il prezzo diventa un dettaglio irrilevante rispetto all'impatto economico generato per il cliente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "sdaa7bed64d0b4605",
+   "tipo": "schema",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 3",
+   "titolo": "Il protocollo di gestione della ritirata strategica nei negoziati",
+   "testo": "Robert Greene evidenzia come la riliquidazione o la cessione temporanea del terreno negoziale sia l'arma più sottovalutata per guadagnare vantaggio competitivo quando la pressione della controparte diventa insostenibile.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Identificare il momento in cui la controparte sta sfrutta",
+     "d": ""
+    },
+    {
+     "t": "2. Cedere volontariamente terreno su aspetti marginali o non",
+     "d": ""
+    },
+    {
+     "t": "3. Sfruttare lo spazio e il tempo guadagnati per riorganizza",
+     "d": ""
+    },
+    {
+     "t": "4. Colpire la controparte quando la sua attenzione è distrat",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "s6e433a3498dd9a89",
+   "tipo": "bias",
+   "libro": "Le armi della persuasione",
+   "autore": "Robert Cialdini",
+   "tema": "psicologia",
+   "rif": "Capitolo 4",
+   "titolo": "Il bias della conformità automatica e della validazione sociale",
+   "testo": "Robert Cialdini dimostra che di fronte all'incertezza, gli individui tendono a considerare corretti i comportamenti della massa, delegando il proprio giudizio critico a ciò che fanno gli altri. Nei mercati finanziari e nelle decisioni patrimoniali, questo automatismo si traduce nel seguire mode speculative o nel farsi prendere dal panico durante le correzioni, guidati unicamente dal comportamento osservato nella folla. La mente cerca la scorciatoia della sicurezza numerica, ignorando i fondamentali economici.\n\nPer neutralizzare questo pericolo, occorre stabilire preventivamente criteri quantitativi e qualitativi rigidi per ogni scelta di investimento o strategia aziendale. Quando il mercato urla in una direzione per effetto della pressione sociale, il professionista deve isolarsi dal rumore esterno, verificare la coerenza dei dati con il proprio modello e agire in controtendenza rispetto all'emotività collettiva.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "s8d5f908f752c8fac",
+   "tipo": "domanda",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Quale contributo unico ed essenziale stai omettendo di dare?",
+   "testo": "Drucker sposta l'attenzione dal fare le cose nel modo giusto al fare le cose giuste. Questa domanda nasce dalla necessità di costringere il professionista a uscire dalla palude delle urgenze operative quotidiane per interrogarsi sul proprio impatto reale, focalizzandosi unicamente su ciò che nessun altro può fare al posto suo all'interno dell'organizzazione.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "sdbef029416afa669",
+   "tipo": "modello",
+   "libro": "Poor Charlie's Almanack",
+   "autore": "Charlie Munger",
+   "tema": "decisioni",
+   "rif": "Principi di economia e psicologia",
+   "titolo": "Il modello dei secondi e terzi ordini di conseguenza",
+   "testo": "Charlie Munger sottolinea che la maggior parte delle persone prende decisioni valutando esclusivamente gli effetti immediati di prima generazione, ignorando le reazioni a catena successive che determinano il vero esito a lungo termine di un'azione. Negli affari e nella gestione patrimoniale, una mossa apparentemente vantaggiosa oggi può scatenare incentivi perversi o costi occulti devastanti nei mesi successivi.\n\nApplicare questo modello significa interrogarsi sistematicamente su ogni decisione critica chiedendosi: e poi cosa succederà? Se applico questa politica di investimento o questa strategia di compenso, come reagiranno i mercati, i partner e i concorrenti? Anticipare i multipli ordini di conseguenza permette di evitare trappole invisibili e di scegliere opzioni che mantengono la loro robustezza nel tempo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "s8a640a54281dda60",
+   "tipo": "schema",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 7",
+   "titolo": "Il framework Trim & Stack per la massimizzazione del valore",
+   "testo": "Alex Hormozi propone un metodo sistematico per riprogettare un'offerta commerciale eliminando ciò che costa molto all'azienda ma ha scarsa percezione di valore e aggiungendo elementi a costo zero ma ad altissimo impatto percepito.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Elencare ogni singola componente, servizio e modalità di ",
+     "d": ""
+    },
+    {
+     "t": "2. Analizzare i costi operativi e di tempo necessari per ero",
+     "d": ""
+    },
+    {
+     "t": "3. Tagliare drasticamente (Trim) tutto ciò che consuma risor",
+     "d": ""
+    },
+    {
+     "t": "4. Impilare (Stack) leve immateriali, garanzie estreme e bon",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "sdb2bb6b8038c7669",
+   "tipo": "citazione",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro IV",
+   "titolo": "La divisione tra ciò che dipende da te e il resto",
+   "testo": "Marco Aurelio ricorda che la nostra libertà fondamentale risiede nello spazio di manovra della nostra volontà. Quando i mercati crollano o le trattative si bloccano, l'errore comune è sprecare energie emotive nel tentativo di piegare la realtà esterna. Questo brano invita a concentrare ogni risorsa cognitiva esclusivamente sul proprio giudizio e sulle proprie azioni, lasciando andare tutto il resto con distacco sovrano.",
+   "citazione": "Hai potere sulla tua mente, non sugli eventi esterni. Renditi conto di questo, e troverai la forza.",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "s260c689611d4f0bb",
+   "tipo": "schema",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 8",
+   "titolo": "Il protocollo di revisione delle performance individuali",
+   "testo": "Andrew Grove spiega che il modo più efficace per aumentare la produttività di un collaboratore consiste in un processo strutturato di valutazione e corretta direzione basato su metriche oggettive e feedback costante.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Fissare gli obiettivi chiave con precisione chirurgica e con",
+     "d": ""
+    },
+    {
+     "t": "Monitorare l'avanzamento attraverso indicatori anticipatori ",
+     "d": ""
+    },
+    {
+     "t": "Fornire task-relevant feedback immediato e specifico non app",
+     "d": ""
+    },
+    {
+     "t": "Adeguare lo stile di gestione al livello di maturità del col",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "s04c8b2d64a940033",
+   "tipo": "idea",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "Il significato tragico e la trasformazione della sofferenza",
+   "testo": "Viktor Frankl sostiene che persino di fronte a una perdita finanziaria devastante o a una crisi esistenziale inevitabile, l'essere umano conserva l'ultima delle libertà interiori: scegliere l'atteggiamento con cui affronta la prova. La sofferenza in sé non ha un valore, ma il modo in cui decidiamo di attraversarla trasforma la sventura in un atto di estrema responsabilità e crescita interiore.\n\nNel contesto professionale e patrimoniale, quando un investimento fallisce o una crisi stravolge i piani strategici, questo principio evita la paralisi emotiva. Invece di chiedersi perché sia accaduto, ci si sposta sul piano della risposta attiva: quale dignità e quale insegnamento possiamo trarre da questa prova per guidare con maggiore saggezza le scelte future.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "s4e958167501ef851",
+   "tipo": "citazione",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro VII",
+   "titolo": "La visione a volo d'uccello per dissolvere le urgenze fittizie",
+   "testo": "Questo passaggio invita a osservare le vicende umane e le frenesie dei mercati finanziari da una prospettiva cosmica e distaccata. Guardare le cose dall'alto ridimensiona immediatamente l'ansia da prestazione e l'agitazione per eventi transitori, ricordandoci la vastità del tempo rispetto alle nostre piccole urgenze quotidiane.",
+   "citazione": "Guarda le cose dall'alto: le migliaia di armenti, le folle, i riti di ogni genere, la pace e la guerra, le differenze tra nati e morti.",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
+  },
+  {
+   "id": "s75bdc504a61c1bb1",
+   "tipo": "idea",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 4",
+   "titolo": "Il valore moltiplicatore delle riunioni one-to-one ben condotte",
+   "testo": "Andrew Grove definisce i colloqui individuali tra manager e collaboratore come lo strumento a più alta leva per influenzare la qualità e la quantità del lavoro del team. Se condotte con regolarità e impostate sui problemi reali del subordinato, queste riunioni permettono di insegnare le competenze chiave, rimuovere i blocchi operativi e allineare le priorità in modo efficiente.\n\nNella gestione di organizzazioni complesse o team di wealth management, delegare senza supervisione strutturata porta al caos, mentre riunioni di controllo caotiche distruggono valore. Il one-to-one biennale o mensile ben preparato diventa il fulcro attraverso cui il leader moltiplica la propria produttività e quella dei suoi collaboratori più stretti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-25T03:01:15.855392+00:00"
   }
  ],
  "shorts": [
