@@ -1,6 +1,78 @@
 {
  "posts": [
   {
+   "id": "6a77c7dc16aa9730",
+   "t": "legale",
+   "time": "2026-12-25T18:01:18.022992+00:00",
+   "tier": "ufficiale",
+   "src": "ESMA",
+   "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
+   "conferme": [
+    "ESMA"
+   ],
+   "links": [
+    {
+     "s": "ESMA",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management"
+    }
+   ],
+   "big": "T+1",
+   "kick": "Regolamentazione post-trading",
+   "title": "ESMA consulta su regole di default per i CSD in vista di T+1",
+   "punti": [
+    "ESMA avvia la revisione delle linee guida CSDR sulla gestione del default dei partecipanti",
+    "La consultazione di settore resterà aperta a contributi e risposte fino al 12 febbraio 2027",
+    "L'Unione Europea ha programmato il passaggio operativo al regolamento T+1 per l'11 ottobre 2027"
+   ],
+   "sunto": "L'Autorità europea degli strumenti finanziari e dei mercati (ESMA) ha pubblicato un documento di consultazione per aggiornare le linee guida relative alle regole e alle procedure di gestione del default dei partecipanti ai depositari centrali di titoli (CSD), ai sensi del regolamento CSDR.\n\nL'intervento punta a rafforzare la resilienza del mercato mobiliare comunitario e la trasparenza delle infrastrutture di post-trading. La proposta mira a definire con precisione gli eventi scatenanti l'insolvenza di un partecipante, a perfezionare i meccanismi di notifica e comunicazione e a potenziare i test operativi di tenuta delle procedure. Il documento valuta inoltre l'estensione di tali linee guida alle infrastrutture di regolamento basate su Distributed Ledger Technology (DLT), cercando al contempo di semplificare gli oneri burocratici non necessari.\n\nGli operatori di mercato avranno tempo fino al 12 febbraio 2027 per inviare osservazioni e contributi all'ESMA, che prevede di finalizzare il testo nel corso dello stesso anno. Questo percorso normativo si inserisce nel quadro preparatorio verso la transizione del mercato europeo al ciclo di regolamento a T+1, la cui data di efficacia è fissata per l'11 ottobre 2027.",
+   "cosa": "L'Autorità europea degli strumenti finanziari e dei mercati (ESMA) ha pubblicato un documento di consultazione per aggiornare le linee guida relative alle regole e alle procedure di gestione del default dei partecipanti ai depositari centrali di titoli (CSD), ai sensi del regolamento CSDR.",
+   "perche": "",
+   "concetto": {
+    "termine": "CSD (Central Securities Depository) e CSDR prima d",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "ESMA consults on strengthening CSD default management",
+   "ai": true
+  },
+  {
+   "id": "f56b00032c1529ab",
+   "t": "mercati",
+   "time": "2026-12-25T17:20:45+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html"
+    }
+   ],
+   "big": "0,0001%",
+   "kick": "Transazioni coinvolte",
+   "title": "Nexi: incidente informatico circoscritto a 42 mila transazioni",
+   "punti": [
+    "Coinvolti i dati di 42.000 transazioni pari allo 0,0001% dei volumi annuali del gruppo",
+    "L'evento informatico risale al 21 dicembre e i clienti interessati sono stati informati",
+    "I protocolli di autenticazione a due fattori rendono inutilizzabili i dati sottratti"
+   ],
+   "sunto": "Nexi ha fornito chiarimenti in merito all'incidente informatico rilevato il 21 dicembre, precisando la portata dell'impatto sui sistemi di pagamento e confermando di aver già informato tutti i clienti interessati dall'accaduto.\n\nSecondo la nota diramata dal gruppo, la violazione ha riguardato esclusivamente i dati relativi a circa 42 mila transazioni con carta. Questa cifra rappresenta lo 0,0001% degli oltre 42 miliardi di transazioni complessive elaborate annualmente dall'operatore dei pagamenti digitali.\n\nLa società ha inoltre evidenziato che i presidi di sicurezza basati sull'autenticazione forte (SCA), tra cui le notifiche push via app e il riconoscimento biometrico, impediscono utilizzi fraudolenti. La sola disponibilità dei dati di carta sottratti non consente infatti di perfezionare disposizioni di pagamento protette da tali standard.",
+   "cosa": "Nexi ha fornito chiarimenti in merito all'incidente informatico rilevato il 21 dicembre, precisando la portata dell'impatto sui sistemi di pagamento e confermando di aver già informato tutti i clienti interessati dall'accaduto.",
+   "perche": "",
+   "concetto": {
+    "termine": "Autenticazione forte (SCA) PSD2 biometric push not",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
+   "ai": true
+  },
+  {
    "id": "7df164977c46a4f8",
    "t": "mercati",
    "time": "2026-12-25T17:01:20.570054+00:00",
@@ -765,6 +837,42 @@
    "ai": true
   },
   {
+   "id": "2a19219af9dec59d",
+   "t": "macro",
+   "time": "2026-12-25T06:47:00+00:00",
+   "tier": "testata",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTl6ZEV3ZUlhMndMMjRHR1djUFdhRUhVb1Fta3RveXJYQzlUdjV4VmppdlJCdWkzWW80RWFXYUd3akJDcFRyc2NQbERvOWlaZ3ZXcjNWQVN3bWhnSjRWdG5mQTc5SzF6aEM3SFRMTTJDNTNReTB0Sm8weWVMeG53aXpaTjNLcjFUMXBPZ1p5Q29XdnhfaVdDem9tYkdMUUc5SGJUMmhiTGJDUQ?oc=5",
+   "conferme": [
+    "Bloomberg.com"
+   ],
+   "links": [
+    {
+     "s": "Bloomberg.com",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTl6ZEV3ZUlhMndMMjRHR1djUFdhRUhVb1Fta3RveXJYQzlUdjV4VmppdlJCdWkzWW80RWFXYUd3akJDcFRyc2NQbERvOWlaZ3ZXcjNWQVN3bWhnSjRWdG5mQTc5SzF6aEM3SFRMTTJDNTNReTB0Sm8weWVMeG53aXpaTjNLcjFUMXBPZ1p5Q29XdnhfaVdDem9tYkdMUUc5SGJUMmhiTGJDUQ?oc=5"
+    }
+   ],
+   "big": "78,5 mld $",
+   "kick": "Spesa difesa FY2027",
+   "title": "Giappone: spesa per la difesa a quota 78,5 miliardi di dollari nel FY2027",
+   "punti": [
+    "Tokyo programma una spesa record per la difesa pari a 78,5 miliardi di dollari per il FY2027",
+    "L'incremento risponde all'evoluzione degli equilibri geopolitici e militari regionali",
+    "L'espansione del bilancio statale incide sul profilo del debito pubblico sovrano nipponico"
+   ],
+   "sunto": "Il governo giapponese ha deliberato una spesa record per la difesa pari a 78,5 miliardi di dollari per l'anno fiscale 2027, toccando un nuovo picco storico nel budget statale.\n\nIl piano riflette la strategia di rafforzamento militare e deterrenza convenzionale nell'Indo-Pacifico, con implicazioni dirette sui saldi di bilancio pubblico e sulla gestione dell'ingente debito sovrano di Tokyo.",
+   "cosa": "Il governo giapponese ha deliberato una spesa record per la difesa pari a 78,5 miliardi di dollari per l'anno fiscale 2027, toccando un nuovo picco storico nel budget statale.",
+   "perche": "",
+   "concetto": {
+    "termine": "Spesa pubblica per la difesa (Defense Budget) and ",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Japan to Spend Record $78.5 Billion on Defense in FY2027",
+   "ai": true
+  },
+  {
    "id": "36f4b3c811cb623a",
    "t": "mercati",
    "time": "2026-12-25T06:08:48+00:00",
@@ -834,6 +942,42 @@
    "impatto": "basso",
    "cap": "",
    "orig_title": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
+   "ai": true
+  },
+  {
+   "id": "73495ed789855d6f",
+   "t": "patrimonio",
+   "time": "2026-12-25T05:41:41+00:00",
+   "tier": "testata",
+   "src": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkFMd1BpdjNCeXVGb0pEeG95ZW5GNW9uZEx1bGY4NENBdGI2b1dncWQyaVY5UFEySDFGWDZIS3prdzV4YU9DSGJsdElmZVF4cWNNdmlwMVJoVEYtdW94NFB3cS0tUHUwOEcyUjE4UlJrd1liM3h2R2NWRU8ydTJoS2FmV3RoYWlqbXlHVlpOOHdSWXZsaGd6RlQ4aHZXUQ?oc=5",
+   "conferme": [
+    "Dealroom"
+   ],
+   "links": [
+    {
+     "s": "Dealroom",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkFMd1BpdjNCeXVGb0pEeG95ZW5GNW9uZEx1bGY4NENBdGI2b1dncWQyaVY5UFEySDFGWDZIS3prdzV4YU9DSGJsdElmZVF4cWNNdmlwMVJoVEYtdW94NFB3cS0tUHUwOEcyUjE4UlJrd1liM3h2R2NWRU8ydTJoS2FmV3RoYWlqbXlHVlpOOHdSWXZsaGd6RlQ4aHZXUQ?oc=5"
+    }
+   ],
+   "big": "Controllo",
+   "kick": "Operazione Family Office",
+   "title": "Il family office Haspeslagh rileva il controllo del brand motociclistico Richa",
+   "punti": [
+    "Il family office della famiglia Haspeslagh assume la maggioranza del marchio Richa",
+    "Richa è un'azienda affermata nell'abbigliamento tecnico e protezioni per motociclisti",
+    "L'operazione evidenzia l'espansione dei direct investments da parte di single family office"
+   ],
+   "sunto": "Il family office della famiglia Haspeslagh ha acquisito la maggioranza di controllo di Richa, marchio specializzato nella produzione di abbigliamento e protezioni per il settore motociclistico.\n\nL'operazione illustra la tendenza crescente dei single family office europei verso investimenti diretti in PMI manifatturiere d'eccellenza, affiancando l'imprenditoria reale senza ricorrere a fondi terzi di private equity.",
+   "cosa": "Il family office della famiglia Haspeslagh ha acquisito la maggioranza di controllo di Richa, marchio specializzato nella produzione di abbigliamento e protezioni per il settore motociclistico.",
+   "perche": "",
+   "concetto": {
+    "termine": "Direct Investment di Family Office (investimento d",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Haspeslagh family office buys control of motorcycle brand Richa",
    "ai": true
   },
   {
@@ -1421,6 +1565,42 @@
    "ai": true
   },
   {
+   "id": "89c5f592ba45d5d1",
+   "t": "mercati",
+   "time": "2026-12-24T23:54:15+00:00",
+   "tier": "testata",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb29zVW5nRXQ5X2x5eXU5U1lvT0sxSWg5U3hqQ3dUSUdhTkxvWGlsdmNTRnFyZzZyc0pHNjEtT2tzQ1Rkc1RCS0JZWnFLVUctSDBqN19ORnRPcFBRME84SDQ0eHhQdGpDNFp4cjI0b01oOXUyMmItZ3VGbHNKOFMyVlVBcWVWei03a09xZnhXRHdOaGV4WXNTcHQzVmNrQ0swZ2ZJUjlaMVZJb3FRazl2R1dvdWE?oc=5",
+   "conferme": [
+    "Bloomberg.com"
+   ],
+   "links": [
+    {
+     "s": "Bloomberg.com",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb29zVW5nRXQ5X2x5eXU5U1lvT0sxSWg5U3hqQ3dUSUdhTkxvWGlsdmNTRnFyZzZyc0pHNjEtT2tzQ1Rkc1RCS0JZWnFLVUctSDBqN19ORnRPcFBRME84SDQ0eHhQdGpDNFp4cjI0b01oOXUyMmItZ3VGbHNKOFMyVlVBcWVWei03a09xZnhXRHdOaGV4WXNTcHQzVmNrQ0swZ2ZJUjlaMVZJb3FRazl2R1dvdWE?oc=5"
+    }
+   ],
+   "big": "449 mln $",
+   "kick": "Valore dell'acquisizione",
+   "title": "Goldman Sachs rileva la principale app di navigazione della Corea del Sud",
+   "punti": [
+    "Goldman Sachs acquisisce la piattaforma di navigazione leader sul mercato sudcoreano",
+    "Il valore complessivo della transazione di private equity ammonta a 449 milioni di dollari",
+    "L'operazione riflette l'interesse strategico per asset digitali a forte penetrazione"
+   ],
+   "sunto": "Goldman Sachs ha concordato l'acquisizione della principale applicazione di navigazione satellitare e servizi per la mobilità della Corea del Sud per un controvalore di 449 milioni di dollari.\n\nL'operazione evidenzia la strategia dei grandi gestori di private equity mirata a consolidare asset tecnologici dotati di posizioni dominanti sul traffico locale e stabili modelli di business nei servizi digitali in Asia.",
+   "cosa": "Goldman Sachs ha concordato l'acquisizione della principale applicazione di navigazione satellitare e servizi per la mobilità della Corea del Sud per un controvalore di 449 milioni di dollari.",
+   "perche": "",
+   "concetto": {
+    "termine": "Private Equity buyout strategy control investments",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Goldman Sachs to Buy Korea’s Top Navigation App for $449 Million",
+   "ai": true
+  },
+  {
    "id": "4f91133e87e6794c",
    "t": "macro",
    "time": "2026-12-24T23:41:27+00:00",
@@ -1598,6 +1778,78 @@
    "impatto": "medio",
    "cap": "",
    "orig_title": "Cassa integrazione artigiani, l'INPS apre il FSBA anche a enti e società fuori dall'artigianato: arriva il codice 7G",
+   "ai": true
+  },
+  {
+   "id": "cfc49f7302713b73",
+   "t": "mondo",
+   "time": "2026-12-24T18:42:25+00:00",
+   "tier": "testata",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
+   "conferme": [
+    "Reuters"
+   ],
+   "links": [
+    {
+     "s": "Reuters",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5"
+    }
+   ],
+   "big": "Memo USA",
+   "kick": "Politica del lavoro",
+   "title": "Trump firma un memorandum contro l'offshoring dei lavoratori white-collar",
+   "punti": [
+    "Firmato un memorandum presidenziale per limitare la delocalizzazione di mansioni d'ufficio",
+    "Focus sulle funzioni societarie e tecniche qualificate spostate all'estero dalle multinazionali",
+    "La misura anticipa possibili vincoli e disincentivi fiscali sulle esternalizzazioni"
+   ],
+   "sunto": "Il presidente Donald Trump ha siglato un memorandum esecutivo per contrastare la delocalizzazione all'estero di posti di lavoro qualificati nel settore dei servizi e dei ruoli white-collar.\n\nIl provvedimento punta a individuare canali normativi e fiscali per disincentivare le multinazionali statunitensi dall'esternalizzare funzioni direzionali, finanziarie e tecnologiche ad alto valore aggiunto verso economie estere caratterizzate da minor costo del lavoro.",
+   "cosa": "Il presidente Donald Trump ha siglato un memorandum esecutivo per contrastare la delocalizzazione all'estero di posti di lavoro qualificati nel settore dei servizi e dei ruoli white-collar.",
+   "perche": "",
+   "concetto": {
+    "termine": "Offshoring and outsourcing of professional service",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
+   "ai": true
+  },
+  {
+   "id": "faa99d1f452b0f54",
+   "t": "patrimonio",
+   "time": "2026-12-24T18:00:02+00:00",
+   "tier": "testata",
+   "src": "MarketScreener Italia",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRDVFZnNvMjRYUGl5Zk40X3pRM2U5T3E0VlBpTmtQdEw5QnNXZGtUd0dpQm5yS1hYRDVXVlRYTmhMT3ZRamdyN1VJNExfMVlickxnNEV5b2pPbzVNYnE2ZzRXbHJkWkthMVUydGVsekl5VDVkdVI5a2hYeXoxcGtaNzNvYUpsVkJWYllTS3RiN3ZmTFF5X1M0QnBJRWZxS0h2Q2ZtOHpSZ19NVlBJcVhjY21GTk1QSE5LQ2lBRk44aWhyS1Z2dUthVXJtc0JST1VRRjFTeWhtNm9LSG9SWDA0VldPQUllX3RuaGc?oc=5",
+   "conferme": [
+    "MarketScreener Italia"
+   ],
+   "links": [
+    {
+     "s": "MarketScreener Italia",
+     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRDVFZnNvMjRYUGl5Zk40X3pRM2U5T3E0VlBpTmtQdEw5QnNXZGtUd0dpQm5yS1hYRDVXVlRYTmhMT3ZRamdyN1VJNExfMVlickxnNEV5b2pPbzVNYnE2ZzRXbHJkWkthMVUydGVsekl5VDVkdVI5a2hYeXoxcGtaNzNvYUpsVkJWYllTS3RiN3ZmTFF5X1M0QnBJRWZxS0h2Q2ZtOHpSZ19NVlBJcVhjY21GTk1QSE5LQ2lBRk44aWhyS1Z2dUthVXJtc0JST1VRRjFTeWhtNm9LSG9SWDA0VldPQUllX3RuaGc?oc=5"
+    }
+   ],
+   "big": "49%",
+   "kick": "Quota immobile Manhattan",
+   "title": "Vornado cede il 49% di un grattacielo direzionale a East 40th Street a New York",
+   "punti": [
+    "Ceduta una quota del 49% di un complesso direzionale di Classe A da 956.000 piedi quadrati",
+    "L'immobile sorge in East 40th Street a Manhattan, adiacente a Grand Central Terminal",
+    "La transazione è stata conclusa dal REIT Vornado con un acquirente istituzionale riservato"
+   ],
+   "sunto": "Vornado Realty Trust ha completato la vendita di una quota del 49% di un edificio direzionale di Classe A da 956.000 piedi quadrati situato in East 40th Street a New York, in prossimità del Grand Central Terminal.\n\nL'operazione dimostra la persistente attrattività dei trophy asset immobiliari prime a Manhattan per il capitale istituzionale, in un comparto commerciale che premia selettivamente la qualità delle location.",
+   "cosa": "Vornado Realty Trust ha completato la vendita di una quota del 49% di un edificio direzionale di Classe A da 956.000 piedi quadrati situato in East 40th Street a New York, in prossimità del Grand Central Terminal.",
+   "perche": "",
+   "concetto": {
+    "termine": "REIT (Real Estate Investment Trust) e comproprietà",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Un acquirente non divulgato ha completato l'acquisizione di una quota del 49% di un edificio direzionale di categoria A di 956.000 piedi quadrati situato in East 40th Street, vicino al Grand Central Terminal, da Vornado ",
    "ai": true
   },
   {
@@ -7706,262 +7958,6 @@
    "cap": "",
    "orig_title": "Manovra 2027: Camera approva bilancio 26 mld euro",
    "ai": true
-  },
-  {
-   "id": "ae3d92e501fffcb3",
-   "t": "macro",
-   "time": "2026-12-23T07:01:27.850996+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn"
-    }
-   ],
-   "big": "151.7trl",
-   "kick": "Manovra Giappone 2027",
-   "title": "Il Giappone vara il bilancio 2027 a quota 151.700 miliardi di yen tra investimenti e debito",
-   "punti": [
-    "Il governo di Sanae Takaichi porta il bilancio iniziale a 151,7 mila miliardi di yen.",
-    "Nuova emissione di titoli di stato per 39.500 miliardi di yen per mantenere la fiducia.",
-    "Focus su intelligenza artificiale, semiconduttori e tagli fiscali su cibo e bevande."
-   ],
-   "sunto": "Il Giappone si prepara a incrementare il proprio bilancio iniziale di quasi un quarto, raggiungendo la cifra record di 151,7 mila miliardi di yen (pari a circa 938 miliardi di dollari) per l'anno fiscale che prenderà il via ad aprile 2027. La mossa rientra nella strategia del governo guidato dal Primo Ministro Sanae Takaichi, che punta a rilanciare gli investimenti mantenendo al contempo la stabilità e la fiducia dei mercati obbligazionari.\n\nPer sostenere questo piano, l'emissione di nuovi titoli di stato governativi salirà a 39.500 miliardi di yen, con una previsione di entrate fiscali totali pari a circa 100 mila miliardi di yen. La politica fiscale 'responsabile e proattiva' dell'esecutivo elimina i tetti di spesa per i ministeri in settori chiave come intelligenza artificiale e semiconduttori, riducendo al contempo la storica dipendenza dai budget supplementari di metà anno.",
-   "cosa": "Il Giappone si prepara a incrementare il proprio bilancio iniziale di quasi un quarto, raggiungendo la cifra record di 151,7 mila miliardi di yen (pari a circa 938 miliardi di dollari) per l'anno fiscale che prenderà il via ad aprile 2027. La mossa rientra nella strategia del governo guidato dal Primo Ministro Sanae Takaichi, che punta a rilanciare gli investimenti mantenendo al contempo la stabil",
-   "perche": "",
-   "concetto": {
-    "termine": "Spesa in deficit: una pratica di politica economic",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Japan's fiscal 2027 budget to jump a quarter to record $938bn",
-   "ai": true
-  },
-  {
-   "id": "9ca07f75eac5c71e",
-   "t": "legale",
-   "time": "2026-12-23T06:56:00+00:00",
-   "tier": "ufficiale",
-   "src": "Corriere della Sera",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOM3RnNkJMOXNpWDVvNEhpN3lpQUlMa01LdDRaMzVDUG9tV1pMd2xBOGxLbnppUURGNFdzSjB0SVF6UzhnTkZVcDBvb3lDdlBHaXM4bFVLRGZpWlo0d3VsZ21PdS1vOXBlRnUwajlzWGpPelhqbWlqQjVWVHJDTzZQYXJHaWFwdFNVMlFBbkI4bUhXbWszcTZzMlBxZVRSMEVodWJQMU5udEtYSHdseFZ0OHlZSWVuVXhpTVpiVHRtVmk4M2p3bjJVUGk1bEVjX25pU1hjWjFhNGhfS0JhR3pkSFJxcXZCaW8tU3BqZ09mQUtCeG5PRGp4WllKNkRRSG9WM1YwVUYxa25salpxN0RjYkM3YnltdklPejNKZjdfN18tdkYtcGhMMGx1X3R1cURrNVB0T2130gG7AkFVX3lxTFBsdnNEaU4tdzBSdWlkTTJxWjlmWEY5TTdwUmgxdEFrUEVKSktuYVl1eUVGbnkxbHhUTVNvRmZNZWxvUzlSNUczS295TlhkTjJhUWozM2FWdWotTVVnbjZPNVFRdGlCMkhQQV9yMjJsc2FKTFJCSGdpRlY2eTg5UDBPOGlWc2cwek9LNlEyaWFzMEVPR0lJakxBczFKU2pIQm5USmJFVUg4d0FLdzQ1VkhJRzhZNjZqM2NYQ0NCWWhuUVRyOFFXSVVkaFN3cWpoOFZGcTY1cy1yUWFRM3Y1VEsxeEU0S05RNi1lV2E2S3k2R05jUjVQbVc4NmdJQ1AzWEt6azZkVFo2djBMVWNrRGdpblRBTUcyNGdtR2RkUTZHRGw1X2QzcU1hYVRDR3hHb3RHaHh0aDFWdU1qbw?oc=5",
-   "conferme": [
-    "Corriere della Sera"
-   ],
-   "links": [
-    {
-     "s": "Corriere della Sera",
-     "u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOM3RnNkJMOXNpWDVvNEhpN3lpQUlMa01LdDRaMzVDUG9tV1pMd2xBOGxLbnppUURGNFdzSjB0SVF6UzhnTkZVcDBvb3lDdlBHaXM4bFVLRGZpWlo0d3VsZ21PdS1vOXBlRnUwajlzWGpPelhqbWlqQjVWVHJDTzZQYXJHaWFwdFNVMlFBbkI4bUhXbWszcTZzMlBxZVRSMEVodWJQMU5udEtYSHdseFZ0OHlZSWVuVXhpTVpiVHRtVmk4M2p3bjJVUGk1bEVjX25pU1hjWjFhNGhfS0JhR3pkSFJxcXZCaW8tU3BqZ09mQUtCeG5PRGp4WllKNkRRSG9WM1YwVUYxa25salpxN0RjYkM3YnltdklPejNKZjdfN18tdkYtcGhMMGx1X3R1cURrNVB0T2130gG7AkFVX3lxTFBsdnNEaU4tdzBSdWlkTTJxWjlmWEY5TTdwUmgxdEFrUEVKSktuYVl1eUVGbnkxbHhUTVNvRmZNZWxvUzlSNUczS295TlhkTjJhUWozM2FWdWotTVVnbjZPNVFRdGlCMkhQQV9yMjJsc2FKTFJCSGdpRlY2eTg5UDBPOGlWc2cwek9LNlEyaWFzMEVPR0lJakxBczFKU2pIQm5USmJFVUg4d0FLdzQ1VkhJRzhZNjZqM2NYQ0NCWWhuUVRyOFFXSVVkaFN3cWpoOFZGcTY1cy1yUWFRM3Y1VEsxeEU0S05RNi1lV2E2S3k2R05jUjVQbVc4NmdJQ1AzWEt6azZkVFo2djBMVWNrRGdpblRBTUcyNGdtR2RkUTZHRGw1X2QzcU1hYVRDR3hHb3RHaHh0aDFWdU1qbw?oc=5"
-    }
-   ],
-   "big": "Retromarcia",
-   "kick": "Conti correnti cointestati",
-   "title": "Conti correnti cointestati, la retromarcia del governo: cosa cambia per l'accredito degli stipendi",
-   "punti": [
-    "Il governo compie una marcia indietro sui conti correnti cointestati.",
-    "L'attenzione si concentra sulle novità relative all'accredito degli stipendi.",
-    "La misura genera interrogativi operativi per i correntisti."
-   ],
-   "sunto": "Il governo ha effettuato una retromarcia in merito alla disciplina dei conti correnti cointestati. Le modifiche al centro dell'attenzione riguardano in particolare le regole e le implicazioni connesse all'accredito degli stipendi su tali rapporti bancari.",
-   "cosa": "Il governo ha effettuato una retromarcia in merito alla disciplina dei conti correnti cointestati. Le modifiche al centro dell'attenzione riguardano in particolare le regole e le implicazioni connesse all'accredito degli stipendi su tali rapporti bancari.",
-   "perche": "",
-   "concetto": {
-    "termine": "Conto corrente cointestato, un contratto di conto ",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Conti correnti cointestati, la retromarcia del governo: cosa cambia per l'accredito degli stipendi. Domande & risposte",
-   "ai": true
-  },
-  {
-   "id": "90122df3c727a37b",
-   "t": "mercati",
-   "time": "2026-12-23T06:44:39+00:00",
-   "tier": "testata",
-   "src": "Bluerating",
-   "url": "https://www.bluerating.com/banche-e-reti/883894/reti-in-borsa-azimut-sugli-scudi-7",
-   "conferme": [
-    "Bluerating"
-   ],
-   "links": [
-    {
-     "s": "Bluerating",
-     "u": "https://www.bluerating.com/banche-e-reti/883894/reti-in-borsa-azimut-sugli-scudi-7"
-    }
-   ],
-   "big": "+2,25%",
-   "kick": "Azimut su Piazza Affari",
-   "title": "Azimut guida i rialzi tra le reti di consulenza dopo l'avvio dell'iter per TNB",
-   "punti": [
-    "Seduta positiva a Piazza Affari per tutti i big del risparmio gestito e delle reti.",
-    "Azimut spicca con un incremento del 2,25% legato all'iter autorizzativo per TNB.",
-    "Rialzi frazionali per Banca Generali, Banca Mediolanum e Finecobank."
-   ],
-   "sunto": "Quella archiviata a Piazza Affari è stata una seduta all’insegna dei rialzi per tutti i principali operatori del settore delle reti di consulenza finanziaria e del risparmio gestito. Tra questi, a distanziare nettamente i concorrenti nel comparto è stata Azimut, che ha registrato un incremento del 2,25% in seguito alla notizia dell’avvio dell’iter autorizzativo per TNB.\n\nNel dettaglio della seduta, il titolo Azimut ha aperto un gap rialzista a 36,18 euro, spingendosi poi fino a sfiorare la resistenza statica in area 37,75-38,80 euro. Sulla scia di questi movimenti, la seduta ha visto anche rialzi più contenuti e frazionali per gli altri istituti del settore, nello specifico Banca Generali con un +0,89%, Banca Mediolanum con un +0,81% e Finecobank che ha chiuso a +0,33%.",
-   "cosa": "Quella archiviata a Piazza Affari è stata una seduta all’insegna dei rialzi per tutti i principali operatori del settore delle reti di consulenza finanziaria e del risparmio gestito. Tra questi, a distanziare nettamente i concorrenti nel comparto è stata Azimut, che ha registrato un incremento del 2,25% in seguito alla notizia dell’avvio dell’iter autorizzativo per TNB.",
-   "perche": "",
-   "concetto": {
-    "termine": "Gap rialzista (o breakaway gap): un’area di prezzo",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Reti in Borsa: Azimut sugli scudi",
-   "ai": true
-  },
-  {
-   "id": "c36e498226664cf2",
-   "t": "mercati",
-   "time": "2026-12-23T06:26:00+00:00",
-   "tier": "testata",
-   "src": "Il Sole 24 Ore",
-   "url": "https://www.ilsole24ore.com/art/borse-asiatiche-calo-le-nuove-regole-usa-sull-export-chip-AJ97nzuC",
-   "conferme": [
-    "Il Sole 24 Ore"
-   ],
-   "links": [
-    {
-     "s": "Il Sole 24 Ore",
-     "u": "https://www.ilsole24ore.com/art/borse-asiatiche-calo-le-nuove-regole-usa-sull-export-chip-AJ97nzuC"
-    }
-   ],
-   "big": "3,7%",
-   "kick": "Inflazione Eurozona",
-   "title": "Borse europee in rialzo prima di Natale in attesa dei dati macroeconomici USA",
-   "punti": [
-    "I listini europei ignorano le pressioni sui titoli tecnologici e puntano al rally natalizio.",
-    "L'attenzione resta focalizzata sulla decisione di Donald Trump sulle restrizioni ai chip.",
-    "A Milano il FTSE MIB sale guidato dai titoli bancari e dal recupero di Stellantis."
-   ],
-   "sunto": "Le Borse europee affrontano la seduta a ranghi ridotti per via delle festività, puntando ad allungare il rally di Natale nonostante le pressioni sul settore tecnologico. Gli investitori guardano con attenzione agli Stati Uniti, in attesa di capire se il presidente Donald Trump firmerà il provvedimento del Congresso sulle restrizioni all'export di chip avanzati verso la Cina.\n\nA Piazza Affari, il FTSE MIB registra rialzi in linea con gli altri principali listini europei come Francoforte e Parigi. Tra i titoli a maggiore capitalizzazione spicca Stellantis, che prosegue il suo recupero, mentre gli acquisti premiano complessivamente il comparto bancario con protagonisti istituti come Bper Banca e Intesa Sanpaolo.",
-   "cosa": "Le Borse europee affrontano la seduta a ranghi ridotti per via delle festività, puntando ad allungare il rally di Natale nonostante le pressioni sul settore tecnologico. Gli investitori guardano con attenzione agli Stati Uniti, in attesa di capire se il presidente Donald Trump firmerà il provvedimento del Congresso sulle restrizioni all'export di chip avanzati verso la Cina.",
-   "perche": "",
-   "concetto": {
-    "termine": "Copertura (Hedging): Tecnica finanziaria utilizzat",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Borse, l'Europa ignora le pressioni sul tech e guarda a inflazione Usa. Milano su con le banche",
-   "ai": true
-  },
-  {
-   "id": "c107d4ac2d162e42",
-   "t": "mercati",
-   "time": "2026-12-23T06:01:21.016559+00:00",
-   "tier": "testata",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/business/markets/wealth-management/singapore-s-dbs-targets-china-philippines-in-wealth-management-push",
-   "conferme": [
-    "Nikkei Asia"
-   ],
-   "links": [
-    {
-     "s": "Nikkei Asia",
-     "u": "https://asia.nikkei.com/business/markets/wealth-management/singapore-s-dbs-targets-china-philippines-in-wealth-management-push"
-    },
-    {
-     "s": "Nikkei Asia",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQk9DV2pwLUY0ZkNfWlFUWXFHcWlmenREZEcxYkpkNjVFMmo5OWc5NDRCVDRERm5EUFVycHN1WGpCTENDSjJndWRKX19vOU0xTzVjMUxrLUNFeFg2TDFUa1B4d1NtZmpqb0pWd0pYRkRSa2Z4b1JRMFNrSU80X2VNNVZxandFTEc1U2U3M21lMzlfYTY5emYwT05hcWtjOG42bTFWeUlNdFF5VWJWNFMzSmt1cy1ndXpYNWZZV2ZPdTlieE1v?oc=5"
-    }
-   ],
-   "big": "18 centri",
-   "kick": "Espansione asiatica",
-   "title": "DBS punta sui centri di wealth management in Cina e Filippine",
-   "punti": [
-    "DBS Group Holdings ha aperto un nuovo Wealth Management Centre a Shanghai.",
-    "Il piano prevede il lancio di 18 centri e l'upgrade di 36 filiali entro il 2027.",
-    "L'obiettivo è catturare la creazione di ricchezza direttamente alla fonte."
-   ],
-   "sunto": "DBS Group Holdings, la maggiore banca del Sud-Est asiatico per beni, sta accelerando l'espansione nel settore del wealth management. L'istituto ha inaugurato un centro a Shanghai, seguito da altre aperture a Pechino e Guangzhou, per consolidare la presenza nella seconda economia mondiale.\n\nIl piano strategico prevede il lancio complessivo di 18 nuovi centri di gestione patrimoniale e l'aggiornamento di 36 filiali esistenti in mercati chiave come Hong Kong, India, Indonesia, Taiwan e Filippine entro la fine del 2027. Secondo gli analisti, la mossa risponde alla necessità di compensare le pressioni sui servizi di prestito e deposito attraverso i ricavi delle commissioni e dei servizi di consulenza personalizzata.",
-   "cosa": "DBS Group Holdings, la maggiore banca del Sud-Est asiatico per beni, sta accelerando l'espansione nel settore del wealth management. L'istituto ha inaugurato un centro a Shanghai, seguito da altre aperture a Pechino e Guangzhou, per consolidare la presenza nella seconda economia mondiale.",
-   "perche": "",
-   "concetto": {
-    "termine": "Wealth Managementchiarimento tipico della gestione",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Singapore's DBS targets China, Philippines in wealth management push",
-   "ai": true
-  },
-  {
-   "id": "1ab9baed419a14a6",
-   "t": "macro",
-   "time": "2026-12-23T05:47:44+00:00",
-   "tier": "testata",
-   "src": "Euronews Business",
-   "url": "https://www.euronews.com/2026/12/23/europes-economic-outlook-for-2027-which-industries-will-thrive-and-will-consumers-feel-bet",
-   "conferme": [
-    "Euronews Business"
-   ],
-   "links": [
-    {
-     "s": "Euronews Business",
-     "u": "https://www.euronews.com/2026/12/23/europes-economic-outlook-for-2027-which-industries-will-thrive-and-will-consumers-feel-bet"
-    }
-   ],
-   "big": "1,5%",
-   "kick": "Previsioni macroeconomiche",
-   "title": "Mastercard Economics Institute: crescita europea all'1,5% nel 2027",
-   "punti": [
-    "Proiettata una crescita del PIL europeo all'1,5% e dell'area euro all'1,1% nel 2027.",
-    "La domanda interna e gli investimenti guideranno la ripresa dopo un inizio difficile.",
-    "Settori chiave favoriti: difesa, infrastrutture energetiche, tecnologia e IA."
-   ],
-   "sunto": "L'economia europea affronta un inizio d'anno complesso nel 2027, condizionata da costi energetici elevati e condizioni finanziarie restrittive che pesano sulla crescita, prima di una ripresa nella seconda metà dell'anno. Secondo il Mastercard Economics Institute, la crescita complessiva dell'Europa si attesterà all'1,5%, mentre il PIL dell'area euro è previsto all'1,1%.\n\nLa domanda interna, trainata dai consumi delle famiglie e dagli investimenti, sosterrà l'attività economica nonostante un picco iniziale dell'inflazione. Gli analisti segnalano che la spesa pubblica in Germania per la difesa e le infrastrutture energetiche, unita agli investimenti in intelligenza artificiale, offrirà slancio a settori specifici come la manifattura della difesa, l'ingegneria e le costruzioni.",
-   "cosa": "L'economia europea affronta un inizio d'anno complesso nel 2027, condizionata da costi energetici elevati e condizioni finanziarie restrittive che pesano sulla crescita, prima di una ripresa nella seconda metà dell'anno. Secondo il Mastercard Economics Institute, la crescita complessiva dell'Europa si attesterà all'1,5%, mentre il PIL dell'area euro è previsto all'1,1%.",
-   "perche": "",
-   "concetto": {
-    "termine": "Domanda internaespressione che indica la spesa com",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Europe’s economic outlook for 2027: Which industries will thrive and will consumers feel better off?",
-   "ai": true
-  },
-  {
-   "id": "c039890fb1ac5634",
-   "t": "mondo",
-   "time": "2026-12-23T05:35:00+00:00",
-   "tier": "esperto",
-   "src": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aQ2gyUldDN0FRV1VLa3VkMjg2Nm0tdFJFN1F5bFJFd0VVOFRDaWN2M3ljQ24yWjdmLVFMQlRpOFpiVGRDMHNLQUNPRm1XemM4dmJEZGt5RFV2alViejB3V0Q0ZTVyM1JmbU1kVE5WLW5IQlFud1E?oc=5",
-   "conferme": [
-    "BigGo Finance"
-   ],
-   "links": [
-    {
-     "s": "BigGo Finance",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aQ2gyUldDN0FRV1VLa3VkMjg2Nm0tdFJFN1F5bFJFd0VVOFRDaWN2M3ljQ24yWjdmLVFMQlRpOFpiVGRDMHNLQUNPRm1XemM4dmJEZGt5RFV2alViejB3V0Q0ZTVyM1JmbU1kVE5WLW5IQlFud1E?oc=5"
-    }
-   ],
-   "big": "70%",
-   "kick": "Mercato del lavoro finanziario",
-   "title": "Per BigGo Finance oltre il 70% dei manager vede rischi per i nuovi analisti",
-   "punti": [
-    "Oltre il 70% dei dirigenti di banche d'investimento prevede una contrazione delle assunzioni",
-    "La stima riguarda i profili junior e le nuove leve in ingresso a Wall Street",
-    "Il report è stato diffuso dalla piattaforma finanziaria BigGo Finance"
-   ],
-   "sunto": "Secondo un'analisi diffusa da BigGo Finance sul futuro occupazionale nel settore finanziario, più del 70% dei dirigenti delle banche d'investimento si attende una riduzione delle opportunità di assunzione per i giovani analisti. Il dato evidenzia un potenziale raffreddamento della domanda di nuovi talenti entry-level nei grandi centri finanziari globali.",
-   "cosa": "Secondo un'analisi diffusa da BigGo Finance sul futuro occupazionale nel settore finanziario, più del 70% dei dirigenti delle banche d'investimento si attende una riduzione delle opportunità di assunzione per i giovani analisti. Il dato evidenzia un potenziale raffreddamento della domanda di nuovi talenti entry-level nei grandi centri finanziari globali.",
-   "perche": "",
-   "concetto": {
-    "termine": "Investment Banking",
-    "spiegazione": ""
-   },
-   "impatto": "basso",
-   "cap": "",
-   "orig_title": "Wall Street Rookies' Jobs at Risk: Over 70% of Investment Bank Executives Expect Analyst Hiring to Shrink",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8380,8 +8376,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49455.97,
-   "ch": 0.55
+   "v": 49350.1,
+   "ch": 0.33
   },
   {
    "n": "T-Note 10a",
@@ -8389,17 +8385,19 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-25T17:01:20.570054+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-25T18:01:18.022992+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "AI ok con gemini-3.7-flash",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.7-flash",
-  "AI ok con gemini-3.7-flash"
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8411,6 +8409,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "ceb8fe4423f5547d3",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "Starting Finance",
+   "lingua": "it",
+   "url": "https://www.youtube.com/watch?v=S2-W7iqyVp4",
+   "vid": "S2-W7iqyVp4",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/S2-W7iqyVp4/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-25T17:00:26+00:00",
+   "titolo": "La fine del PNRR e il futuro dell'economia italiana",
+   "orig": "FINE del PNRR: L’economia italiana CROLLERÀ?",
+   "idea": "Il PNRR ha dato una forte spinta economica all'Italia, ma il vero test sarà il post-2027.",
+   "sunto": "Il video di Starting Finance, presentato da Edoardo Scirè, analizza l'impatto del Piano Nazionale di Ripresa e Resilienza (PNRR) sull'economia italiana e si interroga su cosa accadrà dopo il 2027, anno in cui i fondi europei termineranno. La storia del PNRR ha radici nella crisi del 2020 causata dalla pandemia, che ha provocato un calo del PIL italiano dell'8,9%. Per evitare il ricorso a un debito insostenibile, nel marzo 2020 i paesi europei hanno chiesto uno strumento di debito comune, portando alla nascita del Next Generation EU. Questo piano prevede 750 miliardi di euro iniziali, poi aggiornati a circa 807 miliardi a causa dell'inflazione, suddivisi tra sovvenzioni e prestiti.\n\nAll'Italia è stata assegnata la somma più alta tra tutti i paesi europei, con circa 200 miliardi di euro, di cui 72 miliardi in sovvenzioni a fondo perduto e 122,6 miliardi in prestiti. Questo ha rappresentato una spinta eccezionale per il budget pubblico italiano, equivalente a circa 37 anni di finanziarie tradizionali. I fondi sono stati erogati in base al raggiungimento di obiettivi specifici e riforme strutturali, come la giustizia, la pubblica amministrazione e la concorrenza.\n\nIl piano si articola in sei missioni principali: digitalizzazione, ambiente, infrastrutture sostenibili, istruzione e ricerca, inclusione e salute. Tra questi, la digitalizzazione e l'ambiente hanno ricevuto fondi significativi, con impatti visibili come l'aumento dell'uso di PagoPA, l'adozione dello SPID e la transizione energetica tramite il Superbonus 110%. Anche le infrastrutture hanno visto investimenti rilevanti nel Sud Italia, come le linee ferroviarie Napoli-Bari e Palermo-Messina-Catania.\n\nNonostante la crescita del PIL e il calo dello spread BTP-Bund a livelli minimi storici, permangono preoccupazioni sulla produttività di lungo termine dell'Italia, che storicamente cresce meno rispetto alla media europea. Il tasso di occupazione è salito al 63%, ma rimane inferiore alla media UE del 71%. La preoccupazione principale è che gli investimenti pubblici siano stati temporanei e non abbiano modificato strutturalmente l'economia italiana, lasciando incertezze sulla capacità di crescita autonoma dopo il 2027.\n\nIl video conclude invitando a riflettere su come verranno utilizzati i fondi rimanenti e suggerisce di seguire i corsi di Starting Finance e ANASF per chi desidera intraprendere la carriera di consulente finanziario, superando l'esame OCF e acquisendo competenze nella gestione di portafogli e relazioni con i clienti.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c4781e91ec51d8e25",
    "cat": "mondo",
@@ -9028,12 +9046,12 @@
    "thumb": "https://i.ytimg.com/vi/BQys6PB2bJc/hqdefault.jpg",
    "durata": null,
    "time": "2026-12-18T17:00:09+00:00",
-   "titolo": "Come Marvel ha finanziato i suoi film mettendo a pegno i diritti dei supereroi",
-   "orig": "Come MARVEL ha rotto tutti i RECORD con AVENGERS",
-   "idea": "Come Marvel ha superato la crisi degli anni '90 e creato un impero cinematografico globale.",
-   "sunto": "All'inizio degli anni '90, il mercato dei fumetti sembrava inarrestabile, raggiungendo nel 1992 oltre cinquecento milioni di dollari e l'anno dopo ottocento milioni. Molte persone compravano albi non per leggerli, ma per rivenderli a un prezzo maggiore, creando un mercato dei fumetti dei privati con più di seimila negozi specializzati. Nell'aprile del 1993, le fumetterie nordamericane ordinano quarantotto milioni di albi in un solo mese, con la Marvel che pubblica tra i novanta e i cento titoli al mese e vende oltre centottanta milioni di copie all'anno. A guidare questa espansione c'è Ronald Perelman, finanziere statunitense che nel 1989 aveva acquistato Marvel attraverso la holding MacAndrews & Forbes. Perelman si convince che Marvel può diventare molto più di una casa editrice, trasformandola in un gruppo di intrattenimento per ragazzi in grado di vendere fumetti, figurine, carte collezionabili e giocattoli. Tra il 1992 e il 1995, Marvel si butta in una serie di acquisizioni, comprando Fleer per duecentosessantacinque milioni di dollari, Panini per centocinquanta milioni e SkyBox per altri centocinquanta milioni, investendo mezzo miliardo per espandersi nei mercati delle figurine e delle carte da collezione. Perelman confonde un dato, pensando che gli ordini delle fumetterie siano una crescita reale del numero di lettori e clienti, e aumenta gli investimenti, creando nuovi titoli, copertine alternative e copie stampate in più, aumentando i costi ma non il numero reale di copie vendute ai clienti finali, lasciando molte copie invendute sugli scaffali delle fumetterie.\n\nNel 1996, i debiti della Marvel per tutte le acquisizioni arrivano a seicentoquaranta milioni di dollari e l'anno successivo la Marvel avrebbe dovuto pagare cinquantanove milioni di interessi netti quando in cassa entrano soltanto ottanta milioni all'anno, bruciando centodue milioni di dollari ogni anno e portando a una perdita di mezzo miliardo di dollari a fine 1996. Questo porta la Marvel al fallimento il 27 dicembre 1996 e la società entra in Chapter Eleven, una procedura fallimentare che permette alla società di riorganizzarsi senza chiudere immediatamente, continuando a produrre e vendere per generare nuovi ricavi per ripagare i creditori. Dal momento in cui Marvel ricorre al Chapter Eleven, i creditori non possono più agire singolarmente ma devono agire tutti insieme attraverso un tribunale che controlla l'operato della Marvel per assicurarsi che venga fatto tutto il necessario per ripagare i debiti, mentre i creditori devono negoziare un piano per ridurre o ristrutturare i",
+   "titolo": "La parabola finanziaria della Marvel: dal fallimento al colosso da 30 miliardi",
+   "orig": "Come MARVEL è diventata dipendente da AVENGERS",
+   "idea": "Il successo economico di Marvel e la scalata vertiginosa dei film corali di Avengers.",
+   "sunto": "Nel 2005 la Marvel, guidata da David Maisel, decide di scommettere su un approccio rivoluzionario: creare un vero e proprio universo cinematografico. Sfruttando la proprietà di oltre 5.000 personaggi, Maisel propone di fare i film da sola, capitalizzando sui propri asset e proponendo un approccio preciso. L'idea è quella di unire i personaggi in un unico gruppo, portandoli verso un evento finale: The Avengers. Nel 2005 Merrill Lynch organizza per Marvel una linea di credito da 525 milioni di dollari per produrre un massimo di 10 film. Marvel offre in garanzia i diritti cinematografici dei personaggi sui quali vuole costruire il proprio futuro. Tra il 2005 e il 2006 vengono aggiunti all'accordo personaggi come Iron Man, Thor e Capitan America. Nel 2007 Kevin Feige diventa presidente della produzione e parte subito con una scommessa: il primo film del nuovo corso viene costruito intorno a Iron Man. Il budget per Iron Man arriva a circa 140 milioni di dollari e il film incassa 585 milioni a livello mondiale. Con il successo di Iron Man, Marvel dimostra di poter trasformare un personaggio considerato secondario in un blockbuster mondiale.\n\nNel 2009 la Walt Disney Company acquista Marvel per 4,242 miliardi di dollari. L'accordo è di circa 4 miliardi di dollari, ottenendo il controllo di Spider-Man, Iron Man e degli X-Men, tra gli altri personaggi di punta dei film e il merchandising associato. Disney valuta Marvel il 30% in più rispetto al prezzo di borsa, con una proposta mista di cash e azioni. La sinergia tra Marvel e Disney sembra essere vincente e nel 2012 The Avengers incassa 1,5 miliardi di dollari nel mondo. La Marvel non deve ogni volta ricominciare da zero quando tira fuori un nuovo film, ma eredita l'attenzione raccolta nei film precedenti. Nel 2013 Iron Man 3 raggiunge 1,2 miliardi di dollari, quasi il doppio dei 632 milioni di Iron Man 2.\n\nIl culmine della strategia di Feige e Iger arriva nel 2019 con Avengers: Endgame. Nel 2024 il botteghino complessivo dell'MCU supera i 30 miliardi di dollari, sette volte quella cifra. Nel 2024 Disney stima che i quattro film degli Avengers abbiano generato 3,30 dollari per ogni dollaro investito nella loro produzione e promozione. La Disney trasforma l'attenzione in ricavi attraverso tutti i propri canali: cinema, televisione, prodotti nei negozi, esperienze nei parchi a tema.\n\nIl video si conclude con un consiglio pratico per chi vuole diventare consulente finanziario: bisogna superare l'esame OCF e saper costruire portafogli e relazioni con i clienti. Per farlo, viene consigliato il Master in Financial",
    "fonte_sunto": "video",
-   "livello": "intermedio",
+   "livello": "avanzato",
    "video_try": 1
   },
   {
