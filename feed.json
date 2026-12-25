@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "09b24386a1b83439",
+   "t": "fisco",
+   "time": "2026-12-25T18:51:05+00:00",
+   "tier": "testata",
+   "src": "Money.it",
+   "url": "https://www.money.it/assunzioni-agevolate-incentivi-inps-esonero-giovani-calo-2026",
+   "conferme": [
+    "Money.it"
+   ],
+   "links": [
+    {
+     "s": "Money.it",
+     "u": "https://www.money.it/assunzioni-agevolate-incentivi-inps-esonero-giovani-calo-2026"
+    }
+   ],
+   "big": "7,3%",
+   "kick": "Incentivi alle assunzioni",
+   "title": "Assunzioni con sgravi ai minimi: solo il 7,3% ha un incentivo, crolla l'esonero giovani",
+   "punti": [
+    "Nei primi nove mesi del 2026 le assunzioni agevolate sono state 504.950.",
+    "Il dato segna un forte calo rispetto agli 1,38 milioni registrati nel 2024.",
+    "L'esonero giovani subisce una contrazione del 43,1% e viene superato dall'incentivo donne."
+   ],
+   "sunto": "Nei primi nove mesi del 2026 si registra una forte frenata per le assunzioni e le trasformazioni contrattuali agevolate, scese a quota 504.950 rispetto agli 1,38 milioni rilevati nel 2024. Secondo i dati diffusi dall'Osservatorio sul mercato del lavoro dell'INPS, solo il 7,3% dei rapporti di lavoro beneficia attualmente di un incentivo.\n\nAll'interno di questo scenario si evidenzia il crollo dell'esonero contributivo per i giovani, che subisce una contrazione del 43,1% ed è stato superato in termini di utilizzo dall'incentivo dedicato all'occupazione femminile. Il report dell'istituto analizza quali categorie di sgravi restano operative e chi continua a sfruttare queste agevolazioni contributive.",
+   "cosa": "Nei primi nove mesi del 2026 si registra una forte frenata per le assunzioni e le trasformazioni contrattuali agevolate, scese a quota 504.950 rispetto agli 1,38 milioni rilevati nel 2024. Secondo i dati diffusi dall'Osservatorio sul mercato del lavoro dell'INPS, solo il 7,3% dei rapporti di lavoro beneficia attualmente di un incentivo.",
+   "perche": "",
+   "concetto": {
+    "termine": "Sgravio contributivo ridotto o esonero contributiv",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Assunzioni con sgravi ai minimi: solo il 7,3% ha un incentivo, crolla l'esonero giovani. I dati INPS",
+   "ai": true
+  },
+  {
    "id": "288291611c8ec539",
    "t": "mondo",
    "time": "2026-12-25T18:40:30.842662+00:00",
@@ -7922,42 +7958,6 @@
    "cap": "",
    "orig_title": "China fines Japanese rare-earth companies over export violations",
    "ai": true
-  },
-  {
-   "id": "c87fb67d768d8db0",
-   "t": "mercati",
-   "time": "2026-12-23T08:01:13+00:00",
-   "tier": "testata",
-   "src": "Bluerating",
-   "url": "https://www.bluerating.com/etf/883840/fideuram-ispb-quota-a-piazza-affari-un-etf-outcome-oriented",
-   "conferme": [
-    "Bluerating"
-   ],
-   "links": [
-    {
-     "s": "Bluerating",
-     "u": "https://www.bluerating.com/etf/883840/fideuram-ispb-quota-a-piazza-affari-un-etf-outcome-oriented"
-    }
-   ],
-   "big": "7%",
-   "kick": "Cedola trimestrale target",
-   "title": "Fideuram lancia su ETFplus un ETF outcome oriented legato all'S&P 500 Aristocrats",
-   "punti": [
-    "Debutta su Borsa Italiana il nuovo ETF di Fideuram Ispb con codice Isin LU3467838002.",
-    "Il prodotto offre un TER dell'1,04% annuo e punta a una distribuzione trimestrale del 7%.",
-    "Detiene titoli di Stato e obbligazioni investment grade, replicando l'indice tramite swap."
-   ],
-   "sunto": "Sul mercato ETFplus di Borsa Italiana ha debuttato un nuovo ETF emesso da Fideuram Ispb, denominato in Euro, con un TER dell'1,04% annuo e codice Isin LU3467838002. Il prodotto appartiene alla categoria degli ETF outcome oriented e punta a distribuire trimestralmente un provento target del 7% su base annua.\n\nCome sottostante il fondo utilizza un indice che unisce la selezione delle società dell'S&P 500 Dividend Aristocrats con una strategia di covered call. Tuttavia, l'ETF non negozia direttamente le opzioni, ma detiene un portafoglio di titoli di Stato e obbligazioni investment grade, affidando i flussi di rendimento a un contratto di swap con una controparte.",
-   "cosa": "Sul mercato ETFplus di Borsa Italiana ha debuttato un nuovo ETF emesso da Fideuram Ispb, denominato in Euro, con un TER dell'1,04% annuo e codice Isin LU3467838002. Il prodotto appartiene alla categoria degli ETF outcome oriented e punta a distribuire trimestralmente un provento target del 7% su base annua.",
-   "perche": "",
-   "concetto": {
-    "termine": "ETF outcome oriented (a risultato prefissato): ggi",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Fideuram Ispb quota a Piazza Affari un Etf outcome oriented",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8376,8 +8376,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49424.68,
-   "ch": 0.48
+   "v": 49440.77,
+   "ch": 0.51
   },
   {
    "n": "T-Note 10a",
@@ -8385,14 +8385,13 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-25T18:40:30.842662+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-25T19:01:17.479035+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.7-flash",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite"
