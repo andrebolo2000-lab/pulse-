@@ -8379,8 +8379,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49092.83,
-   "ch": -1.53
+   "v": 48910.03,
+   "ch": -1.9
   },
   {
    "n": "T-Note 10a",
@@ -8388,18 +8388,18 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-26T09:01:16.850172+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-26T10:01:31.122699+00:00",
+ "fonti_attive": 52,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: 503, riprovo",
+  "AI ok con gemini-flash-latest",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: 503, riprovo",
-  "AI ok con gemini-3.8-flash",
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -9801,114 +9801,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s99e381c5cba232b4",
-   "tipo": "idea",
-   "libro": "Le 48 leggi del potere",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Legge 40",
-   "titolo": "Legge 40: Disprezzare ciò che è gratuito",
-   "testo": "Robert Greene evidenzia che ciò che viene offerto senza alcuno sforzo o costo apparente viene sistematicamente svalutato da chi lo riceve, poiché la natura umana attribuisce valore reale solo a ciò che richiede un investimento economico o di energia. I beni ottenuti gratis generano spesso sospetto o ingratitudine cronica.\n\nNel posizionamento di servizi di consulenza patrimoniale di altissimo profilo, offrire analisi preliminari totalmente gratuite o sconti aggressivi distrugge la percezione di esclusività e competenza. Richiedere un corrispettivo adeguato, anche simbolico, garantisce che il cliente attribuisca il giusto peso strategico al lavoro svolto.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T00:01:34.017334+00:00"
-  },
-  {
-   "id": "sb584bb4ded6708d6",
-   "tipo": "idea",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte prima: Aspira",
-   "titolo": "La trappola del riconoscimento pubblico prematuro",
-   "testo": "Ryan Holiday spiega che ricevere elogi e attenzione prima di aver consolidato le proprie competenze crea una distorsione cognitiva pericolosa. Il cervello registra il successo sociale come se fosse il traguardo definitivo, spegnendo la spinta a migliorare e inducendo un senso di compiacimento ingiustificato. Chi si bea dei complimenti smette di studiare le dinamiche reali del proprio settore.\n\nNel contesto professionale e nella gestione di patrimoni complessi, questo si traduce nel celebrare un singolo round di raccolta o una plusvalenza fortunata come prova di genialità assoluta. Per difendersi, è necessario separare i feedback di stima personale dai dati oggettivi di performance a lungo termine, trattando ogni lode esterna con scetticismo e focalizzandosi immediatamente sulla fase successiva del lavoro.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T01:01:13.864716+00:00"
-  },
-  {
-   "id": "s53b7d08ac287be5e",
-   "tipo": "schema",
-   "libro": "High Output Management",
-   "autore": "Andrew Grove",
-   "tema": "leadership",
-   "rif": "Capitolo 4",
-   "titolo": "Il protocollo di sblocco del collo di bottiglia operativo",
-   "testo": "Andrew Grove analizza come un intero team rallenti a causa di un singolo passaggio limitante. Questo schema descrive i passaggi operativi per identificare, isolare e potenziare l'anello debole di un processo complesso.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Mappatura dei flussi e delle code di attesa nei processi cri",
-     "d": ""
-    },
-    {
-     "t": "Identificazione del passo che determina la velocità massima ",
-     "d": ""
-    },
-    {
-     "t": "Allocazione temporanea di risorse senior per assorbire il so",
-     "d": ""
-    },
-    {
-     "t": "Riprogettazione strutturale del passaggio limitante per evit",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-20T01:01:13.864716+00:00"
-  },
-  {
-   "id": "s29bd60259b3c1a0d",
-   "tipo": "modello",
-   "libro": "Essenzialismo",
-   "autore": "Greg McKeown",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il filtro dell'investimento a somma zero del tempo",
-   "testo": "Il modello dell'essenzialista rifiuta l'idea di poter accumulare impegni all'infinito semplicemente diventando più efficienti. Ogni volta che diciamo sì a una nuova richiesta o a un nuovo progetto di investimento, stiamo inevitabilmente dicendo no a qualcos'altro, spesso a un'opportunità di valore superiore.\n\nNella gestione del capitale e del tempo direzionale, questo significa calcolare il costo opportunità reale di ogni riunione o proposta commerciale. Prima di accettare un nuovo impegno, ci si chiede quale attività esistente si è disposti a sacrificare completamente per fare spazio al nuovo progetto senza compromettere la qualità complessiva.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T01:01:13.864716+00:00"
-  },
-  {
-   "id": "scfce0e7e556c4f3c",
-   "tipo": "bias",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il bias della meta e l'illusione del traguardo",
-   "testo": "James Clear evidenzia l'errore di concentrarsi esclusivamente sugli obiettivi finali (come un target di fatturato o una determinata dimensione del patrimonio) ignorando i sistemi quotidiani che li producono. Chi si focalizza solo sulla meta vive in uno stato di costante insoddisfazione e, una volta raggiunto il traguardo, sperimenta spesso un vuoto di motivazione perché il sistema sottostante non è cambiato.\n\nLa difesa da questo bias consiste nell'abbandonare l'ossessione per il numero finale e progettare routine comportamentali e operative che funzionino in modo automatico indipendentemente dai singoli risultati di breve periodo, spostando l'attenzione dall'avere al diventare.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T01:01:13.864716+00:00"
-  },
-  {
-   "id": "scf85819a595cab56",
-   "tipo": "idea",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 7",
-   "titolo": "La strategia dell'attacco indiretto nelle trattative complesse",
-   "testo": "Robert Greene dimostra che l'impatto frontale contro una resistenza consolidata porta quasi sempre a un dispendio energetico inutile e a un irrigidimento della controparte. L'attacco indiretto consiste nell'aggirare le difese visibili dell'avversario agendo sui suoi fianchi, sulle sue alleanze o modificando il contesto in cui la trattativa si svolge.\n\nNelle negoziazioni per la governance di grandi patrimoni o fusioni societarie, insistere direttamente su un punto rigido fa fallire l'accordo. La mossa efficace consiste nel ridefinire il perimetro del problema, spostando l'attenzione su variabili complementari che rendono la resistenza iniziale dell'altra parte irrilevante o superata dai fatti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T01:01:13.864716+00:00"
-  },
-  {
-   "id": "se90288bf05b1095a",
-   "tipo": "modello",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte seconda: Successo",
-   "titolo": "Il modello di valutazione post-vittoria basato sul silenzio",
-   "testo": "Questo modello mentale serve a disinnescare la vulnerabilità che segue immediatamente un grande successo commerciale o finanziario. Invece di organizzare festeggiamenti o rilasciare dichiarazioni pubbliche che alimentano l'ego, il modello impone un periodo di isolamento operativo e revisione critica dei processi che hanno generato il risultato.\n\nApplicato alla leadership di un family office, significa trattare la chiusura di un'operazione straordinaria non come un trofeo da esibire, ma come un'occasione per analizzare i difetti nascosti dell'esecuzione, prevenendo l'arroganza e la presunzione di infallibilità che precedono immancabilmente il prossimo errore strategico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T01:01:13.864716+00:00"
-  },
   {
    "id": "s4084b857af81a28c",
    "tipo": "schema",
@@ -25675,9 +25567,143 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-26T09:01:16.850172+00:00"
+  },
+  {
+   "id": "s2edbf0d22b4a6621",
+   "tipo": "schema",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "Il protocollo dei quattro passaggi per radicare le abitudini",
+   "testo": "James Clear scompone la formazione di ogni comportamento in un ciclo neurologico continuo composto da quattro fasi distinte. Questo framework permette di intervenire chirurgicamente sui processi operativi quotidiani, ottimizzando le performance professionali senza dipendere esclusivamente dalla forza di volontà.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Il Segnale (Cue): rendere ovvio l'indizio che attiva l'az",
+     "d": ""
+    },
+    {
+     "t": "2. Il Desiderio (Craving): rendere attraente la transizione ",
+     "d": ""
+    },
+    {
+     "t": "3. La Risposta (Response): rendere facile l'esecuzione riduc",
+     "d": ""
+    },
+    {
+     "t": "4. La Ricompensa (Reward): rendere soddisfacente il riscontr",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-26T10:01:31.122699+00:00"
+  },
+  {
+   "id": "s643f46772f9aa916",
+   "tipo": "bias",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il bias del talento innato nella selezione dei partner",
+   "testo": "Carol Dweck evidenzia come l'eccessiva enfasi sul talento naturale crei una mentalità fissa pericolosa nei contesti di vertice. Quando i leader valutano i collaboratori o i successori cercando esclusivamente 'la stoffa del campione' innata, finiscono per premiare la spavalderia iniziale e ignorare la capacità di apprendere dagli errori complessi.\n\nNel venture capital e nella gestione dei patrimoni familiari, questo bias porta a investire in founder carismatici ma incapaci di adattarsi quando il modello di business fallisce. Per difendersi da questa distorsione cognitiva, occorre spostare i criteri di valutazione dalle credenziali formali o dalla brillantezza verbale alla resilienza dimostrata di fronte a fallimenti strategici misurabili.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-26T10:01:31.122699+00:00"
+  },
+  {
+   "id": "s29a83b9942964a35",
+   "tipo": "modello",
+   "libro": "Strategia oceano blu",
+   "autore": "W. Chan Kim e Renée Mauborgne",
+   "tema": "business",
+   "rif": "Capitolo 2",
+   "titolo": "Il quadro strategico per eliminare i compromessi di settore",
+   "testo": "Il modello della curva del valore ideato da Kim e Mauborgne permette di visualizzare dove un'organizzazione sta competendo sui parametri tradizionali del proprio mercato e dove invece sta creando una discontinuità. Lo strumento consiste in un grafico in cui l'asse orizzontale mostra i fattori su cui il settore investe, mentre l'asse verticale rappresenta il livello di offerta percepito dai clienti.\n\nNell'industria dei servizi finanziari e nella consulenza per grandi patrimoni, la maggior parte degli operatori si batte sui medesimi fattori: rendimenti lordi marginalmente superiori, commissioni aggressive o blasoneria istituzionale. Applicare il modello significa tracciare la curva attuale per identificare quali servizi complessi si possono elevare drasticamente, quali costi accessori si possono eliminare e quale fattore inedito si può introdurre per rendere irrilevante la concorrenza tradizionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-26T10:01:31.122699+00:00"
+  },
+  {
+   "id": "s3392e3a454368417",
+   "tipo": "idea",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Introduzione",
+   "titolo": "La profondità cognitiva come unico vero vantaggio competitivo",
+   "testo": "Cal Newport sostiene che l'economia moderna premia due abilità distinte: la capacità di padroneggiare rapidamente cose complesse e la capacità di produrre a un livello d'élite, sia in termini di qualità che di velocità. Entrambe queste dimensioni dipendono in modo assoluto dal lavoro profondo, ovvero da uno stato di totale concentrazione priva di distrazioni che spinge le capacità cognitive al loro limite massimo.\n\nPer un professionista che gestisce asset rilevanti o operazioni di finanza straordinaria, la superficialità operativa e la reattività costante alle e-mail o alle chat aziendali rappresentano una bancarotta intellettuale silenziosa. Chi confonde l'essere sempre reperibile con la generazione di valore strategico si condanna a una mediocrità dorata, facilmente sostituibile da sistemi di automazione o da concorrenti capaci di isolarsi per risolvere problemi strutturali complessi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-26T10:01:31.122699+00:00"
+  },
+  {
+   "id": "scbab142d9dcd1d93",
+   "tipo": "domanda",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "Quale significato conferisci alla prova inevitabile?",
+   "testo": "Quando un portafoglio subisce una contrazione drastica o un'operazione strategica fallisce nonostante un'accurata due diligence, l'istinto porta alla frustrazione o alla ricerca di un capro espiatorio. Frankl insegna che se non possiamo evitare la circostanza dolorosa, possiamo scegliere l'atteggiamento con cui la affrontiamo, trasformando il danno in un'occasione di rigore etico e professionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-26T10:01:31.122699+00:00"
+  },
+  {
+   "id": "s858eb38eee0c33d5",
+   "tipo": "idea",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Il plateau latente e la delusione dei risultati ritardati",
+   "testo": "James Clear spiega che i cambiamenti di lungo periodo sembrano spesso non produrre alcun risultato visibile per lunghi periodi, finché non si attraversa una soglia critica che l'autore definisce plateau latente. Le persone tendono a sovrastimare l'importanza di un singolo evento straordinario e a sottostimare il valore del miglioramento quotidiano dell'uno percento, finendo per abbandonare i sistemi virtuosi troppo presto.\n\nNella costruzione di un patrimonio generazionale o nello sviluppo di competenze direzionali complesse, questo errore di prospettiva genera frustrazione e cambi di rotta prematuri. Chi cerca il colpo di genio o la svolta immediata fallisce, mentre chi progetta sistemi di accumulazione silenziosa e costante vede i frutti materializzarsi in modo apparentemente improvviso ma strutturale dopo anni di apparente stasi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-26T10:01:31.122699+00:00"
+  },
+  {
+   "id": "s29721168f9a56e4e",
+   "tipo": "schema",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 8",
+   "titolo": "Il protocollo di transizione dal giudizio all'apprendimento",
+   "testo": "Carol Dweck delinea un percorso in quattro passaggi per intercettare i momenti in cui la mentalità fissa prende il controllo, bloccando la crescita professionale attraverso la paura del giudizio altrui o dell'errore.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Accettazione: riconoscere la voce interiore della mentali",
+     "d": ""
+    },
+    {
+     "t": "2. Identificazione: comprendere che hai la facoltà di scegli",
+     "d": ""
+    },
+    {
+     "t": "3. Riformulazione: rispondere alla voce difensiva rileggendo",
+     "d": ""
+    },
+    {
+     "t": "4. Azione: procedere nell'esecuzione focalizzandosi sul migl",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-26T10:01:31.122699+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yi7cGwjQCk64",
+   "vid": "i7cGwjQCk64",
+   "creator": "Two Minute Papers",
+   "cat": "tech",
+   "lingua": "en",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "time": "2026-12-26T09:19:22+00:00"
+  },
   {
    "id": "ygTAHK9YBU2s",
    "vid": "gTAHK9YBU2s",
@@ -27018,15 +27044,6 @@
    "lingua": "it",
    "title": "Perché il GIAPPONE c'entra con le tue BOLLETTE",
    "time": "2026-12-15T08:57:27+00:00"
-  },
-  {
-   "id": "ycWnHXhJP8-U",
-   "vid": "cWnHXhJP8-U",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "You don’t need cheaper traffic.",
-   "time": "2026-12-15T08:24:19+00:00"
   }
  ]
 }
