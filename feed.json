@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "0e3c0a73ab09ecf8",
+   "t": "mondo",
+   "time": "2026-12-26T17:01:18.984730+00:00",
+   "tier": "testata",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
+   "conferme": [
+    "Nikkei Asia"
+   ],
+   "links": [
+    {
+     "s": "Nikkei Asia",
+     "u": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment"
+    }
+   ],
+   "big": "32",
+   "kick": "Accordo di approvvigionamento",
+   "title": "La NATO sonda il Giappone per un patto di acquisto congiunto di attrezzature di difesa",
+   "punti": [
+    "La NATO ha proposto al Giappone un trattato per l'acquisto congiunto di equipaggiamenti militari.",
+    "Il patto mira a ridurre i costi di approvvigionamento e facilitare le esportazioni di Tokyo.",
+    "Il governo giapponese valuterà l'accordo e richiederà l'approvazione del parlamento nazionale."
+   ],
+   "sunto": "La NATO ha avviato contatti con il Giappone per negoziare un trattato finalizzato all'approvvigionamento congiunto di materiale di difesa. Un alto funzionario dell'alleanza militare ha confermato che l'accordo potrebbe ridurre i costi per Tokyo e semplificare l'esportazione di attrezzature militari verso i paesi membri.\n\nIl Giappone esaminerà la proposta tramite i ministeri della Difesa e degli Affari Esteri prima di decidere se avviare i negoziati formali. Trattandosi di un trattato internazionale, l'accordo richiederà comunque il via libera del parlamento giapponese. Attualmente, i trentadue paesi membri della NATO e i partner esterni possono utilizzare framework di acquisto condiviso partecipando alle iniziative dell'organizzazione.",
+   "cosa": "La NATO ha avviato contatti con il Giappone per negoziare un trattato finalizzato all'approvvigionamento congiunto di materiale di difesa. Un alto funzionario dell'alleanza militare ha confermato che l'accordo potrebbe ridurre i costi per Tokyo e semplificare l'esportazione di attrezzature militari verso i paesi membri.",
+   "perche": "",
+   "concetto": {
+    "termine": "Approvvigionamento congiunto (Joint Procurement): ",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "NATO sounds out Japan on joint procurement pact for defense equipment",
+   "ai": true
+  },
+  {
    "id": "deff79e32ec18b67",
    "t": "mercati",
    "time": "2026-12-26T15:19:15+00:00",
@@ -7951,42 +7987,6 @@
    "cap": "",
    "orig_title": "Auto aziendali, nel 2027 aumento dei costi chilometrici anche oltre l’8 per cento",
    "ai": true
-  },
-  {
-   "id": "5f792f69b248603a",
-   "t": "macro",
-   "time": "2026-12-23T17:52:30+00:00",
-   "tier": "esperto",
-   "src": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBSjFNVFhsVlpHMG5Nd1VMa1pzTE9aRU50VTBDNTFFMDk0elJYUmZaOEFyejFUU25yUUpNWU5XdUloVHFWLUR4S0JnVEFZelk4cmlRNDRpVTY?oc=5",
-   "conferme": [
-    "파이낸셜뉴스"
-   ],
-   "links": [
-    {
-     "s": "파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBSjFNVFhsVlpHMG5Nd1VMa1pzTE9aRU50VTBDNTFFMDk0elJYUmZaOEFyejFUU25yUUpNWU5XdUloVHFWLUR4S0JnVEFZelk4cmlRNDRpVTY?oc=5"
-    }
-   ],
-   "big": "70 $",
-   "kick": "Previsioni Brent",
-   "title": "Per le banche di Wall Street il Brent si attesta nella fascia media e alta dei 70 dollari",
-   "punti": [
-    "Stime delle banche d'affari di Wall Street sul prezzo del petrolio Brent.",
-    "Quotazioni previste nella fascia media e alta dei 70 dollari al barile.",
-    "Segnalata la persistenza di tensioni e carenze strutturali sul mercato del diesel."
-   ],
-   "sunto": "Secondo le valutazioni formulate dalle principali banche di Wall Street, il prezzo del petrolio greggio Brent è destinato a stabilizzarsi nella fascia medio-alta dei 70 dollari al barile nel prossimo periodo.\n\nGli analisti sottolineano inoltre che continueranno a persistere criticità e carenze nell'offerta di diesel, un fattore che mantiene alta la pressione sulle catene di fornitura energetica globale e sui costi industriali.",
-   "cosa": "Secondo le valutazioni formulate dalle principali banche di Wall Street, il prezzo del petrolio greggio Brent è destinato a stabilizzarsi nella fascia medio-alta dei 70 dollari al barile nel prossimo periodo.",
-   "perche": "",
-   "concetto": {
-    "termine": "Brent Crudebenchmark internazionale di riferimento",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Wall Street Banks See Brent in Mid-to-High $70s, Diesel Shortages to Persist",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8405,8 +8405,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49331.42,
-   "ch": -1.05
+   "v": 49363.85,
+   "ch": -0.99
   },
   {
    "n": "T-Note 10a",
@@ -8414,16 +8414,17 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-26T16:01:17.474742+00:00",
+ "updated": "2026-12-26T17:01:18.984730+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -25675,6 +25676,15 @@
  ],
  "shorts": [
   {
+   "id": "yjastp6BEDXI",
+   "vid": "jastp6BEDXI",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "comment \"hotline\" to receive our free scaling roadmap in 26 seconds",
+   "time": "2026-12-26T16:24:35+00:00"
+  },
+  {
    "id": "y2makexgRHsk",
    "vid": "2makexgRHsk",
    "creator": "Simon Sinek",
@@ -27014,15 +27024,6 @@
    "lingua": "it",
    "title": "Lavorare nel pubblico potrebbe essere divertente",
    "time": "2026-12-15T14:00:19+00:00"
-  },
-  {
-   "id": "yxmwojGF2dQU",
-   "vid": "xmwojGF2dQU",
-   "creator": "Ali Abdaal",
-   "cat": "crescita",
-   "lingua": "en",
-   "title": "It's easier to sell $10K than $10",
-   "time": "2026-12-15T10:00:23+00:00"
   }
  ]
 }
