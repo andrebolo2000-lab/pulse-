@@ -8403,8 +8403,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49904.57,
-   "ch": 1.23
+   "v": 50197.51,
+   "ch": 1.83
   },
   {
    "n": "T-Note 10a",
@@ -8412,18 +8412,18 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-27T17:01:16.029821+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-27T17:59:28.549092+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1542))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1517))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1517))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1517))",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -9787,97 +9787,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sbb06204ce79f3129",
-   "tipo": "bias",
-   "libro": "Il piccolo libro dell'investimento",
-   "autore": "John C. Bogle",
-   "tema": "investimenti",
-   "rif": "Capitolo 4",
-   "titolo": "Il miraggio dei rendimenti passati nella scelta dei fondi",
-   "testo": "Gli investitori tendono a inseguire i fondi comuni che hanno registrato le performance migliori negli ultimi tre o cinque anni, cadendo nella trappola di credere che la gloria passata sia garanzia di successo futuro. John Bogle evidenzia come questo comportamento porti sistematicamente a comprare ai massimi di mercato e a subire delusioni cocenti, poiché i cicli economici cambiano e i campioni del passato tendono immancabilmente a regredire verso la media del settore.\n\nPer evitare questo errore cognitivo, bisogna smettere di analizzare le classifiche storiche dei gestori attivi. La difesa migliore consiste nell'adottare un portafoglio diversificato di fondi passivi a basso costo, accettando la media del mercato senza farsi sedurre dalle sirene della performance recente, che rappresenta solo uno specchietto per le allodole utile agli intermediari per raccogliere capitali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T04:15:29.097546+00:00"
-  },
-  {
-   "id": "sb4ad16d836658eaf",
-   "tipo": "modello",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il sistema di sovrapposizione delle abitudini strategiche",
-   "testo": "James Clear descrive il modello dell'abbinamento di abitudini come una leva potentissima per integrare nuovi comportamenti complessi sfruttando i binari neuronali già esistenti. La formula si basa sul collegare un'azione che si desidera fare o consolidare a un'azione che si deve già compiere quotidianamente per abitudine consolidata.\n\nNella gestione manageriale e patrimoniale, questo modello permette di automatizzare la revisione dei KPI o il controllo dei flussi di cassa personali. Per esempio, dopo aver versato il caffè la mattina, si dedica esattamente dieci minuti all'analisi del report di portafoglio. Sfruttando un segnale temporale e spaziale già radicato, si elimina la frizione decisionale e si garantisce la costanza nel tempo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T04:15:29.097546+00:00"
-  },
-  {
-   "id": "s3d6a0e8d32c054f5",
-   "tipo": "modello",
-   "libro": "A spasso per Wall Street",
-   "autore": "Burton Malkiel",
-   "tema": "investimenti",
-   "rif": "Capitolo 12",
-   "titolo": "Il modello di allocazione difensiva basato sull'età",
-   "testo": "Burton Malkiel suggerisce un modello prudenziale per strutturare l'allocazione patrimoniale in base al ciclo vitale dell'investitore, bilanciando la componente azionaria orientata alla crescita con quella obbligazionaria a reddito fisso. L'obiettivo è ridurre la volatilità man mano che ci si avvicina alle fasi in cui il capitale dovrà essere smobilizzato per le esigenze di spesa o di passaggio generazionale.\n\nQuesto schema mentale aiuta a evitare decisioni emotive durante i crolli di mercato. Anziché inseguire mode speculative o cercare il momento perfetto per entrare, il patrimonio viene protetto da regole meccaniche di bilanciamento periodico, garantendo che il rischio assunto sia sempre coerente con l'effettiva capacità finanziaria ed emotiva di sopportarlo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T04:15:29.097546+00:00"
-  },
-  {
-   "id": "s8fe04d6c39c51098",
-   "tipo": "domanda",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Regola 3",
-   "titolo": "Quali attività urgenti ma non importanti stanno rubando il tuo futuro?",
-   "testo": "La matrice del tempo di Stephen Covey evidenzia come i leader di successo vengano continuamente assorbiti dalle urgenze altrui, trascurando il Quadrante II delle attività importanti ma non urgenti. Questa domanda smaschera l'illusione di essere produttivi quando in realtà si sta solo spegnendo incendi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T04:15:29.097546+00:00"
-  },
-  {
-   "id": "sfd600b21c9892226",
-   "tipo": "idea",
-   "libro": "Il piccolo libro dell'investimento",
-   "autore": "John C. Bogle",
-   "tema": "investimenti",
-   "rif": "Capitolo 2",
-   "titolo": "La forza dirompente della crescita fondamentale delle aziende",
-   "testo": "John Bogle ricorda che nel lunghissimo termine il rendimento del mercato azionario non è guidato dalla speculazione o dalle fluttuazioni emotive dei prezzi, ma dalla crescita reale degli utili aziendali e dai dividendi distribuiti agli azionisti. Le azioni rappresentano quote di imprese reali che producono beni, servizi e flussi di cassa; di conseguenza, il benessere dell'investitore discende direttamente dalla produttività del sistema economico globale e non dalle previsioni dei guru finanziari.\n\nPer un family office, comprendere questa dinamica significa smettere di fare trading frenetico e abbracciare una visione industriale del patrimonio. Acquistare l'intero mercato azionario globale attraverso strumenti a basso costo significa mettere a lavoro la capacità creativa e produttiva dell'economia mondiale, lasciando che il tempo e il profitto aziendale compiano la loro opera di creazione di ricchezza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T04:15:29.097546+00:00"
-  },
-  {
-   "id": "s2f8e56e424328f6b",
-   "tipo": "citazione",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Parte seconda",
-   "titolo": "La parsimonia come fondamento della libertà",
-   "testo": "Questa celebre affermazione di Benjamin Franklin sottolinea come il controllo rigoroso delle uscite non sia una forma di privazione, ma lo strumento fondamentale per ottenere la vera indipendenza. Nel contesto patrimoniale e familiare, chi spende regolarmente tutto ciò che guadagna si pone in una condizione di sudditanza economica rispetto alle circostanze e agli altri, azzerando il proprio potere decisionale nei momenti critici.",
-   "citazione": "Chi spende meno di quanto guadagna possiede la chiave della libertà.",
-   "passi": [],
-   "time": "2026-12-21T04:15:29.097546+00:00"
-  },
-  {
-   "id": "sc49d5878999b702e",
-   "tipo": "idea",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo XXV",
-   "titolo": "La necessità di saper mutare metodo coi tempi",
-   "testo": "Niccolò Machiavelli sostiene che il successo di un governante o di un investitore non dipende da una strategia fissa, ma dalla capacità di adeguare il proprio comportamento alla natura dei tempi. Chi è abituato a procedere con cautela e prudenza fallirà rovinosamente quando la situazione richiederà rapidità e audacia d'azione.\n\nNel governo dei patrimoni e nella direzione di un'impresa familiare, l'errore più grave consiste nell'applicare la stessa formula di successo anche quando lo scenario macroeconomico o competitivo muta radicalmente. La vera abilità strategica risiede nel riconoscere il cambio d'epoca e nel sapersi trasformare prima che la realtà imponga la transizione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T04:15:29.097546+00:00"
-  },
   {
    "id": "s2c8834e9e91f9b90",
    "tipo": "idea",
@@ -25642,9 +25551,147 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-27T17:01:16.029821+00:00"
+  },
+  {
+   "id": "s0fcee9d496e74fa9",
+   "tipo": "idea",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 3",
+   "titolo": "La legge della mascherata sociale e del carattere",
+   "testo": "Robert Greene spiega che gli esseri umani sviluppano fin da piccoli una maschera sociale per adattarsi alle aspettative del contesto e nascondere i propri impulsi più oscuri, aggressivi o egoistici. Questa maschera diventa una seconda pelle, ma i momenti di stress acuto, stanchezza o pressione decisionale fanno saltare i filtri razionali, rivelando la vera natura del carattere sottostante. Nelle trattative complesse o nella selezione di partner per un family office, fermarsi alla superficie di un comportamento formale ed educato è un errore fatale che espone a rischi imprevisti.\n\nPer applicare questo principio nella gestione patrimoniale e nella leadership, impara a osservare le reazioni dei tuoi interlocutori quando perdono il controllo o quando non ottengono ciò che vogliono. Chi mostra un'aggressività sproporzionata per piccoli contrattempi operativi o scarica sistematicamente le colpe sugli altri sta sollevando la maschera. Valuta i tuoi alleati strategici non per come si presentano nei momenti di bonaccia, ma per come gestiscono la frustrazione e la pressione nei momenti critici.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T17:59:28.549092+00:00"
+  },
+  {
+   "id": "sb270cb7e3fab79b7",
+   "tipo": "schema",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Sezione 2",
+   "titolo": "Il protocollo in cinque passi per il successo radicale",
+   "testo": "Ray Dalio descrive un processo circolare e spassionato per trasformare ogni fallimento o ostacolo in un'opportunità di crescita sistemica, separando l'analisi fredda dei dati dalla protezione dell'ego personale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Obiettivi chiari perseguiti con passione e focus implacab",
+     "d": ""
+    },
+    {
+     "t": "2. Problemi reali identificati senza tolleranza o sconti, af",
+     "d": ""
+    },
+    {
+     "t": "3. Diagnosi spietata per risalire alle cause profonde, disti",
+     "d": ""
+    },
+    {
+     "t": "4. Progettazione di un piano operativo dettagliato per aggir",
+     "d": ""
+    },
+    {
+     "t": "5. Esecuzione disciplinata del piano fino in fondo, misurand",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-27T17:59:28.549092+00:00"
+  },
+  {
+   "id": "s1dea5ca50a477a4e",
+   "tipo": "idea",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 12",
+   "titolo": "Il circolo vizioso delle istituzioni estrattive nei mercati",
+   "testo": "Daron Acemoglu e James Robinson dimostrano che le istituzioni estrattive tendono a perpetuarsi nel tempo attraverso un circolo vizioso molto potente. Chi detiene il potere economico e politico in un sistema chiuso usa le leve normative e il controllo del credito per soffocare ogni forma di concorrenza, impedendo l'ascesa di nuovi attori e bloccando sul nascere l'innovazione tecnologica e sociale. Nel contesto degli investimenti globali, ignorare la natura istituzionale di un paese significa sottovalutare il rischio sistemico di una predazione legalizzata.\n\nNella valutazione di mercati emergenti o di ecosistemi regolatori complessi, verifica sempre se le regole del gioco favoriscono il merito e la libera concorrenza o se proteggono rendite di posizione consolidate. Investire in contesti dominati da monopoli protetti espone il capitale a cambi repentini di regime normativo e a confische di valore mascherate da riforme fiscali o statalizzazioni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T17:59:28.549092+00:00"
+  },
+  {
+   "id": "s6afbd1390bce2c29",
+   "tipo": "domanda",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Quali compromessi dolorosi stai rifiutando di compiere?",
+   "testo": "Oliver Burkeman spiega che la produttività tossica nasce dal tentativo impossibile di evitare i compromessi, illudendosi di poter fare tutto e tenere aperte tutte le opzioni all'infinito. Accettare la finitezza del tempo significa invece comprendere che scegliere una direzione richiede la rinuncia consapevole e dolorosa a infinite altre strade possibili.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T17:59:28.549092+00:00"
+  },
+  {
+   "id": "s767000b720ea9faf",
+   "tipo": "modello",
+   "libro": "Le leggi della natura umana",
+   "autore": "Robert Greene",
+   "tema": "psicologia",
+   "rif": "Legge 12",
+   "titolo": "Il modello di decodifica delle motivazioni oscure e delle alleanze",
+   "testo": "Questo modello mentale di Robert Greene permette di analizzare le relazioni professionali e le alleanze strategiche andando oltre la retorina delle parole e delle dichiarazioni d'intenti. Si basa sull'osservazione sistematica dei pattern di comportamento ripetuti nel tempo, dei piccoli lapsus verbali e del modo in cui le persone gestiscono il potere e il denaro quando si trovano in posizioni di forza o di debolezza.\n\nPer applicarlo a una trattativa o alla scelta di un partner per il family office, non ascoltare le promesse di lealtà ma analizza gli incentivi economici e storici della controparte. Chiediti cosa ci guadagna realmente l'altra persona se fallisci o se hai successo. Se gli incentivi sono disallineati, nessuna dichiarazione di stima potrà proteggerti da un tradimento o da un voltafaccia al primo momento di difficoltà.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T17:59:28.549092+00:00"
+  },
+  {
+   "id": "s036e955325330a3f",
+   "tipo": "schema",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 5",
+   "titolo": "Il framework di autopsia preventiva e autopsia ex-post",
+   "testo": "Annie Duke presenta un processo rigoroso per separare la qualità del processo decisionale dall'esito fortunato o sfortunato, evitando sia l'eccesso di arroganza sia il bias del senno di poi.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Mappatura ex-ante di tutti i possibili scenari e delle va",
+     "d": ""
+    },
+    {
+     "t": "2. Assegnazione di probabilità realistiche a ciascun esito p",
+     "d": ""
+    },
+    {
+     "t": "3. Decisione basata sul valore atteso matematico e non sulla",
+     "d": ""
+    },
+    {
+     "t": "4. Analisi retrospettiva disinnescata dal risultato economic",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-27T17:59:28.549092+00:00"
+  },
+  {
+   "id": "sbd98922885e11667",
+   "tipo": "idea",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Sezione 3",
+   "titolo": "La separazione radicale tra esplorazione ed esecuzione",
+   "testo": "Ray Dalio sostiene che le organizzazioni e i singoli individui falliscono spesso perché mescolano il momento in cui si cercano nuove idee, si mettono in discussione i dogmi e si sperimenta con creatività, con il momento in cui si esegue un piano operativo in modo rigido e disciplinato. Tentare di fare entrambe le cose contemporaneamente genera confusione, frustrazione e conflitti distruttivi all'interno dei team di lavoro.\n\nNella gestione di un patrimonio o nella guida di un'impresa, definisci con estrema chiarezza quando è il momento del brainstorming e della critica radicale e quando invece si passa alla fase esecutiva senza più discutere le premesse. Quando il gruppo è in modalità esplorazione, incoraggia il dissenso costruttivo; quando si entra in modalità esecuzione, pretendi allineamento totale e rispetto rigoroso dei protocolli operativi stabiliti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T17:59:28.549092+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yssKKTCBfm6s",
+   "vid": "ssKKTCBfm6s",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "Il problema dei FARMACI PUGLIESI",
+   "time": "2026-12-27T17:00:20+00:00"
+  },
   {
    "id": "yqX_6O8TbIBo",
    "vid": "qX_6O8TbIBo",
@@ -26985,15 +27032,6 @@
    "lingua": "en",
    "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?",
    "time": "2026-12-15T19:17:09+00:00"
-  },
-  {
-   "id": "ykQW7hsf_8b4",
-   "vid": "kQW7hsf_8b4",
-   "creator": "Mr. RIP",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "Ho avuto il controllo fiscale dell'anno!",
-   "time": "2026-12-15T18:00:04+00:00"
   }
  ]
 }
