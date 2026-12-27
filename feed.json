@@ -8391,8 +8391,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49325.93,
-   "ch": -1.06
+   "v": 49208.77,
+   "ch": -1.3
   },
   {
    "n": "T-Note 10a",
@@ -8400,18 +8400,19 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-27T02:01:33.555465+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-27T03:01:15.151383+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1278))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1278))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1283))",
   "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 10 column 6 (char 645))",
+  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 19 column 10 (char 19268))",
+  "gemini-flash-lite-latest: JSON non valido (Expecting ',' delimiter: line 10 column 6 (char 791))",
+  "AI ok con gemini-flash-lite-latest"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9792,239 +9793,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sb6334e4e36203818",
-   "tipo": "bias",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Parte 1",
-   "titolo": "La trappola della linearità di fronte agli shock sistemici",
-   "testo": "La mente umana presuppone per istinto una relazione lineare di causa-effetto: a un incremento del 10% di pressione esterna ci si aspetta una reazione proporzionale del sistema. Nassim Taleb dimostra che nel mondo reale, caratterizzato da estrema interconnessione, la risposta agli stress è fortemente non lineare. Piccole variazioni possono non avere effetti evidenti fino a quando non si supera una soglia critica invisibile, scatenando un collasso strutturale istantaneo e irreversibile.\n\nNegli stress test patrimoniali o bancari, osservare la tenuta a una contrazione economica moderata non dice nulla su cosa accadrà se lo stress raddoppia. Per difendersi da questo bias, l'allocatore non deve affidarsi a estrapolazioni matematiche graduali, ma cercare i colli di bottiglia e i punti di fragilità assoluta del portafoglio, rimuovendo la leva finanziaria prima che la volatilità attivi il collasso sistemico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T09:01:15.083451+00:00"
-  },
-  {
-   "id": "sd29067cedc722f4d",
-   "tipo": "domanda",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 5",
-   "titolo": "Stai ascoltando per comprendere o per preparare la tua risposta?",
-   "testo": "Stephen Covey identifica quattro modalità autobiografiche con cui filtriamo istintivamente i dialoghi: valutare, indagare, consigliare o interpretare. Invece di comprendere la realtà dell'altro, imponiamo la nostra lente concettuale. Quando ti confronti con soci, collaboratori o familiari su decisioni strategiche, quanto del tuo silenzio è ascolto reale e quanto è solo attesa del tuo turno per replicare?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T09:01:15.083451+00:00"
-  },
-  {
-   "id": "s1817b249ab4c9cee",
-   "tipo": "idea",
-   "libro": "Strangers in Paradise",
-   "autore": "James Grubman",
-   "tema": "patrimonio",
-   "rif": "Capitolo 2",
-   "titolo": "Genitori immigrati e figli nativi nella terra della ricchezza",
-   "testo": "Grubman propone una potente metafora antropologica: chi crea una fortuna dal nulla è come un immigrato che approda in una nuova terra portando con sé l'etica del sacrificio, la paura della scarsità e i riflessi condizionati del passato. I suoi figli, al contrario, nascono come cittadini nativi di quel contesto abbondante: non hanno esperienza della privazione e percepiscono la sicurezza materiale come la normalità biologica del proprio ecosistema.\n\nIl conflitto tra generazioni diventa distruttivo quando i fondatori pretendono che gli eredi mostrino la medesima 'fame' ancestrale, scambiando la naturale serenità dei figli per indolenza o arroganza. Il ruolo formativo della famiglia non consiste nell'imporre una povertà fittizia o nel colpevolizzare la seconda generazione, ma nell'insegnare ai nativi i doveri di cittadinanza: gestione rigorosa del privilegio, preservazione del capitale e costruzione di un'identità che non dipenda unicamente dal conto patrimoniale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T09:01:15.083451+00:00"
-  },
-  {
-   "id": "sb27e1241283a5e2f",
-   "tipo": "schema",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Building Wealth",
-   "titolo": "I quattro livelli per trasformare il caso in fortuna attrattiva",
-   "testo": "Naval analizza come la fortuna evolva da puro evento probabilistico a magnete generato dal comportamento personale. Comprendere questa tassonomia permette di smettere di attendere la buona sorte e progettare una traiettoria in cui le occasioni migliori convergono naturalmente verso di te.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Fortuna cieca stocastica: Il caso puro e incontrollabile che",
-     "d": ""
-    },
-    {
-     "t": "Fortuna da persistenza e moto: Opportunità generate dall'ipe",
-     "d": ""
-    },
-    {
-     "t": "Fortuna da competenza analitica: La capacità di riconoscere ",
-     "d": ""
-    },
-    {
-     "t": "Fortuna da reputazione unica: Costruire un carattere e compe",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-20T09:01:15.083451+00:00"
-  },
-  {
-   "id": "se62043aa7ffbddc6",
-   "tipo": "modello",
-   "libro": "La cosa più importante",
-   "autore": "Howard Marks",
-   "tema": "investimenti",
-   "rif": "Capitolo 5",
-   "titolo": "La ridefinizione della curva rischio-rendimento",
-   "testo": "La finanza tradizionale insegna erroneamente che ad asset più rischiosi corrispondano rendimenti proporzionalmente più alti. Howard Marks smonta questo controsenso: se investimenti più rischiosi garantissero un rendimento superiore, per definizione stessa non sarebbero rischiosi. La vera curva rischio-rendimento non promette maggiori guadagni lineari all'aumentare dell'esposizione, ma espande drasticamente la dispersione dei risultati possibili, rendendo l'esito finale incerto e aumentando la probabilità di perdite devastanti.\n\nQuesto modello mentale trasforma l'allocazione del portafoglio: assumere più rischio non significa acquistare maggiore performance potenziale, ma accettare che gli scenari estremi negativi possano distruggere il capitale. L'investitore difensivo persegue quindi asimmetrie concrete: situazioni in cui l'incertezza è compensata da un prezzo d'acquisto talmente basso da comprimere la dispersione negativa dei risultati.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T09:01:15.083451+00:00"
-  },
-  {
-   "id": "sceea4f48921b1043",
-   "tipo": "idea",
-   "libro": "Quattromila settimane",
-   "autore": "Oliver Burkeman",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "La tolleranza all'ansia da disallineamento strategico",
-   "testo": "Oliver Burkeman spiega che il tentativo disperato di liberarsi dell'ansia legata al carico di lavoro attraverso una maggiore efficienza produce l'effetto opposto. Più cerchi di svuotare la tua agenda, più il sistema si riempie di nuove richieste, innescando una spirale di stress cronico. La radice del problema risiede nell'incapacità di tollerare il disagio psicologico derivante dall'inevitabile scelta di abbandonare progetti validi e ambizioni legittime.\n\nNella gestione di un family office o nella guida di patrimoni complessi, questa dinamica si manifesta quando si accumulano opportunità d'investimento e iniziative di advisory per paura di escludere scenari profittevoli. La vera competenza direzionale consiste nel tollerare il vuoto e l'ansia del rifiuto sistematico, accettando che la crescita patrimoniale e personale dipenda non da quante cose riesci a gestire, ma dalla radicalità dei compromessi che hai il coraggio di sostenere nel tempo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T10:01:17.615875+00:00"
-  },
-  {
-   "id": "sfc2f04245bd8b636",
-   "tipo": "schema",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "Il protocollo di transizione del capitale intellettuale",
-   "testo": "James E. Hughes Jr. dimostra che la trasmissione della ricchezza fallisce se non si trasferisce prima la conoscenza su come gestirla. Ecco il percorso in quattro fasi per preparare la nuova generazione alla stewardship patrimoniale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Censimento valoriale della famiglia e della storia impren",
-     "d": ""
-    },
-    {
-     "t": "2. Formazione attiva sulla governance finanziaria e sulla lo",
-     "d": ""
-    },
-    {
-     "t": "3. Coinvolgimento progressivo in decisioni filantropiche di ",
-     "d": ""
-    },
-    {
-     "t": "4. Delega della responsabilità decisionale su un asset strat",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-20T10:01:17.615875+00:00"
-  },
-  {
-   "id": "s9c6ce21b02c9fd17",
-   "tipo": "bias",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Capitolo 5",
-   "titolo": "Il bias dell'eccesso di fiducia nei dati storici",
-   "testo": "Shane Parrish evidenzia come gli investitori e i decisori tendano a sovrastimare la prevedibilità degli eventi futuri basandosi esclusivamente sui dati passati, ignorando la natura non lineare e frattale dei mercati finanziari e dei sistemi socio-economici complessi. Questa distorsione cognitiva nasce dal bisogno umano di trovare ordine e causalità rassicuranti dove invece agiscono forze caotiche e imprevedibili, portando a costruire portafogli fragili di fronte a cigni neri o a mutamenti strutturali di scenario.\n\nPer difendersi da questo errore analitico, è necessario introdurre sistematicamente stress-test basati sull'inversione e sull'analisi dei primi principi. Invece di chiedersi come replicare un rendimento storico, occorre domandarsi quali condizioni, se venissero meno contemporaneamente, azzererebbero la tesi d'investimento, valutando la robustezza del patrimonio non in base ai guadagni medi attesi, ma alla capacità di sopravvivenza nei contesti di massima volatilità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T10:01:17.615875+00:00"
-  },
-  {
-   "id": "sec94ada33faa92ba",
-   "tipo": "modello",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello di progettazione dell'identità tramite i micro-voti",
-   "testo": "James Clear sostiene che il cambiamento duraturo non deriva dal perseguire obiettivi ambiziosi, ma dal modificare i sistemi di comportamento attraverso la costruzione di una nuova identità personale. Ogni volta che compi un'azione ripetuta, esprimi un voto per la persona che desideri diventare, accumulando prove che rafforzano o smentiscono quell'immagine di te stesso.\n\nNel contesto della professione finanziaria e della gestione di grandi patrimoni, questo modello si applica spostando il focus dai risultati di breve termine ai comportamenti sistemici quotidiani. Se vuoi essere percepito come un consulente rigoroso e affidabile, il tuo sistema non deve puntare solo al numero di chiusure di contratti, ma all'abitudine quotidiana di documentare ogni assunzione di rischio, verificando che le azioni rispecchino l'eccellenza e la trasparenza che dichiari di professare.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T10:01:17.615875+00:00"
-  },
-  {
-   "id": "s1ee17b27340d4e2e",
-   "tipo": "idea",
-   "libro": "Extreme Ownership",
-   "autore": "Jocko Willink e Leif Babin",
-   "tema": "leadership",
-   "rif": "Capitolo 1",
-   "titolo": "La rimozione della colpa esterna nella gestione delle crisi",
-   "testo": "Jocko Willink e Leif Babin insegnano che un leader non può permettersi il lusso di trovare capri espiatori o di giustificare i fallimenti operativi scaricando la responsabilità su fattori esterni, sui collaboratori o sulla cattiva sorte. La proprietà totale impone che, di fronte a qualsiasi criticità, il leader si assuma l'onere completo del risultato, esaminando cosa avrebbe dovuto fare diversamente per guidare il team verso il successo.\n\nNel mondo del private banking e della consulenza patrimoniale, questa postura mentale trasforma radicalmente il rapporto con i clienti e con i team interni. Quando un portafoglio registra perdite impreviste o un'operazione strategica fallisce, il professionista che adotta la responsabilità totale non cerca alibi nelle condizioni di mercato, ma analizza i propri processi decisionali, rafforzando i protocolli di controllo e guadagnando la fiducia incondizionata degli stakeholder.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T10:01:17.615875+00:00"
-  },
-  {
-   "id": "sbe8a28c20b20c7a8",
-   "tipo": "domanda",
-   "libro": "Quattromila settimane",
-   "autore": "Oliver Burkeman",
-   "tema": "crescita",
-   "rif": "Capitolo 3",
-   "titolo": "A quale falsa sicurezza stai sacrificando la tua efficacia?",
-   "testo": "Questa riflessione nasce dalla constatazione che gran parte dell'energia mentale dei professionisti di successo viene spesa per costruire elaborate strategie di controllo sul futuro, nel tentativo illusorio di eliminare l'incertezza. Quali progetti, relazioni o impegni stai mantenendo attivi unicamente perché ti offrono la rassicurante illusione di avere la situazione sotto controllo, pur sapendo che sottraggono tempo ed energie alle tue vere priorità strategiche?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T10:01:17.615875+00:00"
-  },
-  {
-   "id": "s0b58a82ce526868d",
-   "tipo": "schema",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Capitolo 3",
-   "titolo": "Il protocollo di analisi attraverso i primi principi",
-   "testo": "Shane Parrish spiega come disaggregare un problema complesso riducendolo ai suoi elementi fondamentali per evitare di copiare soluzioni standardizzate che non funzionano. Ecco i passi per applicarlo nella strategia d'impresa o di portafoglio.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Identificare chiaramente il problema o l'assunto corrente",
-     "d": ""
-    },
-    {
-     "t": "2. Scomporre la situazione nelle sue verità fondamentali e f",
-     "d": ""
-    },
-    {
-     "t": "3. Mettere in discussione ogni singola componente rimasta pe",
-     "d": ""
-    },
-    {
-     "t": "4. Ricostruire un nuovo percorso logico partendo da zero per",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-20T10:01:17.615875+00:00"
-  },
-  {
-   "id": "sf4461aa95e1746b1",
-   "tipo": "bias",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il bias dell'azione continua senza pianificazione dei sistemi",
-   "testo": "James Clear analizza la tendenza comune a confondere il movimento con l'azione efficace. Nel tentativo di sentirci produttivi, pianifichiamo, studiamo e cerchiamo informazioni senza mai implementare cambiamenti reali, scambiando l'attività frenetica per progresso strategico verso i nostri obiettivi di crescita professionale.\n\nPer correggere questo errore, occorre smettere di ottimizzare i piani teorici e iniziare a progettare l'ambiente circostante in modo da rendere i comportamenti virtuosi inevitabili e automatici. Riducendo la frizione decisionale e strutturando l'operatività quotidiana attorno a procedure standardizzate, si elimina la necessità di fare affidamento sulla forza di volontà, garantendo risultati stabili anche nei momenti di maggiore pressione lavorativa.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T10:01:17.615875+00:00"
-  },
-  {
-   "id": "sf9ae553762242f79",
-   "tipo": "idea",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 4",
-   "titolo": "La forza di concentrarsi su una nicchia ristretta",
-   "testo": "Secondo Al Ries e Jack Trout, il tentativo di piacere a tutti porta inevitabilmente a perdere di incisività nella mente del potenziale cliente. Le aziende leader non cercano di ampliare continuamente il proprio raggio d'azione, ma stringono il focus fino a diventare l'unico punto di riferimento per una specifica esigenza. Più il campo d'azione è ristretto, più la penetrazione psicologica è profonda.\n\nNel settore della gestione patrimoniale, questo significa evitare di presentarsi come il generalista che offre ogni tipo di servizio finanziario. Un family office che focalizza la propria comunicazione e la propria offerta sulla protezione del capitale intergenerazionale per imprenditori manifatturieri acquisisce una forza posizionale enormemente superiore rispetto a chi propone soluzioni generiche per la crescita della ricchezza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-20T10:44:41.939645+00:00"
-  },
   {
    "id": "s0ae0137654d2878b",
    "tipo": "schema",
@@ -25697,6 +25465,205 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-27T02:01:33.555465+00:00"
+  },
+  {
+   "id": "sd15aa8cbb83ebd84",
+   "tipo": "citazione",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Capitolo 1",
+   "titolo": "La dispersione del tempo nelle cose futili",
+   "testo": "Seneca osserva che non è vero che abbiamo poco tempo, ma che molto ne perdiamo. Chi gestisce il proprio patrimonio con avarizia e rigore, diventa invece straordinariamente prodigo quando si tratta di cedere l'unico bene per cui sarebbe legittimo essere tirchi: il tempo. Applicato oggi nella gestione di patrimoni complessi o nella direzione di un family office, questo principio ci ricorda che delegare il controllo strategico delle proprie priorità equivale a dissipare la risorsa più scarsa.",
+   "citazione": "Non abbiamo poco tempo, ma ne perdiamo molto.",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "s9f1299135d7d1560",
+   "tipo": "modello",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "Il modello adleriano dell'autonomia relazionale",
+   "testo": "Secondo Alfred Adler, i problemi relazionali ed esistenziali nascono dal tentativo di soddisfare le aspettative altrui o di ottenere un riconoscimento costante, trasformando la vita in una continua ricerca di approvazione sociale. La soluzione risiede nel separare nettamente i propri compiti da quelli degli altri: chi deve giudicare il nostro operato compie una scelta che non ci compete e sulla quale non abbiamo alcun potere di controllo diretto.\n\nNel contesto della gestione d'impresa o della guida di un patrimonio familiare, applicare questo modello significa smettere di calibrare le proprie decisioni strategiche sulla base del consenso o del timore del giudizio esterno. La leadership autentica richiede la lucidità di perseguire la visione di lungo termine, accettando che la divergenza di vedute o l'assenza di lodi immediate non sminuiscono la validità delle proprie scelte.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "s9947cf29238cdae0",
+   "tipo": "bias",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 5",
+   "titolo": "La fallacia della persistenza dei fondi attivi",
+   "testo": "Uno degli errori più diffusi tra gli investitori consiste nel ritenere che un gestore capace di battere il mercato in un triennio favorevole possieda una superiorità intrinseca destinata a ripetersi. Burton Malkiel dimostra ampiamente come la performance passata dei fondi attivi non offra alcuna correlazione statistica affidabile con i rendimenti futuri, rivelandosi spesso il frutto di una casualità statistica o di un'assunzione di rischio non palese.\n\nPer un family office o un investitore istituzionale, cadere in questo bias significa sovrappesare le metriche di breve termine e pagare commissioni elevate per strategie che finiscono per sottoperformare gli indici di riferimento al netto dei costi. La difesa consiste nell'adottare un approccio disciplinato basato su un'allocazione core-satellite efficiente e a basso costo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "sbe4dd8540d765d82",
+   "tipo": "schema",
+   "libro": "Deep Work",
+   "autore": "Cal Newport",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il protocollo di esecuzione per la concentrazione profonda",
+   "testo": "Cal Newport evidenzia come la capacità di eseguire lavori ad alta intensità cognitiva sia la vera valuta economica del nostro tempo, contrapposta alla frenesia della comunicazione superficiale. Per sottrarsi alla frammentazione, occorre strutturare la giornata attraverso un framework rigoroso che tuteli le ore di isolamento totale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Audit del valore marginale di ogni strumento digitale utiliz",
+     "d": ""
+    },
+    {
+     "t": "Pianificazione rigida e anticipata dei blocchi orari dedicat",
+     "d": ""
+    },
+    {
+     "t": "Eliminazione sistematica delle micro-interruzioni e delle ve",
+     "d": ""
+    },
+    {
+     "t": "Chiusura della giornata lavorativa con un piano definito per",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "s575cb41a5128432f",
+   "tipo": "domanda",
+   "libro": "La brevità della vita",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 9",
+   "titolo": "A quale futuro stai sacrificando la tua esistenza di oggi?",
+   "testo": "Seneca ammonisce gli uomini che rinviano la propria vita a un ipotetico momento di quiete futura, accumulando ricchezze o traguardi mentre il tempo scorre inesorabilmente. Quanto del tuo patrimonio temporale attuale stai investendo in attese che ti impediscono di abitare pienamente il presente?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "s08c2c8f251bfb99f",
+   "tipo": "idea",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Capitolo 4",
+   "titolo": "La liberazione dal bisogno di approvazione sociale",
+   "testo": "L'opera argomenta che la ricerca spasmodica dell'approvazione altrui rappresenta una forma mascherata di controllo e di dipendenza, in cui l'individuo subisce le aspettative della famiglia, dei colleghi o della società per paura del rifiuto. La vera maturità coincide con l'assunzione totale della responsabilità delle proprie scelte, anche a costo di scontentare chi ci circonda.\n\nNel contesto professionale e patrimoniale, questo principio permette di prendere decisioni impopolari ma corrette, come ridisegnare un portafoglio di investimenti controcorrente o ristrutturare un assetto societario complesso senza cedere alla pressione delle convenzioni o al giudizio dei benpensanti. La libertà di scegliere la propria rotta vale il prezzo dell'isolamento temporaneo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "s1fc22d52633e0ad1",
+   "tipo": "modello",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 10",
+   "titolo": "Il modello di allocazione patrimoniale Core-Satellite",
+   "testo": "Burton Malkiel suggerisce che la strategia più solida per la gestione dei patrimoni non consiste nel cercare il titolo perfetto, ma nel costruire un'infrastruttura di portafoglio resiliente. Il modello core-satellite prevede di allocare la grande maggioranza del capitale su strumenti passivi globali a bassissimo costo per catturare la crescita sistemica di lungo periodo, riservando solo una quota marginale a strategie attive o tattiche.\n\nQuesto approccio si applica direttamente ai family office e agli investitori privati che desiderano proteggere la ricchezza familiare senza esporsi ai rischi e ai costi inutili della speculazione attiva. Il nucleo centrale garantisce la stabilità e la copertura dall'inflazione, mentre la componente satellite permette di cogliere opportunità mirate senza compromettere la sicurezza complessiva del patrimonio.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "sb52b19097450c185",
+   "tipo": "citazione",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 2",
+   "titolo": "La misura della vera ricchezza secondo Seneca",
+   "testo": "Seneca chiarisce a Lucilio che la vera ricchezza non risiede nell'accumulo smodato di beni materiali, ma nel possedere desideri limitati e facilmente colmabili. Nel contesto della gestione patrimoniale e delle decisioni di investimento, questa massima invita a distinguere tra i bisogni reali e le ambizioni indotte dal contesto sociale, proteggendo il capitale non solo da rischi finanziari ma anche dalla schiavitù del superfluo.",
+   "citazione": "Non è povero chi ha poco, ma chi desidera di più.",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "sa3aed02547e4a418",
+   "tipo": "idea",
+   "libro": "Radical Candor",
+   "autore": "Kim Scott",
+   "tema": "leadership",
+   "rif": "Capitolo 1",
+   "titolo": "La sfida professionale come prova di rispetto autentico",
+   "testo": "Kim Scott spiega che la combinazione tra la cura personale per i collaboratori e la sfida professionale diretta rappresenta il pilastro della leadership efficace. Quando un leader evita di correggere un errore per timore di creare tensione, non sta dimostrando empatia, ma sta praticando una forma di abbandono mascherato da gentilezza. La sfida diretta nasce dal desiderio autentico di veder crescere l'altra persona e di migliorare la qualità complessiva del lavoro svolto insieme all'interno del team.\n\nNel contesto della gestione aziendale e dei consigli di amministrazione, questo principio si traduce nella capacità di affrontare immediatamente le inefficienze operative senza sminuire la persona. Un amministratore delegato che pratica la sincerità radicale discute apertamente le divergenze di vedute strategiche, evitando che i conflitti si trasformino in rancori sommersi e preservando la coesione del gruppo dirigente nel lungo periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "sd17a2202bbe9b9cb",
+   "tipo": "citazione",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Consigli a un giovane mercante",
+   "titolo": "Il tempo come materia prima della ricchezza",
+   "testo": "Franklin dimostra come la gestione rigorosa delle ore giornaliere sia il fondamento imprescindibile di ogni successo economico e personale. Nel contesto della pianificazione patrimoniale e dello sviluppo professionale, questa riflessione ricorda che il tempo rappresenta l'unica risorsa non rinnovabile, il cui impiego richiede la stessa disciplina e la stessa accuratezza riservate alla contabilità finanziaria.",
+   "citazione": "Il tempo è denaro.",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "s9c8c9effa51fa040",
+   "tipo": "idea",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 4",
+   "titolo": "Il principio della concretezza contro l'astrazione verbale",
+   "testo": "Chip e Dan Heath dimostrano che il cervello umano trattiene con maggiore facilità le informazioni ancorate a dati sensibili e immagini reali, rifuggendo le descrizioni astratte e i concetti eccessivamente teorici. Nelle presentazioni strategiche e nei piani di investimento, comunicare utilizzando esempi tangibili riduce l'ambiguità e permette agli interlocutori di comprendere immediatamente il valore e i rischi reali di un'operazione finanziaria complessa.\n\nQuesto approccio risulta fondamentale quando si presentano report patrimoniali ai clienti o quando si definiscono linee guida operative per il team. Sostituire il gergo tecnico e le formulazioni fumose con descrizioni concrete delle attività quotidiane e dei risultati attesi garantisce l'allineamento di tutti i soggetti coinvolti e previene costosi fraintendimenti esecutivi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "sf0b687a8cfc1bceb",
+   "tipo": "idea",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "Il potere silenzioso dei default nella scelta consapevole",
+   "testo": "Richard Thaler e Cass Sunstein spiegano che la pigrizia umana e la tendenza a non modificare lo stato iniziale delle cose rendono l'opzione di default lo strumento più potente per orientare le decisioni collettive. Poiché la maggior parte delle persone mantiene l'alternativa predefinita indipendentemente dalla complessità della scelta, chi progetta un servizio o un contratto ha la responsabilità etica di impostare come default la soluzione più vantaggiosa e protettiva per il destinatario.\n\nNel settore della consulenza patrimoniale e della previdenza integrativa, questo principio si applica configurando i piani di risparmio automatico con adesione predefinita e incrementale nel tempo. In questo modo si superano l'inerzia e la riluttanza psicologica iniziale del cliente, favorendo l'accumulo di risorse a lungo termine senza richiedere uno sforzo decisionale gravoso o continuativo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "sf26fd1a4fd0122df",
+   "tipo": "idea",
+   "libro": "Lettere a Lucilio",
+   "autore": "Seneca",
+   "tema": "stoicismo",
+   "rif": "Lettera 1",
+   "titolo": "La proprietà esclusiva del tempo guadagnato",
+   "testo": "Seneca ammonisce Lucilio riguardo alla leggerezza con cui gli uomini permettono ad altri di appropriarsi del loro tempo, mentre siGuarderebbero bene dal cedere anche una minima parte dei propri beni materiali. Il filosofo ricorda che il tempo è l'unica proprietà che non può essere restituita e che merita una difesa intransigente contro le distrazioni futili e le richieste immotivate della vita sociale e mondana.\n\nNella gestione di un family office o nella direzione d'impresa, questa riflessione si traduce nella rigorosa protezione dell'agenda del leader. Saper rifiutare riunioni superflue, delegare la burocrazia non essenziale e concentrare l'energia mentale esclusivamente sulle decisioni a elevato valore strategico rappresenta la chiave per mantenere il controllo sul proprio patrimonio professionale e personale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
+  },
+  {
+   "id": "sb779bdf9a7469616",
+   "tipo": "idea",
+   "libro": "Radical Candor",
+   "autore": "Kim Scott",
+   "tema": "leadership",
+   "rif": "",
+   "titolo": "Il protocollo per correggere senza distruggere",
+   "testo": "Questo framework aiuta a superare la riluttanza nel dare feedback critici, strutturando un percorso che unisce il rispetto umano alla precisione operativa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-27T03:01:15.151383+00:00"
   }
  ],
  "shorts": [
