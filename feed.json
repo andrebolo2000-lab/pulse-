@@ -8403,8 +8403,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49773.68,
-   "ch": 0.97
+   "v": 49933.97,
+   "ch": 1.29
   },
   {
    "n": "T-Note 10a",
@@ -8412,18 +8412,19 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-27T15:01:15.271887+00:00",
+ "updated": "2026-12-27T16:01:18.899520+00:00",
  "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)",
+  "AI ok con gemini-flash-lite-latest",
+  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-flash-lite-latest",
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8435,6 +8436,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "cbf6b6eae77a9f7e4",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "Patrick Boyle",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=F--eCydir4E",
+   "vid": "F--eCydir4E",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/F--eCydir4E/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-27T14:58:45+00:00",
+   "titolo": "La ludopatia normalizzata: come finanza e consumo sono diventati d'azzardo",
+   "orig": "Everything Is a Slot Machine Now",
+   "idea": "Le app finanziarie e di intrattenimento usano tecniche di gamification per spingere gli utenti al gioco e al rischio.",
+   "sunto": "Il video di Patrick Boyle analizza come la gamification – l'adozione di meccaniche ludiche tipiche dei casinò e delle slot machine – sia ormai pervasiva in molteplici settori, dalle app di trading alle piattaforme di criptovalute e ai collezionabili. Storicamente, già nell'Ottocento i pacchetti di sigarette includevano carte da collezione che favorivano il consumo e il gioco d'azzardo tra i giovani, arrivando persino a furti nei negozi. Oggi, le app di trading come Robinhood o le piattaforme di 'ripping' (apertura virtuale di pacchetti di carte e gettoni) stimolano gli utenti tramite notifiche push, badge, classifiche e l'opzione di riacquisto istantaneo, trasformando di fatto l'investimento in un'esperienza d'azzardo.\n\nGli studi economici e psicologici citati nel video, tra cui la ricerca pubblicata sul Journal of Medical Research e le analisi di Bloomberg e del Financial Times, evidenziano gli effetti negativi di questo fenomeno. La gamification sfrutta il principio del 'variable-ratio reinforcement', lo stesso delle slot machine, generando attesa, imprevedibilità, gioia occasionale e frequenti delusioni. Questo spinge le persone a prendere decisioni affrettate, specialmente sotto pressione temporale. Negli Stati Uniti, la legalizzazione dello sport betting e la diffusione di prodotti speculativi hanno portato a un aumento dei disturbi da gioco d'azzardo, con una diminuzione dei punteggi di credito e un incremento dei fallimenti personali, come dimostrato dai dati di ricercatori della UCLA e della NBER.\n\nBogle e Keynes avevano già messo in guardia contro la trasformazione dei mercati finanziari in casinò, dove la speculazione e la leva finanziaria elevata arricchiscono pochi a discapito della maggioranza. Le analisi su piattaforme come Polymarket o Kalshi mostrano che circa il 70% degli utenti subisce perdite nette, mentre una piccola percentuale di vincitori concentra gran parte dei guadagni. Anche i modelli di intelligenza artificiale testati in simulazioni finanziarie, pur avendo a disposizione notizie in anticipo, tendono a fallire a causa di posizionamenti troppo aggressivi e di una sovrastima del rischio.\n\nIl fenomeno si estende anche ad altri settori, come i giochi di carte collezionabili e le 'blind box' (scatole misteriose), che attraggono non solo i bambini ma anche un numero crescente di adulti (il fenomeno del 'kidulting'). Paesi come la Cina e Singapore stanno introducendo regole e restrizioni per limitare l'accesso dei minori e mitigare i danni psicologici e finanziari associati a queste pratiche. Nonostante le aziende sostengano che la",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c5da4eb7b00f82a0d",
    "cat": "finanza",
@@ -9013,10 +9034,10 @@
    "thumb": "https://i.ytimg.com/vi/jwArGSpUHZk/hqdefault.jpg",
    "durata": null,
    "time": "2026-12-20T14:24:28+00:00",
-   "titolo": "Cina: supereroe dell'export e stallo interno",
-   "orig": "China Makes Everything and Buys Nothing",
-   "idea": "La sovraccapacità produttiva e i massicci surplus commerciali cinesi mettono a dura prova l'economia globale.",
-   "sunto": "Nel novembre 2025 le esportazioni cinesi sono cresciute del 30,2% su base annua, spingendo il surplus dei primi undici mesi a 1,16 trilioni di dollari. Secondo il giornalista Robin Harding del Financial Times, le risposte alle sue domande sulla futura domanda cinese si sono rivelate evasive, riducendosi a pochi prodotti come soia e ferro o all'acquisto di terreni per fabbriche, lasciando emergere una realtà in cui la Cina vende ma compra pochissimo.\n\nNonostante una contrazione del mercato interno dell'auto in Cina del 23% a novembre 2025, le esportazioni di auto sono cresciute del 47%. Aziende come Geely detengono marchi come Volvo e Lotus, mentre brand cinesi come la Jaecoo 7 dominano le vendite nel Regno Unito, dove i critici la definiscono la \"Temu Range Rover\". Questa sovraccapacità viene sostenuta da sussidi statali e dal supporto del sistema finanziario locale, che continua a erogare prestiti a fabbriche non redditizie per preservare l'occupazione.\n\nGli economisti Oliver Melton e Logan Wright, citati in un articolo di Foreign Affairs, descrivono il modello cinese come un misto di marxismo e teoria della crescita economica basata sui libri di testo, trattando l'economia come un enorme foglio di calcolo in cui si privilegiano produzione e tecnologia a discapito dei consumi domestici, la cui quota sul PIL rimane eccezionalmente bassa. Michael Pettis sostiene che la Cina replichi gli errori del Giappone degli anni Ottanta, accumulando un enorme debito e surplus commerciali in assenza di riforme strutturali verso i consumi interni.\n\nI dati citati mostrano che i prestiti bancari personali in Cina hanno registrato una flessione nel 2026, con rimborsi per 1,8 trilioni di yuan, mentre i rendimenti dei titoli di Stato a 10 anni sono scesi sotto l'1,5%. Nel frattempo, il surplus manifatturiero cinese ha raggiunto circa il 2% del PIL mondiale, superando di gran lunga i massimi storici di Giappone e Germania.\n\nPer affrontare questa situazione, gli Stati Uniti e l'Unione Europea stanno innalzando barriere commerciali, con l'amministrazione statunitense che prevede di aumentare i dazi medi sulle merci cinesi fino al 36,4%. L'Unione Europea ha introdotto strumenti come il \"kill switch\" per imporre dazi rapidi in caso di squilibri commerciali insostenibili, mentre Xi Jinping avverte a Miami che il de-risking non deve trasformarsi in una de-sinicizzazione economica.\n\nIn conclusione, secondo Patrick Boyle e gli economisti citati, il surplus commerciale della Cina continuerà a generare tensioni globali finché Pechino non riequilibrerà la propria economia a favore dei",
+   "titolo": "Il paradosso cinese: economia interna in stallo ed export ai massimi",
+   "orig": "China's Economy Is Struggling. So Why Are Exports Booming?",
+   "idea": "Nonostante l'economia interna in crisi, la Cina registra un boom delle esportazioni e un enorme surplus commerciale.",
+   "sunto": "Negli ultimi anni la Cina ha visto crescere in modo impressionante le proprie esportazioni, registrando a novembre 2025 un incremento del 30,2% su base annua e superando i 4.000 miliardi di dollari totali per l'anno. Il surplus commerciale dei primi undici mesi ha raggiunto 1,16 trilioni di dollari, in crescita del 7,8% rispetto all'anno precedente. Questo fenomeno si scontra tuttavia con una debolezza profonda dell'economia interna, caratterizzata da consumi stagnanti, crollo del mercato immobiliare e calo dei prestiti alle famiglie.\n\nSecondo gli analisti citati nel video, tra cui Adam Wolfe di Absolute Strategy Research e gli esperti di Goldman Sachs, la Cina si trova intrappolata nel modello economico della \"crescita basata sulla produzione\" (analogo a quello del Giappone negli anni Ottanta). Il governo di Pechino continua a finanziare la capacità manifatturiera attraverso prestiti statali a tassi agevolati anziché sostenere la domanda interna, i salari e i consumi delle famiglie, che pesano meno del 40% sul PIL.\n\nLe conseguenze di questo modello si riflettono sui mercati globali. La Cina domina la produzione mondiale con circa un terzo del totale, superando Stati Uniti, Giappone e Germania combinati. I beni cinesi (auto, macchinari, semiconduttori, componenti per l'energia solare ed eolica) continuano a invadere i mercati internazionali a prezzi competitivi, generando reazioni protezionistiche sotto forma di dazi e misure antidumping da parte di Stati Uniti e Unione Europea.\n\nIl relatore analizza i possibili scenari futuri basandosi sui precedenti storici, in particolare sul Giappone degli anni Ottanta. Secondo Michael Pettis e altri economisti, un surplus commerciale così massiccio è insostenibile a lungo termine per il sistema economico globale e richiederà prima o poi un riequilibrio verso i consumi interni, un apprezzamento della valuta (lo yuan) o l'imposizione di barriere doganali più rigide da parte dei partner commerciali.",
    "fonte_sunto": "video",
    "livello": "avanzato",
    "video_try": 1
