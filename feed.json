@@ -181,6 +181,42 @@
    "ai": true
   },
   {
+   "id": "493f2cd2b76db6dd",
+   "t": "mondo",
+   "time": "2026-12-27T18:01:49+00:00",
+   "tier": "testata",
+   "src": "Euronews Business",
+   "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+   "conferme": [
+    "Euronews Business"
+   ],
+   "links": [
+    {
+     "s": "Euronews Business",
+     "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches"
+    }
+   ],
+   "big": "28 mln",
+   "kick": "Clienti VodafoneThree",
+   "title": "Attacco informatico a VodafoneThree nel Regno Unito: dati limitati accessibili",
+   "punti": [
+    "L'attacco informatico è avvenuto il 22 dicembre, interessando l'ambiente digitale.",
+    "VodafoneThree serve circa 28 milioni di clienti nel Regno Unito.",
+    "Il governo britannico registra un'impennata record di violazioni informatiche."
+   ],
+   "sunto": "La compagnia di telecomunicazioni VodafoneThree, nata dalla recente fusione che serve circa 28 milioni di clienti nel Regno Unito, ha confermato di aver subito un attacco informatico che ha compromesso alcune parti delle sue attività digitali. L'intrusione ha permesso l'accesso non autorizzato a informazioni limitate di alcuni clienti, i quali sono stati prontamente informati tramite email. I servizi di comunicazione essenziali non risultano comunque compromessi.\n\nL'episodio si inserisce in un trend particolarmente negativo per la sicurezza informatica britannica, che quest'anno segna un record di violazioni a danno di aziende e istituzioni pubbliche, tra cui la catena J Sainsbury e il Dipartimento per il Lavoro e le Pensioni. Le autorità di sicurezza avvertono che la crescente diffusione di strumenti di intelligenza artificiale da parte di hacker e Stati ostili minaccia le infrastrutture critiche del Paese.",
+   "cosa": "La compagnia di telecomunicazioni VodafoneThree, nata dalla recente fusione che serve circa 28 milioni di clienti nel Regno Unito, ha confermato di aver subito un attacco informatico che ha compromesso alcune parti delle sue attività digitali. L'intrusione ha permesso l'accesso non autorizzato a informazioni limitate di alcuni clienti, i quali sono stati prontamente informati tramite email. I serv",
+   "perche": "",
+   "concetto": {
+    "termine": "Attacco informatico malware e ransomware guidati d",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+   "ai": true
+  },
+  {
    "id": "9a3a457e2789e54c",
    "t": "fisco",
    "time": "2026-12-27T17:45:47+00:00",
@@ -574,6 +610,42 @@
    "impatto": "alto",
    "cap": "",
    "orig_title": "Visser Says Banks Face a Trust Crisis in 2027: Long IBIT, Short KRE",
+   "ai": true
+  },
+  {
+   "id": "eff6fc83b9297069",
+   "t": "mercati",
+   "time": "2026-12-27T14:58:07+00:00",
+   "tier": "testata",
+   "src": "Euronews Business",
+   "url": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+   "conferme": [
+    "Euronews Business"
+   ],
+   "links": [
+    {
+     "s": "Euronews Business",
+     "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years"
+    }
+   ],
+   "big": "-2%",
+   "kick": "Prezzi immobiliari in Italia",
+   "title": "Mercato immobiliare globale in calo, ma l'Italia va in controtendenza rispetto all'UE",
+   "punti": [
+    "I prezzi reali globali delle case sono calati del 1,5% nel Q2 2026 su base annua.",
+    "In Italia i prezzi nominali sono scesi del 2% tra il 2010 e il 2025.",
+    "La crescita media dell'UE nello stesso periodo è stata del 61%."
+   ],
+   "sunto": "Il mercato immobiliare globale sta affrontando il periodo di calo dei prezzi reali più lungo degli ultimi trent'anni, registrando sedici trimestri consecutivi di contrazione su base annua secondo i dati della Banca dei Regolamenti Internazionali. Il fenomeno coinvolge importanti economie come Stati Uniti, Cina, Regno Unito e Australia, frenato dall'aumento dei costi di finanziamento e dalla riduzione del potere d'acquisto.\n\nIn questo scenario, l'Italia rappresenta un'eccezione nel contesto europeo. Tra il 2010 e il 2025 i prezzi nominali delle case nel Paese sono diminuiti del 2%, a fronte di un forte incremento registrato nella media dell'Unione Europea. Le politiche monetarie restrittive adottate dalle principali banche centrali per contenere l'inflazione hanno ulteriormente penalizzato la domanda immobiliare complessiva.",
+   "cosa": "Il mercato immobiliare globale sta affrontando il periodo di calo dei prezzi reali più lungo degli ultimi trent'anni, registrando sedici trimestri consecutivi di contrazione su base annua secondo i dati della Banca dei Regolamenti Internazionali. Il fenomeno coinvolge importanti economie come Stati Uniti, Cina, Regno Unito e Australia, frenato dall'aumento dei costi di finanziamento e dalla riduzi",
+   "perche": "",
+   "concetto": {
+    "termine": "Prezzi reali immobiliari nominali e reali nominali",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Global house prices falling - but Italy bucks EU trend over last 15 years",
    "ai": true
   },
   {
@@ -7913,78 +7985,6 @@
    "cap": "",
    "orig_title": "Ecobonus, indicare la fattura nel bonifico non basta: cosa controllare e come rimediare",
    "ai": true
-  },
-  {
-   "id": "426bca2a5f92ebc1",
-   "t": "mercati",
-   "time": "2026-12-24T14:07:54+00:00",
-   "tier": "testata",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTFtYWlsaVlSR2xuMm55NmRmRkxrUDhoRjU0czV3ODIzM25IVVNxZU1HUDhxOXJYQmRtdV96QUE3WDU1ODVSSDFiU3VwN0J1c1JtWTNjV2FlZGN6WjZwb3V4dko0eF9nTWE0QWpUQmIzWGlLWS00WUtRTXJBOE01dFcwWHp6MGRqS0tNQXBOdS1fLTJ6aVV5UUNCZTk1TjFNVXp4TElrRWJnZGFHdUc5aTVKQm1rc2VGNlE?oc=5",
-   "conferme": [
-    "Reuters"
-   ],
-   "links": [
-    {
-     "s": "Reuters",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTFtYWlsaVlSR2xuMm55NmRmRkxrUDhoRjU0czV3ODIzM25IVVNxZU1HUDhxOXJYQmRtdV96QUE3WDU1ODVSSDFiU3VwN0J1c1JtWTNjV2FlZGN6WjZwb3V4dko0eF9nTWE0QWpUQmIzWGlLWS00WUtRTXJBOE01dFcwWHp6MGRqS0tNQXBOdS1fLTJ6aVV5UUNCZTk1TjFNVXp4TElrRWJnZGFHdUc5aTVKQm1rc2VGNlE?oc=5"
-    }
-   ],
-   "big": "1 mld $",
-   "kick": "Acquisizione Ares",
-   "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
-   "punti": [
-    "Ares ha finalizzato un accordo per l'acquisizione delle unità pubbliche di XPLR Infrastructure.",
-    "Il valore complessivo dell'operazione si attesta intorno a 1 miliardo di dollari.",
-    "L'operazione conferma il forte interesse dei grandi gestori per il settore infrastrutturale."
-   ],
-   "sunto": "Ares Management ha annunciato l'intenzione di acquisire le unità pubbliche di XPLR Infrastructure attraverso un'operazione finanziaria del valore stimato di circa un miliardo di dollari.\n\nL'accordo sottolinea il dinamismo del mercato delle infrastrutture e l'interesse strategico dei grandi fondi globali nel consolidare asset reali in grado di generare flussi di cassa stabili nel lungo periodo.",
-   "cosa": "Ares Management ha annunciato l'intenzione di acquisire le unità pubbliche di XPLR Infrastructure attraverso un'operazione finanziaria del valore stimato di circa un miliardo di dollari.",
-   "perche": "",
-   "concetto": {
-    "termine": "Infrastrutture (Asset Class): Categoria di investi",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
-   "ai": true
-  },
-  {
-   "id": "9b84c33dec51e20e",
-   "t": "fisco",
-   "time": "2026-12-24T13:53:18+00:00",
-   "tier": "testata",
-   "src": "PressReader",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORzAyNlN3T2JYLUpLdThhQXlBRWgyV3ZBTG9EUGYxNzdaaTJPUkFVOGxWR2k2S204eWoyeERka3V2OVpzMHd3b1JNWWoyNlpORHRacVQtX0ZoOVFHRWxuWTJWQkVMSFVSWVktU2VaX3pvNHd0Y21ZOWs0a2xwLThweEJn?oc=5",
-   "conferme": [
-    "PressReader"
-   ],
-   "links": [
-    {
-     "s": "PressReader",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORzAyNlN3T2JYLUpLdThhQXlBRWgyV3ZBTG9EUGYxNzdaaTJPUkFVOGxWR2k2S204eWoyeERka3V2OVpzMHd3b1JNWWoyNlpORHRacVQtX0ZoOVFHRWxuWTJWQkVMSFVSWVktU2VaX3pvNHd0Y21ZOWs0a2xwLThweEJn?oc=5"
-    }
-   ],
-   "big": "26 mld €",
-   "kick": "Manovra di bilancio",
-   "title": "La manovra ora passa al Senato: ok della Camera per un valore di 26 miliardi",
-   "punti": [
-    "La manovra economica ha ottenuto il via libera della Camera dei deputati.",
-    "Il provvedimento economico complessivo ha un valore stimato di 26 miliardi di euro.",
-    "Il testo del provvedimento passa ora all'esame e all'approvazione del Senato."
-   ],
-   "sunto": "La manovra di bilancio ha completato il passaggio alla Camera dei Deputati, ottenendo il via libera definitivo da parte di Montecitorio. Il provvedimento, che vale complessivamente 26 miliardi di euro, si sposta ora al Senato per la seconda lettura e la definitiva conversione parlamentare. Si attendono i prossimi passaggi istituzionali per la definizione definitiva delle misure in essa contenute.",
-   "cosa": "La manovra di bilancio ha completato il passaggio alla Camera dei Deputati, ottenendo il via libera definitivo da parte di Montecitorio. Il provvedimento, che vale complessivamente 26 miliardi di euro, si sposta ora al Senato per la seconda lettura e la definitiva conversione parlamentare. Si attendono i prossimi passaggi istituzionali per la definizione definitiva delle misure in essa contenute.",
-   "perche": "",
-   "concetto": {
-    "termine": "Manovra di bilanciochiave finanziaria della legge ",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "La manovra ora passa al Senato Vale 26 miliardi: ok della Camera",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8388,8 +8388,8 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0704,
-   "ch": 0.01
+   "v": 1.0696,
+   "ch": 0.2
   },
   {
    "n": "Oro $/oz",
@@ -8403,8 +8403,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 50040.23,
-   "ch": 1.51
+   "v": 49766.64,
+   "ch": 0.95
   },
   {
    "n": "T-Note 10a",
@@ -8412,8 +8412,8 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-27T20:01:14.782885+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-27T21:01:25.209950+00:00",
+ "fonti_attive": 83,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
