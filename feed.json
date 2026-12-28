@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "46720d2bedd9306e",
+   "t": "mercati",
+   "time": "2026-12-28T03:34:49+00:00",
+   "tier": "testata",
+   "src": "Investing.com Italia",
+   "url": "https://it.investing.com/news/stock-market-news/le-azioni-asiatiche-scendono-dopo-il-disegno-di-legge-usa-sui-chip-ai-per-la-cina-3699054",
+   "conferme": [
+    "Investing.com Italia"
+   ],
+   "links": [
+    {
+     "s": "Investing.com Italia",
+     "u": "https://it.investing.com/news/stock-market-news/le-azioni-asiatiche-scendono-dopo-il-disegno-di-legge-usa-sui-chip-ai-per-la-cina-3699054"
+    }
+   ],
+   "big": "-1%",
+   "kick": "Azioni asiatiche",
+   "title": "Le azioni asiatiche scendono dopo il disegno di legge USA sui chip AI per la Cina",
+   "punti": [
+    "Le borse asiatiche registrano un calo generalizzato.",
+    "La flessione è legata a un nuovo disegno di legge statunitense sui chip AI.",
+    "Le restrizioni tecnologiche colpiscono direttamente il mercato cinese."
+   ],
+   "sunto": "Le borse asiatiche registrano una discesa a seguito della presentazione di un nuovo disegno di legge da parte degli Stati Uniti concernente i semiconduttori per l'intelligenza artificiale destinati alla Cina.\n\nLa notizia genera incertezza sui mercati regionali, preoccupati per le ripercussioni sulle catene di approvvigionamento tecnologico globale.",
+   "cosa": "Le borse asiatiche registrano una discesa a seguito della presentazione di un nuovo disegno di legge da parte degli Stati Uniti concernente i semiconduttori per l'intelligenza artificiale destinati alla Cina.",
+   "perche": "",
+   "concetto": {
+    "termine": "Semiconduttori AI per la Cina: restrizioni tecnolo",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Le azioni asiatiche scendono dopo il disegno di legge USA sui chip AI per la Cina",
+   "ai": true
+  },
+  {
    "id": "56abee954cef230c",
    "t": "legale",
    "time": "2026-12-28T03:01:16.929585+00:00",
@@ -7949,42 +7985,6 @@
    "cap": "",
    "orig_title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
    "ai": true
-  },
-  {
-   "id": "d808b23b31f7dd1c",
-   "t": "macro",
-   "time": "2026-12-25T00:12:00+00:00",
-   "tier": "testata",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
-   "conferme": [
-    "Bloomberg.com"
-   ],
-   "links": [
-    {
-     "s": "Bloomberg.com",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5"
-    }
-   ],
-   "big": ">3%",
-   "kick": "Inflazione e BOJ",
-   "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
-   "punti": [
-    "L'inflazione a Tokyo ha superato la soglia del 3%.",
-    "Il dato mantiene la Bank of Japan orientata verso nuovi rialzi dei tassi.",
-    "La notizia è stata riportata da Bloomberg."
-   ],
-   "sunto": "L'inflazione nell'area di Tokyo ha superato il 3%, confermando le pressioni sui prezzi nell'economia giapponese.\n\nQuesto scenario mantiene la Bank of Japan (BOJ) sulla rotta prevista per ulteriori incrementi dei tassi di interesse nel prossimo futuro.",
-   "cosa": "L'inflazione nell'area di Tokyo ha superato il 3%, confermando le pressioni sui prezzi nell'economia giapponese.",
-   "perche": "",
-   "concetto": {
-    "termine": "Bank of Japan (BOJ):è la banca centrale del Giappo",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8388,23 +8388,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0689,
-   "ch": 0.13
+   "v": 1.068,
+   "ch": 0.05
   },
   {
    "n": "Oro $/oz",
-   "v": 3611.8,
-   "ch": -0.96
+   "v": 3599.8,
+   "ch": -1.29
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.45,
-   "ch": -2.59
+   "v": 88.28,
+   "ch": -2.78
   },
   {
    "n": "Bitcoin $",
-   "v": 48520.0,
-   "ch": -1.58
+   "v": 48479.26,
+   "ch": -1.66
   },
   {
    "n": "T-Note 10a",
@@ -8412,16 +8412,17 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-28T03:01:16.929585+00:00",
+ "updated": "2026-12-28T04:01:21.013892+00:00",
  "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 882))",
+  "AI ok con gemini-flash-lite-latest",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -9746,248 +9747,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sbd2d0b717e55c782",
-   "tipo": "bias",
-   "libro": "Strangers in Paradise",
-   "autore": "James Grubman",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "La colpa invisibile del benessere ereditato",
-   "testo": "James Grubman evidenzia come i nouveaux riches e i loro discendenti sviluppino spesso un senso di colpa profondo e silenzioso, noto come colpa del sopravvissuto patrimoniale. Chi rompe la barriera di classe si sente come un disertore culturale, un traditore delle proprie origini operaie o borghesi inferiori che sperimenta un benessere inaccessibile ai genitori. Questo blocco psicologico impedisce una gestione serena e aggressiva del capitale, portando a sabotaggi finanziari inconsci o a un bisogno compulsivo di espiare attraverso la filantropia disfunzionale.\n\nPer disinnescare questo bias, il family office deve guidare il cliente verso la separazione tra la lealtà affettiva alla famiglia d'origine e la responsabilità verso il patrimonio attuale. Non si tratta di rinnegare le proprie radici, ma di accettare che la mobilità ascendente è il risultato di un percorso sistemico e non di una colpa morale. Riconoscere l'origine della resistenza psicologica permette agli eredi di gestire il capitale con distacco strategico anziché con ansia riparatoria.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T10:01:21.002800+00:00"
-  },
-  {
-   "id": "sf6630217bdf800b6",
-   "tipo": "modello",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello del secondo livello e gli effetti sistemici",
-   "testo": "Shane Parrish spiega che la maggior parte delle persone si ferma agli effetti di primo livello: decisioni semplici e immediate che offrono una gratificazione o una soluzione apparente ma generano conseguenze disastrose a valle. Il pensiero al secondo livello obbliga a chiedersi costantemente: E poi cosa succederà? Quali incentivi perversi attiverà questa mossa nel medio-lungo termine? Chi subisce il contraccolpo di questa scelta strategica?\n\nNell'allocazione di un grande patrimonio o nella stesura di un patto di famiglia, fermarsi alla prima superficie significa ignorare le reazioni comportamentali degli eredi o dei mercati. Se introduci una regola rigida di protezione patrimoniale senza considerare l'effetto di soffocamento sull'imprenditorialità della seconda generazione, otterrai ribellione o apatia. Valutare il secondo livello significa anticipare le seconde e terze conseguenze di ogni mossa finanziaria e strutturale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T10:01:21.002800+00:00"
-  },
-  {
-   "id": "s87642606d5809a9d",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 1",
-   "titolo": "La proprietà esclusiva del tempo interiore",
-   "testo": "Seneca ricorda a Lucilio che la principale forma di schiavitù moderna e antica non è subire catene materiali, ma cedere il controllo delle proprie giornate alle urgenze altrui. La ricchezza autentica non risiede nei titoli di Stato o nei beni immobiliari, ma nella capacità di disporre del proprio tempo senza dover rendere conto a nessuno se non alla propria coscienza.\n\nOggi i grandi investitori e i professionisti di successo rischiano di accumulare capitali immensi diventando poverissimi di tempo. Applicare questa massima significa trattare l'agenda con la stessa spietata disciplina riservata al comitato di investimento: ogni riunione inutile, ogni delega mancata e ogni distrazione sociale rappresenta una minusvalenza esistenziale che nessun rendimento di mercato potrà mai compensare.",
-   "citazione": "Non è vero che abbiamo poco tempo: la verità è che ne perdiamo molto.",
-   "passi": [],
-   "time": "2026-12-21T10:01:21.002800+00:00"
-  },
-  {
-   "id": "sc162d76495f7147b",
-   "tipo": "idea",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "Il primato biologico del perché nelle scelte strategiche",
-   "testo": "Simon Sinek dimostra che le organizzazioni e i leader di successo non comunicano partendo da ciò che fanno o da come lo fanno, ma dal perché profondo che guida la loro esistenza. Dal punto di vista neurobiologico, il cervello umano decodifica le informazioni complesse attraverso il sistema limbico, la sede delle emozioni e delle decisioni, che non comprende i dati analitici ma risponde ai valori e agli scopi condivisi. La manipolazione basata su sconti, leve transazionali e incentivi di breve termine crea clienti o collaboratori infedeli, pronti a cambiare partner al primo ribasso della concorrenza.\n\nNel contesto della gestione patrimoniale e della governance familiare, comunicare solo il rendimento finanziario o la performance tecnica significa affidarsi a un legame fragile. I clienti istituzionali e le grandi famiglie scelgono i propri partner di lungo termine in base alla risonanza dei valori e alla chiarezza della visione. Se il tuo family office non sa articolare la sua ragione d'essere al di là della conservazione del capitale, rimarrà un fornitore intercambiabile esposto alla sola variabile del prezzo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T10:01:21.002800+00:00"
-  },
-  {
-   "id": "s5afeafd2464c6890",
-   "tipo": "bias",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "Capitolo 1",
-   "titolo": "La trappola della gentilezza tossica nei CDA",
-   "testo": "Kim Scott identifica nella rovina empatica il difetto più distruttivo dei leader esperti: evitare il confronto diretto per non ferire i sentimenti altrui, mascherando la paura del conflitto dietro una patina di falsa cortesia. Questo comportamento non protegge le persone, ma le condanna all'estinzione professionale perché ne nasconde i difetti critici fino al momento in cui il licenziamento o il fallimento diventano inevitabili. Nei consigli di amministrazione e nei comitati di investimento, la gentilezza tossica si traduce nell'approvazione silenziosa di piani strategici deboli per quieto vivere.\n\nLa sincerità radicale richiede di combinare la cura personale autentica per gli individui con la sfida professionale implacabile sui risultati. Dire chiaramente a un partner o a un erede che la sua gestione operativa è fallimentare non è un atto di aggressività, ma la massima dimostrazione di rispetto. Il vero leader non è colui che mantiene una pace apparente, ma chi crea le condizioni per correggere gli errori prima che diventino strutturali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T10:01:21.002800+00:00"
-  },
-  {
-   "id": "s7bd77b5b21327001",
-   "tipo": "schema",
-   "libro": "Strangers in Paradise",
-   "autore": "James Grubman",
-   "tema": "patrimonio",
-   "rif": "Capitolo 2",
-   "titolo": "Il percorso di assimilazione nella ricchezza",
-   "testo": "James Grubman mappa le tre fasi evolutive che ogni nuovo ricco attraversa nel tentativo di integrarsi culturalmente nel proprio nuovo status patrimoniale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Shock iniziale e mimetismo protettivo d'elite con acquisti v",
-     "d": ""
-    },
-    {
-     "t": "Crisi di identità e conflitto tra le lealtà famigliari d'ori",
-     "d": ""
-    },
-    {
-     "t": "Integrazione matura e riconciliazione tra passato e presente",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-21T10:01:21.002800+00:00"
-  },
-  {
-   "id": "s00a944ae57ac90df",
-   "tipo": "schema",
-   "libro": "The Great Mental Models",
-   "autore": "Shane Parrish",
-   "tema": "decisioni",
-   "rif": "Capitolo 5",
-   "titolo": "Il protocollo di inversione per i rischi di portafoglio",
-   "testo": "Shane Parrish adotta la teoria dell'inversione di Carl Jacobi per ribaltare i problemi complessi anziché risolverli in modo lineare.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Definisci l'obiettivo di investimento o strategico che desid",
-     "d": ""
-    },
-    {
-     "t": "Inverti il problema chiedendoti: cosa dovrei fare esattament",
-     "d": ""
-    },
-    {
-     "t": "Identifica tutte le azioni distruttive e i bias comportament",
-     "d": ""
-    },
-    {
-     "t": "Elimina sistematicamente ogni comportamento a rischio per pr",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-21T10:01:21.002800+00:00"
-  },
-  {
-   "id": "sc659d6bd9c065e6d",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 9",
-   "titolo": "La diversificazione dell'animo contro la sorte",
-   "testo": "Seneca ammonisce sulla fragilità di chi affida la propria stabilità emotiva e patrimoniale a una singola fonte di sicurezza o al favore mutevole della fortuna. Chi dipende interamente dagli eventi esterni vive in uno stato di perenne vulnerabilità, pronto a crollare al primo scossone dei mercati o della geopolitica.\n\nIl parallelismo con la gestione dei grandi patrimoni è assoluto: la vera diversificazione non deve essere soltanto finanziaria o geografica, ma prima di tutto psicologica. Costruire una struttura patrimoniale solida significa sviluppare una riserva di resilienza interiore che permetta di attraversare le crisi sistemiche senza farsi travolgere dal panico o dall'ansia del domani.",
-   "citazione": "Colui che non teme nulla è padrone di se stesso quanto lo è la fortuna.",
-   "passi": [],
-   "time": "2026-12-21T10:01:21.002800+00:00"
-  },
-  {
-   "id": "sccac3321aa416c9c",
-   "tipo": "modello",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello del mentore ombra e l'assimilazione tacca a tacca",
-   "testo": "Robert Greene spiega che il modo più rapido per uscire dalla fase di apprendimento passivo non è studiare la teoria, ma agganciarsi a un professionista esperto per assimilarne i modelli mentali nascosti. Il mentore non trasferisce nozioni teoriche, ma trasmette per osmosi il suo giudizio critico, il modo in cui valuta i rischi e la rapidità con cui prende decisioni sotto pressione.\n\nNel lavoro con i grandi patrimoni o nella gestione di un family office, questo significa individuare i soci senior o i gestori di lungo corso non come semplici superiori, ma come simulatori di realtà complessa. Osservare come gestiscono una crisi di liquidità o un cliente ostile permette di assorbire l'euristica decisionale senza dover commettere gli stessi errori costosi sulla propria pelle.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T11:01:29.074160+00:00"
-  },
-  {
-   "id": "sdb6c5a6db294eabb",
-   "tipo": "bias",
-   "libro": "Le leggi della natura umana",
-   "autore": "Robert Greene",
-   "tema": "psicologia",
-   "rif": "Legge 10",
-   "titolo": "Il bias dell'ammirazione acritica e l'effetto alone",
-   "testo": "Robert Greene evidenzia come gli esseri umani tendano a trasferire una qualità positiva osservata in un individuo — come il successo finanziario o la parlantina carismatica — su tutte le altre sue dimensioni morali e intellettuali, scambiando la competenza in un settore per infallibilità generale. Questo errore cognitivo ci rende vulnerabili a truffatori carismatici e cattivi gestori che sfruttano la nostra tendenza a delegare il pensiero critico.\n\nNel settore finanziario e nella selezione di partner o gestori patrimoniali, questo bias porta a ignorare segnali d'allarme evidenti nei bilanci o nei comportamenti perché il soggetto si presenta con autorevolezza sociale o successi passati in contesti differenti. La difesa consiste nel separare rigorosamente la performance specifica dal carattere complessivo, pretendendo verifiche indipendenti e non facendosi abbagliare dallo status.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T11:01:29.074160+00:00"
-  },
-  {
-   "id": "sd7b2c8ff24293d81",
-   "tipo": "idea",
-   "libro": "Perché le nazioni falliscono",
-   "autore": "Daron Acemoglu e James Robinson",
-   "tema": "storia",
-   "rif": "Capitolo 4",
-   "titolo": "Il meccanismo di estrazione della rendita monopolistica",
-   "testo": "Acemoglu e Robinson dimostrano che le istituzioni estrattive non si limitano a tassare la popolazione, ma creano barriere normative e monopoli artificiali per convogliare le risorse economiche verso una ristretta élite politica o finanziaria. Questo blocco della concorrenza distrugge gli incentivi all'innovazione, poiché il profitto non deriva dall'efficienza o dal valore creato sul mercato, ma dal controllo delle concessioni e delle leve regolatorie.\n\nNel contesto degli investimenti e dell'allocazione del capitale, comprendere questo meccanismo permette di valutare correttamente il rischio di portafoglio: le aziende o i settori che dipendono da rendite di posizione garantite per via politica sono estremamente fragili di fronte a improvvise giunture critiche o cambi di regime normativo, a differenza di quelle radicate in mercati competitivi e inclusivi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T11:01:29.074160+00:00"
-  },
-  {
-   "id": "s55fd310b0ee37ede",
-   "tipo": "bias",
-   "libro": "Le armi della persuasione",
-   "autore": "Robert Cialdini",
-   "tema": "psicologia",
-   "rif": "Capitolo 2",
-   "titolo": "Il bias della reciprocità asimmetrica nelle trattative",
-   "testo": "Robert Cialdini descrive come la norma sociale della reciprocità ci imponga di restituire un favore, anche quando non lo abbiamo richiesto e anche quando lo scambio è fortemente sbilanciato a nostro sfavore. Chi vuole influenzarci strategicamente offre piccoli benefici non richiesti all'inizio di una trattativa per attivare un senso di debito psicologico che ci spinge a concessioni sproporzionate in fase contrattuale.\n\nNelle negoziazioni patrimoniali complesse o nella consulenza finanziaria, questo meccanismo viene spesso usato tramite cene di rappresentanza, regali costosi o consulenze preliminari gratuite. La difesa non consiste nel rifiutare la cortesia, ma nel ridefinire mentalmente il favore iniziale come una semplice mossa commerciale, azzerando il debito emotivo per valutare l'accordo esclusivamente sui suoi meriti economici oggettivi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T11:01:29.074160+00:00"
-  },
-  {
-   "id": "s6d48685a71d8065d",
-   "tipo": "domanda",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "Stai evitando il disagio della pratica noiosa per cercare scorciatoie?",
-   "testo": "Robert Greene insiste sul fatto che la fase iniziale del tirocinio richiede un'immersione in attività ripetitive, apparentemente prive di glamour e faticose, necessarie per cablare il cervello. Ti stai rifugiando nella pianificazione strategica di alto livello o nella teoria per evitare la frustrazione di dover padroneggiare i fondamentali operativi del tuo settore?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T11:01:29.074160+00:00"
-  },
-  {
-   "id": "s3c76a3710b49909a",
-   "tipo": "modello",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "Capitolo 1",
-   "titolo": "Il modello per calibrare cura personale e sfida professionale",
-   "testo": "Il modello di Kim Scott supera l'alternativa tossica tra il silenzio accondiscendente e l'aggressività distruttiva, proponendo un asse cartesiano in cui l'asse verticale misura il livello di cura umana sincera verso la persona e l'asse orizzontale misura la disponibilità a sfidarla apertamente sugli errori.\n\nApplicare questo modello nella gestione di un team di wealth management significa non dover scegliere tra l'essere percepiti come 'gentili' ma inefficaci e l'essere 'stronzi' ma efficaci. La Sincerità Radicale nasce solo quando la cura personale è talmente autentica da legittimare una critica diretta e implacabile sulla qualità del lavoro, accelerando la crescita del collaboratore e la solidità del gruppo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T11:01:29.074160+00:00"
-  },
-  {
-   "id": "sbee515fb44be03ee",
-   "tipo": "schema",
-   "libro": "Le leggi della natura umana",
-   "autore": "Robert Greene",
-   "tema": "psicologia",
-   "rif": "Legge 7",
-   "titolo": "Il protocollo per disinnescare l'invidia latente nel team",
-   "testo": "Robert Greene analizza come l'invidia nei contesti professionali d'élite si mascheri spesso dietro falsi complimenti o critiche pretestuose. Ecco come individuarla e neutralizzarla prima che danneggi le dinamiche organizzative.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Osservare i segnali non verbali di micro-ostilità, come risa",
-     "d": ""
-    },
-    {
-     "t": "Evitare di ostentare successi personali o riconoscimenti fin",
-     "d": ""
-    },
-    {
-     "t": "Condividere regolarmente il merito dei risultati con il grup",
-     "d": ""
-    },
-    {
-     "t": "Coinvolgere preventivamente la persona invidiosa in ruoli di",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-21T11:01:29.074160+00:00"
-  },
   {
    "id": "sa60a858bd1a1a59a",
    "tipo": "schema",
@@ -25657,6 +25416,252 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-28T03:01:16.929585+00:00"
+  },
+  {
+   "id": "sa148121551398104",
+   "tipo": "schema",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 6",
+   "titolo": "Il protocollo per estrarre la BATNA altrui",
+   "testo": "Nei negoziati complessi, comprendere la migliore alternativa della controparte a un accordo negoziato è essenziale quanto la propria. Fisher e Ury spiegano che spesso le parti sopravvalutano ciò che otterrebbero senza un'intesa. Questo protocollo serve a mappare e ridimensionare la BATNA della controparte attraverso domande esplorative per evitare concessioni dettate da falsi timori.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura iniziale della controparteiossessione per le opzio",
+     "d": ""
+    },
+    {
+     "t": "Analisi delle scadenze operative",
+     "d": ""
+    },
+    {
+     "t": "Verifica dei costi di un mancato accordo",
+     "d": ""
+    },
+    {
+     "t": "Ricalibrazione della nostra offerta",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s34680711743de8e4",
+   "tipo": "citazione",
+   "libro": "Manuale",
+   "autore": "Epitteto",
+   "tema": "stoicismo",
+   "rif": "Capitolo 5",
+   "titolo": "La padronanza del proprio assenso",
+   "testo": "Epitteto ricorda che non sono i fatti a sconvolgerci, ma il giudizio che esprimiamo su di essi. In un contesto finanziario o di gestione patrimoniale, significa separare la volatilità di mercato dalla solidità del proprio piano strategico, evitando reazioni emotive.",
+   "citazione": "Gli uomini sono turbati non dalle cose, ma dai princìpi e dalle opinioni che si formano sulle cose.",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s49cde38266476063",
+   "tipo": "bias",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 4",
+   "titolo": "Il bias della ricerca del gestore prediletto",
+   "testo": "Gli investitori tendono a inseguire i fondi che hanno registrato le performance migliori nel triennio precedente, scambiando il successo casuale per competenza strutturale. Bogle dimostra che la persistenza della performance è quasi inesistente e che i costi di transazione e gestione erodono sistematicamente il vantaggio iniziale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s20478dc0832353a7",
+   "tipo": "idea",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 3",
+   "titolo": "La necessità di prevenire i mali futuri",
+   "testo": "Machiavelli paragona i disordini politici e patrimoniali alla tubercolosi: all'inizio sono facili da curare ma difficili da diagnosticare, mentre con il passare del tempo diventano facili da diagnosticare ma impossibili da curare. Nelle aziende e nei family office, ignorare i segnali deboli di una crisi di liquidità o di governance significa condannarsi a interventi tardivi e distruttivi.\n\nNel governo di un grande patrimonio, questa regola impone di effettuare stress test continui e di rimuovere i collaboratori inadeguati prima che la situazione degeneri in uno scandalo o in una perdita di capitale irreparabile, agendo con tempestività quando il costo dell'azione è ancora minimo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s69ead1416c7f48c0",
+   "tipo": "modello",
+   "libro": "Radical Candor",
+   "autore": "Kim Scott",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello per correggere senza distruggere",
+   "testo": "Kim Scott propone un framework per erogare critiche efficaci basato sull'immediatezza e sulla specificità, evitando sia l'aggressività gratuita sia il silenzio connivente. Il modello richiede di lodare in pubblico e criticare in privato, concentrandosi sul comportamento specifico e non sulla persona, mantenendo alta la cura personale.\n\nApplicato nei consigli di amministrazione o nei comitati di investimento, questo approccio permette di bloccare progetti rischiosi o comportamenti non etici senza ferire le relazioni professionali chiave, trasformando il disaccordo in un motore di crescita per il team dirigente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s854b8a3cfda0ecb3",
+   "tipo": "domanda",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "Quali interessi silenziosi muovono la trattativa?",
+   "testo": "Dietro ogni posizione rigida si nascondono bisogni umani fondamentali come la sicurezza, il riconoscimento o il controllo economico. Stai negoziando sulle richieste esplicite della controparte o stai indagando i motori invisibili che determinano le sue vere priorità?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s00bf3115929a7a2e",
+   "tipo": "schema",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 10",
+   "titolo": "Il protocollo di bonifica dei costi occulti",
+   "testo": "Un metodo in quattro fasi tratto dall'analisi di Bogle per identificare, quantificare ed eliminare le commissioni nascoste che drenano silenziosamente il rendimento composto di un portafoglio di lungo periodo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Audit dei TER",
+     "d": ""
+    },
+    {
+     "t": "Smantellamento dei fondi attivi",
+     "d": ""
+    },
+    {
+     "t": "Controllo del turnover",
+     "d": ""
+    },
+    {
+     "t": "Adozione di indici globali",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "sab2a50ccac695d2e",
+   "tipo": "modello",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello di capitalizzazione costante nei dividendi",
+   "testo": "Burton Malkiel analizza come il valore intrinseco di un'azione non derivi da ciò che gli altri investitori sono disposti a pagare, ma dai flussi di cassa futuri attualizzati, in particolare sotto forma di dividendi. Il modello di Gordon dimostra che il prezzo corretto di un titolo è la somma dei dividendi futuri stimati, rapportati al tasso di rendimento richiesto e al tasso di crescita costante degli utili stessi. Se il prezzo di mercato supera questa proiezione razionale, ci troviamo di fronte a una bolla speculativa guidata dall'ottusità emotiva della folla anziché dai fondamentali economici.\n\nNell'attività di consulenza patrimoniale e nella gestione dei grandi patrimoni familiari, questo modello offre uno scudo formidabile contro l'euforia collettiva. Quando i mercati prezzano aziende tecnologiche o titoli di tendenza a multipli stellari privi di supporto nei dividendi reali, il modello impone un rigoroso esame della realtà. Permette di distinguere gli asset generatori di valore reale dalle mode speculative transitorie, proteggendo il capitale da correzioni violande e garantendo flussi di cassa stabili nel lungo periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "sa99e94872e38a634",
+   "tipo": "idea",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 41",
+   "titolo": "Legge 41: Evita di raccogliere l'eredità di un grande uomo",
+   "testo": "Robert Greene spiega che colui che succede a un leader carismatico o a un fondatore leggendario si trova in una posizione di estrema vulnerabilità politica. La percezione collettiva tenderà sempre a paragonare ogni sua mossa con i fasti del predecessore, attribuendo i successi al sistema ereditato e i fallimenti alla sua incapacità personale. Per sopravvivere e affermarsi, chi raccoglie un'eredità pesante non deve cercare di imitare lo stile del predecessore, ma deve spezzare la continuità visiva, ridefinire le regole del gioco e imporre una direzione totalmente nuova e autonoma.\n\nNel contesto dei passaggi generazionali all'interno dei family office e delle grandi aziende di famiglia, questa dinamica è cruciale. L'erede designato o il manager professionista chiamato a sostituire il patriota fondatore commette un errore fatale se cerca di replicarne l'autorità carismatica. Deve invece spostare il focus dalla personalità ai processi istituzionali, smarcandosi dall'ombra ingombrante di chi lo ha preceduto per costruire una legittimità fondata su risultati propri e su un metodo strutturato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s8864c15db841df3f",
+   "tipo": "bias",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 12",
+   "titolo": "Il bias dell'onnipotenza post-ristrutturazione",
+   "testo": "Ryan Holiday descrive la pericolosa illusione che colpisce i leader e i manager dopo aver salvato con successo un'organizzazione da una crisi finanziaria o operativa. L'ego convince l'individuo di essere depositario di un metodo infallibile, portandolo a credere che ogni futura scommessa aziendale sarà baciata dal successo. Questo bias annebbia la capacità di calcolare il rischio, spingendo a ignorare i segnali di cambiamento del mercato e a ripetere mosse aggressive in contesti completamente differenti, dove la fortuna e la contingenza non giocano più a favore.\n\nNel settore degli investimenti e della gestione dei patrimoni, questo errore cognitivo si manifesta quando un gestore o un investitore, dopo un'operazione straordinariamente azzeccata, inizia a speculare con leve finanziarie eccessive. La convinzione di dominare i mercati porta a trascurare la diversificazione e la gestione del rischio prudenziale. Riconoscere questo bias significa accettare che ogni ciclo economico richiede un'analisi vergine, slegata dai trionfi passati e basata unicamente sui dati presenti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s410fa76d4ccd6411",
+   "tipo": "schema",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 7",
+   "titolo": "Il protocollo di audit dei comitati e dei board",
+   "testo": "Greg McKeown propone di applicare un rigoroso filtro di sottrazione non solo ai progetti operativi, ma alla partecipazione stessa agli organi di governo e ai comitati consultivi, eliminando le presenze dovute alla pura inerzia sociale o politica.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura delle presenze attuali a board e comitati decision",
+     "d": ""
+    },
+    {
+     "t": "Valutazione dell'impatto reale e del potere di veto esercita",
+     "d": ""
+    },
+    {
+     "t": "Quantificazione del costo opportunità in termini di tempo e ",
+     "d": ""
+    },
+    {
+     "t": "Uscita coordinata e delegata dai tavoli a basso ritorno di v",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s3660befe2b285f81",
+   "tipo": "citazione",
+   "libro": "Pensieri (A se stesso)",
+   "autore": "Marco Aurelio",
+   "tema": "stoicismo",
+   "rif": "Libro IV",
+   "titolo": "La padronanza del centro e il rifiuto del tumulto",
+   "testo": "Marco Aurelio ricorda a se stesso che l'anima possiede un santuario interiore inespugnabile, dove nessun rumore esterno, giudizio altrui o fluttuazione della fortuna può penetrare senza il nostro esplicito consenso. Nel contesto odierno dei mercati finanziari globalizzati e dell'iper-connessione informativa, questa riflessione diventa un manuale operativo per il decision-maker. Significa non permettere che la volatilità giornaliera dei listini o l'ansia alimentata dai media influenzino la lucidità strategica nella gestione dei grandi patrimoni.",
+   "citazione": "Le persone cercano rifugi per se stessi, residenze in campagne, liti e montagne... ma tutto ciò è del tutto comune, poiché tu hai il potere di ritirarti in te stesso in qualsiasi momento tu voglia.",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "sf8bdfb042296e092",
+   "tipo": "idea",
+   "libro": "A spasso per Wall Street",
+   "autore": "Burton Malkiel",
+   "tema": "investimenti",
+   "rif": "Capitolo 9",
+   "titolo": "L'illusione della curva di apprendimento nel trading",
+   "testo": "Burton Malkiel smonta il mito secondo cui l'esperienza accumulata giorno dopo giorno nel monitorare i mercati finanziari aumenti la capacità di prevedere i movimenti dei prezzi a breve termine. A differenza di una disciplina artigianale o industriale, dove la pratica affina la maestria e riduce gli errori, i mercati finanziari sono sistemi complessi guidati da informazioni istantanee e flussi casuali. L'illusione di sviluppare un sesto senso borsistico porta solo a un aumento ingiustificato dei costi di transazione e a un deterioramento dei rendimenti netti.\n\nQuesta analisi è fondamentale per i clienti dei family office che tendono a confondere l'attività di investimento a lungo termine con il monitoraggio spasmodico delle posizioni. Credere che seguire i mercati ogni singolo minuto conferisca un vantaggio competitivo è un errore costoso. La vera competenza nella gestione patrimoniale non risiede nell'anticipare il rumore quotidiano, ma nel disegnare un'allocazione strutturale solida che non richieda interventi continui.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s321371a73f76c841",
+   "tipo": "modello",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 16",
+   "titolo": "Il modello di gestione strategica della visibilità",
+   "testo": "Robert Greene evidenzia come la troppa esposizione mediatica e la costante presenza pubblica riducano il valore percepito di un leader, rendendolo ordinario, prevedibile e facilmente attaccabile dai concorrenti. La strategia opposta prevede di dosare con estrema parsimonia le proprie apparizioni, scomparendo nei momenti di stallo per riapparire solo quando la posta in gioco è elevata. Questo crea un alone di mistero, autorevolezza e attesa intorno alla propria figura e alle proprie decisioni.\n\nNel posizionamento di un professionista di alto profilo o di un family office, la regola dell'invisibilità selettiva batte la sovraesposizione sui social network. Evitare di commentare ogni singola notizia di mercato o di inseguire la polemica del giorno conferisce un'aura di assoluta autorevolezza. Quando il consulente o il gestore parla raramente, il mercato e i clienti prestano un'attenzione radicalmente superiore alle sue parole.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
+  },
+  {
+   "id": "s9541ff8597fd548c",
+   "tipo": "domanda",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 15",
+   "titolo": "Stai difendendo la tua opinione o il patrimonio del cliente?",
+   "testo": "Ryan Holiday evidenzia come l'ego trasformi ogni decisione professionale in una questione di orgoglio personale, impedendo di ammettere un errore di valutazione. Quando un'idea di investimento o una strategia patrimoniale intrapresa viene smentita dai fatti, ti rifiuti di correggerla tempestivamente solo per non perdere la faccia di fronte ai tuoi soci e ai tuoi clienti?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T04:01:21.013892+00:00"
   }
  ],
  "shorts": [
