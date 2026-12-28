@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "833bb8b5a593127e",
+   "t": "macro",
+   "time": "2026-12-28T17:09:30+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html"
+    }
+   ],
+   "big": "105,8",
+   "kick": "Spread Btp-Bund",
+   "title": "Spread Btp-Bund stabile a 105,8 punti, rendimento decennale al 4,31%",
+   "punti": [
+    "Lo spread tra Btp e Bund ha chiuso la seduta stabile a quota 105,8 punti base.",
+    "Il rendimento del titolo di Stato decennale italiano è sceso al 4,31%.",
+    "Il mercato obbligazionario ha registrato questi valori nella più recente rilevazione."
+   ],
+   "sunto": "Lo spread tra i titoli di Stato italiani e tedeschi si è attestato a 105,8 punti base in chiusura di seduta. Parallelamente, il rendimento del Btp decennale ha segnato una flessione, scendendo al 4,31%. Questi dati confermano l'attuale andamento del debito sovrano italiano sui mercati finanziari, monitorato costantemente dagli operatori del settore.\n\nIl contesto macroeconomico continua a riflettere le dinamiche della curva dei tassi e la percezione del rischio Paese da parte degli investitori istituzionali, rimanendo un punto di riferimento fondamentale per la gestione della liquidità e dei portafogli obbligazionari.",
+   "cosa": "Lo spread tra i titoli di Stato italiani e tedeschi si è attestato a 105,8 punti base in chiusura di seduta. Parallelamente, il rendimento del Btp decennale ha segnato una flessione, scendendo al 4,31%. Questi dati confermano l'attuale andamento del debito sovrano italiano sui mercati finanziari, monitorato costantemente dagli operatori del settore.",
+   "perche": "",
+   "concetto": {
+    "termine": "Spread Btp-Bund economico e finanziario italiano e",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Lo spread tra Btp e Bund chiude stabile a 105,8 punti base",
+   "ai": true
+  },
+  {
    "id": "3d522544dfe8223d",
    "t": "mercati",
    "time": "2026-12-28T16:59:02+00:00",
@@ -7955,42 +7991,6 @@
    "cap": "",
    "orig_title": "Opinion: AI Debt Issuance Has “Finished With the First Period” of Three. Expect Far More Bonds From Meta and Oracle",
    "ai": true
-  },
-  {
-   "id": "90aff02431b9b9a7",
-   "t": "mondo",
-   "time": "2026-12-25T14:01:20+00:00",
-   "tier": "testata",
-   "src": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "conferme": [
-    "BBC Business"
-   ],
-   "links": [
-    {
-     "s": "BBC Business",
-     "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "big": "90%",
-   "kick": "Forniture globali di terre rare",
-   "title": "Cina avverte: la legge USA sui chip causerà gravi disordini commerciali",
-   "punti": [
-    "Il presidente Trump ha dichiarato che firmerà la nuova legislazione sulle esportazioni di chip.",
-    "Il Ministero del Commercio cinese avverte di gravi disordini nelle catene di fornitura globali.",
-    "Trump ha ammesso che le nuove norme potrebbero scatenare una guerra commerciale su larga scala."
-   ],
-   "sunto": "Il Ministero del Commercio cinese ha lanciato un forte avvertimento contro la nuova legislazione statunitense che introduce controlli più stringenti sulle esportazioni di semiconduttori e attrezzature per la loro produzione. Secondo Pechino, tali misure interferiscono con la sovranità di altri paesi e rischiano di provocare disordini e caos massicci nelle catene di approvvigionamento internazionali, minacciando contromisure per proteggere i propri interessi.\n\nIl provvedimento è arrivato dopo che il Congresso ha approvato il testo e il presidente Donald Trump ha confermato la sua intenzione di firmarlo. Lo stesso Trump ha ammesso in precedenza che la normativa potrebbe innescare una guerra commerciale su larga scala e conseguenze peggiori, mettendo potenzialmente a rischio la recente tregua commerciale e i flussi di terre rare, materiali controllati da Pechino che rappresentano circa il 90% della fornitura globale.",
-   "cosa": "Il Ministero del Commercio cinese ha lanciato un forte avvertimento contro la nuova legislazione statunitense che introduce controlli più stringenti sulle esportazioni di semiconduttori e attrezzature per la loro produzione. Secondo Pechino, tali misure interferiscono con la sovranità di altri paesi e rischiano di provocare disordini e caos massicci nelle catene di approvvigionamento internazional",
-   "perche": "",
-   "concetto": {
-    "termine": "Terre rare",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "China warns of global economic chaos over US chip law",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8384,13 +8384,13 @@
   },
   {
    "n": "S&P 500",
-   "v": 7405.25,
-   "ch": -0.35
+   "v": 7402.06,
+   "ch": -0.39
   },
   {
    "n": "Nasdaq",
-   "v": 25017.74,
-   "ch": -0.67
+   "v": 25000.58,
+   "ch": -0.74
   },
   {
    "n": "EUR/USD",
@@ -8399,38 +8399,38 @@
   },
   {
    "n": "Oro $/oz",
-   "v": 3601.7,
+   "v": 3601.9,
    "ch": -1.23
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.47,
-   "ch": -3.67
+   "v": 87.77,
+   "ch": -3.34
   },
   {
    "n": "Bitcoin $",
-   "v": 48541.98,
-   "ch": -1.41
+   "v": 48470.51,
+   "ch": -1.56
   },
   {
    "n": "T-Note 10a",
-   "v": 5.03,
-   "ch": 0.12
+   "v": 5.04,
+   "ch": 0.24
   }
  ],
- "updated": "2026-12-28T17:01:25.003464+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-28T18:01:22.198272+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
   "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
