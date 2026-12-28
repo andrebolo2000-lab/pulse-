@@ -8388,23 +8388,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0704,
-   "ch": 0.28
+   "v": 1.0694,
+   "ch": 0.18
   },
   {
    "n": "Oro $/oz",
-   "v": 3635.5,
-   "ch": -0.31
+   "v": 3631.3,
+   "ch": -0.42
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.27,
-   "ch": -3.89
+   "v": 87.98,
+   "ch": -3.11
   },
   {
    "n": "Bitcoin $",
-   "v": 49215.02,
-   "ch": -0.17
+   "v": 48675.1,
+   "ch": -1.26
   },
   {
    "n": "T-Note 10a",
@@ -8412,18 +8412,19 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-28T01:01:14.910621+00:00",
- "fonti_attive": 77,
+ "updated": "2026-12-28T02:01:14.390346+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1459))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1459))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1459))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1158))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 418))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 10 column 16 (char 460))",
+  "gemini-flash-lite-latest: JSON non valido (Expecting ',' delimiter: line 66 column 6 (char 6286))",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
