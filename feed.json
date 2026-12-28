@@ -8392,23 +8392,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0685,
-   "ch": 0.1
+   "v": 1.0694,
+   "ch": 0.18
   },
   {
    "n": "Oro $/oz",
-   "v": 3617.9,
-   "ch": -0.79
+   "v": 3617.3,
+   "ch": -0.81
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.27,
-   "ch": -2.79
+   "v": 88.46,
+   "ch": -2.58
   },
   {
    "n": "Bitcoin $",
-   "v": 48369.8,
-   "ch": -1.88
+   "v": 48300.4,
+   "ch": -2.02
   },
   {
    "n": "T-Note 10a",
@@ -8416,17 +8416,18 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-28T06:01:33.606313+00:00",
+ "updated": "2026-12-28T07:01:33.815976+00:00",
  "fonti_attive": 82,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1163))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1163))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1163))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1163))",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 494))",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -9730,114 +9731,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sbeac5d4b755bad70",
-   "tipo": "modello",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 16",
-   "titolo": "Il modello di inversione del comportamento",
-   "testo": "James Clear dimostra che ogni abitudine indesiderata può essere estirpata invertendo i quattro pilastri della creazione del comportamento. Se vuoi eliminare un pattern decisionale errato nei tuoi investimenti o nella gestione del tempo, devi rendere il comportamento non visibile, non attraente, difficile e insoddisfacente. La forza di volontà da sola fallisce perché combatte contro un ambiente che facilita l'impulso.\n\nPer applicarlo a un family office, pensa alle distrazioni o alle decisioni impulsive guidate dalle notizie finanziarie del momento: rimuovi le notifiche, introduci una barriera burocratica o temporale prima di autorizzare un'operazione non pianificata, e associa una conseguenza spiacevole e immediata al mancato rispetto della disciplina strategica. Modificare l'architettura decisionale batte sempre la disciplina morale sul lungo periodo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T21:01:27.972902+00:00"
-  },
-  {
-   "id": "s8a7ec958d178e9d5",
-   "tipo": "bias",
-   "libro": "Principles",
-   "autore": "Ray Dalio",
-   "tema": "decisioni",
-   "rif": "Sezione sulla Gestione",
-   "titolo": "Il bias dell'ego nella difesa delle proprie idee",
-   "testo": "Ray Dalio evidenzia come il più grande ostacolo alla comprensione della realtà sia il nostro stesso ego, che interpreta il disaccordo non come un'opportunità di apprendimento, ma come un attacco personale alla nostra competenza. Questo meccanismo di difesa psicologico spinge i professionisti a circondarsi di persone compiacenti e a filtrare i dati in base alle proprie convinzioni pregresse.\n\nPer difendersi da questo errore cognitivo, Dalio suggerisce di separare l'esplorazione della verità dal bisogno di avere ragione. Quando un comitato di investimento o un partner critica la tua tesi, la risposta corretta non è difendere il piano originario, ma trattare il dissenso come un input prezioso per sottoporre l'ipotesi a uno stress test rigoroso. La credibilità si misura sulla capacità di cambiare idea davanti a dati migliori.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T21:01:27.972902+00:00"
-  },
-  {
-   "id": "s3134e524ddfb7db3",
-   "tipo": "citazione",
-   "libro": "La brevità della vita",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Capitolo 9",
-   "titolo": "La tirannia degli impegni futili secondo Seneca",
-   "testo": "Seneca osserva che la maggior parte degli uomini sperpera il proprio patrimonio temporale dietro a occupazioni imposte dagli altri, inseguendo la vanità del successo mondano o facendosi travolgere da incombenze che non aggiungono alcun valore reale all'esistenza. Per un investitore o un gestore di patrimoni, questa massima rappresenta un monito spietato: stiamo ottimizzando i rendimenti finanziari mentre subappaltiamo il nostro bene più scarso, il tempo, a riunioni e richieste prive di sostanza.\n\nApplicare questa riflessione oggi significa applicare una spietata contabilità anche alle proprie agende. Dire di no a ciò che non è essenziale non è un atto di scortesia, ma l'unico modo per custodire il proprio capitale vitale ed evitare di arrivare alla fine della carriera accorgendosi di non aver mai vissuto davvero.",
-   "citazione": "Non abbiamo poco tempo, ma ne perdiamo molto.",
-   "passi": [],
-   "time": "2026-12-21T21:01:27.972902+00:00"
-  },
-  {
-   "id": "se15da6e671cf8109",
-   "tipo": "domanda",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Capitolo 35",
-   "titolo": "Stai parlando di ciò che interessa a te o al tuo interlocutore?",
-   "testo": "Dale Carnegie ripete che l'unico modo al mondo per influenzare il prossimo è parlare di ciò che l'altro vuole e mostrargli come ottenerlo. Eppure, nella comunicazione professionale quotidiana, la maggior parte dei consulenti spende il novanta percento del tempo a raccontare la propria offerta, le proprie performance o la propria struttura, dimenticando che l'interlocutore ascolta una sola stazione radiofonica: 'Cosa c'è in questo per me?'.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T21:01:27.972902+00:00"
-  },
-  {
-   "id": "s9fe426ee99e99770",
-   "tipo": "idea",
-   "libro": "L'arte del negoziato (Getting to Yes)",
-   "autore": "Roger Fisher e William Ury",
-   "tema": "negoziazione",
-   "rif": "Capitolo 4",
-   "titolo": "La trappola della ricerca della soluzione unica",
-   "testo": "Fisher e Ury spiegano che durante una trattativa complessa i negoziatori tendono a concentrarsi su un'unica opzione finale, chiudendo lo spazio mentale alla creatività e trasformando il confronto in una battaglia di volontà. Quando si discute di una sola cifra o di un solo contratto rigido, ogni concessione viene vissuta come una sconfitta personale e ogni progresso si blocca.\n\nIl metodo suggerisce di separare la fase di generazione delle idee da quella della decisione finale. Prima di negoziare i termini vincolanti di un accordo patrimoniale o societario, è necessario costruire un'ampia gamma di opzioni che soddisfino gli interessi di entrambe le parti, senza che nessuna di esse sia considerata vincolante. Solo dopo aver ampliato il campo delle possibilità si procede alla selezione basata su criteri oggettivi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T21:01:27.972902+00:00"
-  },
-  {
-   "id": "sa776938990f3ac7b",
-   "tipo": "schema",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il protocollo di accumulazione delle abitudini",
-   "testo": "James Clear descrive come inserire una nuova e complessa abitudine strategica agganciandola a un comportamento consolidato anziché affidarsi alla motivazione del momento. Questo framework sfrutta i trigger neurali esistenti per automatizzare la routine.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Mappare le proprie abitudini quotidiane stabili annotando i ",
-     "d": ""
-    },
-    {
-     "t": "Formulare la regola di accumulazione collegando l'azione nuo",
-     "d": ""
-    },
-    {
-     "t": "Ridurre l'azione richiesta al primo blocco di due minuti per",
-     "d": ""
-    },
-    {
-     "t": "Tracciare visivamente l'esecuzione quotidiana per sfruttare ",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-21T21:01:27.972902+00:00"
-  },
-  {
-   "id": "s0cd866551e6908cb",
-   "tipo": "idea",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 2",
-   "titolo": "La distinzione tra donare e comprare nel patrimonio",
-   "testo": "Nel libro, James E. Hughes Jr. spiega che la nostra economia moderna ha ridotto lo scambio al mero contratto commerciale, dimenticando la natura antropologica del dono. Quando una famiglia trasferisce denaro agli eredi senza una cornice di senso, attiva la dinamica del contratto e del debito, generando risentimento o dipendenza. Il dono autentico, invece, non chiede un ritorno finanziario immediato ma crea una reciprocità sociale basata sulla crescita e sulla responsabilità.\n\nNel contesto del private banking e dei family office, questo significa che strutturare un trust o un passaggio generazionale solo attraverso la protezione fiscale è insufficiente. Se gli eredi percepiscono la ricchezza come un obbligo o come un diritto acquisito senza sforzo, il capitale finanziario distruggerà il capitale umano. Il professionista deve trasformare il trasferimento in un'esperienza di crescita condivisa, legando i beni a valori educativi e imprenditoriali chiari.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T21:38:34.977335+00:00"
-  },
   {
    "id": "s74f12b14b5ff9c7f",
    "tipo": "schema",
@@ -25603,6 +25496,131 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-28T06:01:33.606313+00:00"
+  },
+  {
+   "id": "s813dcdd5ec8e874f",
+   "tipo": "idea",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 2",
+   "titolo": "La verità contrarian per costruire un business unico",
+   "testo": "Peter Thiel sostiene che la chiave per creare un'azienda di enorme valore risiede nell'individuare una verità contrarian: qualcosa che la maggior parte delle persone considera vero, ma su cui invece si sbaglia profondamente. Mentre la concorrenza spinge tutti verso le stesse idee condivise e i mercati saturi, il vero monopolio nasce dallo sfruttare una prospettiva originale che gli altri ignorano o disprezzano.\n\nNel contesto professionale e degli investimenti, questa idea si traduce nel rifiutare il consenso del mercato per cercare inefficienze strutturali o bisogni non soddisfatti. Invece di investire dove tutti cercano protezione o rendita, significa puntare su tesi controcorrente supportate da un'analisi rigorosa, come anticipare trend tecnologici o strutturali che il mercato retail e istituzionale sottovaluta sistematicamente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T07:01:33.815976+00:00"
+  },
+  {
+   "id": "sd3c8fbe8eabd0869",
+   "tipo": "bias",
+   "libro": "Perché le nazioni falliscono",
+   "autore": "Daron Acemoglu e James Robinson",
+   "tema": "storia",
+   "rif": "Capitolo 12",
+   "titolo": "Il bias della stabilità apparente nei sistemi estrattivi",
+   "testo": "Daron Acemoglu e James Robinson evidenziano come le istituzioni estrattive possano sembrare stabili e prosperse per lunghi periodi, traendo in inganno gli osservatori esterni. Questo bias porta a credere che la crescita economica guidata da un'élite centralizzata sia sostenibile nel tempo, ignorando che l'assenza di incentivi all'innovazione e di diritti di proprietà certi rende inevitabile il collasso strutturale alla prima crisi sistemica.\n\nNella gestione del patrimonio e nella selezione degli investimenti internazionali, questo errore di valutazione si manifesta quando si allocano capitali in mercati autocratici o dominati da monopoli di Stato solo perché mostrano dati di crescita a breve termine. La difesa consiste nell'analizzare la solidità delle istituzioni inclusive sottostanti, verificando che la stabilità non sia una facciata fragile ma il frutto di pluralismo e tutele legali durature.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T07:01:33.815976+00:00"
+  },
+  {
+   "id": "sfb0054f1e0e58e9c",
+   "tipo": "modello",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera agli azionisti 1992",
+   "titolo": "Il modello mentale del costo opportunità nel capitale",
+   "testo": "Warren Buffett applica costantemente il principio secondo cui ogni decisione di allocazione del capitale deve essere pesata rigorosamente rispetto alla migliore alternativa disponibile in quel momento. Non basta che un investimento sia redditizio in assoluto; deve essere superiore a qualsiasi altra opzione sul tavolo, inclusa la semplice detenzione di liquidità in attesa di opportunità straordinarie.\n\nPer un family office o un investitore privato, questo modello mentale evita la trappola di mantenere posizioni mediocri solo per inerzia o affetto emotivo. Prima di ogni mossa patrimoniale, ci si deve chiedere se il capitale stia generando il massimo rendimento corretto per il rischio rispetto a qualsiasi altro impiego alternativo nel panorama finanziario globale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T07:01:33.815976+00:00"
+  },
+  {
+   "id": "seec5471c1998b621",
+   "tipo": "idea",
+   "libro": "Partire dal perché",
+   "autore": "Simon Sinek",
+   "tema": "leadership",
+   "rif": "Capitolo 7",
+   "titolo": "Il potere della chiarezza originaria nelle alleanze strategiche",
+   "testo": "Simon Sinek dimostra che le partnership e le alleanze commerciali più durature non si fondano su transazioni economiche vantaggiose o incentivi di breve termine, ma su una profonda condivisione dello scopo fondamentale. Quando due organizzazioni o individui condividono il 'perché', la collaborazione resiste alle crisi e alla pressione esterna perché poggia su una risonanza di valori e non su un semplice calcolo di convenienza.\n\nNella selezione di partner strategici, co-investitori o manager di alto livello, questo principio invita a verificare l'allineamento culturale prima ancora delle competenze tecniche. Scegliere alleati guidati dallo stesso movente profondo riduce drasticamente i conflitti interni e garantisce una visione di lungo periodo, essenziale nei progetti industriali complessi e nei passaggi generazionali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T07:01:33.815976+00:00"
+  },
+  {
+   "id": "s226b115b4e36e912",
+   "tipo": "schema",
+   "libro": "Mindset",
+   "autore": "Carol Dweck",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il protocollo di transizione dalla difesa dell'Io all'apprendimento",
+   "testo": "Carol Dweck spiega come superare il riflesso difensivo della mentalità fissa di fronte agli errori, trasformando la critica in un processo sistematico di crescita professionale e personale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Riconoscere il trigger difensivo dell'Io quando si riceve",
+     "d": ""
+    },
+    {
+     "t": "2. Separare l'identità personale dall'errore tecnico commess",
+     "d": ""
+    },
+    {
+     "t": "3. Isolare il fattore di miglioramento specifico emerso dall",
+     "d": ""
+    },
+    {
+     "t": "4. Pianificare un'azione correttiva immediata per integrare ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-28T07:01:33.815976+00:00"
+  },
+  {
+   "id": "sd34130c44eef87a7",
+   "tipo": "domanda",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 3",
+   "titolo": "Quale monopolio nascosto stai costruendo nel tuo settore?",
+   "testo": "Peter Thiel sottolinea che le aziende fallimentari condividono tutte la stessa debolezza: la totale incapacità di sfuggire alla concorrenza distruttiva. La domanda stimola a riflettere sulla propria posizione strategica: stai cercando di primeggiare in un mercato affollato offrendo margini sempre più bassi, oppure stai creando un vantaggio tecnologico o di nicchia così specifico da rendere la concorrenza irrilevante?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T07:01:33.815976+00:00"
+  },
+  {
+   "id": "sbc9855a3590ae316",
+   "tipo": "schema",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera agli azionisti 1995",
+   "titolo": "Il protocollo di analisi del vantaggio competitivo duraturo",
+   "testo": "Warren Buffett descrive il metodo per valutare la solidità di un'azienda attraverso la verifica rigorosa del suo fossato economico e del potere di prezzo.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Analizzare la capacità dell'azienda di aumentare i prezzi",
+     "d": ""
+    },
+    {
+     "t": "2. Verificare la presenza di barriere all'entrata insormonta",
+     "d": ""
+    },
+    {
+     "t": "3. Controllare la consistenza del ritorno sul capitale inves",
+     "d": ""
+    },
+    {
+     "t": "4. Valutare la prudenza nell'uso della leva finanziaria per ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-28T07:01:33.815976+00:00"
   }
  ],
  "shorts": [
