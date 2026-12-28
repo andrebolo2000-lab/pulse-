@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "83660739c428e6f4",
+   "t": "mercati",
+   "time": "2026-12-28T07:41:53+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-tedeschi-scende-a-1056-punti-in-apertura_ae762afb-35ec-4050-b79c-cc0b83df7e33.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-tedeschi-scende-a-1056-punti-in-apertura_ae762afb-35ec-4050-b79c-cc0b83df7e33.html"
+    }
+   ],
+   "big": "105,6 pb",
+   "kick": "Spread BTP-Bund",
+   "title": "Lo spread BTP-Bund arretra a 105,6 punti mentre i rendimenti calano in Europa",
+   "punti": [
+    "Spread tra BTP e Bund in flessione a 105,6 punti rispetto ai 106,2 punti precedenti.",
+    "Il rendimento del BTP decennale italiano cede 3,2 punti base scendendo al 4,29%.",
+    "Rendimento tedesco al 3,23% in calo di 2,4 pb e titolo francese al 4,67% (-3,1 pb)."
+   ],
+   "sunto": "In apertura dei mercati obbligazionari europei, il differenziale di rendimento tra il titolo di Stato italiano e il Bund tedesco ha avviato gli scambi in ribasso, toccando quota 105,6 punti base rispetto ai 106,2 punti registrati in chiusura dello scorso 23 dicembre. La dinamica evidenzia una compressione dello spread sovrano all'interno dell'Eurozona in avvio di seduta. La riduzione del divario si accompagna a una generalizzata discesa dei tassi nominali sui titoli governativi dell'area euro. Il rendimento annuo del BTP italiano ha registrato una flessione di 3,2 punti base portandosi al 4,29%, mentre il Bund di pari scadenza è sceso di 2,4 punti base arrestandosi al 3,23%. Segno negativo anche sul fronte del debito francese, il cui rendimento si è ridotto di 3,1 punti base per attestarsi al 4,67%.",
+   "cosa": "In apertura dei mercati obbligazionari europei, il differenziale di rendimento tra il titolo di Stato italiano e il Bund tedesco ha avviato gli scambi in ribasso, toccando quota 105,6 punti base rispetto ai 106,2 punti registrati in chiusura dello scorso 23 dicembre. La dinamica evidenzia una compressione dello spread sovrano all'interno dell'Eurozona in avvio di seduta. La riduzione del divario s",
+   "perche": "",
+   "concetto": {
+    "termine": "Spread BTP-Bund tedesco decennale sopra quota 100 ",
+    "spiegazione": ""
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Lo spread tra Btp e Bund tedeschi scende a 105,6 punti in apertura",
+   "ai": true
+  },
+  {
    "id": "35616f5129a7ed31",
    "t": "fisco",
    "time": "2026-12-28T06:01:00+00:00",
@@ -7953,42 +7989,6 @@
    "cap": "",
    "orig_title": "Foreign Investment Banks Cut Next Year’s Kospi Targets to 7,000-7,500",
    "ai": true
-  },
-  {
-   "id": "972da1a74a62c552",
-   "t": "fisco",
-   "time": "2026-12-25T02:21:56+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/25/news/pensioni_aumenti_dal_4_gennaio_ma_la_manovra_taglia_la_rivalutazione_per_15_miliardi-425824963/?rss",
-   "conferme": [
-    "Repubblica Economia"
-   ],
-   "links": [
-    {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/25/news/pensioni_aumenti_dal_4_gennaio_ma_la_manovra_taglia_la_rivalutazione_per_15_miliardi-425824963/?rss"
-    }
-   ],
-   "big": "15 mld €",
-   "kick": "Taglio rivalutazione",
-   "title": "Pensioni, aumenti dal 4 gennaio. Ma la manovra taglia la rivalutazione per 15 miliardi",
-   "punti": [
-    "Gli aumenti delle pensioni partono dal 4 gennaio.",
-    "Il governo riduce la rivalutazione per un valore di 15 miliardi.",
-    "Le pensioni minime crescono dell'1,88%, rimanendo sotto l'inflazione al 3,2%."
-   ],
-   "sunto": "Il governo introduce nuove misure per le pensioni con aumenti previsti a partire dal 4 gennaio. Tuttavia, la manovra finanziaria interviene tagliando la rivalutazione degli assegni per un valore complessivo di 15 miliardi di euro, penalizzando diverse fasce.\n\nIn particolare, le pensioni minime registrano un incremento dell'1,88%. Tale aumento risulta inferiore rispetto al tasso di inflazione registrato al 3,2%, determinando una perdita di potere d'acquisto per i titolari degli assegni.",
-   "cosa": "Il governo introduce nuove misure per le pensioni con aumenti previsti a partire dal 4 gennaio. Tuttavia, la manovra finanziaria interviene tagliando la rivalutazione degli assegni per un valore complessivo di 15 miliardi di euro, penalizzando diverse fasce.",
-   "perche": "",
-   "concetto": {
-    "termine": "Rivalutazione delle pensioniatremettersi alla base",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Pensioni, aumenti dal 4 gennaio. Ma la manovra taglia la rivalutazione per 15 miliardi",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8372,13 +8372,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51192.94,
-   "ch": 1.1
+   "v": 51301.94,
+   "ch": 0.21
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6257.19,
-   "ch": 0.25
+   "v": 6254.05,
+   "ch": 0.2
   },
   {
    "n": "S&P 500",
@@ -8392,23 +8392,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0694,
-   "ch": 0.18
+   "v": 1.0681,
+   "ch": 0.06
   },
   {
    "n": "Oro $/oz",
-   "v": 3617.3,
-   "ch": -0.81
+   "v": 3611.4,
+   "ch": -0.97
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.46,
-   "ch": -2.58
+   "v": 88.39,
+   "ch": -2.65
   },
   {
    "n": "Bitcoin $",
-   "v": 48300.4,
-   "ch": -2.02
+   "v": 47913.34,
+   "ch": -2.69
   },
   {
    "n": "T-Note 10a",
@@ -8416,18 +8416,18 @@
    "ch": 0.0
   }
  ],
- "updated": "2026-12-28T07:01:33.815976+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-28T08:01:19.605565+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-3.8-flash: 503, riprovo",
+  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)",
+  "gemini-3.8-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1163))",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1163))",
-  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1163))",
-  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1163))",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 494))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 520))",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -8440,6 +8440,46 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c548599526f997208",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "Mr. RIP",
+   "lingua": "it",
+   "url": "https://www.youtube.com/watch?v=piR64CPyPtY",
+   "vid": "piR64CPyPtY",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/piR64CPyPtY/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-28T06:00:20+00:00",
+   "titolo": "Sopravvivere al fallimento di Wall Street con Victor Haghani",
+   "orig": "Surviving one of Wall Street's biggest blowups | Victor Haghani",
+   "idea": "Le lezioni sul rischio e sul dimensionamento tratte dal crollo del fondo LTCM.",
+   "sunto": "Il video ospita Victor Haghani, ex gestore del fondo Long-Term Capital Management, il cui clamoroso collasso nel 1998 ha quasi travolto il sistema finanziario globale. Attraverso la sua esperienza diretta, l'intervista esplora i meccanismi perversi dei grandi investimenti a leva e la rapidità con cui il rischio può materializzarsi sul mercato. Haghani spiega come quell'evento drammatico abbia radicalmente trasformato il suo approccio verso una gestione patrimoniale più semplice, razionale e basata su un corretto dimensionamento delle posizioni, offrendo spunti preziosi per la protezione del capitale.",
+   "fonte_sunto": "descrizione",
+   "livello": "avanzato",
+   "video_try": 1
+  },
+  {
+   "id": "c5de4be941ce9e48f",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "The Bull (Riccardo Spada)",
+   "lingua": "it",
+   "url": "https://www.youtube.com/watch?v=g91CyNSxeZs",
+   "vid": "g91CyNSxeZs",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/g91CyNSxeZs/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-28T05:30:32+00:00",
+   "titolo": "Tre portafogli di investimento da mantenere per sempre",
+   "orig": "3 portafogli da tenere per sempre",
+   "idea": "Confronto tra tre asset allocation testate su cinquemila futuri possibili per un orizzonte trentennale.",
+   "sunto": "L'episodio analizza la costruzione di un portafoglio patrimoniale concepito per durare trent'anni senza richiedere continue modifiche. Vengono messi a confronto tre differenti modelli di allocazione: il Global 75/25, il Golden Butterfly e The Bull 2.0. Attraverso una simulazione basata su cinquemila futuri possibili, con un capitale iniziale e versamenti periodici, l'analisi valuta i rendimenti attesi, la volatilità, i drawdown storici e i costi di gestione. L'obiettivo è fornire gli strumenti per comprendere la propria tolleranza al rischio e scegliere l'approccio più adatto a mantenere la disciplina nei mercati avversi.",
+   "fonte_sunto": "descrizione",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "cbf6b6eae77a9f7e4",
    "cat": "finanza",
@@ -9731,114 +9771,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s74f12b14b5ff9c7f",
-   "tipo": "schema",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 4",
-   "titolo": "Il framework di transizione all'interdipendenza",
-   "testo": "Covey dimostra che la vera efficacia non risiede nell'indipendenza radicale, ma nella capacità di scegliere l'interdipendenza consapevole. Ecco le fasi evolutive che ogni leader e professionista deve attraversare.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Dipendenza",
-     "d": ""
-    },
-    {
-     "t": "2. Indipendenza",
-     "d": ""
-    },
-    {
-     "t": "3. Interdipendenza",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-21T21:38:34.977335+00:00"
-  },
-  {
-   "id": "s76e9a357b0410b0e",
-   "tipo": "modello",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte prima: Aspirazione",
-   "titolo": "Il modello del lavoro invisibile nella fase di costruzione",
-   "testo": "Ryan Holiday spiega che l'ego cerca sempre il riconoscimento immediato, il palcoscenico e l'applauso prima ancora di aver consolidato le competenze necessarie per sostenere il successo. Il modello del lavoro invisibile ribalta questa prospettiva, imponendo un periodo di dedizione silenziosa, apprendimento tecnico e accumulo di sostanza senza alcuna esposizione pubblica.\n\nNella gestione di un family office o nella costruzione di una nuova linea di business, questo modello richiede di resistere alla tentazione di comunicare successi prematuri. Concentrarsi sulla qualità silenziosa dell'esecuzione protegge il progetto dalle interferenze esterne e permette di sviluppare radici profonde prima che la struttura debba affrontare la volatilità del mercato o il giudizio esterno.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T21:38:34.977335+00:00"
-  },
-  {
-   "id": "sdcdaed4bbce5e6b2",
-   "tipo": "idea",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 2",
-   "titolo": "La simultaneità di differenziazione e basso costo",
-   "testo": "Kim e Mauborgne smontano il dogma economico secondo cui un'azienda debba scegliere obbligatoriamente tra offrire un valore superiore a costi più elevati oppure un valore inferiore a costi ridotti. La vera innovazione di valore avviene quando si rompe questo compromesso, riducendo o eliminando i fattori su cui la concorrenza si spende e contemporaneamente alzando e creando elementi che il settore non ha mai offerto.\n\nNel settore dei servizi professionali e della consulenza patrimoniale, questo significa smettere di competere sui soliti parametri di fee o su servizi standardizzati. Si ridefinisce l'offerta eliminando la burocrazia inutile e introducendo un livello radicale di trasparenza, tecnologia e personalizzazione strategica che rende la concorrenza attuale completamente irrilevante.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T21:38:34.977335+00:00"
-  },
-  {
-   "id": "sd11790ce65c6c2c3",
-   "tipo": "domanda",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 1",
-   "titolo": "Stai preparando la famiglia al patrimonio o il patrimonio alla famiglia?",
-   "testo": "Questa domanda ribalta il paradigma tradizionale della pianificazione successoria. Se ti limiti a proteggere fiscalmente i beni senza preparare gli eredi a gestirli con maturità, stai consegnando un'arma carica a chi non sa usarla. Il vero capitale non è il denaro, ma la capacità della famiglia di custodirlo.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-21T21:38:34.977335+00:00"
-  },
-  {
-   "id": "s8d7d1cbdbf4ded73",
-   "tipo": "citazione",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo VI",
-   "titolo": "La forza degli esempi gloriosi nella storia",
-   "testo": "Machiavelli esorta a imitare sempre i grandi uomini del passato affinché, se non si raggiunge la loro virtù, se ne conservi almeno un'eco e un profumo. Nel governo dei patrimoni e delle grandi aziende familiari, studiare le mosse dei grandi strateghi del passato offre un punto di riferimento saldo contro l'incertezza del mercato.",
-   "citazione": "Gli uomini quasi sempre camminano per le vie battute da altri, e con le azioni loro si affaticano nelle imitazioni.",
-   "passi": [],
-   "time": "2026-12-22T00:01:44.358688+00:00"
-  },
-  {
-   "id": "s168a5086e5c48e3a",
-   "tipo": "schema",
-   "libro": "Nudge",
-   "autore": "Richard Thaler e Cass Sunstein",
-   "tema": "psicologia",
-   "rif": "Capitolo 5",
-   "titolo": "Il framework di progettazione dei default",
-   "testo": "Thaler e Sunstein spiegano che l'architettura delle scelte si fonda sulla gestione dei default, poiché le persone tendono naturalmente all'inerzia. Ecco i passi per ridisegnare i default in un portafoglio.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Mappatura dell'inerzia del cliente nelle scelte correnti di ",
-     "d": ""
-    },
-    {
-     "t": "Identificazione dell'opzione di default che massimizza il be",
-     "d": ""
-    },
-    {
-     "t": "Rimozione di ogni attrito burocratico per confermare la scel",
-     "d": ""
-    },
-    {
-     "t": "Monitoraggio periodico dei tassi di adesione e della soddisf",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-22T00:01:44.358688+00:00"
-  },
   {
    "id": "s0b844f5b724e8d58",
    "tipo": "bias",
@@ -25621,9 +25553,122 @@
     }
    ],
    "time": "2026-12-28T07:01:33.815976+00:00"
+  },
+  {
+   "id": "s77936bd2dbc7c963",
+   "tipo": "bias",
+   "libro": "Superforecasting",
+   "autore": "Philip Tetlock",
+   "tema": "decisioni",
+   "rif": "Capitolo 3",
+   "titolo": "La trappola della falsa coerenza nelle previsioni",
+   "testo": "Tetlock evidenzia come le persone intelligenti tendano a innamorarsi delle proprie prime tesi strategiche, interpretando ogni nuovo dato successivo come una conferma anziché come un segnale di smentita. Questo errore cognitivo nasce dal bisogno psicologico di apparire coerenti e stabili nel tempo agli occhi degli altri e di se stessi, sacrificando l'accuratezza previsionale sull'altare della coerenza narrativa.\n\nNel contesto degli investimenti e della gestione di un portafoglio di family office, questo bias porta a ignorare i deterioramenti fondamentali di un asset pur di non ammettere di aver sbagliato l'analisi iniziale. Per difendersi occorre annotare per iscritto le ipotesi originarie e definire ex ante le soglie quantitative e qualitative precise che renderebbero necessaria una revisione radicale della posizione.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T08:01:19.605565+00:00"
+  },
+  {
+   "id": "s831884498cb7769e",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 25",
+   "titolo": "La prudenza come arte di adattarsi ai tempi",
+   "testo": "Machiavelli riflette sul fatto che gli uomini prosperano quando il loro modo di agire coincide con la natura dei tempi, e falliscono rovinosamente quando vi entrano in conflitto. Poiché i tempi mutano rapidamente e la natura umana è rigida, colui che sa variare il proprio comportamento a seconda delle circostanze domina la sorte.\n\nOggi nei mercati finanziari e nella governance patrimoniale questo ammonimento significa che una strategia di investimento eccellente in una fase di tassi bassi e globalizzazione può diventare letale in un contesto di inflazione e frammentazione geopolitica. La vera saggezza non è trovare la formula perfetta per sempre, ma avere la flessibilità mentale per abbandonarla quando il ciclo economico cambia.",
+   "citazione": "Gli uomini felici che si conformano con i tempi, e quelli che disconvengono con i tempi sono infelici.",
+   "passi": [],
+   "time": "2026-12-28T08:01:19.605565+00:00"
+  },
+  {
+   "id": "s97cc5224887b7ac1",
+   "tipo": "modello",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Sezione: Ricchezza",
+   "titolo": "Il modello del giudizio superiore all'esecuzione",
+   "testo": "Naval sostiene che in un'economia moderna altamente tecnologica e scalabile, il lavoro manuale e l'esecuzione pura valgono sempre meno, mentre il giudizio strategico vale infinitamente di più. Scegliere la direzione giusta, allocare il capitale in modo impeccabile e capire quali problemi vale la pena risolvere determina la quasi totalità del successo economico di lungo termine.\n\nPer un investitore o un imprenditore, questo significa che dedicare ore alla micro-gestione operativa quotidiana è un errore di allocazione del proprio tempo. Il rendimento maggiore deriva dal costruire chiarezza mentale, studiare modelli decisionali solidi e sviluppare la capacità di dire no a tutto ciò che non sposta in modo significativo gli indicatori fondamentali del patrimonio.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T08:01:19.605565+00:00"
+  },
+  {
+   "id": "s242801da34dbbdd2",
+   "tipo": "schema",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 9",
+   "titolo": "Il protocollo del filtro a novanta gradi",
+   "testo": "McKeown propone un metodo per eliminare la frammentazione delle energie e selezionare solo le opportunità realmente trasformative, eliminando il rumore di fondo degli impegni marginali.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Definire l'obiettivo unico principale del progetto o dell",
+     "d": ""
+    },
+    {
+     "t": "2. Assegnare a ogni nuova proposta in arrivo un punteggio da",
+     "d": ""
+    },
+    {
+     "t": "3. Scartare immediatamente qualsiasi opportunità che riceva ",
+     "d": ""
+    },
+    {
+     "t": "4. Applicare la regola che un voto inferiore a nove equivale",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-28T08:01:19.605565+00:00"
+  },
+  {
+   "id": "s06bd0db6c0573d9c",
+   "tipo": "domanda",
+   "libro": "Superforecasting",
+   "autore": "Philip Tetlock",
+   "tema": "decisioni",
+   "rif": "Capitolo 5",
+   "titolo": "Quali prove farebbero crollare la tua tesi principale?",
+   "testo": "I super-previsori analizzati da Tetlock non si chiedono solo perché hanno ragione, ma cercano attivamente le prove che dimostrerebbero il loro errore. Se non riesci a definire quale evento specifico distruggerebbe la tua convinzione di investimento, non hai una strategia solida ma un dogma cieco.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T08:01:19.605565+00:00"
+  },
+  {
+   "id": "s15799d7afb9291dd",
+   "tipo": "idea",
+   "libro": "The Almanack of Naval Ravikant",
+   "autore": "Eric Jorgenson",
+   "tema": "crescita",
+   "rif": "Sezione: Leva",
+   "titolo": "La leva basata sui prodotti senza permesso",
+   "testo": "Naval spiega che per generare vera ricchezza economica occorre sganciare i propri guadagni dal tempo lavorato. Le forme tradizionali di leva (capitale e persone) richiedono l'approvazione di terzi, come investitori o dipendenti. La vera svolta moderna risiede nell'usare il codice e i contenuti editoriali o mediali, che possono essere replicati all'infinito senza costi marginali e lavorano per te mentre dormi.\n\nPer un professionista o un imprenditore, questo significa che la crescita patrimoniale esponenziale non arriva lavorando il doppio delle ore, ma creando asset scalabili e digitali che risolvono problemi complessi per un pubblico globale, azzerando la correlazione lineare tra sforzo fisico e ritorno economico.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-28T08:01:19.605565+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yn_mur3wMVs8",
+   "vid": "n_mur3wMVs8",
+   "creator": "Paolo Coletti",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "TI piacerebbe essere in Naspi?",
+   "time": "2026-12-28T06:15:38+00:00"
+  },
+  {
+   "id": "yqUmLStZ7Nbg",
+   "vid": "qUmLStZ7Nbg",
+   "creator": "The Bull (Riccardo Spada)",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "3 portafogli da tenere per sempre",
+   "time": "2026-12-28T05:33:53+00:00"
+  },
   {
    "id": "y4zfomnSDN_s",
    "vid": "4zfomnSDN_s",
@@ -26955,24 +27000,6 @@
    "lingua": "en",
    "title": "Did Everyday Investors Become Bitcoin Exit Liquidity?",
    "time": "2026-12-16T02:18:42+00:00"
-  },
-  {
-   "id": "yQWW2EHEu1-M",
-   "vid": "QWW2EHEu1-M",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "Get clear on what good looks like in practice.",
-   "time": "2026-12-16T00:24:21+00:00"
-  },
-  {
-   "id": "yjJUaPyorIbQ",
-   "vid": "jJUaPyorIbQ",
-   "creator": "TED",
-   "cat": "crescita",
-   "lingua": "en",
-   "title": "Direct air capture seems great, but it’s trickier than it sounds #TEDTalks",
-   "time": "2026-12-16T00:00:08+00:00"
   }
  ]
 }
