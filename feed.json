@@ -189,6 +189,42 @@
    "ai": true
   },
   {
+   "id": "4f1ad2b0eeafddaf",
+   "t": "macro",
+   "time": "2026-12-29T00:00:00+00:00",
+   "tier": "testata",
+   "src": "Repubblica Economia",
+   "url": "https://www.repubblica.it/economia/2026/12/29/news/el_erian_ia_rischi_inflazione_si_puo_ridurre_se_trump_lavora_fed-425831842/?rss",
+   "conferme": [
+    "Repubblica Economia"
+   ],
+   "links": [
+    {
+     "s": "Repubblica Economia",
+     "u": "https://www.repubblica.it/economia/2026/12/29/news/el_erian_ia_rischi_inflazione_si_puo_ridurre_se_trump_lavora_fed-425831842/?rss"
+    }
+   ],
+   "big": "IA",
+   "kick": "Rischi e inflazione",
+   "title": "El-Erian: Dall'IA tanti rischi. L'inflazione si può ridurre se Trump lavora con la Fed",
+   "punti": [
+    "Gli strumenti di gestione delle crisi attuali sono inadeguati per i fenomeni odierni.",
+    "Secondo El-Erian servono interventi strutturali che partano dai singoli Stati.",
+    "L'inflazione può ridursi solo se c'è cooperazione tra la politica e la banca centrale."
+   ],
+   "sunto": "Il noto economista Mohamed El-Erian ha evidenziato come gli strumenti di gestione delle crisi a disposizione siano attualmente poco adatti a contrastare i fenomeni economici complessi del periodo. A suo giudizio, per affrontare le sfide attuali, compresi i numerosi rischi legati all'intelligenza artificiale, è indispensabile uno sforzo congiunto che parta dal livello nazionale.\n\nInoltre, l'esperto ha sottolineato che la dinamica dell'inflazione potrà essere contenuta efficacemente a patto che vi sia una linea di lavoro coordinata tra la presidenza statunitense e la Federal Reserve.",
+   "cosa": "Il noto economista Mohamed El-Erian ha evidenziato come gli strumenti di gestione delle crisi a disposizione siano attualmente poco adatti a contrastare i fenomeni economici complessi del periodo. A suo giudizio, per affrontare le sfide attuali, compresi i numerosi rischi legati all'intelligenza artificiale, è indispensabile uno sforzo congiunto che parta dal livello nazionale.",
+   "perche": "",
+   "concetto": {
+    "termine": "Coordinamento fiscale-monetario e inflazione globa",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "El-Erian: “Dall’IA tanti rischi. L’inflazione si può ridurre se Trump lavora con la Fed”",
+   "ai": true
+  },
+  {
    "id": "79687fa7052c80cb",
    "t": "fisco",
    "time": "2026-12-29T00:00:00+00:00",
@@ -7956,42 +7992,6 @@
    "cap": "",
    "orig_title": "Families ‘need urgent conversations’ ahead of April 2027 inheritance tax rule change",
    "ai": true
-  },
-  {
-   "id": "2cca56e5e150ab40",
-   "t": "mondo",
-   "time": "2026-12-26T07:37:00+00:00",
-   "tier": "testata",
-   "src": "Il Sole 24 Ore",
-   "url": "https://www.ilsole24ore.com/art/cinema-e-audiovisivo-riparto-fondi-pesa-quota-sud-AJMVuivC",
-   "conferme": [
-    "Il Sole 24 Ore"
-   ],
-   "links": [
-    {
-     "s": "Il Sole 24 Ore",
-     "u": "https://www.ilsole24ore.com/art/cinema-e-audiovisivo-riparto-fondi-pesa-quota-sud-AJMVuivC"
-    }
-   ],
-   "big": "50 mln €",
-   "kick": "Fondo investimenti",
-   "title": "Cinema e audiovisivo, sul riparto dei fondi 2026 pesa la quota Sud",
-   "punti": [
-    "Disponibili 50 milioni da assegnare per il fondo investimenti 2026.",
-    "Dieci milioni destinati ai film italiani, venti alle produzioni internazionali.",
-    "Il 40% delle risorse complessive deve obbligatoriamente confluire al Mezzogiorno."
-   ],
-   "sunto": "Dei 50 milioni ancora da assegnare relativi al riparto del Fondo per lo sviluppo degli investimenti nel cinema e nell'audiovisivo per il 2026, dieci milioni andranno alle produzioni cinematografiche italiane. Altre quote da venti milioni ciascuna saranno destinate rispettivamente alle produzioni internazionali e all'audiovisivo, comprese le serie TV.\n\nLa proposta, che il Ministero della Cultura si appresta a presentare al Consiglio Superiore del Cinema e dell'Audiovisivo, rispecchia anche la necessità di destinare al Mezzogiorno una quota del 40% delle risorse, recuperate tramite i Fondi per la coesione. Per le produzioni estere, il beneficio del credito d'imposta viene incanalato tramite le società italiane incaricate della produzione esecutiva.",
-   "cosa": "Dei 50 milioni ancora da assegnare relativi al riparto del Fondo per lo sviluppo degli investimenti nel cinema e nell'audiovisivo per il 2026, dieci milioni andranno alle produzioni cinematografiche italiane. Altre quote da venti milioni ciascuna saranno destinate rispettivamente alle produzioni internazionali e all'audiovisivo, comprese le serie TV.",
-   "perche": "",
-   "concetto": {
-    "termine": "Credito d'impostaagevolazione fiscale che consente",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Cinema e audiovisivo, sul riparto dei fondi pesa la quota Sud",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8376,7 +8376,7 @@
   {
    "n": "FTSE MIB",
    "v": 51396.54,
-   "ch": 1.5
+   "ch": 0.4
   },
   {
    "n": "Euro Stoxx 50",
@@ -8395,23 +8395,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0679,
-   "ch": -0.18
+   "v": 1.0669,
+   "ch": -0.27
   },
   {
    "n": "Oro $/oz",
-   "v": 3617.1,
-   "ch": 0.39
+   "v": 3624.2,
+   "ch": 0.59
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.63,
-   "ch": -1.69
+   "v": 88.97,
+   "ch": -1.31
   },
   {
    "n": "Bitcoin $",
-   "v": 48822.72,
-   "ch": -0.84
+   "v": 48844.7,
+   "ch": -0.8
   },
   {
    "n": "T-Note 10a",
@@ -8419,19 +8419,19 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-29T02:01:29.480625+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-29T03:01:17.864425+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1191))",
   "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest"
+  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 10 column 6 (char 972))",
+  "gemini-3.5-flash-lite: JSON non valido (Expecting ',' delimiter: line 38 column 18 (char 43054))",
+  "gemini-flash-lite-latest: JSON non valido (Expecting ',' delimiter: line 38 column 18 (char 75233))",
+  "gemini-flash-lite-latest: JSON non valido (Expecting ',' delimiter: line 38 column 10 (char 68867))"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9716,97 +9716,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s708e63e6a93bc266",
-   "tipo": "idea",
-   "libro": "High Output Management",
-   "autore": "Andrew Grove",
-   "tema": "leadership",
-   "rif": "Capitolo 11",
-   "titolo": "Il valore moltiplicatore delle riunioni di verifica",
-   "testo": "Andrew Grove sostiene che le riunioni aziendali non sono un'interruzione del lavoro, ma il mezzo principale attraverso cui il manager esercita la sua produzione. Un incontro ben condotto, strutturato attorno a decisioni da prendere e deliverable chiari, amplifica la capacità di esecuzione dell'intero team per i giorni successivi.\n\nNella gestione di un family office o di un comitato investimenti, trasformare i meeting da momenti di pura condivisione informativa a tribune di confronto serrato e decisione rapida riduce i tempi morti. Il manager deve agire come un direttore d'orchestra che sincronizza i ritmi operativi, eliminando le ambiguità sulle responsabilità individuali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-22T10:01:31.328427+00:00"
-  },
-  {
-   "id": "s005bf4066ba77c9a",
-   "tipo": "domanda",
-   "libro": "Antifragile",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 1",
-   "titolo": "Quale parte della tua struttura trae vantaggio dal disordine?",
-   "testo": "La maggior parte dei professionisti progetta la propria attività e il proprio portafoglio cercando la massima stabilità e l'assenza di imprevisti. Taleb ribalta la prospettiva: se arrivasse uno shock di mercato o una crisi geopolitica inattesa, la tua organizzazione collasserebbe o si rafforzerebbe catturando valore dai concorrenti in difficoltà?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-22T10:01:31.328427+00:00"
-  },
-  {
-   "id": "s37ab8052796e1346",
-   "tipo": "modello",
-   "libro": "Family Wealth",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 2",
-   "titolo": "La diversificazione del capitale oltre la finanza",
-   "testo": "James E. Hughes Jr. dimostra che la sopravvivenza multigenerazionale di una famiglia non dipende unicamente dalla protezione degli asset finanziari, ma dalla capacità di coltivare e mettere a valore le quattro forme di capitale: umano, intellettuale, sociale e finanziario. Quando una famiglia concentra tutte le proprie energie esclusivamente sulla tutela del patrimonio economico, innesca una dinamica di declino inesorabile, poiché i beni materiali privi di una visione condivisa e di competenze adeguate si disperdono rapidamente tra i rami della discendenza.\n\nNella gestione di un family office o nella pianificazione patrimoniale complessa, questo modello impone di riequilibrare gli investimenti. Prima ancora di strutturare trust o holding complesse, occorre allocare risorse per sviluppare le competenze individuali degli eredi, la loro capacità di governare la complessità e la rete di relazioni istituzionali e valoriali che dà senso alla ricchezza, trasformando il patrimonio da entità statica a generatore di opportunità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-22T11:01:28.666652+00:00"
-  },
-  {
-   "id": "se57949070b7ec333",
-   "tipo": "citazione",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Consigli a un giovane mercante",
-   "titolo": "Il valore insostituibile del tempo",
-   "testo": "Benjamin Franklin ci ricorda che il tempo costituisce la materia stessa di cui è fatta la vita e il capitale più prezioso a nostra disposizione. Nel contesto professionale odierno, dominato da distrazioni continue e riunioni prive di efficacia, questa massima invita a un audit rigoroso delle proprie giornate. Trattare il tempo con lo stesso rigore riservato al capitale finanziario significa eliminare le attività a basso valore aggiunto e investire ogni ora con un ritorno d'interesse misurabile, sia nella crescita personale che nella strategia d'impresa.",
-   "citazione": "Ricordati che il tempo è denaro.",
-   "passi": [],
-   "time": "2026-12-22T11:01:28.666652+00:00"
-  },
-  {
-   "id": "sf934d1063fb273b3",
-   "tipo": "idea",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 3",
-   "titolo": "La separazione dei compiti nelle relazioni professionali",
-   "testo": "Ichiro Kishimi e Fumitake Koga applicano la psicologia adleriana per definire un principio liberatorio: ogni conflitto relazionale nasce dall'interferenza nei compiti altrui. L'autore spiega che dobbiamo chiederci sempre a chi appartenga in ultima istanza la conseguenza di una determinata azione. Pretendere di cambiare le decisioni, le aspettative o le reazioni dei soci, dei clienti o dei familiari significa assumersi un fardello emotivo insostenibile e violare i confini dell'autonomia altrui.\n\nNell'ambito della consulenza patrimoniale e della gestione d'azienda, questo concetto permette di mantenere una lucidità straordinaria. Il professionista deve offrire la migliore analisi e indicare la rotta strategica con rigore, ma deve accettare che la decisione finale e le relative conseguenze appartengono esclusivamente al cliente. Liberarsi dalla pretesa di compiacere tutti o di controllare l'incontrollabile azzera lo stress cronico e migliora la qualità del giudizio professionale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-22T11:01:28.666652+00:00"
-  },
-  {
-   "id": "s8a0aba967bd70625",
-   "tipo": "schema",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Parte Terza",
-   "titolo": "Il protocollo per influenzare senza imporre",
-   "testo": "Dale Carnegie delinea un metodo sequenziale per guidare gli altri verso una decisione condivisa, partendo dall'ascolto e azzerando ogni forma di scontro frontale diretto.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Inizio amichevole",
-     "d": ""
-    },
-    {
-     "t": "Prospettiva altrui",
-     "d": ""
-    },
-    {
-     "t": "Domande aperte",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-22T11:01:28.666652+00:00"
-  },
   {
    "id": "s65fac1bfeafe45fc",
    "tipo": "modello",
@@ -25555,6 +25464,101 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-29T02:01:29.480625+00:00"
+  },
+  {
+   "id": "s33fa8c5f59233cb3",
+   "tipo": "schema",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Capitolo sulla Meritocrazia Radicale",
+   "titolo": "Il protocollo di triage delle idee non convenzionali",
+   "testo": "Ray Dalio spiega che per costruire un sistema meritocratico bisogna saper separare il dissenso radicale dal caos emotivo. Questo processo permette di valutare le intuizioni dei collaboratori più giovani senza compromettere la struttura decisionale del family office.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Ascolto incondizionato e neutrale dell'idea contraria senza ",
+     "d": ""
+    },
+    {
+     "t": "Analisi dei dati sottostanti portati a supporto, verificando",
+     "d": ""
+    },
+    {
+     "t": "Valutazione della credibilità storica del proponente attrave",
+     "d": ""
+    },
+    {
+     "t": "Integrazione o scarto algoritmico basato esclusivamente sul ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-29T03:01:17.864425+00:00"
+  },
+  {
+   "id": "sc94930d4e73b21c5",
+   "tipo": "idea",
+   "libro": "Range",
+   "autore": "David Epstein",
+   "tema": "crescita",
+   "rif": "Capitolo sull'esperienza analogica",
+   "titolo": "Il vantaggio competitivo del pensiero analogico nei mercati",
+   "testo": "David Epstein dimostra che i risolutori di problemi più efficaci non sono gli specialisti confinati nel loro settore, ma coloro che attingono a domini cognitivi distanti. Di fronte a scenari complessi e inediti, un esperto monodisciplinare tende a forzare il problema dentro categorie note, fallendo miseramente. Chi possiede un bagaglio di esperienze eterogenee sa invece riconoscere strutture profonde simili in contesti apparentemente incomparabili, trovando soluzioni che sfuggono agli analisti tradizionali.\n\nNel lavoro con i grandi patrimoni familiari, questa competenza si traduce nella capacità di gestire crisi di passaggio generazionale o investimenti in settori emergenti non con le vecchie tabelline finanziarie, ma applicando modelli biologici, storici o cibernetici. Quando un mercato azionario attraversa una fase di turbolenza anomala, il generalista non cerca il manuale di borsa, ma osserva come gli ecosistemi naturali gestiscono lo stress e la scarsità, trovando chiavi di lettura innovative per proteggere il capitale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T03:01:17.864425+00:00"
+  },
+  {
+   "id": "s2fcef615fb995a14",
+   "tipo": "modello",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera agli azionisti del 1989",
+   "titolo": "Il modello mentale dell'allocazione del capitale di riserva",
+   "testo": "Warren Buffett descrive la liquidità non come un costo opportunità infruttifero, ma come un'opzione strategica fondamentale che garantisce la sopravvivenza e la capacità di predazione durante i crolli sistemici. Per un investitore accorto, avere denaro pronto quando tutti gli altri sono costretti a vendere per disperazione è il vero motore della generazione di ricchezza a lungo termine.\n\nApplicare questo modello significa rifiutare l'idea che il portafoglio debba essere sempre investito al cento percento per inseguire un rendimento marginale. Mantenere una quota di liquidità asciutta permette di crollare meno nei mercati orso e di acquisire asset di altissima qualità a prezzi di saldo quando si manifesta il panico collettivo, trasformando la pazienza in vantaggio competitivo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T03:01:17.864425+00:00"
+  },
+  {
+   "id": "s3735f026c94f5f8b",
+   "tipo": "bias",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo sulla valutazione d'impresa",
+   "titolo": "Il bias della proiezione lineare degli utili storici",
+   "testo": "Benjamin Graham mette in guardia contro la tendenza psicologica automatica degli investitori a proiettare nel futuro indefinitamente il tasso di crescita degli utili registrato da un'azienda negli ultimi anni favorevoli. Questo errore cognitivo porta a pagare valutazioni folli per società cicliche proprio nel momento in cui hanno raggiunto il picco del loro ciclo economico, scambiando una fase con una nuova normalità strutturale.\n\nNel settore del wealth management, questo bias si osserva chiaramente quando i clienti inseguono fondi o classi di attivo che hanno sovraperformance negli ultimi trentasei mesi, dimenticando che la regressione verso la media è una legge inesorabile. Per difendersi, occorre sempre calcolare il rendimento in un arco temporale che includa almeno una grave recessione, valutando l'azienda non per quello che ha fatto ieri in un contesto favorevole, ma per la sua resilienza strutturale nei momenti difficili.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T03:01:17.864425+00:00"
+  },
+  {
+   "id": "s77e75e57b2d9b907",
+   "tipo": "idea",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 8: L'investitore e le fluttuazi",
+   "titolo": "La distinzione operativa tra prezzi e valore intrinseco",
+   "testo": "Benjamin Graham stabilisce che il prezzo di un titolo quotato è il risultato delle fluttuazioni emotive e transitorie della folla borsistica, mentre il valore intrinseco è una grandezza solida basata sugli asset materiali, sulla capacità di generare flussi di cassa e sulla solidità patrimoniale a lungo termine. Confondere queste due entità significa consegnare il proprio destino finanziario agli umori instabili di Mister Mercato.\n\nPer un family office, questa separazione è il pilastro di ogni strategia di protezione del patrimonio. Quando i mercati flettono bruscamente, l'operatore non guarda i prezzi in rosso sul terminale con ansia, ma ricalcola il valore intrinseco delle aziende sottostanti: se questo non è cambiato, il calo del prezzo rappresenta semplicemente un'opportunità di acquisto offerta da un venditore temporaneamente isterico, trasformando la volatilità da rischio a risorsa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T03:01:17.864425+00:00"
+  },
+  {
+   "id": "s3d8d05652a9cb4a1",
+   "tipo": "modello",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Sezione sul processo decisionale",
+   "titolo": "Il modello di calcolo dell'Expected Value decisionale",
+   "testo": "Ray Dalio propone di eliminare l'emotività dalle scelte complesse trasformando ogni bivio strategico in una scommessa probabilistica basata sul valore atteso, calcolato moltiplicando la probabilità di successo per l'entità del guadagno e sottraendo il rischio ponderato di perdita.\n\nQuesto modello si applica nella gestione di investimenti rischiosi o nella risoluzione di contenziosi societari importanti. Invece di dire 'questo affare è rischioso' o 'andrà sicuramente bene', il leader analitico elenca gli scenari possibili, assegna stime di probabilità basate sui dati storici e agisce solo se il valore atteso supera nettamente la soglia di tolleranza al rischio stabilita a monte.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T03:01:17.864425+00:00"
   }
  ],
  "shorts": [
