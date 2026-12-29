@@ -8382,61 +8382,61 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51426.46,
-   "ch": 0.06
+   "v": 51510.49,
+   "ch": 0.22
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6292.17,
-   "ch": 0.02
+   "v": 6295.37,
+   "ch": 0.08
   },
   {
    "n": "S&P 500",
-   "v": 7418.97,
-   "ch": -0.16
+   "v": 7412.73,
+   "ch": -0.08
   },
   {
    "n": "Nasdaq",
-   "v": 25090.63,
-   "ch": -0.38
+   "v": 25059.86,
+   "ch": -0.12
   },
   {
    "n": "EUR/USD",
-   "v": 1.0677,
-   "ch": -0.2
+   "v": 1.0673,
+   "ch": -0.24
   },
   {
    "n": "Oro $/oz",
-   "v": 3603.9,
-   "ch": 0.02
+   "v": 3592.9,
+   "ch": -0.28
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.92,
-   "ch": -2.47
+   "v": 88.35,
+   "ch": -2.0
   },
   {
    "n": "Bitcoin $",
-   "v": 48219.96,
-   "ch": -1.52
+   "v": 48276.4,
+   "ch": -1.41
   },
   {
    "n": "T-Note 10a",
-   "v": 5.06,
-   "ch": 0.48
+   "v": 5.07,
+   "ch": 0.64
   }
  ],
- "updated": "2026-12-29T14:01:23.459823+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-29T15:01:22.834541+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -9684,88 +9684,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sadcaff169909eede",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 15",
-   "titolo": "La distorsione della storia drammatica e il bias della drammatizzazione",
-   "testo": "Rolf Dobelli spiega che la nostra mente è biologicamente programmata per prestare attenzione a storie drammatiche, spettacolari e negative piuttosto che a dati statistici noiosi ma rilevanti. Questo bias ci porta a sovrastimare catastrofi improbabili, guerre improvvise o crolli finanziari clamorosi, ignorando la lenta e costante accumulazione di valore nel lungo termine.\n\nNel contesto della gestione patrimoniale, questo errore spinge gli investitori a liquidare posizioni solide durante picchi di tensione mediatica, inseguendo la protezione da rischi remoti a discapito della crescita. Per difendersi, occorre sostituire la narrazione giornalistica con l'analisi sistematica dei dati storici e delle probabilità reali di perdita.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T02:01:17.119864+00:00"
-  },
-  {
-   "id": "sfaa11f67f2d8c177",
-   "tipo": "modello",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 42",
-   "titolo": "Il modello del circolo di competenza nelle decisioni strategiche",
-   "testo": "Dobelli evidenzia come il confine tra ciò che sappiamo con certezza e ciò che ignoriamo sia molto più stretto di quanto crediamo. Chi detiene grandi patrimoni tende spesso a estendere la propria autorevolezza da un settore di successo a campi complessi e sconosciuti, subendo perdite rilevanti per eccesso di sicurezza.\n\nIl modello richiede di definire rigidamente i confini della propria competenza professionale e di accettare l'idea di dire no a investimenti o operazioni fuori perimetro. Applicarlo significa delegare le decisioni complesse ai veri specialisti del settore, mantenendo il ruolo di supervisione strategica senza il bisogno di dimostrare onniscienza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T02:01:17.119864+00:00"
-  },
-  {
-   "id": "s262f8a24aa350088",
-   "tipo": "idea",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 3",
-   "titolo": "La superiorità del valore psicologico sul valore logico ed economico",
-   "testo": "Rory Sutherland sostiene che la maggior parte dei problemi aziendali non richiede soluzioni logiche o ingegneristiche, ma psicologiche. Spesso un servizio o un prodotto non ha bisogno di essere migliorato nella sua funzione materiale, ma nella percezione che il cliente ha di esso attraverso segnali simbolici ed estetici.\n\nNel settore del wealth management, questo principio dimostra che i clienti non cercano solo la massima performance matematica, ma la riduzione dell'ansia e la sensazione di sicurezza. Un family office che comprende questo aspetto non si limita a rendicontare i rendimenti, ma cura meticolosamente ogni dettaglio relazionale ed estetico che alimenta la fiducia del cliente e della sua famiglia.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T02:01:17.119864+00:00"
-  },
-  {
-   "id": "s436226b0f5116065",
-   "tipo": "schema",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 7",
-   "titolo": "I quattro quadranti per decodificare il valore invisibile",
-   "testo": "Sutherland propone un framework per analizzare le decisioni di business incrociando la logica economica con la psicologia umana, evidenziando che le soluzioni più brillanti si trovano spesso dove la logica razionale fallisce.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Logico e visibile (efficienza classica del mercato finanziar",
-     "d": ""
-    },
-    {
-     "t": "Logico e invisibile (processi interni ottimizzati che non ge",
-     "d": ""
-    },
-    {
-     "t": "Alchemico e visibile (segnali psicologici apparentemente irr",
-     "d": ""
-    },
-    {
-     "t": "Alchemico e invisibile (la struttura profonda del framing me",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-23T02:01:17.119864+00:00"
-  },
-  {
-   "id": "s11f7ede3620a9233",
-   "tipo": "idea",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 2",
-   "titolo": "La teoria adleriana della negazione del trauma psicologico",
-   "testo": "Kishimi e Koga spiegano, attraverso la filosofia di Alfred Adler, che il passato non determina il nostro presente. Secondo l'approccio teleologico, non siamo guidati dalle ferite subite (eziologia), ma dagli scopi che perseguiamo nel presente, usando spesso i traumi passati come scusa per non affrontare le responsabilità attuali.\n\nNella leadership e nella gestione di imprese familiari, questo significa smettere di giustificare le inefficienze o le difficoltà relazionali con le dinamiche ereditate dal passato o dai fondatori precedenti. Ogni attore economico è chiamato a decidere la propria direzione attuale in piena autonomia, svincolandosi dal determinismo storico della propria organizzazione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T02:01:17.119864+00:00"
-  },
   {
    "id": "s532c7dc02d037142",
    "tipo": "domanda",
@@ -25390,6 +25308,84 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-29T14:01:23.459823+00:00"
+  },
+  {
+   "id": "s6e6a85c34ac7023a",
+   "tipo": "modello",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 36",
+   "titolo": "Legge 36: Disprezza ciò che non puoi avere",
+   "testo": "Robert Greene spiega che mostrare desiderio per qualcosa di inarrivabile o dare importanza a un nemico insignificante conferisce a quest'ultimo un potere che non merita. Ignorare un problema o un interlocutore difficile è la forma suprema di disprezzo. Quando insegui un affare a tutti i costi o rispondi alle provocazioni di un competitor, segnali bisogno e vulnerabilità, spostando l'equilibrio del potere a favore della controparte.\n\nNella negoziazione di grandi patrimoni o fusioni societarie, l'abilità di mostrarsi del tutto indifferenti di fronte a un'offerta o a una mossa ostile altera la dinamica della trattativa. Chi dimostra di poter fare tranquillamente a meno dell'accordo costringe l'altra parte a inseguire, ribaltando i rapporti di forza e ottenendo condizioni nettamente superiori senza alcuno sforzo apparente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T15:01:22.834541+00:00"
+  },
+  {
+   "id": "sbbdce2cce141ad8b",
+   "tipo": "schema",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 38",
+   "titolo": "Legge 38: Pensa come ti pare, comportati come gli altri",
+   "testo": "Un framework operativo per gestire la propria unicità senza esporsi a inutili ritorsioni sociali o professionali, muovendosi con astuzia all'interno dei contesti conservatori.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mantenere le idee segrete",
+     "d": ""
+    },
+    {
+     "t": "Mescolarsi alla massa",
+     "d": ""
+    },
+    {
+     "t": "Colpire senza farsi notare",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-29T15:01:22.834541+00:00"
+  },
+  {
+   "id": "s557b080405d0ee89",
+   "tipo": "idea",
+   "libro": "Fiducia in se stessi",
+   "autore": "Ralph Waldo Emerson",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "Il costo invisibile della conformità sociale",
+   "testo": "Ralph Waldo Emerson sostiene che la società è una società per azioni in cui i membri chiedono il consenso collettivo in cambio della sicurezza e del conformismo. Per ottenere l'approvazione altrui, l'individuo deve rinunciare alla propria spontaneità e alla propria libertà di giudizio, accettando di seguire copioni prestabiliti. Il prezzo di questa conformità è la perdita della propria autenticità e della forza creativa.\n\nNel percorso di un professionista o di un gestore di patrimoni, adeguarsi alle aspettative del mercato o replicare ciecamente le strategie altrui per paura di differire porta alla mediocrità. La vera crescita richiede il coraggio di formulare tesi di investimento o visioni di leadership controcorrente, accettando il rischio temporaneo dell'incomprensione pur di rimanere fedeli al proprio rigore intellettuale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T15:01:22.834541+00:00"
+  },
+  {
+   "id": "s60ad66b3bd08af90",
+   "tipo": "bias",
+   "libro": "Il cigno nero",
+   "autore": "Nassim Nicholas Taleb",
+   "tema": "rischio",
+   "rif": "Capitolo 4",
+   "titolo": "La fragilità nascosta dell'ottimizzazione estrema",
+   "testo": "Nassim Nicholas Taleb evidenzia come i sistemi progettati per essere perfettamente efficienti e ottimizzati siano in realtà estremamente fragili di fronte agli eventi imprevisti. Eliminare ogni forma di ridondanza, scorta o margine di errore per massimizzare il profitto a breve termine espone il sistema a collassare non appena si verifica un evento anomalo al di fuori dei modelli statistici storici.\n\nNella gestione dei portafogli d'investimento e nella pianificazione aziendale, la ricerca ossessionata dell'efficienza e del rendimento massimo senza alcuna riserva di liquidità o protezione asimmetrica crea una vulnerabilità letale. La vera robustezza richiede di accettare costi apparentemente inutili, come la diversificazione estrema o la protezione Barbell, per garantire la sopravvivenza quando si manifestano shock sistemici imprevedibili.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T15:01:22.834541+00:00"
+  },
+  {
+   "id": "s2ca52d214348c04b",
+   "tipo": "domanda",
+   "libro": "Partire dal perché",
+   "autore": "Simon Sinek",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "Qual è il movente profondo delle tue scelte?",
+   "testo": "Se dovessi spiegare le motivazioni reali che guidano le tue decisioni strategiche più importanti, oltre ai dati finanziari e ai piani di crescita, quale scopo autentico emergerebbe? Sinek ricorda che i collaboratori e i soci di valore non seguono ciò che fai, ma il perché lo fai.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T15:01:22.834541+00:00"
   }
  ],
  "shorts": [
