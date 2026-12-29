@@ -8392,52 +8392,52 @@
   },
   {
    "n": "S&P 500",
-   "v": 7390.48,
-   "ch": -0.38
+   "v": 7386.1,
+   "ch": -0.44
   },
   {
    "n": "Nasdaq",
-   "v": 24964.48,
-   "ch": -0.5
+   "v": 24920.31,
+   "ch": -0.68
   },
   {
    "n": "EUR/USD",
-   "v": 1.0633,
-   "ch": -0.61
+   "v": 1.0635,
+   "ch": -0.59
   },
   {
    "n": "Oro $/oz",
-   "v": 3563.3,
-   "ch": -1.1
+   "v": 3558.8,
+   "ch": -1.23
   },
   {
    "n": "Petrolio Brent",
-   "v": 87.48,
-   "ch": -2.96
+   "v": 87.11,
+   "ch": -3.37
   },
   {
    "n": "Bitcoin $",
-   "v": 48076.86,
-   "ch": -1.81
+   "v": 47881.39,
+   "ch": -2.21
   },
   {
    "n": "T-Note 10a",
-   "v": 5.06,
-   "ch": 0.52
+   "v": 5.07,
+   "ch": 0.6
   }
  ],
- "updated": "2026-12-29T18:01:45.770206+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-29T19:01:23.939001+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -9681,119 +9681,9 @@
    "fonte_sunto": "video",
    "livello": "intermedio",
    "video_try": 2
-  },
-  {
-   "id": "cbdcd17ab667bf020",
-   "cat": "marketing",
-   "kind": "podcast",
-   "creator": "Lenny's Podcast",
-   "lingua": "en",
-   "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-   "vid": null,
-   "audio": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228761237/269a328b5f7dc3a5dd5155cf583cea8f.mp3",
-   "thumb": "https://substackcdn.com/feed/podcast/10845/post/228761237/4b4faa45a484da761ca380dfa108b541.jpg",
-   "durata": "76 min",
-   "time": "2026-12-15T13:31:52+00:00",
-   "titolo": "Dentro Google DeepMind: la strategia dietro la rinascita di Gemini",
-   "orig": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
-   "idea": "Il post-training e la gestione del feedback critico sono stati i driver fondamentali per il rilancio competitivo di Google nell'IA.",
-   "sunto": "Melvin Johnson, responsabile del post-training di Gemini presso Google DeepMind, racconta i retroscena della straordinaria rimonta di Google nella corsa all'intelligenza artificiale. Vengono analizzate le strategie che hanno portato allo sviluppo dei modelli frontier e gli obiettivi comportamentali specifici dietro il modello Neon.\n\nVengono spiegati in modo accessibile i processi di post-training, l'importanza di analizzare le critiche piu dure ricevute dai creator su YouTube, la collaborazione con i designer interni per migliorare il gusto estetico dell'IA, e le sfide future legate all'allineamento e al miglioramento ricorsivo.",
-   "fonte_sunto": "descrizione",
-   "livello": "avanzato"
   }
  ],
  "scorri": [
-  {
-   "id": "sbb154b1bde54f10c",
-   "tipo": "modello",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 7",
-   "titolo": "Il modello di apprendimento per astrazione concettuale",
-   "testo": "David Epstein spiega che i professionisti più efficaci nei contesti complessi non accumulano solo dati specifici, ma estraggono principi generali dai singoli casi che incontrano. Invece di memorizzare una singola procedura operativa, il modello consiste nel decostruire ogni esperienza per isolare la regola strutturale sottostante, rendendola applicabile a domini completamente diversi.\n\nNel lavoro di consulenza strategica o nella gestione di un family office, questo significa non limitarsi a replicare un investimento passato, ma analizzare le dinamiche sottostanti di mercato per creare una griglia mentale riutilizzabile in settori industriali differenti e imprevedibili.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T03:01:16.193565+00:00"
-  },
-  {
-   "id": "s0322151cdab076a5",
-   "tipo": "idea",
-   "libro": "Family Wealth",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "Il percorso di transizione del capitale intellettuale",
-   "testo": "James E. Hughes Jr. delinea un processo in quattro fasi per trasferire la conoscenza strategica e la consapevolezza del patrimonio ai discendenti, prevenendo la dispersione delle risorse.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T03:01:16.193565+00:00"
-  },
-  {
-   "id": "sfd94e44d714ac891",
-   "tipo": "bias",
-   "libro": "Radical Candor",
-   "autore": "Kim Scott",
-   "tema": "leadership",
-   "rif": "Capitolo 2",
-   "titolo": "Il bias del consenso apparente nelle riunioni direttive",
-   "testo": "Kim Scott analizza come nei gruppi di lavoro di alto livello si tenda a evitare il dissenso aperto per non incrinare la cortesia formale, generando un pericoloso consenso apparente. Questo errore cognitivo porta a prendere decisioni mediocri perché nessuno osa esprimere dubbi radicali sui piani strategici proposti dalla leadership.\n\nPer difendersi da questo bias, il leader deve esplicitamente premiare chi solleva obiezioni e critica le idee dominanti, trasformando il dissenso da minaccia relazionale a strumento essenziale per la qualità delle scelte aziendali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T03:01:16.193565+00:00"
-  },
-  {
-   "id": "s4af391b96100c8bf",
-   "tipo": "idea",
-   "libro": "L'ego è il nemico",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte Seconda",
-   "titolo": "Il pericolo della convinzione di essere arrivati",
-   "testo": "Ryan Holiday evidenzia come il momento di maggiore vulnerabilità per un professionista o un imprenditore coincida con il raggiungimento del primo traguardo significativo. L'ego interpreta il successo non come una tappa di un percorso lungo, ma come la prova definitiva della propria superiorità intellettuale, innescando un processo di arroganza che precede il fallimento.\n\nApplicare questo principio significa mantenere la disciplina dello studio e dell'ascolto anche quando si gestiscono grandi patrimoni o posizioni apicali, trattando ogni risultato come provvisorio e migliorabile.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T03:01:16.193565+00:00"
-  },
-  {
-   "id": "sfb8e68581e148e22",
-   "tipo": "citazione",
-   "libro": "Il Principe",
-   "autore": "Niccolò Machiavelli",
-   "tema": "potere",
-   "rif": "Capitolo 25",
-   "titolo": "La prudenza nel valutare la natura dei tempi",
-   "testo": "Niccolò Machiavelli sottolinea che il successo di un'azione non dipende solo dalle capacità intrinseche del governante, ma dalla sua capacità di adattare il proprio metodo alla qualità dei tempi. Chi non sa mutare condotta quando le circostanze mutano radicalmente, va incontro inevitabilmente alla rovina.\n\nNel contesto attuale degli investimenti e della gestione patrimoniale, questa massima ricorda che le strategie difensive o aggressive non sono mai valide in assoluto, ma vanno calibrate con lucidità sui cicli macroeconomici in corso.",
-   "citazione": "E' felice colui che concorda el modo suo con el tempo, et all'incontro è infelice quello che si discorda el tempo dall'operare suo.",
-   "passi": [],
-   "time": "2026-12-23T03:01:16.193565+00:00"
-  },
-  {
-   "id": "s216950c548e05a06",
-   "tipo": "idea",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il valore strategico dell'alternanza di contesti",
-   "testo": "Secondo Epstein, la profondità di competenza specialistica deve essere affiancata da un'ampia varietà di esperienze in ambiti diversi per sviluppare una vera agilità mentale. Chi sperimenta contesti professionali differenti acquisisce la capacità di trasferire soluzioni innovative da un settore all'altro, anticipando i cambiamenti del mercato.\n\nNella gestione di un family office, i professionisti più capaci non sono quelli focalizzati esclusivamente sulla finanza pura, ma quelli che integrano competenze umanistiche, legali e industriali per leggere i rischi globali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T03:01:16.193565+00:00"
-  },
-  {
-   "id": "sc9b8f657d27e2354",
-   "tipo": "modello",
-   "libro": "Family Wealth",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 6",
-   "titolo": "Il modello di governance basato sulla visione condivisa",
-   "testo": "James E. Hughes Jr. propone un modello in cui la famiglia non si limita a gestire passivamente i beni finanziari, ma si organizza come un'impresa incentrata su valori e obiettivi condivisi. Il modello richiede la creazione di spazi di dialogo strutturati dove le diverse generazioni possono definire la missione comune e la destinazione del capitale.\n\nQuesto approccio trasforma la ricchezza da elemento di divisione a strumento di coesione dinastica, proteggendo il patrimonio sia dalla dispersione economica che dai conflitti relazionali tra eredi.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T03:01:16.193565+00:00"
-  },
   {
    "id": "sfdadcb49e440750e",
    "tipo": "bias",
@@ -25392,9 +25282,126 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-29T18:01:45.770206+00:00"
+  },
+  {
+   "id": "sb9767c4935c57b92",
+   "tipo": "modello",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 11",
+   "titolo": "Il modello di distribuzione monopolistica attraverso le vendite complesse",
+   "testo": "Peter Thiel spiega che un grande prodotto non si vende da solo e che la distribuzione è spesso più importante del prodotto stesso. Spesso i fondatori falliscono perché sottovalutano questo aspetto, pensando che un'ottima tecnologia conquisti il mercato per inerzia. Il modello distingue le vendite in base al valore del contratto: per vendite superiori a centomila dollari serve un approccio personale da parte del fondatore o del CEO, non pubblicità o vendite online, poiché la complessità richiede fiducia totale.\n\nNel wealth management e nella gestione di grandi patrimoni familiari, questo modello si traduce nell'impossibilità di acquisire clienti tramite canali di massa. Se offri servizi di strutturazione patrimoniale complessa, la vendita è un processo relazionale diretto e di lungo termine, dove il consulente deve agire in prima persona stabilendo un rapporto di autorità intellettuale e fiduciaria con il capofamiglia.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T19:01:23.939001+00:00"
+  },
+  {
+   "id": "s99c96bfbda5a49bb",
+   "tipo": "schema",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo di difesa contro la sindrome da espertone",
+   "testo": "Ryan Holiday evidenzia come il momento di massimo pericolo arrivi quando si ottiene un primo riconoscimento, spingendo a credere di avere risposte universali. Questo schema serve a disinnescare l'arroganza intellettuale prima che danneggi la reputazione e il business.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mantenere lo status di studente eterno per evitare l'arrogan",
+     "d": ""
+    },
+    {
+     "t": "Separare la propria identità dai successi passati per valuta",
+     "d": ""
+    },
+    {
+     "t": "Ascoltare attivamente le critiche e le opinioni contrarie, c",
+     "d": ""
+    },
+    {
+     "t": "Azzerare i traguardi precedenti e concentrarsi sul prossimo ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-29T19:01:23.939001+00:00"
+  },
+  {
+   "id": "s225eff1936475a4c",
+   "tipo": "idea",
+   "libro": "Made to Stick",
+   "autore": "Chip e Dan Heath",
+   "tema": "marketing",
+   "rif": "Capitolo 3",
+   "titolo": "La teoria delle idee concrete contro l'astrazione verbale",
+   "testo": "Chip e Dan Heath dimostrano che il nostro cervello è programmato per ricordare informazioni concrete, legate a contesti sensoriali e azioni reali, mentre respinge le astrazioni e i concetti eccessivamente teorici. Nel linguaggio aziendale e finanziario si tende a usare termini complessi e astratti per sembrare autorevoli, ottenendo però l'effetto opposto: confondere l'interlocutore e rendere il messaggio dimenticabile. Un'idea di valore deve poter essere visualizzata chiaramente.\n\nQuando presenti una strategia di investimento o un piano di passaggio generazionale a una famiglia imprenditoriale, evita paroloni tecnici e tassonomie astratte. Spiega la decisione patrimoniale usando esempi visivi legati alla protezione concreta dei beni, all'operatività aziendale reale e a scenari tangibili che i membri della famiglia possono toccare con mano nella loro quotidianità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T19:01:23.939001+00:00"
+  },
+  {
+   "id": "sfbcb53768783ccb9",
+   "tipo": "domanda",
+   "libro": "Sapiens",
+   "autore": "Yuval Noah Harari",
+   "tema": "storia",
+   "rif": "Capitolo 6",
+   "titolo": "Quali finzioni giuridiche reggono il tuo patrimonio aziendale?",
+   "testo": "Yuval Noah Harari ricorda che le entità legali come le società per azioni, le banche e le nazioni non esistono nella realtà fisica, ma sono finzioni intersoggettive create dalla cooperazione umana e sostenute da documenti e credenze condivise. Quali strutture invisibili stai dando per scontate nella gestione del tuo gruppo?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T19:01:23.939001+00:00"
+  },
+  {
+   "id": "sae63c81301a07a04",
+   "tipo": "idea",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "La superiorità della tecnologia proprietaria sul miglioramento incrementale",
+   "testo": "Peter Thiel sostiene che la vera creazione di valore non deriva dal fare leggermente meglio ciò che altri fanno già, ma dall'inventare qualcosa di radicalmente nuovo, ossia passare da zero a uno. Una tecnologia proprietaria deve essere migliore di almeno dieci volte rispetto alla sua alternativa più vicina per creare un vero monopolio e sfuggire alla distruzione della concorrenza di prezzo. Chi insegue la concorrenza finisce per lottare per la sopravvivenza in mercati commoditizzati.\n\nNel posizionamento di un family office o di una società di consulenza patrimoniale, offrire gli stessi servizi standardizzati delle grandi banche al dettaglio significa competere sui costi. Per costruire valore duraturo bisogna sviluppare competenze verticali uniche, come la gestione integrata di asset immobiliari complessi o passaggi generazionali transfrontalieri, inarrivabili per i concorrenti tradizionali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T19:01:23.939001+00:00"
+  },
+  {
+   "id": "se90288bf05b1095a",
+   "tipo": "modello",
+   "libro": "L'ego è il nemico",
+   "autore": "Ryan Holiday",
+   "tema": "crescita",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello di valutazione post-vittoria basato sul silenzio",
+   "testo": "Ryan Holiday analizza come il momento successivo a un grande successo sia il più rischioso, poiché l'ego spinge a cercare subito visibilità, celebrazione e nuove sfide senza la necessaria preparazione. Il modello richiede di imporre un periodo di silenzio operativo dopo ogni vittoria importante, evitando di rilasciare dichiarazioni pubbliche o di adagiarsi sugli allori.\n\nApplicato alla chiusura di un grande round di finanziamento o alla gestione di un'operazione straordinaria di finanza aziendale, questo modello vieta festeggiamenti prematuri e comunicati trionfalistici. L'imprenditore o il consulente deve immediatamente tornare al lavoro invisibile, analizzando cosa ha funzionato e blindando i risultati ottenuti contro eventuali shock di mercato futuri.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T19:01:23.939001+00:00"
+  },
+  {
+   "id": "s353b3c9f19ca61a8",
+   "tipo": "bias",
+   "libro": "L'arte di pensare chiaramente",
+   "autore": "Rolf Dobelli",
+   "tema": "decisioni",
+   "rif": "Capitolo 24",
+   "titolo": "Il bias dell'azione e la compulsione a intervenire nei mercati",
+   "testo": "Rolf Dobelli descrive la tendenza innata a compiere un'azione, qualsiasi essa sia, anche quando non vi è alcuna evidenza che essa possa migliorare la situazione, pur di evitare la sensazione frustrante dell'attesa. Nelle decisioni di investimento, questo bias spinge i gestori e i patrimoni privati a muovere continuamente i portafogli, comprare e vendere asset, solo per dimostrare di essere attivi e di giustificare le commissioni.\n\nQuando i mercati affrontano una fase di alta volatilità, la reazione emotiva impone di fare qualcosa per proteggere il capitale. Spesso la mossa corretta è l'inazione strategica: restare immobili e rispettare la pianificazione di lungo periodo definita a freddo, evitando di distruggere valore a causa del bisogno psicologico di intervenire.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T19:01:23.939001+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "ylH4EOcF4ygI",
+   "vid": "lH4EOcF4ygI",
+   "creator": "TED",
+   "cat": "crescita",
+   "lingua": "en",
+   "title": "If hearing your voice in a video makes you cringe, this might be the reason #TEDTalks",
+   "time": "2026-12-29T18:00:14+00:00"
+  },
   {
    "id": "yHmskUxVMPfQ",
    "vid": "HmskUxVMPfQ",
@@ -26735,15 +26742,6 @@
    "lingua": "it",
    "title": "il fondo sul gambling",
    "time": "2026-12-17T16:37:29+00:00"
-  },
-  {
-   "id": "ynkqbZygvHNM",
-   "vid": "nkqbZygvHNM",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "There's only one way you go in service, which is up.",
-   "time": "2026-12-17T16:24:36+00:00"
   }
  ]
 }
