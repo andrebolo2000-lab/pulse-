@@ -8367,13 +8367,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51467.41,
-   "ch": 0.14
+   "v": 51377.54,
+   "ch": -0.04
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6298.2,
-   "ch": 0.12
+   "v": 6290.19,
+   "ch": -0.01
   },
   {
    "n": "S&P 500",
@@ -8387,23 +8387,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0684,
-   "ch": -0.13
+   "v": 1.068,
+   "ch": -0.17
   },
   {
    "n": "Oro $/oz",
-   "v": 3608.9,
-   "ch": 0.16
+   "v": 3600.3,
+   "ch": -0.08
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.58,
-   "ch": -1.74
+   "v": 88.43,
+   "ch": -1.91
   },
   {
    "n": "Bitcoin $",
-   "v": 48205.14,
-   "ch": -1.55
+   "v": 48210.55,
+   "ch": -1.54
   },
   {
    "n": "T-Note 10a",
@@ -8411,19 +8411,19 @@
    "ch": 0.16
   }
  ],
- "updated": "2026-12-29T11:01:54.572046+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-29T12:01:24.117870+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest",
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.7-flash: 503, riprovo",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8435,6 +8435,25 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "cfbe60681c637e7f7",
+   "cat": "leadership",
+   "kind": "podcast",
+   "creator": "HBR IdeaCast",
+   "lingua": "en",
+   "url": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
+   "vid": null,
+   "audio": "https://audio.hbr.org/ideacast/20261222102609_748446-TheConversationsLeadersNeedtoKeepHavingin2027.mp3",
+   "thumb": null,
+   "durata": "26 min",
+   "time": "2026-12-29T11:04:03+00:00",
+   "titolo": "Le conversazioni strategiche che i leader devono affrontare nel 2027",
+   "orig": "The Conversations Leaders Need to Keep Having in 2027",
+   "idea": "Analisi delle sfide future per i leader tra intelligenza artificiale, geopolitica e gestione del cambiamento.",
+   "sunto": "I co-conduttori Alison Beard e Adi Ignatius ripercorrono le interviste più significative dell'anno per delineare gli scenari critici che i leader affronteranno nel 2027. Attraverso una riflessione sugli eventi che plasmano il business odierno, il podcast unisce i temi dell'intelligenza artificiale e della geopolitica con la capacità di guidare il cambiamento e mantenere l'ottimismo organizzativo.\n\nVengono ripescate idee chiave da precedenti ospiti per offrire ai manager chiavi di lettura concrete utili a superare le sfide più complesse e migliorare le proprie competenze di leadership nel prossimo futuro.",
+   "fonte_sunto": "descrizione",
+   "livello": "avanzato"
+  },
   {
    "id": "c8afdf4d672c6a925",
    "cat": "marketing",
@@ -9666,162 +9685,9 @@
    "sunto": "Todd Combs condivide retroscena e strategie di investimento maturate accanto a Warren Buffett e nella guida dello Strategic Investment Group di JPMorgan. Vengono trattati concetti chiave come la filosofia secondo cui il prezzo è la vera due diligence e il ragionamento dietro investimenti tech di rilievo come Anthropic.\n\nVengono inoltre rievocati aneddoti storici, tra cui il confronto tra Elon Musk e Charlie Munger su BYD, offrendo una prospettiva avanzata sull'allocazione del capitale, la valutazione del rischio e il supporto a fondatori focalizzati sulla ricostruzione dell'industria.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
-  },
-  {
-   "id": "c543bb7a2f8b01be4",
-   "cat": "leadership",
-   "kind": "podcast",
-   "creator": "HBR IdeaCast",
-   "lingua": "en",
-   "url": "https://hbr.org/podcast/2026/12/how-chatbots-can-build-brand-loyalty-or-break-it",
-   "vid": null,
-   "audio": "https://audio.hbr.org/ideacast/20261211141520_800724-HowChatbotsCanBuildBrandLoyaltyorBreakIt.mp3",
-   "thumb": null,
-   "durata": "31 min",
-   "time": "2026-12-15T11:04:56+00:00",
-   "titolo": "Come i chatbot possono costruire o distruggere la fedeltà al marchio",
-   "orig": "How Chatbots Can Build Brand Loyalty—or Break It",
-   "idea": "I chatbot non sono semplici strumenti di supporto, ma asset strategici che definiscono l'identità e la relazione con il cliente.",
-   "sunto": "Julian De Freitas, professore assistente di marketing alla Harvard Business School, analizza l'impatto dei chatbot sulla percezione del marchio e sulla redditività aziendale. Vengono esaminati casi di successo e fallimento aziendale, distinguendo tra semplici agenti di servizio e assistenti avanzati con ruoli di guida o consulenza.\n\nVengono inoltre definiti i criteri per la creazione di barriere a protezione della privacy e del posizionamento strategico, valutando al contempo la sostenibilità economica dell'adozione di assistenti basati su intelligenza artificiale sempre attivi.",
-   "fonte_sunto": "descrizione",
-   "livello": "intermedio"
   }
  ],
  "scorri": [
-  {
-   "id": "se815066b9e969e59",
-   "tipo": "schema",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 5",
-   "titolo": "I quattro tratti strutturali per identificare un monopolio",
-   "testo": "Peter Thiel delinea i requisiti fondamentali che permettono a un'impresa di uscire dalla concorrenza distruttiva e di dominare stabilmente il proprio mercato di riferimento nel lungo termine.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Tecnologia proprietaria che offre un miglioramento almeno di",
-     "d": ""
-    },
-    {
-     "t": "Effetti di rete sistemici che rendono il servizio esponenzia",
-     "d": ""
-    },
-    {
-     "t": "Economie di scala strutturali che riducono i costi unitari a",
-     "d": ""
-    },
-    {
-     "t": "Marchio e branding aziendale fortificato da una cultura inte",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-23T00:24:15.540185+00:00"
-  },
-  {
-   "id": "s3224e78ade219441",
-   "tipo": "domanda",
-   "libro": "Good to Great",
-   "autore": "Jim Collins",
-   "tema": "leadership",
-   "rif": "Capitolo 6",
-   "titolo": "Quali attività smetteresti immediatamente di fare se dovessi scegliere?",
-   "testo": "Jim Collins evidenzia che la vera grandezza organizzativa non deriva quasi mai dall'aggiungere nuove iniziative, prodotti o complessità, ma dalla spietata disciplina di eliminare tutto ciò che non rientra nel proprio Concetto del Riccio. Quali rami secchi del tuo portafoglio, della tua azienda o della tua operatività quotidiana stai ancora coltivando solo per inerzia o abitudine?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T00:24:15.540185+00:00"
-  },
-  {
-   "id": "s62f05136e73153d6",
-   "tipo": "bias",
-   "libro": "Le leggi della natura umana",
-   "autore": "Robert Greene",
-   "tema": "psicologia",
-   "rif": "Legge 11",
-   "titolo": "Il bias del controllo illusorio e la fragilità del potere",
-   "testo": "Robert Greene evidenzia come gli individui potenti o di successo cadano spesso nella trappola di credere di poter dominare ogni variabile esterna, dimenticando che la complessità umana e sistemica non risponde interamente alla volontà razionale. Quando si accumula capitale o si gestiscono patrimoni importanti, questo bias spinge a ignorare i segnali deboli del mercato o delle relazioni, attribuendo i successi passati alla propria infallibilità anziché a condizioni favorevoli contingenti. La convinzione di poter prevedere e controllare ogni mossa altrui crea una pericolosa cecità di fronte agli imprevisti.\n\nPer difendersi da questa distorsione cognitiva, occorre coltivare un sano distacco strategico e ammettere sistematicamente i propri margini di ignoranza. Nella gestione di un family office o di investimenti complessi, significa introdurre procedure di stress-test che mettono in discussione le proprie tesi di investimento, ascoltare attivamente i pareri dissidenti dei collaboratori e accettare che la resilienza di un portafoglio deriva dalla flessibilità e dalla diversificazione, non dall'illusione di un controllo centralizzato e assoluto.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T00:24:15.540185+00:00"
-  },
-  {
-   "id": "sd3eb6e448c771c91",
-   "tipo": "schema",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 5",
-   "titolo": "Il framework per analizzare i non-clienti del mercato",
-   "testo": "W. Chan Kim e Renée Mauborgne dimostrano che la vera crescita patrimoniale e imprenditoriale non nasce dalla lotta serrata contro i concorrenti nei mercati esistenti, ma dall'esplorazione sistematica dei non-clienti, ovvero coloro che oggi rifiutano o ignorano l'offerta del settore.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Primo livello: i quasi-clienti d'oro, pronti ad abbandonare ",
-     "d": ""
-    },
-    {
-     "t": "Secondo livello: i clienti refrattari, che conoscono le opzi",
-     "d": ""
-    },
-    {
-     "t": "Terzo livello: i clienti inesplorati, che non hanno mai pres",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-23T00:24:15.540185+00:00"
-  },
-  {
-   "id": "s7869506f6d649e10",
-   "tipo": "idea",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 7",
-   "titolo": "Il principio del miglioramento continuo attraverso la spirale ascendente",
-   "testo": "Stephen Covey spiega che la crescita personale e professionale non è un percorso lineare che si conclude una volta applicate le prime sette regole, ma un processo ricorsivo di apprendimento, impegno e azione che si sviluppa su una spirale ascendente. Ogni volta che passiamo attraverso le diverse dimensioni dell'essere — fisica, spirituale, mentale ed emozionale — eleviamo la nostra consapevolezza e la nostra capacità di generare valore per noi stessi e per gli altri. Chi si ferma al livello raggiunto decade inevitabilmente nella rigidità.\n\nNel contesto della gestione patrimoniale e della leadership, questo principio si traduce nella necessità di investire costantemente nella propria formazione e nel proprio equilibrio interiore, evitando il logoramento da stress. Un leader o un investitore di successo non si affida alle competenze acquisite in passato, ma rinnova continuamente il proprio capitale umano attraverso cicli regolari di riflessione strategica e rigenerazione delle energie.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T00:24:15.540185+00:00"
-  },
-  {
-   "id": "s5219c5754e13c1fb",
-   "tipo": "modello",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Sezione Ricchezza",
-   "titolo": "Il modello di accumulo del giudizio basato sull'autonomia intellettuale",
-   "testo": "Naval Ravikant sostiene che nel mondo moderno il lavoro ripetitivo e l'esecuzione pura vengono costantemente svalutati dalla tecnologia e dall'automazione, mentre il giudizio strategico diventa la risorsa più preziosa in assoluto. Il giudizio comprende la capacità di comprendere le conseguenze a lungo termine delle proprie azioni, di prendere decisioni corrette in condizioni di alta incertezza e di sapere esattamente dove allocare le risorse per ottenere il massimo rendimento asimmetrico.\n\nPer applicare questo modello nella pratica professionale e finanziaria, bisogna disimparare l'ossessione per le ore lavorate e concentrarsi sulla qualità delle decisioni. Quando valuti un'opportunità di investimento o una partnership strategica, chiediti se stai usando schemi mentali originali o se stai semplicemente seguendo il consenso del mercato. Proteggere il proprio tempo per leggere, pensare e affinare i propri modelli mentali non è un lusso, ma l'attività a più alto rendimento possibile.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T00:24:15.540185+00:00"
-  },
-  {
-   "id": "s433b7d970086717e",
-   "tipo": "schema",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 4",
-   "titolo": "Il framework concreto per eliminare l'astrazione verbale",
-   "testo": "Chip e Dan Heath mostrano che il nemico principale della memorabilità e della comprensione di un'idea complessa è l'eccesso di linguaggio astratto, amato dai professionisti ma incomprensibile per il pubblico o per i clienti.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Radicare l'idea nel mondo sensoriale umano utilizzando immag",
-     "d": ""
-    },
-    {
-     "t": "Tradurre i dati finanziari o strategici complessi in esempi ",
-     "d": ""
-    },
-    {
-     "t": "Verificare che il messaggio possa essere visualizzato mental",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-23T00:24:15.540185+00:00"
-  },
   {
    "id": "sce4478ec12b743a2",
    "tipo": "domanda",
@@ -25425,6 +25291,131 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-29T09:01:30.015607+00:00"
+  },
+  {
+   "id": "sbb0acf39fe1394b7",
+   "tipo": "schema",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Regola 3",
+   "titolo": "Il protocollo dei quattro livelli di delega manageriale",
+   "testo": "Covey spiega che la delega basata sui risultati attesi, anziché sui metodi, è il test fondamentale della maturità organizzativa e della leadership basata sulla fiducia.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Definire i risultati desiderati e non i metodi da seguire",
+     "d": ""
+    },
+    {
+     "t": "2. Stabilire i parametri di riferimento e i limiti precisi e",
+     "d": ""
+    },
+    {
+     "t": "3. Identificare le risorse umane e finanziarie disponibili p",
+     "d": ""
+    },
+    {
+     "t": "4. Concordare i criteri di rendicontazione e valutazione del",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-29T12:01:24.117870+00:00"
+  },
+  {
+   "id": "s862993bedf697f90",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo XXV",
+   "titolo": "La prudenza come arte di misurare i tempi che corrono",
+   "testo": "Machiavelli riflette sulla tragica incapacità degli uomini di variare il proprio metodo quando la congiuntura economica o politica si rovescia improvvisamente, rimanendo vittime della propria passata fortuna.",
+   "citazione": "Gli uomini prosperano mentre concordano con i tempi, e rovinano quando i loro modi non sono più conformi ad essi.",
+   "passi": [],
+   "time": "2026-12-29T12:01:24.117870+00:00"
+  },
+  {
+   "id": "s8c6a596b187748ee",
+   "tipo": "modello",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "Il modello del monopolio tecnologico basato sui brevetti segreti",
+   "testo": "Thiel spiega che un'azienda veramente solida deve combinare tecnologia proprietaria, effetti di rete, economie di scala e branding difendibile. La tecnologia proprietaria deve essere almeno dieci volte migliore della soluzione esistente per giustificare il passaggio e creare un monopolio difendibile.\n\nNella gestione di un family office o nello sviluppo di un fondo d'investimento, questo significa rifiutare i prodotti finanziari commoditizzati e investire esclusivamente in soluzioni proprietarie, capaci di generare barriere all'entrata insormontabili per i concorrenti generalisti e di proteggere i flussi di cassa futuri.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T12:01:24.117870+00:00"
+  },
+  {
+   "id": "s961692684d844fc8",
+   "tipo": "bias",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 12",
+   "titolo": "Il bias della reazione impulsiva alle provocazioni del mercato",
+   "testo": "Greene analizza l'errore strategico di rispondere immediatamente a ogni mossa dell'avversario, cedendo alla tentazione di contrattaccare per orgoglio o pressione emotiva. Questa reattività cieca fa esattamente il gioco del rivale, che ha pianificato l'imboscata proprio per esaurire le vostre risorse energetiche e finanziarie.\n\nNella gestione di crisi patrimoniali o negoziazioni complesse, la difesa consiste nel mantenere il silenzio operativo, assorbire il colpo senza mostrare debolezza e attendere che il mercato o la controparte esauriscano la propria spinta cinetica prima di sferrare la contromossa definitiva.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T12:01:24.117870+00:00"
+  },
+  {
+   "id": "s673c1e6420c5ad3c",
+   "tipo": "domanda",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Regola 3",
+   "titolo": "Quali attività non urgenti ma cruciali stai rimandando?",
+   "testo": "Covey evidenzia che i leader più efficaci dedicano gran parte del loro tempo alle attività del Quadrante II: pianificazione strategica, relazioni chiave, prevenzione dei rischi e aggiornamento continuo. Se non impari a dire di no alle urgenze altrui, sacrificherai la stabilità a lungo termine del tuo patrimonio per spegnere fuochi quotidiani.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T12:01:24.117870+00:00"
+  },
+  {
+   "id": "saf330d02cac7c2ea",
+   "tipo": "idea",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 3",
+   "titolo": "La necessità di prevenire i mali prima che diventino incurabili",
+   "testo": "Machiavelli paragona i problemi politici e finanziari alla febbre tisi: all'inizio sono facili da curare e difficili da diagnosticare, ma col passare del tempo diventano facili da diagnosticare e impossibili da curare. I principi prudenti non governano mai guardando al breve periodo, ma anticipano le crisi finanziarie e dinastiche con una visione lungimirante.\n\nNella pianificazione patrimoniale avanzata, questa regola impone di strutturare trust, holding e patti di famiglia in tempi di bonaccia, quando i costi sono minimi e le difese non sono sotto assedio da parte di creditori, mercati volatili o contenziosi ereditari imprevisti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T12:01:24.117870+00:00"
+  },
+  {
+   "id": "s48eddb84f2ae2859",
+   "tipo": "schema",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 11",
+   "titolo": "Il protocollo di riposizionamento della concorrenza",
+   "testo": "Ries e Trout spiegano che quando non è possibile occupare il primo posto nella mente del cliente, la strategia più efficace consiste nel modificare la percezione del leader esistente.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Analizzare il pilastro fondamentale su cui si fonda la le",
+     "d": ""
+    },
+    {
+     "t": "2. Evidenziare un limite strutturale o un'evoluzione del mer",
+     "d": ""
+    },
+    {
+     "t": "3. Rimodellare la prospettiva del cliente affinché percepisc",
+     "d": ""
+    },
+    {
+     "t": "4. Introdurre la propria offerta come la naturale e moderna ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-29T12:01:24.117870+00:00"
   }
  ],
  "shorts": [
