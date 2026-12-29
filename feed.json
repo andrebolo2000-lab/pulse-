@@ -8382,43 +8382,43 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51578.34,
-   "ch": 0.35
+   "v": 51582.98,
+   "ch": 0.36
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6302.22,
-   "ch": 0.18
+   "v": 6296.88,
+   "ch": 0.1
   },
   {
    "n": "S&P 500",
-   "v": 7394.33,
-   "ch": -0.33
+   "v": 7393.47,
+   "ch": -0.34
   },
   {
    "n": "Nasdaq",
-   "v": 25014.82,
-   "ch": -0.3
-  },
-  {
-   "n": "EUR/USD",
-   "v": 1.0659,
+   "v": 24997.49,
    "ch": -0.37
   },
   {
+   "n": "EUR/USD",
+   "v": 1.0639,
+   "ch": -0.56
+  },
+  {
    "n": "Oro $/oz",
-   "v": 3577.9,
-   "ch": -0.7
+   "v": 3568.0,
+   "ch": -0.97
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.23,
-   "ch": -2.13
+   "v": 87.92,
+   "ch": -2.47
   },
   {
    "n": "Bitcoin $",
-   "v": 48126.01,
-   "ch": -1.71
+   "v": 48155.97,
+   "ch": -1.65
   },
   {
    "n": "T-Note 10a",
@@ -8426,19 +8426,19 @@
    "ch": 0.6
   }
  ],
- "updated": "2026-12-29T16:01:20.671921+00:00",
- "fonti_attive": 77,
+ "updated": "2026-12-29T17:01:35.197816+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9684,19 +9684,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s532c7dc02d037142",
-   "tipo": "domanda",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 4",
-   "titolo": "Stai guidando la tua strategia per realizzare te stesso o per evitare il rifiuto?",
-   "testo": "Il testo adleriano ci costringe a riflettere sul fatto che la ricerca spasmodica di approvazione e l'obbedienza alle aspettative della famiglia o del mercato non sono virtù, ma strategie di fuga dalla libertà. Quando prendi una decisione aziendale cruciale, quanto spazio c'è per il tuo reale obiettivo e quanto per la paura di deludere le figure di autorità che ti circondano?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T02:01:17.119864+00:00"
-  },
   {
    "id": "sc5730463db75b89a",
    "tipo": "idea",
@@ -25386,9 +25373,40 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-29T15:01:22.834541+00:00"
+  },
+  {
+   "id": "sd70da3ed3738a81f",
+   "tipo": "idea",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 12",
+   "titolo": "Il protocollo dei confini per proteggere il tempo",
+   "testo": "Spesso i professionisti falliscono non per mancanza di visione, ma per incapacità di stabilire confini netti. McKeown mostra come l'incapacità di dire no generi un sovraccarico cronico che distrugge la qualità delle decisioni strategiche nei CDA e nella gestione dei patrimoni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-29T17:01:35.197816+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yy2siDhMQIWA",
+   "vid": "y2siDhMQIWA",
+   "creator": "Starting Finance",
+   "cat": "finanza",
+   "lingua": "it",
+   "title": "L'economia italiana CRESCE, ma perché non lo SENTIAMO?",
+   "time": "2026-12-29T17:00:17+00:00"
+  },
+  {
+   "id": "ymLNnRabR4q8",
+   "vid": "mLNnRabR4q8",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "All new businesses have debt. It’s guaranteed. It’s just not always financial debt...you can have:",
+   "time": "2026-12-29T16:24:25+00:00"
+  },
   {
    "id": "ytPyvonm56gI",
    "vid": "tPyvonm56gI",
@@ -26720,24 +26738,6 @@
    "lingua": "en",
    "title": "How to stay consistent with your goals in 2027",
    "time": "2026-12-17T10:00:11+00:00"
-  },
-  {
-   "id": "y-HxYbXUCXmw",
-   "vid": "-HxYbXUCXmw",
-   "creator": "The Bull (Riccardo Spada)",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "Il peso degli USA non è un problema: questo è il problema",
-   "time": "2026-12-17T08:41:12+00:00"
-  },
-  {
-   "id": "yZ3ck4B312I8",
-   "vid": "Z3ck4B312I8",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "Most business problems get fixed with better people.",
-   "time": "2026-12-17T08:24:36+00:00"
   }
  ]
 }
