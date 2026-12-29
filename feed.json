@@ -8382,63 +8382,63 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51510.49,
-   "ch": 0.22
+   "v": 51578.34,
+   "ch": 0.35
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6295.37,
-   "ch": 0.08
+   "v": 6302.22,
+   "ch": 0.18
   },
   {
    "n": "S&P 500",
-   "v": 7412.73,
-   "ch": -0.08
+   "v": 7394.33,
+   "ch": -0.33
   },
   {
    "n": "Nasdaq",
-   "v": 25059.86,
-   "ch": -0.12
+   "v": 25014.82,
+   "ch": -0.3
   },
   {
    "n": "EUR/USD",
-   "v": 1.0673,
-   "ch": -0.24
+   "v": 1.0659,
+   "ch": -0.37
   },
   {
    "n": "Oro $/oz",
-   "v": 3592.9,
-   "ch": -0.28
+   "v": 3577.9,
+   "ch": -0.7
   },
   {
    "n": "Petrolio Brent",
-   "v": 88.35,
-   "ch": -2.0
+   "v": 88.23,
+   "ch": -2.13
   },
   {
    "n": "Bitcoin $",
-   "v": 48276.4,
-   "ch": -1.41
+   "v": 48126.01,
+   "ch": -1.71
   },
   {
    "n": "T-Note 10a",
    "v": 5.07,
-   "ch": 0.64
+   "ch": 0.6
   }
  ],
- "updated": "2026-12-29T15:01:22.834541+00:00",
- "fonti_attive": 78,
+ "updated": "2026-12-29T16:01:20.671921+00:00",
+ "fonti_attive": 77,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite",
+  "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8450,6 +8450,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c6db1bfa0129c81c4",
+   "cat": "leadership",
+   "kind": "video",
+   "creator": "Simon Sinek",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=rFSsGw-WpUA",
+   "vid": "rFSsGw-WpUA",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/rFSsGw-WpUA/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-29T15:00:29+00:00",
+   "titolo": "Consigli su amicizia, lutto e gestione del tempo",
+   "orig": "My Honest Advice on Friendship, Grief, and Doing Nothing | Ask an Optimist | PART 1",
+   "idea": "Simon Sinek risponde alle domande su amicizia autentica, gestione del lutto, delusione professionale e ricerca di equilibrio.",
+   "sunto": "Simon Sinek apre il primo episodio del mailbag di 'Ask an Optimist' leggendo domande da tutto il mondo su temi come amicizia, relazioni e crescita personale. La tesi centrale di Sinek è che le amicizie profonde e significative non nascono dal semplice bisogno di compagnia, ma sono atti di servizio reciproco in cui due persone scelgono di crescere insieme e di esserci nei momenti di difficoltà.\n\nSinek affronta il dilemma di bilanciare le nuove relazioni sentimentali con i vecchi amici, sottolineando che la comunicazione preventiva è fondamentale per evitare conflitti e far sentire tutti inclusi. Successivamente, discute il dolore associato alla fine di un'amicizia o al distacco da un gruppo, paragonandolo al lutto e ribadendo che la tristezza e la rabbia fanno parte di un processo naturale che richiede tempo per essere elaborato.\n\nRispondendo a una domanda sulla gestione di un collega tossico, Sinek consiglia di mantenere un senso di umorismo e di prendere le cose in modo letterale piuttosto che assorbire passionalmente la negatività. Affronta anche il tema del valore personale e della sindrome dell'impostore, spiegando che l'ambizione deve essere bilanciata con la cura di sé e la capacità di accettare le proprie vulnerabilità.\n\nSinek riflette sull'importanza di avere persone nella propria vita che dicono la verità, anche quando non si vuole sentirla, e sul valore del feedback costruttivo. Ribadisce che l'ottimismo non significa ignorare la realtà, ma mantenere la convinzione che il futuro possa essere migliore pur affrontando le difficoltà attuali.\n\nIn conclusione, Sinek incoraggia a dare priorità alla gentilezza, all'ascolto e alla costruzione di relazioni autentiche, ricordando che il successo e la crescita personale derivano dall'atteggiamento con cui si affrontano le sfide quotidiane. L'episodio si chiude con un ringraziamento ai partecipanti e l'invito a continuare a inviare domande per i prossimi episodi.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c689be1921e1df9ad",
    "cat": "finanza",
@@ -9661,26 +9681,6 @@
    "fonte_sunto": "video",
    "livello": "intermedio",
    "video_try": 2
-  },
-  {
-   "id": "c8bc52135118dfcea",
-   "cat": "crescita",
-   "kind": "video",
-   "creator": "TED",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=XWT_poqg3PM",
-   "vid": "XWT_poqg3PM",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/XWT_poqg3PM/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-15T16:00:09+00:00",
-   "titolo": "Catturare la CO2 dall'aria: funzionamento, limiti energetici e sfide della tecnologia",
-   "orig": "Can We Just Suck the Bad Stuff out of the Air? | Actually Possible | TED",
-   "idea": "L'aspirazione diretta dell'anidride carbonica dall'aria è possibile, ma difficile, costosa e richiede immensa energia.",
-   "sunto": "Kate Biberdorf, chimica e professoressa, introduce il problema dell'eccesso di anidride carbonica (CO2) nell'atmosfera terrestre. Spiega che la CO2 è un gas invisibile che intrappola il calore, provocando eventi climatici estremi quando è presente in quantità eccessive a causa delle attività umane. Interagendo con due bambini, Phoenix e Micah, esplora i concetti chimici di base legati alla composizione dell'aria e alla natura della CO2.\n\nLa discussione si sposta sulle soluzioni naturali, come gli alberi, che assorbono e immagazzinano la CO2 nei loro tronchi. Tuttavia, Kate dimostra che per compensare le emissioni globali servirebbe una foresta grande quanto un intero continente, un'opzione impraticabile e vulnerabile agli incendi che rilascerebbero nuovamente il carbonio accumulato.\n\nSi affronta quindi la tecnologia del Direct Air Capture (DAC), che utilizza enormi ventilatori e filtri per catturare la CO2 direttamente dall'aria e stoccarla in profondità nel sottosuolo sotto forma di minerali o all'interno di strutture molecolari chiamate MOF (metal-organic frameworks). Viene spiegato che catturare la CO2 prima che venga emessa alla fonte è quasi impossibile a causa dei innumerevoli punti di emissione sparsi nel mondo.\n\nAttraverso un gioco con diecimila fagioli bianchi (azoto e ossigeno) e pochi fagioli scuri (CO2), i bambini sperimentano la difficoltà di isolare le molecole di CO2, che rappresentano una piccolissima frazione dell'atmosfera. Questo esperimento visivo serve a illustrare l'enorme quantità di energia necessaria per alimentare gli impianti di cattura diretta.\n\nInfine, Kate conclude che gli impianti di Direct Air Capture sono straordinari dal punto di vista scientifico, ma rimangono inefficienti e molto costosi. Gli esseri umani rilasciano oltre quaranta miliardi di tonnellate di CO2 ogni anno, e rimuovere una sola tonnellata richiede l'energia consumata da una famiglia americana in tre mesi. Perciò, la priorità assoluta rimane prevenire le emissioni alla fonte piuttosto che tentare di rimuovere la CO2 dall'aria.\n\nL'incontro si conclude con una nota ironica sui combustibili fossili e sull'importanza di proteggere il pianeta attraverso scelte strategiche e consapevoli, ribadendo che la scienza continua a cercare soluzioni innovative per affrontare la crisi climatica.",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
   }
  ],
  "scorri": [
@@ -25390,6 +25390,15 @@
  ],
  "shorts": [
   {
+   "id": "ytPyvonm56gI",
+   "vid": "tPyvonm56gI",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "How To Deal With a Toxic Coworker | Simon Answers Your Questions | A Bit of Optimism Podcast",
+   "time": "2026-12-29T15:16:09+00:00"
+  },
+  {
    "id": "yf4FbvYrbIYo",
    "vid": "f4FbvYrbIYo",
    "creator": "Rick DuFer",
@@ -26729,15 +26738,6 @@
    "lingua": "en",
    "title": "Most business problems get fixed with better people.",
    "time": "2026-12-17T08:24:36+00:00"
-  },
-  {
-   "id": "yBJBcARRO65U",
-   "vid": "BJBcARRO65U",
-   "creator": "Paolo Coletti",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "Educati e Finanziati copertina rigida vale la pena?",
-   "time": "2026-12-17T06:30:28+00:00"
   }
  ]
 }
