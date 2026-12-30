@@ -8399,43 +8399,43 @@
   },
   {
    "n": "S&P 500",
-   "v": 7345.59,
-   "ch": -0.65
+   "v": 7333.06,
+   "ch": -0.82
   },
   {
    "n": "Nasdaq",
-   "v": 24748.29,
-   "ch": -0.75
+   "v": 24698.95,
+   "ch": -0.95
   },
   {
    "n": "EUR/USD",
-   "v": 1.0601,
-   "ch": -0.7
+   "v": 1.0604,
+   "ch": -0.67
   },
   {
    "n": "Bitcoin $",
-   "v": 48588.85,
-   "ch": 1.16
+   "v": 48311.96,
+   "ch": 0.58
   },
   {
    "n": "T-Note 10a",
    "v": 5.06,
-   "ch": -0.0
+   "ch": -0.08
   }
  ],
- "updated": "2026-12-30T17:01:25.677604+00:00",
- "fonti_attive": 77,
+ "updated": "2026-12-30T18:01:21.388726+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1420))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1267))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1262))",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
-  "AI ok con gemini-3.5-flash-lite"
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -25368,6 +25368,15 @@
  ],
  "shorts": [
   {
+   "id": "yDq7gY9Q2lw4",
+   "vid": "Dq7gY9Q2lw4",
+   "creator": "Huberman Lab",
+   "cat": "psicologia",
+   "lingua": "en",
+   "title": "HOW MOVEMENT INCREASES MENTAL & PHYSICAL ENERGY & “ERASES” LOW MOTIVATION",
+   "time": "2026-12-30T17:31:19+00:00"
+  },
+  {
    "id": "yxFVQZCT6k1Y",
    "vid": "xFVQZCT6k1Y",
    "creator": "Starting Finance",
@@ -26707,15 +26716,6 @@
    "lingua": "it",
    "title": "Tre strade, una sola regola",
    "time": "2026-12-18T12:06:22+00:00"
-  },
-  {
-   "id": "y3i8Q4LBHkAg",
-   "vid": "3i8Q4LBHkAg",
-   "creator": "Ali Abdaal",
-   "cat": "crescita",
-   "lingua": "en",
-   "title": "The biggest goal-setting mistake",
-   "time": "2026-12-18T10:00:08+00:00"
   }
  ]
 }
