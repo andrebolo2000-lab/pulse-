@@ -8370,12 +8370,12 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51709.06,
-   "ch": 0.24
+   "v": 51680.65,
+   "ch": 0.19
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6311.83,
+   "v": 6312.11,
    "ch": 0.24
   },
   {
@@ -8390,23 +8390,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0617,
-   "ch": -0.55
+   "v": 1.0611,
+   "ch": -0.61
   },
   {
    "n": "Oro $/oz",
-   "v": 3570.4,
-   "ch": 0.17
+   "v": 3564.9,
+   "ch": 0.02
   },
   {
    "n": "Petrolio Brent",
-   "v": 86.35,
-   "ch": -3.38
+   "v": 86.27,
+   "ch": -3.47
   },
   {
    "n": "Bitcoin $",
-   "v": 48664.86,
-   "ch": 1.32
+   "v": 48752.47,
+   "ch": 1.5
   },
   {
    "n": "T-Note 10a",
@@ -8414,18 +8414,18 @@
    "ch": 0.56
   }
  ],
- "updated": "2026-12-30T08:01:26.106237+00:00",
- "fonti_attive": 54,
+ "updated": "2026-12-30T09:01:26.124400+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-3.7-flash: 503, riprovo",
-  "gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1336))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -8452,11 +8452,11 @@
    "time": "2026-12-30T06:00:31+00:00",
    "titolo": "Stock options o stipendio: conviene tenerle o venderle subito?",
    "orig": "Ti danno stock options al posto dello stipendio: le tieni o le vendi subito?",
-   "idea": "Analisi strategica sulla gestione delle stock options ricevute come compenso lavorativo.",
-   "sunto": "Il contenuto affronta il dilemma finanziario legato alla ricezione di stock options aziendali al posto di una parte dello stipendio. Vengono analizzati i fattori chiave per decidere se liquidarle immediatamente per diversificare il rischio o mantenerle confidando nella crescita della società, valutando l'impatto fiscale, la concentrazione del capitale e la tolleranza al rischio personale in ottica di pianificazione patrimoniale.",
-   "fonte_sunto": "descrizione",
+   "idea": "Le stock options aziendali offrono non-linearità e leva, ma per Mr. RIP conviene diversificare e liquidare.",
+   "sunto": "Mr. RIP affronta il tema delle stock options e di come queste costituiscano parte della remunerazione totale, specialmente nelle big tech americane. Spiega che a differenza delle stock classiche in cui si possiede direttamente una quota d'azienda, le opzioni rappresentano il diritto, ma non l'obbligo, di acquistare un determinato quantitativo di azioni a un prezzo predefinito (strike price) entro una scadenza. Questo strumento introduce una non-linearità e un effetto leva che le rende molto diverse dal semplice denaro contante.\n\nPer illustrare il funzionamento, fa l'esempio di un'azienda le cui azioni valgono 100 e che offre 100 opzioni con strike price a 90 esercitabili in tre anni. Se il valore delle azioni sale a 150, esercitare e rivendere produce un guadagno notevolmente superiore rispetto a un pari importo in azioni dirette. Tuttavia, se il prezzo scende sotto lo strike price, le opzioni perdono completamente valore, evidenziando il rischio asimmetrico e la non-linearità dell'investimento.\n\nL'autore sostiene una filosofia di diversificazione: detenere una quantità elevata di azioni o opzioni della propria azienda, soprattutto se quotata, significa concentrare il rischio patrimoniale e professionale sullo stesso asset, paragonandolo a puntare tutto sullo stesso numero. Cita la propria esperienza in Google, dove i grant finivano su account di partner finanziari come Charles Schwab o J.P. Morgan e potevano essere gestiti dopo il vesting.\n\nMentre nelle aziende quotate le opzioni si possono esercitare e talvolta scambiare, nelle aziende private non quotate le opzioni presentano limitazioni notevoli poiché non esiste un mercato secondario, rendendo impossibile la vendita prima della scadenza o della quotazione pubblica. In tali contesti, l'investitore deve semplicemente attendere e sperare nel successo aziendale, con un profilo di rischio molto più elevato.\n\nLa conclusione pratica di Mr. RIP è che, in linea di massima, per chi ha una solida posizione economica e lavora in un'azienda quotata, ha senso monetizzare e diversificare non appena le opzioni maturano, per evitare di sovraesporre il proprio patrimonio e il proprio stipendio alla stessa fonte di rischio.",
+   "fonte_sunto": "video",
    "livello": "intermedio",
-   "video_try": 1
+   "video_try": 2
   },
   {
    "id": "c6db1bfa0129c81c4",
@@ -9692,110 +9692,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sbab64fd66d215c1f",
-   "tipo": "idea",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Parte 2, Capitolo 4",
-   "titolo": "Il framework di analisi per ricostruire la domanda",
-   "testo": "Per uscire dalla competizione distruttiva dei mercati tradizionali, Kim e Mauborgne propongono di riconfigurare il perimetro industriale mappando i sei sentieri sistematici. Questo approccio permette di superare la miopia strategica dei concorrenti che si muovono tutti nello stesso perimetro.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T00:01:21.461988+00:00"
-  },
-  {
-   "id": "scce1bccb4aa62916",
-   "tipo": "modello",
-   "libro": "La psicologia dei soldi",
-   "autore": "Morgan Housel",
-   "tema": "investimenti",
-   "rif": "Capitolo 12",
-   "titolo": "Il modello della riserva di liquidità per il controllo emotivo",
-   "testo": "Morgan Housel spiega che la ricchezza finanziaria non serve solo ad acquistare beni o investire per il rendimento massimo, ma agisce principalmente come ammortizzatore psicologico. Una riserva di liquidità apparentemente improduttiva riduce il livello di stress e permette di mantenere il controllo razionale durante le fasi di crollo dei mercati o di improvvisa crisi personale.\n\nNel contesto della gestione patrimoniale e dei family office, questo significa che il costo opportunità di tenere denaro liquido va riconsiderato come un premio assicurativo per la propria stabilità decisionale. Chi non dispone di questa riserva emotiva finisce sistematicamente per vendere gli asset nei momenti peggiori, spinto dalla pressione psicologica della volatilità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T00:01:21.461988+00:00"
-  },
-  {
-   "id": "s49f3b555522cdcf1",
-   "tipo": "citazione",
-   "libro": "L'arte della guerra",
-   "autore": "Sun Tzu",
-   "tema": "potere",
-   "rif": "Capitolo 6",
-   "titolo": "La flessibilità strategica nella gestione dei mercati",
-   "testo": "Sun Tzu sottolinea che la vera maestria strategica non prevede piani rigidi immutabili, ma la capacità di adattarsi continuamente alla conformazione del contesto, proprio come l'acqua prende la forma del recipiente che la contiene.\n\nNelle trattative complesse o nella gestione di patrimoni familiari esposti a scenari geopolitici incerti, irrigidirsi su una posizione predefinita conduce alla rottura. La vera competenza consiste nel leggere i mutamenti del mercato e riposizionare istantaneamente le risorse senza subire contraccolpi.",
-   "citazione": "L'esercito non ha forma stabile, come l'acqua non ha forma costante; la vittoria si ottiene adattandosi al nemico.",
-   "passi": [],
-   "time": "2026-12-24T00:01:21.461988+00:00"
-  },
-  {
-   "id": "sbdee2532d04f35d7",
-   "tipo": "citazione",
-   "libro": "Ricordi",
-   "autore": "Francesco Guicciardini",
-   "tema": "potere",
-   "rif": "Ricordo 110",
-   "titolo": "La fallacia di giudicare il futuro basandosi sul passato",
-   "testo": "Guicciardini ammonisce quanto sia pericoloso ed erroneo credere che le vicende future debbano replicare esattamente quelle passate, poiché ogni situazione storica presenta combinazioni uniche di variabili irripetibili.\n\nNel settore degli investimenti e della pianificazione successoria per grandi patrimoni, questo principio demolisce l'affidabilità assoluta dei modelli quantitativi basati esclusivamente sui dati storici. Chi governa i capitali deve sempre considerare l'imprevisto strutturale e la mutabilità radicale delle condizioni macroeconomiche.",
-   "citazione": "È gran pazzia confidarsi nel passato; perché le cose variano continuamente e la natura loro porta che ogni dì nascano casi novi.",
-   "passi": [],
-   "time": "2026-12-24T00:01:21.461988+00:00"
-  },
-  {
-   "id": "sb9ba28ef9a2141d2",
-   "tipo": "bias",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 7",
-   "titolo": "Il bias della convalida costante nella leadership aziendale",
-   "testo": "Carol Dweck evidenzia come i leader affetti da mentalità fissa tendano a circondarsi esclusivamente di collaboratori che confermano le loro intuizioni e validano il loro status. Questo errore cognitivo inibisce il confronto critico e trasforma l'organizzazione in una fortezza autoreferenziale incapace di recepire i segnali di cambiamento del mercato.\n\nPer difendersi da questo meccanismo, chi guida un'impresa o un family office deve strutturare attivamente momenti di dissenso organizzato e premiare i collaboratori che sollevano obiezioni fondate, trattando la critica non come una minaccia personale ma come il principale strumento di crescita strategica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T00:01:21.461988+00:00"
-  },
-  {
-   "id": "s1f25523dbfe9ea56",
-   "tipo": "idea",
-   "libro": "Strategia oceano blu",
-   "autore": "W. Chan Kim e Renée Mauborgne",
-   "tema": "business",
-   "rif": "Capitolo 1",
-   "titolo": "La ridefinizione dei confini industriali senza competere sui prezzi",
-   "testo": "La tesi centrale di W. Chan Kim e Renée Mauborgne dimostra che la maggior parte delle aziende spreca energie preziose nel tentativo di superare la concorrenza all'interno di mercati saturi e sanguinosi, definiti oceani rossi. Invece di lottare sui margini e sui costi, l'imprenditore illuminato deve spostare l'attenzione sulla creazione di spazi di mercato inesplorati, ridefinendo radicalmente il valore offerto al cliente.\n\nApplicare questo principio significa smettere di fare benchmarking ossessivo sui competitor e domandarsi quali elementi marginali il settore considera intoccabili ma che i clienti, in realtà, vorrebbero veder eliminati o profondamente trasformati, creando così una proposta economica unica e fuori mercato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T00:01:21.461988+00:00"
-  },
-  {
-   "id": "sca292d1f3abf75e3",
-   "tipo": "idea",
-   "libro": "La psicologia dei soldi",
-   "autore": "Morgan Housel",
-   "tema": "investimenti",
-   "rif": "Capitolo 18",
-   "titolo": "La supremazia della flessibilità sui piani finanziari rigidi",
-   "testo": "Morgan Housel spiega che la vita reale è caratterizzata da eventi imprevisti e variazioni radicali di scenario, rendendo di fatto inutile qualsiasi pianificazione finanziaria eccessivamente rigida e dettagliata. Un piano che funziona solo in condizioni di stabilità economica ideale è destinato a fallire al primo vero scossone della realtà.\n\nNella gestione patrimoniale avanzata, questo si traduce nell'abbandono delle proiezioni di rendimento a lunghissimo termine basate su ipotesi immutabili. La vera resilienza finanziaria si ottiene costruendo un margine di errore talmente ampio nella struttura degli investimenti da poter assorbire qualsiasi shock senza compromettere la continuità operativa e la serenità personale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T00:01:21.461988+00:00"
-  },
-  {
-   "id": "s0f90811272a22384",
-   "tipo": "modello",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "Il protocollo di ristrutturazione cognitiva dell'errore",
-   "testo": "Carol Dweck descrive un modello strutturato per trasformare il fallimento da giudizio definitivo sulle proprie capacità a dati informativi necessari per il miglioramento continuo. Il processo richiede di separare l'identità personale dall'esito negativo dell'operazione, analizzando freddamente i processi decisionali che hanno generato lo scostamento.\n\nNelle decisioni di investimento o nella gestione di progetti complessi, questo modello impedisce l'insorgere dell'accanimento terapeutico su asset in perdita o strategie fallimentari. Riconoscere l'errore senza percepirlo come una sconfitta personale permette di riallocare rapidamente le risorse verso direzioni più produttive.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T00:01:21.461988+00:00"
-  },
   {
    "id": "s794412ca1a510901",
    "tipo": "schema",
@@ -25359,9 +25255,165 @@
    "citazione": "La misura dell'uomo non sta in ciò che possiede, ma nel dominio dei propri desideri.",
    "passi": [],
    "time": "2026-12-30T08:01:26.106237+00:00"
+  },
+  {
+   "id": "s181de3155962a643",
+   "tipo": "citazione",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 22",
+   "titolo": "Massima 22: non mostrarti mai del tutto accessibile",
+   "testo": "Gracián spiega che la troppa familiarità genera disprezzo e svalorizza la propria figura. Chi si concede interamente perde il carisma del mistero e l'autorità derivante dalla distanza. Nel contesto del family office o della direzione di un grande patrimonio, significa non essere sempre disponibili per ogni minima urgenza e mantenere un riserbo che protegga il proprio tempo e la propria autorevolezza.",
+   "citazione": "Gli uomini non ti devono stimare né conoscere interamente; non bisogna svuotare la propria vena in un solo giorno.",
+   "passi": [],
+   "time": "2026-12-30T09:01:26.124400+00:00"
+  },
+  {
+   "id": "s13e157fab624cc72",
+   "tipo": "bias",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 2",
+   "titolo": "La trappola del carrello della spesa e il pregiudizio retrospettivo",
+   "testo": "Annie Duke evidenzia come il nostro cervello tenda a riscrivere la storia dopo aver conosciuto l'esito di un investimento o di una trattativa. Se un'operazione finanziaria ad alto rischio si conclude positivamente, tendiamo a lodare la bontà del processo decisionale, ignorando che la fortuna ha giocato un ruolo determinante. Questo bias impedisce di correggere i difetti strutturali della nostra analisi e ci rende vulnerabili a perdite future catastrofiche.\n\nPer difendersi da questa distorsione, la metodologia suggerita consiste nel registrare per iscritto le ipotesi, le probabilità stese e le informazioni disponibili prima di compiere la scelta. Valutare la qualità di una decisione basandosi esclusivamente sul risultato economico finale è l'errore sistematico più pericoloso per un investitore accorto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T09:01:26.124400+00:00"
+  },
+  {
+   "id": "s9a0d21528dcda4d6",
+   "tipo": "idea",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "La radicale accettazione della finitezza operativa",
+   "testo": "Oliver Burkeman smonta l'illusione della produttività moderna, la quale promette che, lavorando più velocemente o adottando nuovi strumenti, riusciremo finalmente a svuotare la lista delle cose da fare e a controllare ogni variabile. L'autore dimostra che più ci sforziamo di ottimizzare il tempo, più il volume delle richieste cresce, generando un'ansia cronica di disallineamento.\n\nPer un professionista patrimoniale o un manager, applicare questo concetto significa accettare che la lista delle priorità rimarrà sempre incompleta. La vera efficacia non risiede nel fare tutto, ma nel saper scegliere consapevolmente cosa lasciare indietro, tollerando il disagio di deludere alcune aspettative marginali per proteggere le risorse critiche.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T09:01:26.124400+00:00"
+  },
+  {
+   "id": "sa725cfed8efffd7c",
+   "tipo": "modello",
+   "libro": "Partire dal perché",
+   "autore": "Simon Sinek",
+   "tema": "leadership",
+   "rif": "Capitolo 3",
+   "titolo": "Il modello del Cerchio d'Oro applicato alle fusioni e acquisizioni",
+   "testo": "Simon Sinek spiega che le organizzazioni e i leader operano su tre livelli concentrici: Cosa fanno, Come lo fanno e Perché lo fanno. La maggior parte dei manager comunica partendo dai dati tecnici e finanziari (Cosa), arrivando raramente al movente originario. Nelle operazioni straordinarie, come un passaggio generazionale o un'acquisizione tra family office, allinearsi sul Perché profondo riduce drasticamente l'attrito culturale.\n\nApplicare questo modello significa verificare preventivamente se i partner strategici condividono la stessa visione di lungo termine e lo stesso scopo fondante, prima ancora di negoziare i multipli di valutazione o le clausole contrattuali. La convergenza sul Perché garantisce la tenuta dell'alleanza anche nelle fasi di grave turbolenza dei mercati.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T09:01:26.124400+00:00"
+  },
+  {
+   "id": "s556d64e87b258559",
+   "tipo": "schema",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 10",
+   "titolo": "Il protocollo di valutazione strategica del terreno competitivo",
+   "testo": "Sun Tzu analizza come la configurazione del contesto determini la sopravvivenza o la disfatta di un'armata. Questo framework operativo serve a classificare la situazione economica prima di impegnare capitale o risorse in un nuovo mercato.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Terreno accessibile e conteso: analizza la facilità di ingre",
+     "d": ""
+    },
+    {
+     "t": "Terreno difficile e sfavorevole: valuta le barriere all'usci",
+     "d": ""
+    },
+    {
+     "t": "Terreno di arresto e stallo: riconosci quando il mercato è s",
+     "d": ""
+    },
+    {
+     "t": "Terreno mortale e di crisi: identifica le situazioni in cui ",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-30T09:01:26.124400+00:00"
+  },
+  {
+   "id": "sabd777b07ee2e00b",
+   "tipo": "citazione",
+   "libro": "Oracolo manuale e arte di prudenza",
+   "autore": "Baltasar Gracián",
+   "tema": "potere",
+   "rif": "Massima 123",
+   "titolo": "Massima 123: non perdere mai la calma sotto pressione",
+   "testo": "Baltasar Gracián sottolinea che la perdita del controllo emotivo durante una trattativa complessa o una crisi patrimoniale costituisce il vantaggio principale che offriamo alla controparte. Mantenere la freddezza e la padronanza di sé non è solo una virtù morale, ma una precisa arma strategica che disorienta chi cerca di manipolare le nostre reazioni.",
+   "citazione": "È una grande prerogativa non perdere mai la testa; un animo forte sa mantenersi superiore alle grandi scosse.",
+   "passi": [],
+   "time": "2026-12-30T09:01:26.124400+00:00"
+  },
+  {
+   "id": "s1653aedbc85d110d",
+   "tipo": "schema",
+   "libro": "Thinking in Bets",
+   "autore": "Annie Duke",
+   "tema": "decisioni",
+   "rif": "Capitolo 4",
+   "titolo": "Il framework di analisi ex-post per distinguere fortuna e merito",
+   "testo": "Annie Duke propone un protocollo strutturato per evitare di trarre conclusioni errate dai successi e dai fallimenti aziendali o finanziari, separando rigorosamente la qualità della decisione dall'imponderabilità del contesto.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Isolamento dell'esito: scrivi chiaramente quale sia stato il",
+     "d": ""
+    },
+    {
+     "t": "Analisi delle informazioni ex-ante: elenca esattamente quali",
+     "d": ""
+    },
+    {
+     "t": "Valutazione del fattore fortuna: quantifica quanto gli event",
+     "d": ""
+    },
+    {
+     "t": "Revisione del processo: giudica la validità del tuo metodo d",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-30T09:01:26.124400+00:00"
+  },
+  {
+   "id": "s70d64bb041c6aae7",
+   "tipo": "domanda",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 6",
+   "titolo": "Quali alternative stai tenendo aperte per paura dell'impegno?",
+   "testo": "Questa riflessione nasce dall'analisi di Burkeman sulle infinite opzioni che la società moderna ci spinge a coltivare contemporaneamente. Mantenere aperte troppe strade alternative, nei progetti professionali come negli investimenti, equivale a non impegnarsi realmente in nessuna direzione, sacrificando i risultati straordinari sull'altare di una comoda ma sterile prudenza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T09:01:26.124400+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yGNdn4UpfGf8",
+   "vid": "GNdn4UpfGf8",
+   "creator": "Rick DuFer",
+   "cat": "psicologia",
+   "lingua": "it",
+   "title": "Il miglior augurio che ci si possa fare (con Etty Hillesum)",
+   "time": "2026-12-30T08:54:15+00:00"
+  },
+  {
+   "id": "yH-KAC3uRXYA",
+   "vid": "H-KAC3uRXYA",
+   "creator": "Alex Hormozi",
+   "cat": "marketing",
+   "lingua": "en",
+   "title": "‘Obsessed’ is just a word people use to describe the price winners pay to win.",
+   "time": "2026-12-30T08:24:29+00:00"
+  },
   {
    "id": "yaPDZSBoObvY",
    "vid": "aPDZSBoObvY",
@@ -26693,24 +26745,6 @@
    "lingua": "en",
    "title": "\"As jobs disappear, so will identity\" #TEDTalks",
    "time": "2026-12-17T21:00:13+00:00"
-  },
-  {
-   "id": "y7VaHpIdWFbQ",
-   "vid": "7VaHpIdWFbQ",
-   "creator": "The Compound",
-   "cat": "finanza",
-   "lingua": "en",
-   "title": "Drafting the Best Investments for 2027",
-   "time": "2026-12-17T18:06:43+00:00"
-  },
-  {
-   "id": "yZJYhBuTMWUk",
-   "vid": "ZJYhBuTMWUk",
-   "creator": "Starting Finance",
-   "cat": "finanza",
-   "lingua": "it",
-   "title": "KLARNA: le nuove regole dell'UE",
-   "time": "2026-12-17T17:00:29+00:00"
   }
  ]
 }
