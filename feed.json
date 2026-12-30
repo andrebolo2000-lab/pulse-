@@ -8390,23 +8390,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0629,
-   "ch": -0.44
+   "v": 1.0627,
+   "ch": -0.46
   },
   {
    "n": "Oro $/oz",
-   "v": 3575.9,
-   "ch": 0.33
+   "v": 3577.7,
+   "ch": 0.38
   },
   {
    "n": "Petrolio Brent",
-   "v": 86.32,
-   "ch": -3.41
+   "v": 86.17,
+   "ch": -3.58
   },
   {
    "n": "Bitcoin $",
-   "v": 48744.48,
-   "ch": -0.45
+   "v": 48574.58,
+   "ch": -0.8
   },
   {
    "n": "T-Note 10a",
@@ -8414,18 +8414,18 @@
    "ch": 0.56
   }
  ],
- "updated": "2026-12-30T06:01:19.740344+00:00",
+ "updated": "2026-12-30T07:01:18.962203+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
+  "gemini-flash-latest: 503, riprovo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -9672,235 +9672,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s264e469460ed3392",
-   "tipo": "idea",
-   "libro": "Extreme Ownership",
-   "autore": "Jocko Willink e Leif Babin",
-   "tema": "leadership",
-   "rif": "",
-   "titolo": "Il protocollo operativo del debriefing senza alibi",
-   "testo": "Jocko Willink e Leif Babin codificano il processo di analisi post-azione utilizzato dai Navy SEAL per eliminare i fallimenti operativi alla radice, trasferendolo nella gestione aziendale complessa.\n\nL'incontro immediato e obbligatorio di tutto il team dirigente dopo il completamento di un progetto critico o la chiusura di un trimestre complesso.\n\nL'analisi spassionata dei fattori di successo e di fallimento, vietando tassativamente qualsiasi giustificazione basata su fattori esterni o sfortuna.\n\nL'assunzione totale della responsabilità da parte del leader per ogni errore commesso da qualsiasi membro della catena operativa.\n\nLa stesura di nuove linee guida operative semplici e chiare per impedire che lo stesso errore si ripeta nella prossima fase di esecuzione.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T12:11:53.076290+00:00"
-  },
-  {
-   "id": "s4a780b49347d59a9",
-   "tipo": "idea",
-   "libro": "Antifragile",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 3: La gatta di socrate",
-   "titolo": "L'asimmetria del rischio come fondamento della strategia",
-   "testo": "Nassim Nicholas Taleb sostiene che in un mondo dominato dall'incertezza e dai cigni neri, l'obiettivo primario non deve essere la previsione del futuro, ma la costruzione di una struttura capace di trarre vantaggio dagli errori, dalla volatilità e persino dalle crisi di mercato. La fragilità, al contrario, ama la stabilità artificiale e si spezza al primo evento imprevisto e fuori scala.\n\nNella gestione patrimoniale e nella pianificazione strategica di lungo periodo, questo principio ribalta la logica della diversificazione tradizionale basata su modelli statistici lineari. Si costruisce un portafoglio o un'organizzazione in cui le perdite potenziali sono circoscritte e fisse, mentre i guadagni derivanti da eventi dirompenti o caotici sono illimitati, trasformando la turbolenza economica da minaccia a motore di crescita asimmetrica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T12:11:53.076290+00:00"
-  },
-  {
-   "id": "s0918105a41cf9496",
-   "tipo": "domanda",
-   "libro": "L'ostacolo è la via",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte seconda: L'azione",
-   "titolo": "Quale competenza nascosta richiede questa specifica difficoltà?",
-   "testo": "Quando un progetto di investimento si arena, un'operazione di finanza straordinaria si blocca o una trattativa cruciale fallisce, la reazione istintiva è focalizzarsi sul danno economico o di immagine. Ryan Holiday invita a ribaltare l'interrogativo: quale abilità tecnica o mentale sto finalmente sviluppando perché questa crisi mi costringe a uscire dalla mia zona di comfort?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T12:11:53.076290+00:00"
-  },
-  {
-   "id": "sac07ed4d7e9a87cf",
-   "tipo": "modello",
-   "libro": "La cosa più importante",
-   "autore": "Howard Marks",
-   "tema": "investimenti",
-   "rif": "Capitolo 11: Il margine di sicurezza",
-   "titolo": "Il calcolo del margine di sicurezza nei mercati complessi",
-   "testo": "Howard Marks definisce il margine di sicurezza come la differenza tra il prezzo pagato per un asset e il suo valore intrinseco stimato con estremo conservatorismo. Questo modello non serve a prevedere l'andamento futuro dei prezzi, ma a costruire una protezione strutturale contro l'errore di valutazione umano, l'imprevedibilità macroeconomica e i crolli di liquidità.\n\nApplicare questo modello significa rifiutare qualsiasi operazione basata su proiezioni di crescita ottimistiche o sull'assunto che 'questa volta è diverso'. Si acquista un'azienda o un asset immobiliare solo quando il prezzo è talmente depresso da incorporare già scenari catastrofici, garantendo che anche in caso di errori di analisi il capitale rimanga protetto da perdite permanenti.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T12:11:53.076290+00:00"
-  },
-  {
-   "id": "sb66c32f5ab5d9b2d",
-   "tipo": "schema",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 3",
-   "titolo": "Il protocollo d'azione del Cerchio d'Oro",
-   "testo": "Simon Sinek spiega che le organizzazioni longeve comunicano e agiscono partendo dall'interno del Cerchio d'Oro per ispirare la lealtà e la collaborazione. Questo schema tradotto in passaggi operativi serve a ridefinire il posizionamento strategico di un'azienda o di un family office partendo dalla ragione d'essere profonda.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Definire il Perché (Credo centrale): Identifica la causa ",
-     "d": ""
-    },
-    {
-     "t": "2. Chiarire il Come (Valori e processi): Stabilisci i compor",
-     "d": ""
-    },
-    {
-     "t": "3. Dettare il Cosa (Prodotti e servizi): Esplicita le soluzi",
-     "d": ""
-    },
-    {
-     "t": "4. Verificare la coerenza verticale: Controlla che le decisi",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-23T13:01:23.276600+00:00"
-  },
-  {
-   "id": "seec38cba8c5950ab",
-   "tipo": "idea",
-   "libro": "A spasso per Wall Street",
-   "autore": "Burton Malkiel",
-   "tema": "investimenti",
-   "rif": "Capitolo 10",
-   "titolo": "Il rendimento di mercato batte la selezione attiva",
-   "testo": "Burton Malkiel dimostra attraverso dati storici pluridecennali che la stragrande maggioranza dei fondi di investimento a gestione attiva non riesce a battere il proprio indice di riferimento sul lungo periodo, specialmente dopo aver sottratto le commissioni di gestione e i costi di transazione. La pretesa di battere sistematicamente il mercato selezionando i titoli migliori si scontra con l'efficienza informativa dei prezzi azionari e con la variabilità imprevedibile dei cicli economici, riducendo la performance netta del risparmiatore.\n\nQuesta evidenza empirica trasforma radicalmente il modo di costruire i patrimoni complessi: invece di inseguire il gestore brillante del momento o scommettere sul singolo settore di grido, la strategia più razionale consiste nell'adottare un portafoglio ampiamente diversificato tramite strumenti passivi a basso costo. Per un family office, ciò significa focalizzare le energie sull'asset allocation strategica complessiva e sulla protezione fiscale, piuttosto che sprecare risorse nella vana ricerca di alpha tattico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T13:01:23.276600+00:00"
-  },
-  {
-   "id": "s4e722d1bfebcb2fd",
-   "tipo": "bias",
-   "libro": "L'arte di pensare chiaramente",
-   "autore": "Rolf Dobelli",
-   "tema": "decisioni",
-   "rif": "Capitolo 8",
-   "titolo": "Il bias di conferma e la cecità ai dati contrari",
-   "testo": "Il bias di conferma è la tendenza sistematica a interpretare, cercare e ricordare le informazioni in modo da confermare le proprie convinzioni preesistenti, filtrando attivamente qualsiasi evidenza contraria. Nei mercati finanziari o nelle trattative strategiche, questo errore cognitivo porta gli investitori a innamorarsi di una tesi di investimento e a ignorare i segnali d'allarme, scambiando le smentite per semplici anomalie temporanee.\n\nPer disinnescare questo meccanismo nei comitati d'investimento, è necessario istituire formalmente il ruolo dell'avvocato del diavolo, incaricato di smontare la tesi principale cercando attivamente i dati che la falsificherebbero. Se un patrimonio viene allocato su un settore solo perché si crede ciecamente nel suo futuro, bisogna obbligarsi a scrivere nero su bianco quali eventi economici sosterrebbero l'esatto contrario, proteggendosi dalla propria parzialità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T13:01:23.276600+00:00"
-  },
-  {
-   "id": "s6e4e6a915c9e735d",
-   "tipo": "domanda",
-   "libro": "Partire dal perché",
-   "autore": "Simon Sinek",
-   "tema": "leadership",
-   "rif": "Capitolo 5",
-   "titolo": "Qual è il movente originario dietro la tua strategia?",
-   "testo": "Quando un'azienda o un investitore istituzionale prendono decisioni strategiche di grande portata, il rischio è di affidarsi unicamente a incentivi estrinseci come il profitto a breve o la pressione della concorrenza. Se rimuovessi ogni obbligo di rendicontazione economica immediata, quale sarebbe la causa fondamentale per cui la tua organizzazione continuerebbe a lottare con la stessa intensità?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T13:01:23.276600+00:00"
-  },
-  {
-   "id": "s15b7e7200c7a293a",
-   "tipo": "schema",
-   "libro": "A spasso per Wall Street",
-   "autore": "Burton Malkiel",
-   "tema": "investimenti",
-   "rif": "Capitolo 4",
-   "titolo": "Le tre fasi della valutazione azionaria",
-   "testo": "Malkiel descrive l'evoluzione storica delle teorie di valutazione dei prezzi azionari, evidenziando come i mercati oscillino continuamente tra razionalità fondamentale e ondate di pura illusione speculativa. Questo schema riassume l'approccio strutturato per valutare un'azienda senza farsi travolgere dall'emotività collettiva del momento.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. L'analisi del valore attuale: Calcolo rigoroso dei flussi",
-     "d": ""
-    },
-    {
-     "t": "2. La stima del tasso di crescita: Valutazione prudente e re",
-     "d": ""
-    },
-    {
-     "t": "3. L'applicazione del margine di sicurezza: Sconto sul prezz",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-23T13:01:23.276600+00:00"
-  },
-  {
-   "id": "se12d6bd2f35423d4",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 30",
-   "titolo": "La schiavitù volontaria dell'opinione altrui",
-   "testo": "Seneca mette in guardia contro il pericolo di subordinare la propria serenità e le proprie scelte di vita al giudizio mutevole della folla, che loda senza criterio e condanna senza ragione. Applicato alla gestione patrimoniale e professionale odierna, questo monito invita a mantenere una ferma autonomia di giudizio rispetto alle mode finanziarie del momento e alle pressioni sociali.",
-   "citazione": "Nulla è più turpe che dipendere dall'opinione altrui.",
-   "passi": [],
-   "time": "2026-12-23T13:01:23.276600+00:00"
-  },
-  {
-   "id": "s007d64f51a0c8463",
-   "tipo": "citazione",
-   "libro": "Ricordi",
-   "autore": "Francesco Guicciardini",
-   "tema": "potere",
-   "rif": "Ricordo 141",
-   "titolo": "La verità nascosta dietro l'apparenza delle azioni",
-   "testo": "Guicciardini ci ammonisce a non prendere mai per oro colato le motivazioni ideologiche o nobili che gli uomini sventolano pubblicamente. Dietro ogni grande decisione politica, economica o sociale si nasconde quasi sempre l'interesse privato, il particulare. In un contesto professionale evoluto, come la gestione di patrimoni o la consulenza strategica, significa saper decodificare le vere intenzioni delle controparti al di là della retorica formale.",
-   "citazione": "Gli uomini non fanno le cose per onore, se non hanno anco congiunto l'utile loro, o la satisfazione.",
-   "passi": [],
-   "time": "2026-12-23T14:01:23.512942+00:00"
-  },
-  {
-   "id": "sbaeadcb19d8fe7da",
-   "tipo": "schema",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Capitolo 11",
-   "titolo": "Il protocollo per disinnescare i conflitti relazionali",
-   "testo": "Dale Carnegie spiega che la resistenza psicologica del cliente o del partner in una trattativa complessa aumenta esponenzialmente se ci si oppone frontalmente. Questo framework in quattro passaggi permette di riorientare il confronto verso una soluzione condivisa, disinnescando l'orgoglio difensivo dell'interlocutore prima di avanzare qualsiasi proposta.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Accoglienza incondizionata del punto di vista altrui senz",
-     "d": ""
-    },
-    {
-     "t": "2. Valorizzazione immediata degli elementi di verità parzial",
-     "d": ""
-    },
-    {
-     "t": "3. Riformulazione della tesi avversaria con parole proprie p",
-     "d": ""
-    },
-    {
-     "t": "4. Introduzione della propria prospettiva come completamento",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-23T14:01:23.512942+00:00"
-  },
-  {
-   "id": "s15f15242955abbb8",
-   "tipo": "bias",
-   "libro": "Mindset",
-   "autore": "Carol Dweck",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "Il bias del talento innato nella selezione dei leader",
-   "testo": "Molti consigli di amministrazione e family office cadono nella trappola di valutare i candidati apicali basandosi esclusivamente sul curriculum e sulle doti innate apparenti. Questo bias porta a privilegiare individui brillanti ma fragili di fronte agli ostacoli complessi, incapaci di accettare critiche costruttive o di ammettere i propri errori strategici.\n\nPer difendersi da questo errore di valutazione, è necessario spostare l'attenzione dalla performance passata alla capacità dimostrata di apprendere rapidamente dai fallimenti. Chi possiede una mentalità di crescita trasforma le crisi impreviste in opportunità di ristrutturazione aziendale, mentre il talento senza flessibilità cognitiva si arena di fronte alla prima vera turbolenza di mercato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T14:01:23.512942+00:00"
-  },
-  {
-   "id": "s87b4000cb885db34",
-   "tipo": "idea",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 3",
-   "titolo": "La separazione dei compiti nelle crisi relazionali",
-   "testo": "La teoria adleriana introduce un principio rivoluzionario per chi gestisce relazioni complesse: dobbiamo imparare a distinguere rigorosamente tra i nostri compiti e quelli degli altri, rifiutandoci categoricamente di prenderci carico delle aspettative emotive altrui. Quando un socio, un cliente o un erede reagisce con ostilità o disaccordo alle nostre decisioni professionali, il suo giudizio appartiene esclusivamente alla sua sfera di competenza e non deve condizionare le nostre scelte strategiche.\n\nApplicare questa separazione nella consulenza patrimoniale significa guidare i clienti con rigore tecnico ed etico, accettando il rischio calcolato di non essere approvati o compresi immediatamente. La ricerca spasmodica del consenso universale paralizza la leadership e trasforma il professionista in un esecutore passivo dei desideri altrui, privandolo della necessaria autorità.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-23T14:01:23.512942+00:00"
-  },
   {
    "id": "s7a7093680e675173",
    "tipo": "schema",
@@ -25381,6 +25152,201 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-30T06:01:19.740344+00:00"
+  },
+  {
+   "id": "s4d52a48e5a85db86",
+   "tipo": "schema",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 15",
+   "titolo": "Il protocollo di disinnesco dell'attacco frontale",
+   "testo": "Robert Greene spiega che l'istinto di respingere un attacco con la stessa forza è una trappola che consuma risorse e gioca a favore del provocatore. Questo framework operativo serve a neutralizzare l'offensiva senza cadere nello scontro diretto, assorbendo l'impatto e ridirigendo l'energia del rivale.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Assorbimento iniziale dell'urto e silenzio operativo",
+     "d": ""
+    },
+    {
+     "t": "Analisi della vulnerabilità strutturale dell'aggressore",
+     "d": ""
+    },
+    {
+     "t": "Contromossa laterale sul punto sguarnito",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "s92c2de2174e5905e",
+   "tipo": "idea",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Capitolo 4",
+   "titolo": "La forza di un prezzo elevato nel posizionamento",
+   "testo": "Alex Hormozi sostiene che abbassare i prezzi per attrarre più clienti sia la via più rapida per distruggere il valore percepito di un servizio professionale. Un prezzo alto non solo finanzia margini operativi superiori per erogare un'assistenza impeccabile, ma agisce come un filtro psicologico che seleziona i clienti migliori, allontanando chi crea attrito e massimizzando l'impegno percepito verso il risultato.\n\nNel wealth management o nella consulenza strategica per grandi patrimoni, presentare un onorario importante segnala immediatamente autorevolezza e competenza esclusiva. Un cliente facoltoso associa la spesa elevata a una riduzione drastica del rischio di errore, interpretando il costo premium come la garanzia che il professionista dedicherà risorse e attenzione senza compromessi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "sd8e1a70619066baa",
+   "tipo": "bias",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 8",
+   "titolo": "Il bias della proiezione lineare della stabilità futura",
+   "testo": "Morgan Housel evidenzia come gli investitori tendano a sovrastimare la persistenza delle condizioni economiche favorevoli recenti, credendo che il contesto attuale rappresenti una legge immutabile e non una fase transitoria del ciclo economico.\n\nQuesto errore cognitivo spinge i patrimoni familiari a sottovalutare i rischi sistemici e a ridurre le riserve di liquidità proprio quando la volatilità è sul punto di esplodere. Per difendersi, occorre progettare l'allocazione patrimoniale assumendo che il futuro sarà imprevedibile e caratterizzato da eventi estremi non replicati dalla storia recente.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "s7f1c619bcc79aaf1",
+   "tipo": "modello",
+   "libro": "Nudge",
+   "autore": "Richard Thaler e Cass Sunstein",
+   "tema": "psicologia",
+   "rif": "Capitolo 6",
+   "titolo": "Il modello di architettura dei default per la protezione",
+   "testo": "Richard Thaler e Cass Sunstein dimostrano che la maggioranza delle persone sceglie l'opzione predefinita per pura inerzia, indipendentemente dalla complessità della decisione. Il modello consiste nel configurare i parametri iniziali di un portafoglio o di un piano successorio in modo che la scelta di default coincida esattamente con l'interesse a lungo termine del cliente.\n\nNella gestione di patrimoni complessi, questo approccio si applica impostando i mandati di investimento e i passaggi generazionali con opzioni conservative predefinite che prevengono reazioni emotive impulsive durante i crolli dei mercati, richiedendo un atto deliberato e motivato per deviare dalla linea di sicurezza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "s6358f732a3775452",
+   "tipo": "idea",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 3",
+   "titolo": "La legge della focalizzazione sulla mente del cliente",
+   "testo": "Al Ries e Jack Trout affermano che il posizionamento definitivo non consiste nel modificare il prodotto o il servizio, ma nel possedere una singola parola o concetto chiave all'interno della mente del potenziale cliente. Chi cerca di comunicare troppi attributi di eccellenza finisce per confondere il mercato e perdere identità.\n\nPer un family office o un professionista dei grandi patrimoni, questo significa rinunciare all'etichetta generica di gestore globale per concentrarsi su una sola specializzazione radicale, diventando nella percezione del target l'unico punto di riferimento indiscusso per quella specifica esigenza patrimoniale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "sc4882721dd6f9cda",
+   "tipo": "domanda",
+   "libro": "Le 33 strategie della guerra",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Strategia 12",
+   "titolo": "Quali alleanze stai coltivando per inerzia?",
+   "testo": "Robert Greene mette in guardia contro il pericolo di mantenere legami professionali o societari basati unicamente sulla consuetudine anziché sulla convergenza strategica attuale. Stai proteggendo una relazione di comodo che drena energie e risorse preziose, o hai il coraggio di rinegoziare i termini prima che la dinamica diventi uno svantaggio competitivo?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "sa3c0729671b2c47b",
+   "tipo": "idea",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 14",
+   "titolo": "La supremazia della flessibilità sui piani finanziari",
+   "testo": "Morgan Housel spiega che nessun piano finanziario o strategia di investimento può sopravvivere al primo impatto con la realtà imprevedibile dei mercati se non contempla un ampio margine di errore. La rigidità di una previsione dettagliata è la principale causa di fallimento nei momenti di crisi.\n\nLa vera ricchezza e la sicurezza patrimoniale dipendono dalla capacità di possedere opzioni flessibili e liquidità strategica, permettendo di cambiare direzione rapidamente quando le circostanze mutano, senza essere costretti a svendere asset o a subire perdite irreversibili.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "s6d8c89485aca3733",
+   "tipo": "idea",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 1",
+   "titolo": "La proprietà radicale delle performance del team",
+   "testo": "Jocko Willink e Leif Babin stabiliscono che il leader non può mai addossare la colpa ai sottoposti quando un'operazione fallisce. Se la squadra non produce i risultati attesi, la causa radice risiede inevitabilmente nella mancanza di guida, di chiarezza negli ordini o di addestramento adeguato fornito da chi è al comando. Accettare questa realtà richiede di abbandonare l'ego e di assumersi il carico totale di ogni errore, anche quando questo significa esporsi a critiche dirette dai superiori.\n\nNel contesto di un family office o nella gestione di investimenti complessi, questo principio si traduce nell'eliminare qualsiasi alibi legato alla sfortuna, alle condizioni macroeconomiche avverse o all'incompetenza di un partner. Quando un'asset allocation subisce perdite impreviste o un progetto di ristrutturazione societaria si arena, il professionista che applica la proprietà radicale verifica immediatamente dove ha fallito il proprio processo di supervisione e delega, correggendo il tiro senza cercare capri espiatori.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "s14da7b8c9e8034e0",
+   "tipo": "citazione",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "L'arte della parsimonia e del lavoro costante",
+   "testo": "Benjamin Franklin ricorda come la combinazione di operosità instancabile e frugalità rigorosa abbia rappresentato il motore fondamentale della sua ascesa sociale ed economica. Non si tratta di semplice avarizia, ma della consapevolezza che ogni risorsa sprecata erode l'indipendenza personale e la libertà di scelta.\n\nPer un investitore moderno o un gestore di patrimoni, questa massima evidenza che la ricchezza non si misura solo da ciò che si guadagna, ma dalla capacità di preservare il capitale evitando spese superflue e reinvestendo i frutti del proprio lavoro con una disciplina costante nel tempo.",
+   "citazione": "L'industria e la frugalità, i due strumenti principali dell'abbondanza.",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "s1484e432af42bccb",
+   "tipo": "idea",
+   "libro": "Autobiografia",
+   "autore": "Benjamin Franklin",
+   "tema": "crescita",
+   "rif": "Parte Seconda",
+   "titolo": "Il metodo del registro per il perfezionamento morale",
+   "testo": "Benjamin Franklin descrive il suo sistema metodico per sradicare i difetti e coltivare le virtù attraverso un registro giornaliero. Anziché tentare di correggere tutto in una volta, egli affrontava una virtù alla volta per una settimana intera, tracciando ogni errore con un segno nero su un apposito schema per monitorare i progressi e mantenere alta l'attenzione.\n\nQuesto approccio rigoroso si applica perfettamente alla crescita professionale e alla gestione patrimoniale. Chi guida un family office può utilizzare lo stesso metodo per correggere abitudini improduttive nei processi decisionali, come la tendenza a rimandare i tagli ai rami secchi o la mancanza di ascolto attivo durante le trattative con i clienti più importanti.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "s41c3c690bd1d414c",
+   "tipo": "bias",
+   "libro": "L'arte di pensare chiaramente",
+   "autore": "Rolf Dobelli",
+   "tema": "decisioni",
+   "rif": "Capitolo 42",
+   "titolo": "Il bias dell'interlocutore simpatico e accondiscendente",
+   "testo": "Rolf Dobelli analizza la tendenza psicologica a fidarsi ciecamente di persone che ci risultano simpatiche, attraenti o simili a noi, abbassando le difese razionali e accettando le loro proposte senza un'analisi critica adeguata. Questo errore cognitivo viene spesso sfruttato deliberatamente da venditori, intermediari finanziari e promotori per piazzare prodotti inadeguati.\n\nNel settore degli investimenti e della gestione di grandi patrimoni, farsi influenzare dalla simpatia di un gestore o dal fascino di un consulente può costare molto caro. La protezione contro questo bias consiste nel separare nettamente l'affinità personale dal rigore dei dati oggettivi, pretendendo metriche di performance trasparenti e verificabili indipendentemente dalle doti relazionali della controparte.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "s1531e030032a666a",
+   "tipo": "modello",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello del pensiero di secondo livello",
+   "testo": "Howard Marks spiega che il pensiero di primo livello è semplice e superficiale, basato su conclusioni immediate che chiunque può trarre. Il pensiero di secondo livello è invece profondo, complesso e interconnesso: richiede di anticipare le conseguenze delle conseguenze, valutando la psicologia della massa e la differenza tra l'apparenza di un asset e il suo valore reale.\n\nApplicare questo modello a una decisione di portafoglio significa non limitarsi a comprare un'azione o un fondo perché l'azienda va bene o il settore è in crescita. Occorre domandarsi: cosa sta già prezzando il mercato? Se il consenso è totalmente positivo, il prezzo incorpora già ogni aspettativa favorevole, trasformando un ottimo investimento in un rischio elevato a causa del prezzo eccessivo pagato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "sbf26ed5ecf35bc96",
+   "tipo": "citazione",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 110",
+   "titolo": "La difficoltà di giudicare il futuro dal passato",
+   "testo": "Francesco Guicciardini ammonisce ripetutamente sulla fallacia di credere che il futuro debba somigliare al passato. Ogni evento storico e ogni congiuntura economica possiedono elementi di novità imprevedibili che rendono vane le analogie superficiali basate unicamente sulle esperienze precedenti.\n\nQuesta riflessione è fondamentale per chi gestisce investimenti e patrimoni familiari. Affidarsi ciecamente ai dati storici di lungo periodo senza considerare i cambiamenti strutturali del contesto geopolitico, tecnologico o normativo espone i portafogli a rischi catastrofici quando le dinamiche del mercato cambiano improvvisamente direzione.",
+   "citazione": "È gran pazzia giudicare el futuro con le cose passate.",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
+  },
+  {
+   "id": "sf8f767e31dcab267",
+   "tipo": "domanda",
+   "libro": "Ricordi",
+   "autore": "Francesco Guicciardini",
+   "tema": "potere",
+   "rif": "Ricordo 35",
+   "titolo": "Stai agendo per convinzione reale o per seguire l'esempio altrui?",
+   "testo": "Guicciardini evidenzia come la maggior parte degli uomini commetta errori madornali non per mancanza di intelligenza, ma perché tende a imitare ciecamente ciò che hanno fatto altri in situazioni apparentemente simili, senza comprendere le particolarità uniche del proprio momento storico e della propria situazione specifica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-30T07:01:18.962203+00:00"
   }
  ],
  "shorts": [
