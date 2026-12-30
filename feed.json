@@ -8375,53 +8375,58 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51652.96,
-   "ch": 0.14
+   "v": 51668.99,
+   "ch": 0.17
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6314.23,
-   "ch": 0.28
+   "v": 6312.53,
+   "ch": 0.25
   },
   {
    "n": "S&P 500",
-   "v": 7393.4,
-   "ch": -0.34
+   "v": 7390.71,
+   "ch": -0.04
   },
   {
    "n": "Nasdaq",
-   "v": 24936.33,
-   "ch": -0.61
+   "v": 24960.63,
+   "ch": 0.1
   },
   {
    "n": "EUR/USD",
-   "v": 1.0616,
-   "ch": -0.56
+   "v": 1.0619,
+   "ch": -0.53
   },
   {
    "n": "Oro $/oz",
-   "v": 3548.5,
-   "ch": -0.44
+   "v": 3564.7,
+   "ch": 0.01
+  },
+  {
+   "n": "Petrolio Brent",
+   "v": 84.99,
+   "ch": -4.9
   },
   {
    "n": "Bitcoin $",
-   "v": 48766.11,
-   "ch": 1.53
+   "v": 49092.65,
+   "ch": 2.21
   },
   {
    "n": "T-Note 10a",
-   "v": 5.08,
-   "ch": 0.24
+   "v": 5.07,
+   "ch": 0.04
   }
  ],
- "updated": "2026-12-30T14:01:24.052028+00:00",
- "fonti_attive": 82,
+ "updated": "2026-12-30T15:01:26.892058+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.5-flash-lite: 503, riprovo",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
   "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
