@@ -8375,13 +8375,13 @@
  "mercati": [
   {
    "n": "FTSE MIB",
-   "v": 51658.42,
-   "ch": 0.15
+   "v": 51627.61,
+   "ch": 0.09
   },
   {
    "n": "Euro Stoxx 50",
-   "v": 6314.84,
-   "ch": 0.29
+   "v": 6310.41,
+   "ch": 0.21
   },
   {
    "n": "S&P 500",
@@ -8395,23 +8395,23 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0612,
-   "ch": -0.6
+   "v": 1.0611,
+   "ch": -0.61
   },
   {
    "n": "Oro $/oz",
-   "v": 3555.9,
-   "ch": -0.23
+   "v": 3548.1,
+   "ch": -0.45
   },
   {
    "n": "Petrolio Brent",
-   "v": 85.31,
-   "ch": -4.54
+   "v": 85.07,
+   "ch": -4.81
   },
   {
    "n": "Bitcoin $",
-   "v": 48715.27,
-   "ch": 1.42
+   "v": 48642.93,
+   "ch": 1.27
   },
   {
    "n": "T-Note 10a",
@@ -8419,19 +8419,19 @@
    "ch": 0.56
   }
  ],
- "updated": "2026-12-30T11:01:23.198459+00:00",
- "fonti_attive": 79,
+ "updated": "2026-12-30T12:01:22.493397+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.8-flash: 503, riprovo",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: 503, riprovo",
+  "gemini-3.7-flash: errore HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest"
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
+  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8443,6 +8443,26 @@
   "mondo": "Storia e geopolitica"
  },
  "cresci": [
+  {
+   "id": "c8ebed770b5b2d952",
+   "cat": "finanza",
+   "kind": "video",
+   "creator": "The Compound",
+   "lingua": "en",
+   "url": "https://www.youtube.com/watch?v=hbDvGNax1cM",
+   "vid": "hbDvGNax1cM",
+   "audio": null,
+   "thumb": "https://i.ytimg.com/vi/hbDvGNax1cM/hqdefault.jpg",
+   "durata": null,
+   "time": "2026-12-30T11:00:11+00:00",
+   "titolo": "Analisi di mercati, spesa dei consumatori e impatto dell'AI",
+   "orig": "We're Cooked | Animal Spirits 497",
+   "idea": "Analisi economica, andamento dei consumi, intelligenza artificiale e mercati finanziari tra aneddoti e dati.",
+   "sunto": "Nel podcast Animal Spirits, Michael Batnick e Ben Carlson discutono dello stato dell'economia e dei mercati, partendo da aneddoti personali sui viaggi e sull'andamento dei prezzi. Batnick osserva che il clima economico, specialmente a New York e nei luoghi di vacanza, appare insolitamente frenetico, con consumatori che continuano a spendere nonostante l'inflazione.\n\nViene analizzato un articolo di Matthew Klein tratto da The Overshoot, secondo cui la spesa reale degli americani in beni e servizi continua a crescere a ritmi del 6-7% annuo, superando la crescita dei redditi reali. Nonostante i tassi d'interesse elevati, i consumatori mantengono alti livelli di spesa, alimentando un ciclo inflazionistico persistente.\n\nLa discussione si sposta poi sul mercato azionario, con particolare attenzione alle aziende con forti tassi di crescita e margini operativi elevati. Vengono esaminate le proiezioni sui riacquisti di azioni proprie (buyback), previsti in forte crescita nel 2026, trainati anche dagli investimenti legati all'intelligenza artificiale.\n\nVengono commentati i dati storici dell'S&P 500 e il concetto di 'anti-bolla' generato dalle preoccupazioni sull'impatto dell'intelligenza artificiale. Infine, i conduttori affrontano il tema della psicologia dei consumatori e del lusso, analizzando l'aumento dei prezzi nel settore alberghiero e della ristorazione.",
+   "fonte_sunto": "video",
+   "livello": "intermedio",
+   "video_try": 1
+  },
   {
    "id": "c8110ff9b3a9fd2ad",
    "cat": "marketing",
