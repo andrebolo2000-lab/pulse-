@@ -1,27 +1,23 @@
 {
- "updated": "2026-12-31T00:01:24.484543+00:00",
+ "updated": "2026-12-31T01:01:22.481040+00:00",
  "ai_log": [
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: 503, riprovo",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
-  "gemini-3.7-flash: 503, riprovo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: 503, riprovo",
   "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "AI ok con gemini-flash-lite-latest",
-  "gemini-3.5-flash-lite: 503, riprovo",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_log": [
   "shorts: 150",
-  "creator ok 46/48, contenuti nuovi 0",
+  "creator ok 48/48, contenuti nuovi 0",
   "cresci: 0 nuovi, 64 totali"
  ],
  "scorri_log": [
-  "scorri: +8 card (oggi 8)",
-  "scorri: +7 card (oggi 15)",
+  "scorri: +8 card (oggi 23)",
+  "scorri: +5 card (oggi 28)",
   "scorri totale: 1000"
  ],
  "creators": {
@@ -166,8 +162,9 @@
    "shorts": 0
   },
   "Lenny's Podcast": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/10845.rss"
+   "ok": true,
+   "items": 2,
+   "shorts": 0
   },
   "The Knowledge Project": {
    "ok": true,
@@ -195,8 +192,9 @@
    "shorts": 0
   },
   "The Tim Ferriss Show": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='rss.art19.com', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "items": 2,
+   "shorts": 0
   },
   "Ali Abdaal": {
    "ok": true,
@@ -269,19 +267,19 @@
    "ok": true,
    "items": 0,
    "entries": 15,
-   "ms": 619
+   "ms": 376
   },
   "bce_blog": {
    "ok": true,
    "items": 0,
    "entries": 15,
-   "ms": 615
+   "ms": 371
   },
   "fed": {
    "ok": true,
    "items": 2,
    "entries": 20,
-   "ms": 113
+   "ms": 46
   },
   "imf": {
    "ok": false,
@@ -291,61 +289,61 @@
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 2964
+   "ms": 2407
   },
   "gu": {
    "ok": true,
    "items": 32,
    "entries": 32,
-   "ms": 3326
+   "ms": 919
   },
   "ansa": {
    "ok": true,
    "items": 40,
-   "entries": 44,
-   "ms": 1073
+   "entries": 45,
+   "ms": 429
   },
   "sole_eco": {
    "ok": true,
    "items": 12,
    "entries": 12,
-   "ms": 774
+   "ms": 361
   },
   "sole_fin": {
    "ok": true,
    "items": 4,
    "entries": 9,
-   "ms": 819
+   "ms": 151
   },
   "sole_norme": {
    "ok": true,
    "items": 7,
    "entries": 7,
-   "ms": 767
+   "ms": 384
   },
   "corriere": {
    "ok": true,
    "items": 0,
    "entries": 23,
-   "ms": 497
+   "ms": 136
   },
   "repubblica": {
    "ok": true,
    "items": 25,
    "entries": 25,
-   "ms": 578
+   "ms": 138
   },
   "ilpost": {
    "ok": true,
    "items": 1,
    "entries": 10,
-   "ms": 224
+   "ms": 49
   },
   "infofiscale": {
    "ok": true,
-   "items": 13,
+   "items": 12,
    "entries": 26,
-   "ms": 1640
+   "ms": 1383
   },
   "wewealth": {
    "ok": false,
@@ -355,49 +353,49 @@
    "ok": true,
    "items": 40,
    "entries": 106,
-   "ms": 2176
+   "ms": 2155
   },
   "ft_econ": {
    "ok": true,
    "items": 10,
    "entries": 25,
-   "ms": 321
+   "ms": 209
   },
   "ft_mkt": {
    "ok": true,
    "items": 14,
    "entries": 25,
-   "ms": 309
+   "ms": 210
   },
   "economist": {
    "ok": true,
    "items": 5,
    "entries": 300,
-   "ms": 224
+   "ms": 113
   },
   "wsj_mkt": {
    "ok": true,
    "items": 24,
    "entries": 61,
-   "ms": 105
+   "ms": 31
   },
   "marketwatch": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 55
+   "ms": 71
   },
   "cnbc_econ": {
    "ok": true,
    "items": 0,
    "entries": 30,
-   "ms": 124
+   "ms": 102
   },
   "bbc": {
    "ok": true,
    "items": 7,
    "entries": 49,
-   "ms": 202
+   "ms": 77
   },
   "guardian": {
    "ok": false,
@@ -407,61 +405,61 @@
    "ok": true,
    "items": 2,
    "entries": 20,
-   "ms": 174
+   "ms": 35
   },
   "boe": {
    "ok": true,
    "items": 1,
    "entries": 50,
-   "ms": 811
+   "ms": 56
   },
   "nyfed": {
    "ok": true,
    "items": 0,
    "entries": 100,
-   "ms": 1033
+   "ms": 761
   },
   "bis": {
    "ok": true,
    "items": 0,
    "entries": 7,
-   "ms": 511
+   "ms": 467
   },
   "eu_comm": {
    "ok": true,
    "items": 7,
    "entries": 10,
-   "ms": 597
+   "ms": 994
   },
   "consob": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1753
+   "ms": 1357
   },
   "esma": {
    "ok": true,
    "items": 6,
    "entries": 10,
-   "ms": 572
+   "ms": 196
   },
   "morningstar": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 2530
+   "ms": 2433
   },
   "bluerating": {
    "ok": true,
    "items": 26,
    "entries": 30,
-   "ms": 468
+   "ms": 578
   },
   "commtelematico": {
    "ok": true,
    "items": 3,
    "entries": 10,
-   "ms": 3195
+   "ms": 5302
   },
   "wealthbriefing": {
    "ok": false,
@@ -471,311 +469,259 @@
    "ok": true,
    "items": 4,
    "entries": 30,
-   "ms": 96
+   "ms": 142
   },
   "investing_it": {
    "ok": true,
    "items": 10,
    "entries": 10,
-   "ms": 188
+   "ms": 205
   },
   "politico_eu": {
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://www.politico.eu/section/economy/feed/"
   },
   "euronews": {
-   "ok": false,
-   "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business"
+   "ok": true,
+   "items": 9,
+   "entries": 50,
+   "ms": 130
   },
   "nikkei": {
    "ok": true,
    "items": 6,
    "entries": 50,
-   "ms": 323
+   "ms": 149
   },
   "schroders": {
-   "ok": true,
-   "items": 0,
-   "entries": 0,
-   "ms": 1065
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.schroders.com/en-gb/uk/intermediary/insights/rss/"
   },
   "ark": {
    "ok": true,
    "items": 0,
    "entries": 10,
-   "ms": 637
+   "ms": 473
   },
   "lavoce": {
    "ok": true,
    "items": 4,
    "entries": 10,
-   "ms": 1678
+   "ms": 1478
   },
   "ocpi": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 780
+   "ms": 753
   },
   "phastidio": {
    "ok": true,
    "items": 2,
    "entries": 10,
-   "ms": 319
+   "ms": 553
   },
   "bruegel": {
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.bruegel.org/rss.xml"
+   "error": "415 Client Error: Unsupported Media Type for url: https://www.bruegel.org/rss.xml"
   },
   "cepr": {
    "ok": true,
    "items": 2,
    "entries": 50,
-   "ms": 175
+   "ms": 232
   },
   "piie": {
    "ok": true,
    "items": 2,
    "entries": 10,
-   "ms": 180
+   "ms": 266
   },
   "brookings": {
    "ok": true,
    "items": 0,
    "entries": 0,
-   "ms": 1165
+   "ms": 350
   },
   "ispi": {
    "ok": true,
    "items": 0,
    "entries": 2,
-   "ms": 1063
+   "ms": 889
   },
   "tooze": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
+   "ok": true,
+   "items": 4,
+   "entries": 20,
+   "ms": 241
   },
   "krugman": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://paulkrugman.substack.com/feed"
+   "ok": true,
+   "items": 4,
+   "entries": 20,
+   "ms": 397
   },
   "noah": {
    "ok": true,
    "items": 2,
    "entries": 20,
-   "ms": 708
+   "ms": 340
   },
   "apricitas": {
    "ok": true,
    "items": 0,
    "entries": 20,
-   "ms": 537
+   "ms": 899
   },
   "overshoot": {
    "ok": true,
    "items": 0,
    "entries": 20,
-   "ms": 350
+   "ms": 531
   },
   "calcrisk": {
    "ok": true,
    "items": 0,
    "entries": 25,
-   "ms": 616
+   "ms": 557
   },
   "klement": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://klementoninvesting.substack.com/feed"
+   "ok": true,
+   "items": 0,
+   "entries": 20,
+   "ms": 252
   },
   "kyla": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://kyla.substack.com/feed"
+   "ok": true,
+   "items": 0,
+   "entries": 20,
+   "ms": 808
   },
   "marginal": {
    "ok": true,
    "items": 15,
    "entries": 15,
-   "ms": 380
+   "ms": 223
   },
   "gn_succ": {
-   "ok": true,
-   "items": 15,
-   "entries": 54,
-   "ms": 25323
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22imposta+di+successione%22+OR+donazioni+OR+%22passaggio+generazionale%22+when:3d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_trust": {
-   "ok": true,
-   "items": 24,
-   "entries": 58,
-   "ms": 520
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=trust+OR+%22family+office%22+OR+%22patti+di+famiglia%22+when:3d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_fisco": {
-   "ok": true,
-   "items": 13,
-   "entries": 23,
-   "ms": 378
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Agenzia+delle+Entrate%22+circolare+OR+risoluzione+OR+interpello+when:3d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_manovra": {
-   "ok": true,
-   "items": 34,
-   "entries": 45,
-   "ms": 8953
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22legge+di+bilancio%22+OR+manovra+fisco+when:2d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_reuters": {
-   "ok": true,
-   "items": 40,
-   "entries": 100,
-   "ms": 541
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:reuters.com+economy+OR+markets+when:1d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_bloomberg": {
-   "ok": true,
-   "items": 40,
-   "entries": 100,
-   "ms": 492
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:bloomberg.com+economy+OR+markets+when:1d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_wealth": {
-   "ok": true,
-   "items": 22,
-   "entries": 47,
-   "ms": 558
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22wealth+tax%22+OR+%22estate+planning%22+OR+%22inheritance+tax%22+when:3d&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "gn_bdi": {
-   "ok": true,
-   "items": 40,
-   "entries": 42,
-   "ms": 423
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Banca+d%27Italia%22+OR+Bankitalia+when%3A2d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_mef": {
-   "ok": true,
-   "items": 26,
-   "entries": 34,
-   "ms": 399
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=MEF+OR+%22ministero+dell%27Economia%22+decreto+when%3A2d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_consob": {
-   "ok": true,
-   "items": 23,
-   "entries": 38,
-   "ms": 412
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Consob+OR+ESMA+OR+IVASS+when%3A3d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_ft": {
-   "ok": true,
-   "items": 40,
-   "entries": 100,
-   "ms": 510
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aft.com+when%3A1d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_sole": {
-   "ok": true,
-   "items": 40,
-   "entries": 100,
-   "ms": 482
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ailsole24ore.com+fisco+OR+successioni+OR+mercati+when%3A1d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_famoffice": {
-   "ok": true,
-   "items": 32,
-   "entries": 100,
-   "ms": 523
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22family+office%22+OR+%22wealth+management%22+OR+%22private+banking%22+when%3A3d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_holding": {
-   "ok": true,
-   "items": 1,
-   "entries": 6,
-   "ms": 373
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=holding+familiare+OR+%22impresa+di+famiglia%22+OR+%22passaggio+generazionale%22+when%3A4d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_crs": {
-   "ok": true,
-   "items": 14,
-   "entries": 29,
-   "ms": 348
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=CRS+OR+%22quadro+RW%22+OR+%22global+minimum+tax%22+OR+%22exit+tax%22+when%3A5d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_immobili": {
-   "ok": true,
-   "items": 30,
-   "entries": 56,
-   "ms": 440
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=mercato+immobiliare+OR+mutui+OR+%22prezzi+delle+case%22+when%3A2d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_blackrock": {
-   "ok": true,
-   "items": 33,
-   "entries": 33,
-   "ms": 353
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22BlackRock+Investment+Institute%22+OR+%22BlackRock%22+outlook+OR+strategist+when%3A4d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_gs": {
-   "ok": true,
-   "items": 27,
-   "entries": 27,
-   "ms": 362
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Goldman+Sachs%22+economists+OR+strategists+forecast+when%3A3d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_jpm": {
-   "ok": true,
-   "items": 17,
-   "entries": 17,
-   "ms": 312
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22JPMorgan%22+strategist+OR+%22JPMorgan+Asset+Management%22+when%3A3d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_ms": {
-   "ok": true,
-   "items": 40,
-   "entries": 61,
-   "ms": 410
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Morgan+Stanley%22+strategist+OR+%22Morgan+Stanley%22+outlook+when%3A3d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_pimco": {
-   "ok": true,
-   "items": 6,
-   "entries": 6,
-   "ms": 315
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=PIMCO+OR+%22Vanguard%22+outlook+OR+economist+when%3A5d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_ubs": {
-   "ok": true,
-   "items": 4,
-   "entries": 6,
-   "ms": 270
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22UBS+Global+Wealth+Management%22+OR+%22UBS+CIO%22+OR+%22Deutsche+Bank+Research%22+when%3A5d&hl=en-US&gl=US&ceid=US"
   },
   "gn_amundi": {
-   "ok": true,
-   "items": 0,
-   "entries": 0,
-   "ms": 292
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Amundi+OR+Generali+Investments+OR+Eurizon+OR+Mediobanca+outlook+OR+strategia+when%3A5d&hl=it&gl=IT&ceid=IT:it"
   },
   "gn_bofa": {
-   "ok": true,
-   "items": 25,
-   "entries": 29,
-   "ms": 366
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Bank+of+America%22+survey+OR+strategist+OR+%22fund+manager+survey%22+when%3A5d&hl=en-US&gl=US&ceid=US:en"
   },
   "elerian": {
-   "ok": true,
-   "items": 12,
-   "entries": 12,
-   "ms": 275
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22El-Erian%22+when:4d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_ufficiali": {
-   "ok": true,
-   "items": 34,
-   "entries": 100,
-   "ms": 427
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abancaditalia.it+OR+site%3Afiscooggi.it+OR+site%3Aagenziaentrate.gov.it+OR+site%3Anotariato.it+when%3A4d&hl=it"
   },
   "gn_bce_fmi": {
-   "ok": true,
-   "items": 29,
-   "entries": 64,
-   "ms": 327
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aecb.europa.eu+OR+site%3Aimf.org+when%3A3d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn_it_fin": {
-   "ok": true,
-   "items": 38,
-   "entries": 100,
-   "ms": 494
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amilanofinanza.it+OR+site%3Aadvisoronline.it+OR+site%3Afocusrisparmio.com+OR+site%3Acitywireitaly.com+when%3A2"
   },
   "gn_it_legal": {
-   "ok": true,
-   "items": 23,
-   "entries": 100,
-   "ms": 526
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aaltalex.com+OR+site%3Afiscoetasse.com+OR+site%3Afiscal-focus.it+OR+site%3Aipsoa.it+OR+site%3Aitaliaoggi.it+wh"
   },
   "gn_wealth_int": {
-   "ok": true,
-   "items": 26,
-   "entries": 64,
-   "ms": 368
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Astep.org+OR+site%3Acampdenfb.com+OR+site%3Afamilybusiness.org+OR+site%3Aspearswms.com+when%3A7d&hl=en-US&gl=U"
   },
   "r_combo": {
    "ok": false,
