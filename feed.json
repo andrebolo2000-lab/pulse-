@@ -8409,13 +8409,13 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.0598,
-   "ch": -0.29
+   "v": 1.0597,
+   "ch": -0.3
   },
   {
    "n": "Bitcoin $",
-   "v": 51195.77,
-   "ch": 6.58
+   "v": 51266.56,
+   "ch": 6.73
   },
   {
    "n": "T-Note 10a",
@@ -8423,16 +8423,17 @@
    "ch": -0.16
   }
  ],
- "updated": "2026-12-31T04:01:32.511288+00:00",
- "fonti_attive": 83,
+ "updated": "2026-12-31T05:01:15.229367+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1715))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite"
  ],
@@ -9676,240 +9677,9 @@
    "fonte_sunto": "video",
    "livello": "intermedio",
    "video_try": 1
-  },
-  {
-   "id": "ce4c87bd13ec1cd4f",
-   "cat": "leadership",
-   "kind": "podcast",
-   "creator": "WorkLife (Adam Grant)",
-   "lingua": "en",
-   "url": "http://ted.com/podcasts",
-   "vid": null,
-   "audio": "https://sphinx.acast.com/p/open/s/67585d9cc705e441796ddaf6/e/6b133c377607c1d7aa247e9c/media.mp3",
-   "thumb": "https://assets.pippa.io/shows/67585d9cc705e441796ddaf6/1796422717596-e13aeaa1-235b-4725-87fb-56cfc7be8aa5.jpeg",
-   "durata": "23 min",
-   "time": "2026-12-17T05:00:00+00:00",
-   "titolo": "Brené Brown e Reid Hoffman: le competenze essenziali per i leader oggi",
-   "orig": "Brené Brown & Reid Hoffman on the skills every leader needs now | from Masters of Scale",
-   "idea": "Il coraggio, l'empatia e la consapevolezza sistemica sono leve chiave per guidare le organizzazioni sotto pressione.",
-   "sunto": "Registrato dal vivo al Masters of Scale Summit 2025, l'episodio vede la ricercatrice Brené Brown dialogare con l'imprenditore e investitore Reid Hoffman. Al centro del confronto ci sono le competenze critiche di cui i leader hanno bisogno nell'attuale contesto di incertezza: dalla granularità emotiva all'autoconsapevolezza, fino al pensiero sistemico. Vengono analizzati i meccanismi di difesa dei leader sotto pressione, la distinzione tra l'empatia che genera connessione e quella che porta al burnout, il divario tra urgenza e urgenza produttiva e il valore strategico della compassione nel business moderno.",
-   "fonte_sunto": "descrizione",
-   "livello": "avanzato"
   }
  ],
  "scorri": [
-  {
-   "id": "s093f9c104e04b5f8",
-   "tipo": "idea",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 8",
-   "titolo": "La finzione monetaria come fiducia universale",
-   "testo": "Harari evidenzia che il denaro non è una realtà materiale ma la forma più potente di finzione intersoggettiva mai creata dall'umanità. Una banconota o una cifra digitale sul conto non hanno alcun valore intrinseco in termini biologici o fisici; valgono esclusivamente perché milioni di sconosciuti condividono la medesima credenza collettiva nella loro futura convertibilità. La moneta è il sistema di fiducia reciproca più scalabile che sia mai esistito.\n\nNel contesto dei mercati finanziari e della protezione patrimoniale, comprendere questa natura fittizia del denaro permette di guardare oltre le fluttuazioni contingenti delle valute e degli asset. Significa riconoscere che la stabilità finanziaria globale poggia su una narrazione condivisa e che la perdita di fiducia collettiva in un sistema creditizio o sovrano può azzerare in pochi istanti secoli di accumulazione materiale basata unicamente su convenzioni astratte.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T13:01:23.374603+00:00"
-  },
-  {
-   "id": "s9e0b1532abaf4341",
-   "tipo": "citazione",
-   "libro": "Manuale",
-   "autore": "Epitteto",
-   "tema": "stoicismo",
-   "rif": "Capitolo 5",
-   "titolo": "Non le cose turbano gli uomini, ma i giudizi",
-   "testo": "Epitteto ci ricorda che la sofferenza e l'agitazione non derivano mai dagli eventi esterni, per quanto drammatici o imprevedibili essi siano, ma esclusivamente dal giudizio e dall'opinione che noi formuliamo su di essi. Gli eventi sono neutri; siamo noi a caricarli di valore negativo attraverso le nostre interpretazioni.\n\nUsare questa massima nella gestione patrimoniale e professionale significa separare immediatamente la volatilità dei mercati o una crisi aziendale dalla propria lucidità mentale. Quando un investimento subisce una perdita improvvisa, il panico non nasce dal mercato in calo, ma dal giudizio catastrofico che la nostra mente associa a quell'evento. Dominare la reazione significa mantenere il controllo strategico quando gli altri cedono all'emotività.",
-   "citazione": "Non le cose turbano gli uomini, ma i giudizi sulle cose.",
-   "passi": [],
-   "time": "2026-12-24T13:01:23.374603+00:00"
-  },
-  {
-   "id": "s526bc912f46391c6",
-   "tipo": "schema",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 5",
-   "titolo": "I quattro requisiti per costruire un monopolio duraturo",
-   "testo": "Thiel spiega che le aziende di maggior successo non competono nei mercati esistenti schiacciando la concorrenza, ma creano monopoli verticali attraverso quattro caratteristiche strutturali precise che rendono la loro offerta inreplicabile.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Tecnologia proprietaria tesa a offrire un miglioramento alme",
-     "d": ""
-    },
-    {
-     "t": "Effetti di rete capaci di rendere il servizio esponenzialmen",
-     "d": ""
-    },
-    {
-     "t": "Economie di scala strutturali che consentono all'azienda di ",
-     "d": ""
-    },
-    {
-     "t": "Brand branding e posizionamento di mercato protetto da barri",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-24T13:01:23.374603+00:00"
-  },
-  {
-   "id": "s653543cbd7ce5f7e",
-   "tipo": "bias",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 7",
-   "titolo": "La fallacia ludica dei modelli statistici da casinò",
-   "testo": "La fallacia ludica consiste nell'errore fondamentale di trasferire le regole semplificate, i rischi misurabili e le probabilità calcolabili dei giochi d'azzardo o dei casinò nel mondo reale, che è invece dominato da dinamiche complesse, incertezza radicale e asimmetrie non lineari. Nei giochi da casinò tutte le possibili sorprese sono note in anticipo dal banco; nei mercati finanziari e nella vita reale, le variabili nascoste e i rischi estremi non possono essere recensiti in un modello probabilistico.\n\nQuesto errore cognitivo porta investitori e gestori a confidare ciecamente in modelli VaR e simulazioni storiche che funzionano perfettamente nei periodi di calma apparente ma falliscono miseramente durante gli shock sistemici. Per difendersi occorre smettere di confondere l'assenza di rischio nei dati passati con la sicurezza matematica del futuro, accettando che la realtà non ha un regolamento prefissato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T13:01:23.374603+00:00"
-  },
-  {
-   "id": "sc30933f898e3d82d",
-   "tipo": "idea",
-   "libro": "Alchemy",
-   "autore": "Rory Sutherland",
-   "tema": "marketing",
-   "rif": "Capitolo 6",
-   "titolo": "Il paradosso della segnalazione costosa nei servizi di lusso",
-   "testo": "Sutherland spiega che in un mercato saturo di opzioni digitali e standardizzate, il valore di un brand o di un professionista non è determinato unicamente dall'efficacia funzionale del servizio offerto, ma dalla capacità di emettere segnali di costo apparentemente irrazionali. Spendere risorse in elementi estetici, cerimoniali o strutturali che non migliorano direttamente la prestazione tecnica costituisce in realtà la prova più inequivocabile di stabilità, affidabilità e impegno a lungo termine verso il cliente.\n\nPer un family office o un professionista di alto livello, questo principio ribalta la ricerca ossidata dell'economicità operativa. Dimostrare di investire in infrastrutture fisiche di prestigio, in riservatezza impeccabile e in dettagli formali non necessari dal punto di vista algoritmico rappresenta il segnale di fiducia definitivo per attrarre patrimoni complessi che rifuggono la mera efficienza digitale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T13:01:23.374603+00:00"
-  },
-  {
-   "id": "s10f57206e529e48e",
-   "tipo": "domanda",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 6",
-   "titolo": "Quali finzioni collettive governano le vostre decisioni?",
-   "testo": "Harari dimostra che gran parte delle strutture economiche, legali e finanziarie in cui operiamo quotidianamente non possiede alcuna consistenza fisica biologica, ma si fonda unicamente su credenze collettive accettate e tramandate senza discussione. Se la finzione condivisa svanisce, svanisce istantaneamente anche il valore dell'istituzione.\n\nTi sei mai chiesto quali dogmi invisibili del sistema finanziario o aziendale stai seguendo ciecamente solo perché 'si è sempre fatto così', senza verificarne la reale tenuta strutturale di fronte a un cambiamento epocale?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T13:01:23.374603+00:00"
-  },
-  {
-   "id": "s332323a623bf8dd8",
-   "tipo": "citazione",
-   "libro": "Ricordi",
-   "autore": "Francesco Guicciardini",
-   "tema": "potere",
-   "rif": "Ricordo 1",
-   "titolo": "La fatica e la solitudine del decidere",
-   "testo": "Chi governa o gestisce grandi patrimoni si trova spesso a dover scegliere in assenza di certezze assolute, guidato solo dal proprio giudizio. Guicciardini sottolinea come il peso della decisione ricada interamente su chi ha la responsabilità finale, rendendo vano il rimpianto per i consigli altrui non richiesti o non compresi a fondo.",
-   "citazione": "Gli uomini non sanno giudicare delle cose se non per il fine; il che è fallacissimo, perché molte volte una deliberazione prudente ha avuto cattivo successo, e una imprudente ha avuto buon fine.",
-   "passi": [],
-   "time": "2026-12-24T14:01:20.640960+00:00"
-  },
-  {
-   "id": "sef7f037e0919264f",
-   "tipo": "modello",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 19",
-   "titolo": "Il modello di allocazione flessibile 50-50",
-   "testo": "Benjamin Graham proponeva un modello di scomposizione del portafoglio tra azioni e obbligazioni che non superasse mai il limite del 75% e non scendesse sotto il 25% per ciascuna asset class. L'obiettivo è eliminare la tentazione di inseguire i massimi di mercato, ribilanciando periodicamente la quota azionaria quando i prezzi scendono e quella obbligazionaria quando salgono.\n\nNella gestione di un patrimonio familiare, questo modello impedisce alla paura o all'euforia di dettare i tempi delle vendite e degli acquisti. Stabilire una soglia rigida di ribilanciamento permette di comprare valore quando il mercato corregge e di mettere fieno in cascina quando le valutazioni diventano eccessive.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T14:01:20.640960+00:00"
-  },
-  {
-   "id": "s26f499d7ffb7fa41",
-   "tipo": "schema",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il metodo del piano settimanale per le virtù",
-   "testo": "Franklin sviluppò un sistema rigoroso per monitorare la propria condotta morale e professionale, affrontando una singola virtù alla volta per periodi ciclici.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Focus mirato su una virtù alla volta per un'intera settimana",
-     "d": ""
-    },
-    {
-     "t": "Tracciamento serale in un apposito registro di ogni singola ",
-     "d": ""
-    },
-    {
-     "t": "Rotazione ciclica delle tredici virtù lungo l'arco dell'anno",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-24T14:01:20.640960+00:00"
-  },
-  {
-   "id": "s161d29f52a4d6761",
-   "tipo": "idea",
-   "libro": "Antifragile",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 4",
-   "titolo": "La fragilità nascosta dell'ottimizzazione estrema",
-   "testo": "Taleb spiega che i sistemi progettati per essere perfettamente efficienti perdono ogni margine di tolleranza nei confronti degli eventi inattesi. Quando si elimina ogni spreco, ogni ridondanza e ogni riserva di capacità operativa per massimizzare il rendimento a breve termine, si rende la struttura estremamente vulnerabile al minimo scossone imprevisto.\n\nNel contesto della gestione aziendale o patrimoniale, inseguire l'efficienza assoluta significa spesso tagliare i costi di protezione e le riserve di liquidità. Un portafoglio o un'azienda che non possiedono slack (risorse in eccesso) collassano alla prima crisi sistemica, dimostrando che un certo livello di presunto spreco è in realtà il prezzo della sopravvivenza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T14:01:20.640960+00:00"
-  },
-  {
-   "id": "s0f4c6ff532217891",
-   "tipo": "modello",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 1",
-   "titolo": "Il framework SUCCESs per comunicare strategie complesse",
-   "testo": "Gli autori dimostrano che le idee destinate a durare e a guidare l'azione condividono sei tratti fondamentali: semplicità, inattesa sorpresa, concretezza, credibilità, emozione e narrazione. Il modello serve a tradurre concetti finanziari o industriali astratti in messaggi che i clienti o i soci comprendono e ricordano immediatamente senza sforzo.\n\nQuando si presenta una complessa strategia di investimento a un comitato o a una famiglia, l'uso di esempi concreti e di una narrazione lineare batte qualsiasi report tecnico densamente infarcito di gergo. Rendere l'idea semplice e inattesa attiva l'attenzione e azzera le resistenze cognitive.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T14:01:20.640960+00:00"
-  },
-  {
-   "id": "s6c6eb760d23529f1",
-   "tipo": "bias",
-   "libro": "L'investitore intelligente",
-   "autore": "Benjamin Graham",
-   "tema": "investimenti",
-   "rif": "Capitolo 8",
-   "titolo": "La trappola della proiezione lineare degli utili",
-   "testo": "Gli investitori tendono a credere che un'azienda che ha mostrato crescite straordinarie negli ultimi anni continuerà a farlo con lo stesso ritmo indefinitamente nel futuro. Questo errore cognitivo porta a pagare prezzi ingiustificatamente alti per titoli che hanno già espresso il meglio del loro potenziale ciclico o competitivo.\n\nPer difendersi da questo bias, occorre separare la qualità intrinseca dell'azienda dal prezzo pagato per acquisirne le quote. Un'ottima azienda acquistata a un prezzo che sconta una crescita irrealistica si trasforma inevitabilmente in un pessimo investimento, confermando la regola aurea di Graham.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T14:01:20.640960+00:00"
-  },
-  {
-   "id": "s1286e0362b31bfd8",
-   "tipo": "domanda",
-   "libro": "Autobiografia",
-   "autore": "Benjamin Franklin",
-   "tema": "crescita",
-   "rif": "Capitolo 3",
-   "titolo": "Qual è il ritorno effettivo del tuo tempo investito?",
-   "testo": "Franklin considerava il tempo come la risorsa più preziosa e non rinnovabile, calcolando ogni attività in base al valore reale che produceva a lungo termine. Quali attività della tua giornata lavorativa assorbono energie preziose senza generare alcun ritorno patrimoniale, reputazionale o strategico?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T14:01:20.640960+00:00"
-  },
-  {
-   "id": "s75d63e69b30992f2",
-   "tipo": "modello",
-   "libro": "Antifragile",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 12",
-   "titolo": "La Barbell Strategy applicata alla protezione del patrimonio",
-   "testo": "La strategia del bilanciere consiste nell'evitare totalmente le soluzioni intermedie, considerate ingannevolmente sicure, per combinare invece due estremi opposti: una percentuale altissima di sicurezza totale e una piccola quota di rischio asimmetrico e speculativo.\n\nNel patrimonio familiare, questo modello si traduce nel mantenere la quasi totalità del capitale in asset blindati e liquidi, destinando una frazione minima a investimenti altamente speculativi o venture ad altissimo potenziale. In questo modo si elimina il rischio di rovina totale pur mantenendo la possibilità di catturare enormi upside derivanti da eventi eccezionali.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-24T14:01:20.640960+00:00"
-  },
   {
    "id": "sf8c9fb89f82d3d0e",
    "tipo": "citazione",
@@ -25377,6 +25147,226 @@
    "citazione": "",
    "passi": [],
    "time": "2026-12-31T04:01:32.511288+00:00"
+  },
+  {
+   "id": "sfe28f1b6b0149a32",
+   "tipo": "schema",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo di mitigazione del rischio in quattro fasi",
+   "testo": "Derivato dalle operazioni speciali dei Navy SEAL, questo framework serve a ridurre drasticamente i rischi prima di qualsiasi mossa critica, aziendale o finanziaria, eliminando l'eccesso di complessità.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Semplificare il piano operativo e strategico al massimo l",
+     "d": ""
+    },
+    {
+     "t": "2. Pianificare in autonomia ma validare con tutti i livelli ",
+     "d": ""
+    },
+    {
+     "t": "3. Identificare preventivamente i rischi critici più probabi",
+     "d": ""
+    },
+    {
+     "t": "4. Condurre un briefing formale a tutti i partecipanti prima",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s4374bcec6040220e",
+   "tipo": "modello",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Sezione Meritocrazia Radicale",
+   "titolo": "Il modello di ponderazione della credibilità",
+   "testo": "Ray Dalio sostiene che non tutte le opinioni hanno lo stesso valore. Per superare la democrazia cieca e l'autocrazia dogmatica, bisogna pescare le decisioni dando più peso a chi ha dimostrato competenza replicabile nel tempo e sa spiegare i nessi causali del proprio successo. Invece di contare le teste, si calibra il voto in base a due requisiti: aver compiuto almeno tre volte con successo lo stesso tipo di operazione ed essere in grado di esplicitare logicamente il proprio ragionamento senza ricorrere ad argomentazioni emotive.\n\nNel governo di un patrimonio familiare o nella gestione di investimenti complessi, questo modello trasforma i comitati d'investimento. Invece di mediare tra opinioni divergenti con pesi identici, si attribuisce maggiore peso decisionale a chi ha già gestito con successo situazioni analoghe di crisi o volatilità di mercato. Si neutralizzano così le dinamiche di potere interne e si isolano le opinioni basate su semplici sensazioni, fondando l'allocazione patrimoniale su dati storici e competenza verificata.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s8bb36837c0e27520",
+   "tipo": "citazione",
+   "libro": "Il Principe",
+   "autore": "Niccolò Machiavelli",
+   "tema": "potere",
+   "rif": "Capitolo 25",
+   "titolo": "La prudenza come arte di misurare i tempi",
+   "testo": "Machiavelli evidenzia che la rovina degli uomini e dei patrimoni nasce quasi sempre dall'incapacità di mutare condotta al mutare dei tempi. Chi si ostina a usare metodi rigidi in un contesto fluido fallisce inevitabilmente. Questa massima va applicata oggi nella gestione dei portafogli d'investimento: strategie di protezione patrimoniale che hanno funzionato per decenni in regimi di tassi stabili diventano fatali quando l'inflazione e la volatilità geopolitica cambiano radicalmente le regole del gioco economico.",
+   "citazione": "E' felice colui che concorda il modo suo con la qualità de' tempi, e per opposito è infelice quello che il suo procedere discorda da' tempi.",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "sf6630217bdf800b6",
+   "tipo": "idea",
+   "libro": "The Great Mental Models",
+   "autore": "Shane Parrish",
+   "tema": "decisioni",
+   "rif": "Modello del Secondo Livello",
+   "titolo": "Il modello del secondo livello e gli effetti sistemici",
+   "testo": "Shane Parrish spiega che la maggior parte delle persone si ferma alle conseguenze immediate e visibili di una decisione, ignorando gli effetti di secondo, terzo e quarto livello che si propagano nel tempo. Pensare al primo livello è semplice e superficiale: produce soluzioni apparentemente ovvie che generano problemi futuri peggiori di quelli iniziali. Chi gestisce grandi patrimoni deve abituarsi a tracciare la catena causale completa, chiedendosi sistematicamente: 'E poi cosa succederà?'.\n\nApplicato alle scelte di finanza straordinaria o di pianificazione successoria, questo approccio evita mosse miopi. Per esempio, una ristrutturazione societaria o una donazione di quote finalizzate unicamente al risparmio fiscale immediato (primo livello) possono distruggere la governance familiare, innescare contenziosi tra eredi e bloccare la liquidità aziendale nei momenti di crisi (secondo e terzo livello). Valutare la mossa attraverso gli effetti sistemici a lungo termine protegge la continuità patrimoniale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s6c191cc482516ffc",
+   "tipo": "domanda",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Stai dando la colpa al mercato o alla tua esecuzione?",
+   "testo": "Quando una strategia d'investimento fallisce o una trattativa complessa salta, è naturale cercare fattori esterni come la volatilità macroeconomica, la mossa della concorrenza o l'incompetenza altrui. Ma qual è la tua percentuale di responsabilità reale in questo insuccesso, e cosa avresti dovuto prevedere nel piano per neutralizzarlo?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s395ac9cb0c3c7bb4",
+   "tipo": "schema",
+   "libro": "Principles",
+   "autore": "Ray Dalio",
+   "tema": "decisioni",
+   "rif": "Parte II - I miei principi di vita",
+   "titolo": "Il protocollo in cinque passi per il successo",
+   "testo": "Questo framework sequenziale di Ray Dalio mappa il percorso inevitabile per superare qualsiasi stallo professionale, patrimoniale o strategico, trasformando i problemi in vantaggi competitivi duraturi.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "1. Avere obiettivi chiari e spietati, evitando di confondere",
+     "d": ""
+    },
+    {
+     "t": "2. Identificare senza sconti i problemi e gli ostacoli che i",
+     "d": ""
+    },
+    {
+     "t": "3. Diagnosticare i problemi alla radice, risalendo alle caus",
+     "d": ""
+    },
+    {
+     "t": "4. Progettare il piano d'azione dettagliato per aggirare o e",
+     "d": ""
+    },
+    {
+     "t": "5. Eseguire rigorosamente il piano, misurando i risultati in",
+     "d": ""
+    }
+   ],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "sd7d29bd17e36c871",
+   "tipo": "idea",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 12",
+   "titolo": "Legge 12: Usare la selettività per aumentare il valore",
+   "testo": "Robert Greene dimostra come la disponibilità costante riduca drasticamente il proprio potere contrattuale e la percezione del proprio valore. Nella corte di Luigi XIV, chi si rendeva sempre accessibile perdeva rapidamente l'aura di esclusività, diventando un elemento scontato del paesaggio. La rarità, al contrario, genera attenzione e desiderio.\n\nNel contesto dei family office e della gestione dei grandi patrimoni, rendersi sempre reperibili per ogni minima urgenza operativa segnala una scarsa autorità strategica. Imporre una rigida selettività nelle interazioni, delegando i canali di primo contatto e filtrando l'accesso diretto alla propria persona, trasforma il tempo da risorsa consumabile a leva di potere, costringendo gli interlocutori a valorizzare ogni singolo momento di confronto.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s5c13b9b6d9e3ce4c",
+   "tipo": "bias",
+   "libro": "Strangers in Paradise",
+   "autore": "James Grubman",
+   "tema": "patrimonio",
+   "rif": "Capitolo 4",
+   "titolo": "Il bias della trasparenza economica intergenerazionale",
+   "testo": "James Grubman evidenzia come la prima generazione di grandi patrimoni tenda a presumere che i figli comprendano istintivamente la complessità e la disciplina della ricchezza semplicemente crescendovi in mezzo. Questo errore di prospettiva nasce dal fatto che i genitori confondono la visibilità dei beni materiali con la comprensione dei meccanismi invisibili di generazione e protezione del capitale.\n\nNelle famiglie imprenditoriali italiane, questo bias si traduce nel fallimento del passaggio generazionale. Senza un percorso strutturato che decodifichi i codici finanziari e culturali del patrimonio, gli eredi sviluppano un senso di estraneità o di inadeguatezza, percependo la ricchezza come un fardello immotivato anziché come uno strumento di responsabilità strategica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s96848e2db9248550",
+   "tipo": "idea",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera 1992",
+   "titolo": "Il protocollo di allocazione del capitale di riserva",
+   "testo": "Warren Buffett descrive il metodo rigoroso con cui Berkshire Hathaway gestisce la liquidità non per speculare, ma per mantenere un'opzionalità totale nei momenti di crisi sistemica dei mercati.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s7472edf8d86760ea",
+   "tipo": "modello",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello di conversione del sapere in efficacia",
+   "testo": "Peter Drucker ribadisce che l'intelligenza, l'immaginazione e la conoscenza sono risorse fondamentali, ma diventano sterili se non vengono convertite sistematicamente in risultati concreti attraverso la disciplina dell'esecuzione. Il manager efficace non si concentra sullo sforzo profuso, ma sul contributo specifico che è tenuto a fornire all'organizzazione.\n\nNel governo di un'impresa o nella supervisione di investimenti complessi, questo modello richiede di interrompere l'accumulo infinito di analisi e pareri tecnici. Si definisce il deliverable critico e si allineano le risorse esclusivamente per produrre quell'unico impatto misurabile, eliminando le distrazioni operative che mascherano la mancanza di veri progressi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "sa98fb2703cc795fc",
+   "tipo": "idea",
+   "libro": "Il coraggio di non piacere",
+   "autore": "Ichiro Kishimi e Fumitake Koga",
+   "tema": "psicologia",
+   "rif": "Capitolo 3",
+   "titolo": "La teoria adleriana del rifiuto del giudizio sociale",
+   "testo": "Kishimi e Koga spiegano, attraverso la psicologia di Alfred Adler, che la ricerca ossessiva dell'approvazione altrui è una forma mascherata di controllo e di sottomissione. Vivere cercando di soddisfare le aspettative di soci, familiari o mercati significa delegare la propria direzione esistenziale agli altri, rendendosi permanentemente vulnerabili ai loro umori e alle loro manipolazioni.\n\nNelle decisioni di investimento di lungo termine o nella ristrutturazione di un gruppo societario, la paura del dissenso pubblico o della critica dei media finanziari paralizza l'azione. Adottare la prospettiva adleriana significa accettare il rischio di non essere compresi o graditi, focalizzandosi unicamente sulla coerenza della propria strategia e sulla validità dei propri princìpi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s275b04d0d3b98e5c",
+   "tipo": "idea",
+   "libro": "Le 48 leggi del potere",
+   "autore": "Robert Greene",
+   "tema": "potere",
+   "rif": "Legge 3",
+   "titolo": "Il protocollo di gestione delle informazioni critiche",
+   "testo": "Robert Greene analizza come la fuga di notizie e la trasparenza eccessiva distruggano il vantaggio competitivo nelle trattative e nelle manovre di potere.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s8159c8be78ecb59b",
+   "tipo": "domanda",
+   "libro": "Le lettere agli azionisti di Berkshire Hathaway",
+   "autore": "Warren Buffett",
+   "tema": "investimenti",
+   "rif": "Lettera 1987",
+   "titolo": "Il test sulla continuità della proprietà aziendale",
+   "testo": "Warren Buffett invita a valutare ogni decisione aziendale ponendosi una domanda radicale: se fossi costretto a chiudere la borsa domani e a non poter vendere le azioni per i prossimi dieci anni, acquisterei ugualmente questo business al prezzo attuale?",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
+  },
+  {
+   "id": "s517db8d74a2cc5fe",
+   "tipo": "bias",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 1",
+   "titolo": "Il bias dell'attività operativa come misura del valore",
+   "testo": "Peter Drucker smaschera l'errore comune dei dirigenti che confondono il volume di lavoro svolto, le riunioni effettuate e le email smaltite con la generazione di risultati reali per l'organizzazione. Questo bias nasce dal bisogno psicologico di sentirsi costantemente occupati per giustificare il proprio ruolo.\n\nNella gestione di un patrimonio o di una holding, questo si traduce nell'intervenire continuamente sui portafogli, ribilanciare posizioni marginali o indire comitati superflui. La difesa consiste nel misurare il proprio operato esclusivamente attraverso i pochi traguardi strategici che spostano realmente gli equilibri finanziari e organizzativi.",
+   "citazione": "",
+   "passi": [],
+   "time": "2026-12-31T05:01:15.229367+00:00"
   }
  ],
  "shorts": [
