@@ -1,6 +1,42 @@
 {
  "posts": [
   {
+   "id": "489037bc4302c6d6",
+   "t": "mondo",
+   "time": "2027-01-01T02:00:00+00:00",
+   "tier": "testata",
+   "src": "Wall Street Journal",
+   "url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
+   "conferme": [
+    "Wall Street Journal"
+   ],
+   "links": [
+    {
+     "s": "Wall Street Journal",
+     "u": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main"
+    }
+   ],
+   "big": "Efficienza",
+   "kick": "Shock petrolifero",
+   "title": "Come l'economia globale ha retto uno storico shock petrolifero",
+   "punti": [
+    "Decenni di guadagni di efficienza hanno protetto aziende e consumatori",
+    "L'economia globale ha superato uno storico shock petrolifero",
+    "Il cuscino protettivo è derivato da miglioramenti strutturali nell'efficienza"
+   ],
+   "sunto": "Decenni di guadagni di efficienza hanno permesso alle aziende e ai consumatori di attutire l'impatto di quello che viene definito il più grande shock petrolifero della storia. Nonostante la gravità della scossa energetica, l'economia globale ha dimostrato una notevole capacità di resistenza, procedendo dritta per la sua strada grazie ai progressi strutturali accumulati nel tempo.",
+   "cosa": "Decenni di guadagni di efficienza hanno permesso alle aziende e ai consumatori di attutire l'impatto di quello che viene definito il più grande shock petrolifero della storia. Nonostante la gravità della scossa energetica, l'economia globale ha dimostrato una notevole capacità di resistenza, procedendo dritta per la sua strada grazie ai progressi strutturali accumulati nel tempo.",
+   "perche": "",
+   "concetto": {
+    "termine": "Shock petrolifero energetico economia globale effi",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "How the Global Economy Powered Right Through a Historic Oil Shock",
+   "ai": true
+  },
+  {
    "id": "acc6a8ec744c5a79",
    "t": "fisco",
    "time": "2027-01-01T01:56:06+00:00",
@@ -7938,42 +7974,6 @@
    "cap": "",
    "orig_title": "Mercedes-Benz Group AG (MBG) BlackRock Reports 6.17% Total Voting Rights",
    "ai": true
-  },
-  {
-   "id": "e574326611287eb3",
-   "t": "fisco",
-   "time": "2026-12-29T19:09:00+00:00",
-   "tier": "testata",
-   "src": "Il Sole 24 ORE",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjF3LXZod1Z6M3o1aTBaUl8xdGhsQkFtVmRpb3dnVWZ1enJ0Y1psR0pBby1TSTlwWm1TOVNoR1lEeGU3UmJaTVc4N2tLcFpvcVBHQnNRMFdFV01JQW01VEdWQjEwWkZmVlpmM0JzdGpfZ3ZKd0N3MUlUN1NldmhKR3gyRjVhS3ZJYVlISng3N1Rab1FWNmc?oc=5",
-   "conferme": [
-    "Il Sole 24 ORE"
-   ],
-   "links": [
-    {
-     "s": "Il Sole 24 ORE",
-     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjF3LXZod1Z6M3o1aTBaUl8xdGhsQkFtVmRpb3dnVWZ1enJ0Y1psR0pBby1TSTlwWm1TOVNoR1lEeGU3UmJaTVc4N2tLcFpvcVBHQnNRMFdFV01JQW01VEdWQjEwWkZmVlpmM0JzdGpfZ3ZKd0N3MUlUN1NldmhKR3gyRjVhS3ZJYVlISng3N1Rab1FWNmc?oc=5"
-    }
-   ],
-   "big": "50-36%",
-   "kick": "Conferma bonus edilizi",
-   "title": "Bonus edilizi confermati: aliquote al 50% e al 36% su prime e seconde case",
-   "punti": [
-    "Confermate le detrazioni fiscali per gli interventi edilizi",
-    "Aliquota al 50% applicata agli interventi sulle prime case",
-    "Aliquota fissata al 36% per i lavori sulle seconde case"
-   ],
-   "sunto": "Il quadro delle agevolazioni fiscali per il settore immobiliare trova conferma ufficiale con il mantenimento delle detrazioni per le ristrutturazioni. Le disposizioni prevedono la conferma del bonus edilizio al 50% per i lavori effettuati sulle abitazioni principali. Per quanto riguarda invece le seconde case, l'aliquota di detrazione riconosciuta per gli interventi di recupero edilizio è stabilita al 36%. La misura offre continuità ai proprietari che pianificano interventi di valorizzazione del proprio patrimonio immobiliare.",
-   "cosa": "Il quadro delle agevolazioni fiscali per il settore immobiliare trova conferma ufficiale con il mantenimento delle detrazioni per le ristrutturazioni. Le disposizioni prevedono la conferma del bonus edilizio al 50% per i lavori effettuati sulle abitazioni principali. Per quanto riguarda invece le seconde case, l'aliquota di detrazione riconosciuta per gli interventi di recupero edilizio è stabilit",
-   "perche": "",
-   "concetto": {
-    "termine": "Detrazione fiscaledet:Agevolazione che consente di",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Bonus edilizi, confermati il 50 e il 36% su prime e seconde case",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8377,13 +8377,13 @@
   },
   {
    "n": "EUR/USD",
-   "v": 1.054,
-   "ch": -0.84
+   "v": 1.0552,
+   "ch": -0.43
   },
   {
    "n": "Bitcoin $",
-   "v": 49238.03,
-   "ch": -1.4
+   "v": 49306.35,
+   "ch": -1.27
   },
   {
    "n": "T-Note 10a",
@@ -8391,7 +8391,7 @@
    "ch": 2.85
   }
  ],
- "updated": "2027-01-01T02:01:15.475138+00:00",
+ "updated": "2027-01-01T03:01:11.189629+00:00",
  "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
@@ -8399,7 +8399,6 @@
   "modelli scelti: gemini-3.8-flash, gemini-3.7-flash, gemini-flash-latest, gemini-3.5-flash-lite, gemini-flash-lite-latest",
   "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
-  "gemini-flash-latest: 503, riprovo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
@@ -9647,244 +9646,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "s0b412ab16ee2224a",
-   "tipo": "modello",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello del contrasto inatteso per la comunicazione strategica",
-   "testo": "Chip e Dan Heath dimostrano che il cervello umano è programmato per ignorare i messaggi prevedibili e le ovvietà aziendali. Per catturare l'attenzione in modo duraturo, un'idea complessa deve infrangere le aspettative del pubblico introducendo un elemento di sorpresa basato su un contrasto logico, per poi colmare la lacuna informativa creata.\n\nQuando un gestore patrimoniale o un advisor presenta una strategia di investimento a un cliente scettico, l'uso di questo modello evita il rigetto immediato. Anziché partire con i dati tecnici o le performance storiche, si espone una contraddizione comune nel mercato e la si ribalta con una prospettiva controintuitiva ma rigorosa, agganciando subito l'interesse dell'interlocutore.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T13:01:19.852027+00:00"
-  },
-  {
-   "id": "s522e72c372601f6b",
-   "tipo": "domanda",
-   "libro": "Range",
-   "autore": "David Epstein",
-   "tema": "crescita",
-   "rif": "Capitolo 1",
-   "titolo": "Stai applicando competenze lineari a un problema di tipo wicked?",
-   "testo": "Nel libro si distingue nettamente tra ambienti di apprendimento benevoli, dove le regole sono fisse e il feedback è immediato, e ambienti spietati o wicked, dove le regole cambiano e mancano schemi ripetitivi. Stai affrontando le sfide strategiche del tuo business con strumenti validi solo per contesti prevedibili?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T13:01:19.852027+00:00"
-  },
-  {
-   "id": "sc8ee0f6f626a3641",
-   "tipo": "schema",
-   "libro": "Wealth in Families",
-   "autore": "Charles W. Collier",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "Il protocollo di sviluppo del capitale umano degli eredi",
-   "testo": "Charles W. Collier delinea il percorso strutturato attraverso cui una famiglia patrimonializzata deve accompagnare le nuove generazioni dall'infanzia all'età adulta, trasformando il privilegio in responsabilità e competenza operativa.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Valori e identità",
-     "d": ""
-    },
-    {
-     "t": "2. Autonomia finanziaria",
-     "d": ""
-    },
-    {
-     "t": "3. Governance condivisa",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-25T13:01:19.852027+00:00"
-  },
-  {
-   "id": "s5588e24135bbdb71",
-   "tipo": "idea",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 5",
-   "titolo": "La superiorità della pianificazione definita sulla casualità",
-   "testo": "Peter Thiel argomenta che la nostra società è stata addestrata a considerare il futuro come qualcosa di imprevedibile e fuori dal nostro controllo, spingendo manager e investitori a inseguire strategie flessibili ma prive di una visione forte. Al contrario, chi costruisce un monopolio duraturo parte da una convinzione precisa su come sarà il domani e modella il presente per realizzarla in modo sistematico.\n\nNella gestione di un portafoglio di lungo periodo o nella guida di una società di investimento, affidarsi unicamente alla diversificazione senza una tesi forte sul futuro equivale a subire la direzione degli eventi. La pianificazione definita permette di allocare risorse con coraggio su trend strutturali decennali, distinguendo il rumore di fondo del mercato dalla trasformazione reale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T13:01:19.852027+00:00"
-  },
-  {
-   "id": "s3a1f450691b9e97c",
-   "tipo": "modello",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 10",
-   "titolo": "Il modello di attivazione dell'identità tramite la prova sociale",
-   "testo": "James Clear dimostra che le nostre abitudini sono fortemente plasmate dal gruppo di appartenenza e dai circoli sociali che frequentiamo. Cerchiamo istintivamente l'approvazione, il rispetto e lo status della tribù perché nel corso dell'evoluzione l'isolamento significava morte certa. Di conseguenza, adottiamo i comportamenti del nostro gruppo di riferimento senza nemmeno rendercene conto, pur di sentirci integrati e validati.\n\nNel contesto professionale e patrimoniale, questo modello spiega perché circondarsi di persone orientate alla crescita o alla tutela del capitale sia il moltiplicatore più potente a tua disposizione. Se frequenti investitori che bruciano liquidità in speculazioni a breve termine o colleghi lamentosi, la tua identità assorbirà quelle stesse frizioni. Se invece inserisci il tuo consiglio di amministrazione o la tua rete personale in un ecosistema di investitori disciplinati, la conformità sociale lavorerà per te, rendendo naturali decisioni che prima richiedevano uno sforzo titanico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T14:01:22.703163+00:00"
-  },
-  {
-   "id": "s9d18d3e35cfcb3c0",
-   "tipo": "idea",
-   "libro": "L'ostacolo è la via",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte Prima: La Percezione",
-   "titolo": "La percezione razionale nell'occhio del ciclone della crisi",
-   "testo": "Ryan Holiday attinge alla lezione stoica per spiegare che la principale causa del fallimento di fronte a una crisi non è la gravità degli eventi esterni, ma la distorsione emotiva con cui li interpretiamo. Di fronte a un crollo dei mercati o a un contenzioso legale inatteso, la nostra mente tende a drammatizzare, trasformando un problema complesso ma risolvibile in una catastrofe insormontabile. La percezione razionale richiede invece di spogliare la situazione da ogni giudizio di valore, isolando i fatti nudi e crudi.\n\nApplicare questo principio nella gestione di un family office significa separare il panico mediatico o emotivo dai dati finanziari reali. Quando un investimento perde valore improvvisamente, l'investitore eccellente non si lascia travolgere dalla paura della perdita, ma analizza freddamente la situazione patrimoniale come se stesse esaminando il portafoglio di un terzo. Questa lucidità chirurgica permette di cogliere opportunità di acquisto eccezionali mentre tutti gli altri svendono in preda al terrore.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T14:01:22.703163+00:00"
-  },
-  {
-   "id": "sdcaafac49ec5e519",
-   "tipo": "schema",
-   "libro": "L'arte del negoziato (Getting to Yes)",
-   "autore": "Roger Fisher e William Ury",
-   "tema": "negoziazione",
-   "rif": "Capitolo 3",
-   "titolo": "Protocollo per la mappatura degli interessi sottostanti",
-   "testo": "Fisher e Ury spiegano che dietro ogni posizione rigida in una trattativa si nascondono interessi multipli, spesso convergenti. Questo framework serve a decodificare le vere motivazioni della controparte. Canale: https://api.json-generator.com/templates/example",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Trascrizione delle posizioni dichiarate dalla controparte pe",
-     "d": ""
-    },
-    {
-     "t": "Analisi dei bisogni umani fondamentali come sicurezza, stabi",
-     "d": ""
-    },
-    {
-     "t": "Elenco delle possibili ragioni per cui la controparte dice n",
-     "d": ""
-    },
-    {
-     "t": "Riformulazione delle richieste in termini di interessi condi",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-25T14:01:22.703163+00:00"
-  },
-  {
-   "id": "s28597e38d7f5b4a8",
-   "tipo": "idea",
-   "libro": "The Almanack of Naval Ravikant",
-   "autore": "Eric Jorgenson",
-   "tema": "crescita",
-   "rif": "Sezione: Ricchezza",
-   "titolo": "La distinzione fondamentale tra imput e output nel lavoro ad alto valore",
-   "testo": "Naval Ravikant sostiene che nel mondo moderno lo sforzo lineare non paga più. Lavorare ottanta ore alla settimana eseguendo compiti operativi o rispondendo a email genera solo stanchezza cronica e scarsi rendimenti economici. La vera ricchezza deriva dal giudizio accurato, dalla capacità di prendere decisioni strategiche corrette e dalla delega spietata dell'esecuzione. Un singolo giudizio azzeccato in merito a un'acquisizione o a un investimento può valere più di dieci anni di lavoro esecutivo intenso.\n\nNel governo dei patrimoni familiari, questo principio impone un cambio di paradigma radicale: smetti di misurare la tua produttività sul tempo trascorso in ufficio o sul numero di pratiche sbrigate. Misura invece la qualità delle tue decisioni chiave, il tempo dedicato allo studio dei trend di lungo periodo e la solidità dei sistemi che hai costruito per fare in modo che il capitale lavori autonomamente, sganciando il tuo reddito dalle ore che dedichi personalmente all'attività.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T14:01:22.703163+00:00"
-  },
-  {
-   "id": "s9167e0fa5f971b63",
-   "tipo": "modello",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Regola 7",
-   "titolo": "Il modello di equilibrio P/CP nella gestione del patrimonio",
-   "testo": "Stephen Covey introduce il concetto di equilibrio tra la produzione di risultati immediati (P) e il mantenimento della capacità produttiva (CP), rappresentato dalla celebre favola della gallina dalle uova d'oro. Se spremessi la gallina fino a esnorla per ottenere più uova oggi, distruggeresti la fonte stessa del valore futuro. La saggezza gestionale consiste nel proteggere costantemente gli asset che generano la ricchezza, evitando di sacrificarli sull'altare dell'emergenza o della pressione a breve termine.\n\nNel settore della consulenza patrimoniale e della gestione d'impresa, questo modello ammonisce contro il rischio di estrarre troppa liquidità o di tagliare i budget destinati alla ricerca, alle relazioni chiave e alla formazione continua per massimizzare l'utile dell'anno in corso. Proteggere la capacità produttiva significa investire nella solidità della struttura, nella reputazione familiare e nella governance, assicurando che il patrimonio non solo sopravviva, ma prosperi attraverso le generazioni.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T14:01:22.703163+00:00"
-  },
-  {
-   "id": "sa04d728bcb3e037b",
-   "tipo": "domanda",
-   "libro": "Atomic Habits",
-   "autore": "James Clear",
-   "tema": "crescita",
-   "rif": "Capitolo 6",
-   "titolo": "Quali attriti invisibili stanno sabotando le tue decisioni patrimoniali?",
-   "testo": "Questa riflessione nasce dal principio della frizione ambientale di James Clear, secondo cui le persone tendono a seguire la strada che richiede minor sforzo energetico. Se per investire in modo efficiente o diversificare il portafoglio devi superare barriere burocratiche complesse, tenderai a rimandare all'infinito.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T14:01:22.703163+00:00"
-  },
-  {
-   "id": "s26d25ccaf10f55df",
-   "tipo": "bias",
-   "libro": "L'ostacolo è la via",
-   "autore": "Ryan Holiday",
-   "tema": "crescita",
-   "rif": "Parte Seconda: L'Azione",
-   "titolo": "Il bias della lamentela sterile di fronte alla crisi complessa",
-   "testo": "Ryan Holiday evidenzia come la tendenza naturale dell'essere umano di fronte a una difficoltà inattesa sia quella di lamentarsi, cercare colpevoli o sperare che la realtà sia diversa da quella che è. Questo errore cognitivo consuma energia mentale preziosa e distoglie l'attenzione dall'unica cosa che produce risultati reali: l'azione correttiva immediata e mirata sul problema.\n\nNella gestione degli investimenti o nella conduzione di un'azienda, perdere tempo a recriminare contro l'inflazione, le banche centrali o i cambiamenti normativi è un lusso distruttivo. Per difendersi da questo bias bisogna applicare la disciplina stoica dell'accettazione immediata dei fatti: la situazione è questa, ora cosa facciamo per volgerla a nostro favore? La lamentela si azzera e lascia spazio alla strategia esecutiva.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T14:01:22.703163+00:00"
-  },
-  {
-   "id": "s3f85d65c0213cf93",
-   "tipo": "modello",
-   "libro": "Antifragile",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 12",
-   "titolo": "Il modello delle opzioni asimmetriche nel rischio",
-   "testo": "Taleb spiega che l'opzione è lo strumento definitivo per beneficiare dell'incertezza, poiché offre un potenziale di guadagno illimitato a fronte di una perdita massima nota e limitata. Nel mondo degli investimenti e del business, la ricerca sistematica di opzioni significa costruire posizioni che non subiscono danni significativi se lo scenario peggiore si materializza, ma che catturano enormi benefici se la situazione si muove in modo inatteso.\n\nApplicare questo modello a un family office o alla gestione di un patrimonio significa strutturare i mandati e gli asset in modo da evitare la fragilità della previsione puntuale. Invece di scommettere su una singola direzione economica, si acquistano o si progettano strutture contrattuali e finanziarie dove il rischio di svantaggio è bloccato, lasciando aperta la porta a upside esponenziali generati dal disordine di mercato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T15:01:20.273078+00:00"
-  },
-  {
-   "id": "sc6e767c493befbfa",
-   "tipo": "schema",
-   "libro": "Positioning",
-   "autore": "Al Ries e Jack Trout",
-   "tema": "marketing",
-   "rif": "Capitolo 3",
-   "titolo": "La strategia di penetrazione della mente affollata",
-   "testo": "Ries e Trout dimostrano che in una società sovraccarica di comunicazioni, l'unico modo per avere successo non è migliorare la propria offerta, ma entrare per primi nella mente del cliente o riposizionare i concorrenti esistenti. Ecco i passi operativi del posizionamento efficace.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Analisi della scala mentale del cliente",
-     "d": ""
-    },
-    {
-     "t": "Ricerca dello spazio vuoto",
-     "d": ""
-    },
-    {
-     "t": "Occupazione della nicchia",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-25T15:01:20.273078+00:00"
-  },
-  {
-   "id": "s3f05dfa64690908d",
-   "tipo": "idea",
-   "libro": "Le 33 strategie della guerra",
-   "autore": "Robert Greene",
-   "tema": "potere",
-   "rif": "Strategia 14",
-   "titolo": "La strategia della dissoluzione dell'energia ostile",
-   "testo": "Robert Greene analizza come la forza bruta e la resistenza frontale contro un aggressore o un concorrente aggressivo finiscano spesso per alimentarlo, fornendogli il bersaglio di cui ha bisogno per giustificare la sua offensiva. La vera abilità strategica consiste nel privare l'avversario del punto d'attrito, svanendo o deviando la sua pressione affinché si esaurisca da sola contro il vuoto.\n\nNel contesto delle trattative complesse o delle dispute patrimoniali tra soci o eredi, opporsi con la stessa aggressività crea un'escalation distruttiva. La risposta corretta è l'assorbimento elastico del colpo o lo spostamento del baricentro negoziale su un terreno dove l'avversario perde i suoi punti di riferimento, esaurendo le proprie risorse senza colpire alcun obiettivo reale.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T15:01:20.273078+00:00"
-  },
-  {
-   "id": "sfc69a1e1140f034d",
-   "tipo": "bias",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 4",
-   "titolo": "La fallacia della trasmissione patrimoniale senza legame",
-   "testo": "Hughes evidenzia l'errore comune di considerare il passaggio della ricchezza come un semplice trasferimento contabile di beni materiali da una generazione all'altra. Questo bias ignora che senza la co-creazione di capitale intellettuale e sociale, il patrimonio finanziario viene percepito dai discendenti come un fardello privo di senso o, peggio, come un diritto acquisito che genera dissoluzione e conflitti.\n\nPer evitare questo esito distruttivo, la famiglia deve trasformare il momento del passaggio in un percorso di condivisione di valori e di compiti educativi rigorosi. Il beneficiario non deve essere un erede passivo, ma un amministratore consapevole formato attraverso la condivisione del capitale umano e delle responsabilità fiduciarie.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-25T15:01:20.273078+00:00"
-  },
   {
    "id": "s68b2314ce0b1d2b2",
    "tipo": "modello",
@@ -25355,6 +25116,248 @@
    "citazione": "",
    "passi": [],
    "time": "2027-01-01T02:01:15.475138+00:00"
+  },
+  {
+   "id": "sd34cc87d2bcc9b9c",
+   "tipo": "modello",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 6",
+   "titolo": "La struttura di comando decentralizzata nei team",
+   "testo": "Nei contesti complessi, nessun leader può controllare ogni singola variabile operativa in tempo reale. Jocko Willink e Leif Babin spiegano che la soluzione non è centralizzare il controllo, ma applicare il comando decentralizzato. Significa che i subordinati devono comprendere chiaramente la missione complessiva e i limiti di autonomia entro cui possono agire, prendendo decisioni rapide senza attendere l'approvazione dall'alto.\n\nNella gestione di un family office o di un gruppo di aziende, questo modello si traduce nel dare piena autonomia operativa ai manager di singola linea, purché le loro decisioni siano allineate agli obiettivi strategici della proprietà. Il leader stabilisce il quadro di riferimento e la direzione, mentre i team sul campo dettano l'esecuzione tattica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "sa1c0a63ee51c41d9",
+   "tipo": "citazione",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 3",
+   "titolo": "La conoscenza del terreno e della strategia",
+   "testo": "Sun Tzu ci ricorda che la vera abilità strategica risiede nella capacità di valutare con esattezza le condizioni del contesto prima di impegnare risorse preziose. Applicato oggi alla finanza o alle acquisizioni aziendali, significa che l'analisi approfondita della controparte e del mercato di riferimento previene la maggior parte dei conflitti e delle perdite finanziarie prima ancora che la trattativa abbia inizio.",
+   "citazione": "Chi conosce il nemico e conosce se stesso non è in pericolo neppure in cento battaglie.",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s683ca1bcb3ff3384",
+   "tipo": "schema",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 12",
+   "titolo": "Il protocollo di creazione del nome distintivo",
+   "testo": "Al Ries e Jack Trout dimostrano che in un mercato affollato il nome del servizio o dell'azienda è il gancio principale per penetrare nella mente del cliente. Questo framework descrive i passi critici per selezionare un nome che comunichi immediatamente la posizione strategica senza cadere nell'anonimato.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Eliminare i sinonimi generici Termini abusati come eccellenz",
+     "d": ""
+    },
+    {
+     "t": "Evidenziare l'opposto della categoria Se la norma del mercat",
+     "d": ""
+    },
+    {
+     "t": "Testare la memorabilità immediata Il nome deve consentire a ",
+     "d": ""
+    }
+   ],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s255ba1c0e733b841",
+   "tipo": "idea",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Abitudine 4",
+   "titolo": "Il paradigma della dipendenza e dell'interdipendenza",
+   "testo": "Stephen Covey spiega che la crescita personale e professionale attraversa tre stadi evolutivi inevitabili: la dipendenza, in cui si è focalizzati sugli altri come causa dei propri successi o fallimenti; l'indipendenza, caratterizzata dall'autosufficienza e dalla capacità di autogestione; e infine l'interdipendenza, il livello più alto in cui si riconosce che i risultati straordinari si ottengono solo unendo forze complementari.\n\nNel contesto dei grandi patrimoni e dei board aziendali, fermarsi all'indipendenza limita drasticamente la scalabilità dei progetti. I leader più efficaci sanno superare l'ego dell'autosufficienza per costruire alleanze basate sulla fiducia reciproca e sulla condivisione di competenze di altissimo livello con specialisti esterni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s1f0d117579712ffd",
+   "tipo": "bias",
+   "libro": "Essenzialismo",
+   "autore": "Greg McKeown",
+   "tema": "crescita",
+   "rif": "Capitolo 8",
+   "titolo": "Il bias dell'accumulazione di comitati e board",
+   "testo": "Greg McKeown evidenzia la tendenza sistematica delle organizzazioni di successo ad aggiungere costantemente riunioni, comitati consultivi e progetti secondari senza mai rimuovere nulla. Questo accumulo progressivo diluisce l'attenzione del management dalle vere leve di valore economico e strategico.\n\nNel wealth management, questo errore si manifesta partecipando a troppi consigli di amministrazione o comitati d'investimento marginali per inerzia sociale. La difesa richiede un audit periodico e spietato, eliminando ogni impegno che non contribuisca in modo diretto e misurabile alla protezione e crescita del patrimonio principale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s2c0e848d642234f2",
+   "tipo": "idea",
+   "libro": "L'arte della guerra",
+   "autore": "Sun Tzu",
+   "tema": "potere",
+   "rif": "Capitolo 11",
+   "titolo": "La velocità come fattore decisivo nelle crisi",
+   "testo": "Sun Tzu sostiene che la rapidità è l'essenza stessa della competizione strategica, paragonando il movimento sul campo al flusso dell'acqua che si adatta ai dislivelli del terreno. Chi agisce con tempismo anticipa le mosse della concorrenza e riduce al minimo l'impatto degli eventi avversi, cogliendo le opportunità prima che diventino di pubblico dominio.\n\nNelle decisioni di investimento o nella gestione di una crisi aziendale, attendere il consenso unanime o dati perfetti significa spesso arrivare quando il vantaggio competitivo è svanito. La prontezza d'esecuzione basata su informazioni imperfette ma tempestive separa i leader lungimiranti da chi subisce passivamente il mercato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s937425203b9439bb",
+   "tipo": "domanda",
+   "libro": "Extreme Ownership",
+   "autore": "Jocko Willink e Leif Babin",
+   "tema": "leadership",
+   "rif": "Capitolo 1",
+   "titolo": "Stai giustificando il fallimento con fattori esterni?",
+   "testo": "Quando un progetto fallisce o un rendimento finanziario delude le attese, qual è la prima spiegazione che offri al tuo comitato o a te stesso? Jocko Willink dimostra che finché si cercano alibi nel mercato, nella congiuntura macroeconomica o nei collaboratori, si perde ogni potere di correzione. La vera leadership inizia quando elimini ogni scusa esterna e ti assumi la responsabilità totale del risultato.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s2f84b33d8c41d2e1",
+   "tipo": "modello",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 7",
+   "titolo": "Il modello del secondo posto intelligente",
+   "testo": "Al Ries e Jack Trout spiegano che se non si può essere i primi in assoluto in una categoria di mercato consolidata, tentare uno scontro frontale con il leader è un errore fatale. Il modello suggerisce di posizionarsi intelligentemente in relazione al leader, sfruttando la sua stessa posizione per definire la propria identità unica e attrarre quella fetta di clientela che cerca un'alternativa specifica.\n\nNel settore della consulenza patrimoniale o dei servizi finanziari boutique, anziché competere sui volumi con i giganti bancari globali, conviene posizionarsi esplicitamente come l'alternativa focalizzata, indipendente o sartoriale per grandi famiglie, ribaltando i punti di forza del leader in rigidità burocratica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "sd58305c0b3e43729",
+   "tipo": "schema",
+   "libro": "Il manager efficace",
+   "autore": "Peter Drucker",
+   "tema": "leadership",
+   "rif": "Capitolo 3",
+   "titolo": "Il protocollo di eliminazione delle attività a valore zero",
+   "testo": "Peter Drucker insiste sul fatto che l'efficacia richiede di interrogarsi costantemente sul proprio tempo. Questo framework operativo permette a un manager di liberare risorse mentali e operative dai compiti che non producono alcun ritorno reale per l'organizzazione.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Registrazione integrale del tempo per un mese intero senza f",
+     "d": ""
+    },
+    {
+     "t": "Aggregazione delle attività per identificare le voci che div",
+     "d": ""
+    },
+    {
+     "t": "Delegazione radicale a terzi di ogni operazione che non rich",
+     "d": ""
+    },
+    {
+     "t": "Eliminazione definitiva dei compiti ereditati per pura abitu",
+     "d": ""
+    }
+   ],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s6200285eec817799",
+   "tipo": "idea",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 2",
+   "titolo": "La separazione strutturale tra proprietà e capacità decisionale",
+   "testo": "Charles W. Collier evidenzia come la trasmissione della ricchezza fallisca regolarmente quando si confonde il diritto di proprietà con la competenza nella gestione del patrimonio. Gli eredi non devono necessariamente essere operativi, ma devono possedere una alfabetizzazione strategica rigorosa per esercitare una governance consapevole.\n\nNel contesto di un family office, ciò significa strutturare protocolli di formazione formale per la seconda e terza generazione molto prima che avvenga il passaggio di consegne patrimoniali. La liquidità senza una struttura di governance basata sul capitale intellettuale si disperde nel giro di pochissimi anni.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s79a51b36ec03f710",
+   "tipo": "bias",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Parte 3",
+   "titolo": "Il bias dell'argomentazione logica per vincere le dispute",
+   "testo": "Dale Carnegie dimostra che avere ragione dal punto di vista logico e fattuale è quasi sempre irrilevante quando si cerca di persuadere un interlocutore. Insistere sulla purezza della propria analisi durante un disaccordo attiva immediatamente le difese psicologiche dell'altro, trasformando un confronto professionale in una lotta per la sopravvivenza dell'ego.\n\nPer difendersi da questo errore istintivo, bisogna adottare la regola aurea di accogliere preliminarmente il punto di vista altrui, cercando i punti di contatto prima di introdurre la propria prospettiva. La vittoria dialettica distrugge sistematicamente il rapporto commerciale o relazionale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "sb267279068ee1014",
+   "tipo": "modello",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 4",
+   "titolo": "Il modello di cattura integrale del mercato globale",
+   "testo": "John C. Bogle spiega che il rendimento netto di un portafoglio è determinato quasi interamente da due variabili matematiche: il ritorno lordo del mercato e i costi totali sostenuti. Pretendere di battere la media attraverso la selezione attiva dei titoli o dei gestori introduce una tassa invisibile che erode la ricchezza nel lungo termine.\n\nApplicare questo modello significa eliminare ogni scommessa tattica sui singoli settori o aree geografiche, acquistando l'intero mercato azionario globale tramite fondi indicizzati a bassissimo costo. La semplicità strutturale batte sempre la complessità costosa.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "sde4967ebf121e7e9",
+   "tipo": "schema",
+   "libro": "Never Split the Difference",
+   "autore": "Chris Voss",
+   "tema": "negoziazione",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo di decostruzione delle richieste con le etichette",
+   "testo": "Chris Voss insegna che le richieste estreme o apparentemente irrazionali della controparte non vanno affrontate con concessioni simmetriche o rifiuti sbrigativi, bensì attraverso un framework di verbalizzazione emotiva controllata.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Ascoltare la richiesta senza interrompere e individuare la t",
+     "d": ""
+    },
+    {
+     "t": "Formulare un'etichetta verbale che inizi con formule come 'S",
+     "d": ""
+    },
+    {
+     "t": "Mantenere il silenzio strategico dopo l'etichetta per permet",
+     "d": ""
+    },
+    {
+     "t": "Guidare il tavolo verso una domanda calibrata che sposti la ",
+     "d": ""
+    }
+   ],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "s2ed3f88e3cc3f774",
+   "tipo": "modello",
+   "libro": "Wealth in Families",
+   "autore": "Charles W. Collier",
+   "tema": "patrimonio",
+   "rif": "Capitolo 1",
+   "titolo": "Il modello di investimento preventivo nel capitale intellettuale",
+   "testo": "Secondo Charles W. Collier, la conservazione della ricchezza familiare richiede di considerare il capitale intellettuale, umano e sociale come asset primari da sviluppare con la stessa disciplina riservata agli investimenti finanziari. Prima di trasferire la gestione dei beni, la famiglia deve costruire una visione condivisa dello scopo del patrimonio.\n\nNella gestione di un patrimonio privato, questo modello si traduce nella creazione di un consiglio di famiglia strutturato, di assemblee formative periodiche per i giovani e di progetti filantropici condivisi che fungono da palestra per la leadership patrimoniale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
+  },
+  {
+   "id": "sf2a68d62bf34131a",
+   "tipo": "bias",
+   "libro": "Il piccolo libro dell'investimento",
+   "autore": "John C. Bogle",
+   "tema": "investimenti",
+   "rif": "Capitolo 6",
+   "titolo": "Il bias della sirena dei rendimenti recenti nella scelta dei fondi",
+   "testo": "John C. Bogle avverte che gli investitori tendono costantemente a inseguire i fondi comuni o i gestori che hanno registrato le performance migliori negli ultimi tre o cinque anni. Questo comportamento è matematicamente rovinoso, poiché la sovraperformance passata è quasi sempre il risultato della casualità o di un rischio temporaneo, destinato a dissolversi.\n\nPer proteggersi da questa trappola psicologica, occorre ignorare i report commerciali di breve termine e costruire una strategia basata sull'asset allocation strategica e sull'indicizzazione totale, accettando la volatilità come prezzo fisiologico del rendimento di lungo periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T03:01:11.189629+00:00"
   }
  ],
  "shorts": [
