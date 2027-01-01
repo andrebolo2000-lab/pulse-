@@ -109,6 +109,42 @@
    "ai": true
   },
   {
+   "id": "5c73948c99427c9f",
+   "t": "macro",
+   "time": "2027-01-01T11:30:51+00:00",
+   "tier": "esperto",
+   "src": "Paul Krugman",
+   "url": "https://paulkrugman.substack.com/p/america-abides",
+   "conferme": [
+    "Paul Krugman"
+   ],
+   "links": [
+    {
+     "s": "Paul Krugman",
+     "u": "https://paulkrugman.substack.com/p/america-abides"
+    }
+   ],
+   "big": "2%",
+   "kick": "Obiettivo inflazione Fed",
+   "title": "Paul Krugman: prospettive economiche e inflazione persistente negli USA",
+   "punti": [
+    "Secondo Paul Krugman l'inflazione statunitense rimarrà probabilmente ostinata e elevata",
+    "I verbali della Federal Reserve indicano che i progressi verso il target del 2% sono fermi",
+    "I tassi di interesse continueranno a salire aumentando lo stress per mutuatari e acquirenti"
+   ],
+   "sunto": "Secondo l'analisi dell'esperto Paul Krugman, l'economia statunitense affronta un anno caratterizzato da prezzi energetici elevati, salari reali in calo e un mercato del lavoro rigido. Nonostante il sentimento economico negativo e la disoccupazione complessiva bassa, chi perde il lavoro fatica a ricollocarsi.\n\nI verbali recenti del comitato di politica monetaria della Federal Reserve mostrano che la marcia per ridurre l'inflazione verso il target del 2% si è bloccata. Di conseguenza, i tassi di interesse continueranno a salire nonostante le pressioni contrarie, aumentando lo stress finanziario per chi intende comprare casa e per i mutuatari in generale.",
+   "cosa": "Secondo l'analisi dell'esperto Paul Krugman, l'economia statunitense affronta un anno caratterizzato da prezzi energetici elevati, salari reali in calo e un mercato del lavoro rigido. Nonostante il sentimento economico negativo e la disoccupazione complessiva bassa, chi perde il lavoro fatica a ricollocarsi.",
+   "perche": "",
+   "concetto": {
+    "termine": "Target del 2% dell'inflazioneAnnunciato o persegui",
+    "spiegazione": ""
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "America Abides",
+   "ai": true
+  },
+  {
    "id": "44b76f730b92443b",
    "t": "fisco",
    "time": "2027-01-01T10:54:30+00:00",
@@ -7933,42 +7969,6 @@
    "cap": "",
    "orig_title": "Fiducia dei consumatori e delle imprese – Dicembre 2026",
    "ai": true
-  },
-  {
-   "id": "5a2ca523d30de13d",
-   "t": "fisco",
-   "time": "2026-12-30T08:45:59+00:00",
-   "tier": "testata",
-   "src": "Informazione Fiscale",
-   "url": "https://www.informazionefiscale.it/caregiver-domanda-inps-2027-bonus-economico-requisiti",
-   "conferme": [
-    "Informazione Fiscale"
-   ],
-   "links": [
-    {
-     "s": "Informazione Fiscale",
-     "u": "https://www.informazionefiscale.it/caregiver-domanda-inps-2027-bonus-economico-requisiti"
-    }
-   ],
-   "big": "400 €",
-   "kick": "Bonus Caregiver INPS",
-   "title": "Caregiver, domanda dal 2 gennaio sul sito INPS. Il bonus è per pochi",
-   "punti": [
-    "La Legge 239/2026 introduce il riconoscimento formale del caregiver familiare.",
-    "Dal 2 gennaio 2027 sarà attiva la piattaforma INPS per le domande.",
-    "Il bonus da 400 euro richiede requisiti economici e assistenziali molto severi."
-   ],
-   "sunto": "È ufficialmente entrata in vigore la Legge 239/2026 sul riconoscimento e la tutela delle persone che assistono e si prendono cura dei propri cari. La norma introduce per la prima volta in modo organico la figura del caregiver familiare, definendo le tutele e l'iter operativo per l'accesso ai benefici.\n\nA partire dal 2 gennaio 2027, l'INPS attiverà sul proprio portale la piattaforma informatica dedicata alla presentazione delle domande per il riconoscimento formale del ruolo. Tuttavia, a fronte di un impianto ricco di diritti teorici sulla carta, gli aiuti economici diretti si presentano molto selettivi. Il bonus di 400 euro al mese spetterà infatti a una platea ristretta, subordinato al rispetto di rigidi paletti ISEE e di criteri assistenziali stringenti.",
-   "cosa": "È ufficialmente entrata in vigore la Legge 239/2026 sul riconoscimento e la tutela delle persone che assistono e si prendono cura dei propri cari. La norma introduce per la prima volta in modo organico la figura del caregiver familiare, definendo le tutele e l'iter operativo per l'accesso ai benefici.",
-   "perche": "",
-   "concetto": {
-    "termine": "ISEE (Indicatore della Situazione Economica Equiva",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Caregiver, domanda dal 2 gennaio 2027 sul sito INPS. Bonus per pochi",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8377,8 +8377,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49503.17,
-   "ch": 0.36
+   "v": 49437.37,
+   "ch": 0.23
   },
   {
    "n": "T-Note 10a",
@@ -8386,8 +8386,8 @@
    "ch": 2.85
   }
  ],
- "updated": "2027-01-01T13:33:27.239874+00:00",
- "fonti_attive": 79,
+ "updated": "2027-01-01T14:01:23.769583+00:00",
+ "fonti_attive": 52,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
@@ -8396,6 +8396,7 @@
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 8 column 22 (char 473))",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -9539,127 +9540,9 @@
    "fonte_sunto": "video",
    "livello": "avanzato",
    "video_try": 1
-  },
-  {
-   "id": "c826ac6191d1e71a5",
-   "cat": "leadership",
-   "kind": "video",
-   "creator": "Simon Sinek",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=gwXkS6HJJiA",
-   "vid": "gwXkS6HJJiA",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/gwXkS6HJJiA/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-18T14:00:35+00:00",
-   "titolo": "L'impatto della cultura aziendale sui profitti e sul business",
-   "orig": "Company Culture Impacts the Bottom Line More Than You Think",
-   "idea": "L'amore dei clienti verso un'azienda dipende strettamente dall'ambiente di leadership e dal benessere dei dipendenti.",
-   "sunto": "Simon Sinek esordisce affermando che i clienti non ameranno mai un'azienda finché i dipendenti non la ameranno per primi. Questa dinamica si riflette chiaramente nei diversi contesti di leadership, come dimostrano le esperienze vissute in prima persona e raccontate durante i suoi viaggi d'affari.\n\nSinek racconta un aneddoto avvenuto a Las Vegas, dove alloggiava presso un hotel di lusso delle catene Four Seasons. Durante il soggiorno, in un bar della hall, ha conosciuto Noah, un barista simpatico, charmante e molto coinvolgente, con cui si è intrattenuto a lungo.\n\nIncuriosito dalla naturalezza e dall'entusiasmo di Noah, Sinek gli ha chiesto direttamente se amasse il proprio lavoro, ricevendo una risposta immediata e convinta: \"I love my job\". Sinek evidenzia come \"like\" sia un concetto razionale, mentre \"love\" sia un'emozione profonda, paragonabile all'amore per un coniuge.\n\nApprofondendo il motivo di tale entusiasmo, Noah ha spiegato che i manager dell'hotel non solo controllano come sta lavorando, ma si accertano quotidianamente che abbia tutto il necessario per fare bene, creando un clima di supporto costante per chiunque.\n\nAl contrario, lo stesso barista lavorava anche in un altro hotel dove i manager si preoccupavano unicamente dei numeri e rimproveravano gli errori, inducendo i dipendenti a lavorare con timore e a concentrarsi solo sullo stipendio a fine mese.\n\nSinek conclude sottolineando che, sebbene si tratti della stessa persona, il comportamento e l'esperienza del cliente cambiano radicalmente in base all'ambiente di leadership e al supporto offerto dai manager, evidenziando il vero potere della leadership aziendale.",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
-  },
-  {
-   "id": "c71d414578b7d2f26",
-   "cat": "psicologia",
-   "kind": "video",
-   "creator": "Big Think",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=4vUNqOeOVos",
-   "vid": "4vUNqOeOVos",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/4vUNqOeOVos/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-18T14:00:25+00:00",
-   "titolo": "La domanda piu importante della fisica sulla natura della vita",
-   "orig": "The most important question in physics | Sean Carroll, Jim Al-Khalili, Sara Walker, & more",
-   "idea": "Defining life requires moving beyond traditional physics to understand information management and complexity.",
-   "sunto": "Il video esplora la complessa definizione di vita, partendo dalla difficoltà di distinguere ciò che è vivo da ciò che non lo è. Paul Nurse e Paul Davies introducono il tema, evidenziando come la definizione di vita sia sfuggita agli scienziati per secoli e come filosofi come Aristotele abbiano tentato di classificarla attraverso l'osservazione del metabolismo e della riproduzione. David Kipping e Sean Carroll analizzano l'evoluzione darwiniana, sottolineando che la vita richiede un sistema chimico capace di autoriproduzione ed evoluzione, basato su materiale ereditario.\n\nErwin Schrödinger, nel suo libro 'What Is Life?', ha proposto che l'informazione biologica sia conservata in un 'cristallo aperiodico', un concetto che ha ispirato Watson e Crick nella scoperta del DNA. Tuttavia, i fisici come Sean Carroll e Jim Al-Khalili spiegano che la vita è un sistema lontano dall'equilibrio termodinamico, che mantiene un alto ordine assorbendo energia a bassa entropia dal proprio ambiente ed esportando il disordine all'esterno.\n\nSara Walker e Blaise Agüera y Arcas approfondiscono la relazione tra materia e informazione, descrivendo la vita come oggetti profondi nel tempo in grado di gestire e memorizzare informazioni. Essi discutono se l'intelligenza artificiale possa essere considerata una forma di vita, concludendo che sebbene i computer elaborino dati, mancano della complessità biologica e della capacità di creare autonomamente nuovi problemi e scopi.\n\nLa conclusione del video, arricchita dai contributi di Nick Lane e Giulia Enders, ribadisce che la vita non è solo una questione di chimica o di codici genetici, ma di come l'informazione viene gestita all'interno di un sistema ecologico più ampio. Gli scienziati concordano sul fatto che la ricerca di una definizione universale di vita continui a stimolare nuove domande, spingendo la scienza a esplorare i confini tra biologia, fisica e tecnologia.",
-   "fonte_sunto": "video",
-   "livello": "avanzato",
-   "video_try": 1
   }
  ],
  "scorri": [
-  {
-   "id": "s6ab88a8b23ae2e0b",
-   "tipo": "idea",
-   "libro": "The Cycle of the Gift",
-   "autore": "James E. Hughes Jr.",
-   "tema": "patrimonio",
-   "rif": "Capitolo 5",
-   "titolo": "La struttura dei tre cerchi nel passaggio del testimone",
-   "testo": "Hughes delinea un percorso metodico per evitare che il patrimonio di famiglia si disperda durante la transizione generazionale, mappando le competenze necessarie in tre ambiti sequenziali per ogni erede.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-26T04:01:20.729214+00:00"
-  },
-  {
-   "id": "s2a2802df26f5b48e",
-   "tipo": "citazione",
-   "libro": "Lettere a Lucilio",
-   "autore": "Seneca",
-   "tema": "stoicismo",
-   "rif": "Lettera 1",
-   "titolo": "La proprietà esclusiva del proprio tempo",
-   "testo": "Questa riflessione di Seneca ci ricorda che la risorsa più preziosa eppure più sconsideratamente sprecata non è il denaro, ma il tempo. Gli uomini proteggono gelosamente i propri beni materiali e immobili, ma si mostrano estremamente prodighi quando si tratta di cedere l'unica cosa di cui sarebbe saggio essere gelosi: le proprie ore. Usare questa massima oggi significa applicare un filtro spietato a riunioni inutili, impegni sociali di rappresentanza e richieste di attenzione altrui che non portano valore reale alla propria crescita o ai propri cari.",
-   "citazione": "Ti difendi in tutti i modi dai beni materiali, eppure sei prodigo di quella sola cosa per cui sarebbe virtuoso essere avari.",
-   "passi": [],
-   "time": "2026-12-26T04:01:20.729214+00:00"
-  },
-  {
-   "id": "s592316f3bd0b5638",
-   "tipo": "idea",
-   "libro": "Fiducia in se stessi",
-   "autore": "Ralph Waldo Emerson",
-   "tema": "crescita",
-   "rif": "Self-Reliance",
-   "titolo": "La coerenza sciocca come rifugio delle menti mediocri",
-   "testo": "Emerson sostiene che il desiderio ossessivo di mantenere una coerenza formale con le proprie opinioni passate costituisce la prigione invisibile delle menti più deboli. Chi teme di contraddirsi finisce per subordinare la verità del momento presente al giudizio che gli altri potrebbero formulare sulla sua affidabilità. La vera grandezza intellettuale e morale non teme di esprimere oggi l'esatto opposto di ciò che sosteneva ieri, purché tale cambiamento nasca da una nuova intuizione sincera e profonda della realtà.\n\nNel mondo degli investimenti e della gestione di grandi patrimoni, questo principio è vitale. Molti professionisti e investitori perseverano in strategie fallimentari unicamente per coerenza con le previsioni fatte in passato o con la linea ufficiale dichiarata ai clienti. Riconoscere apertamente di aver cambiato idea alla luce di dati inediti dimostra forza di carattere e lungimiranza, proteggendo il capitale da decisioni guidate dall'orgoglio piuttosto che dall'analisi oggettiva dello scenario economico.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-26T04:01:20.729214+00:00"
-  },
-  {
-   "id": "s994fe25f211f959b",
-   "tipo": "schema",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Parte Terza",
-   "titolo": "Il protocollo in tre fasi per influenzare senza imporre",
-   "testo": "Tratto dai principi fondamentali della comunicazione efficace di Dale Carnegie, questo schema serve a disinnescare le resistenze iniziali in una trattativa complessa o in un negoziato delicato, evitando lo scontro frontale e guidando l'interlocutore verso una soluzione condivisa.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Inizia con il plauso sincero e l'apprezzamento genuino de",
-     "d": ""
-    },
-    {
-     "t": "2. Richiama l'attenzione sugli errori o sui rischi in modo i",
-     "d": ""
-    },
-    {
-     "t": "3. Fai in modo che l'interlocutore senta propria la paternit",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-26T04:01:20.729214+00:00"
-  },
-  {
-   "id": "saf7da7b21ac022f6",
-   "tipo": "bias",
-   "libro": "Pensieri lenti e veloci",
-   "autore": "Daniel Kahneman",
-   "tema": "psicologia",
-   "rif": "Capitolo 19",
-   "titolo": "Il bias del risultato nella valutazione delle scelte",
-   "testo": "Il bias del risultato consiste nella tendenza sistematica a giudicare la qualità di una decisione passata basandosi esclusivamente sull'esito finale anziché sulla bontà del processo logico e informativo utilizzato al momento della scelta. Se un investitore compie un'operazione finanziaria estremamente rischiosa e priva di fondamenti solidi, ma per pura fortuna ottiene un guadagno eccezionale, la sua mente (e quella degli osservatori esterni) tenderà a etichettarlo come un genio, ignorando il rischio strutturale corso. Al contrario, una decisione eccellente dal punto di vista della gestione del rischio può produrre una perdita a causa di eventi imprevedibili, venendo ingiustamente condannata.\n\nPer difendersi da questa distorsione cognitiva nei consigli di amministrazione o nella valutazione dei gestori di portafoglio, bisogna separare rigorosamente la qualità dell'esito dalla qualità del processo decisionale ex ante. Prima di giudicare un'operazione, occorre analizzare quali informazioni erano disponibili in quel momento e se il modello di rischio adottato fosse solido, indipendentemente dal fatto che la fortuna abbia sorriso o meno all'investitore.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-26T04:01:20.729214+00:00"
-  },
   {
    "id": "s47bdeab1f4eaa6e5",
    "tipo": "citazione",
@@ -25367,6 +25250,84 @@
    "citazione": "",
    "passi": [],
    "time": "2027-01-01T13:33:27.239874+00:00"
+  },
+  {
+   "id": "sf994cdeedee88045",
+   "tipo": "modello",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 9",
+   "titolo": "Il modello delle due variabili per diagnosticare le performance",
+   "testo": "Andrew Grove sostiene che la prestazione di un collaboratore in difficoltà dipende quasi sempre da due soli fattori: la motivazione (vuole farlo?) e la capacità (sa farlo?). Spesso i manager commettono l'errore di applicare lo stesso rimedio a problemi opposti, offrendo corsi di formazione a chi è già competente ma demotivato, oppure facendo prediche a chi non ha le competenze tecniche necessarie.\n\nNella gestione di un team di wealth management o di una struttura aziendale complessa, questo modello richiede un intervento mirato. Se la causa è la capacità, l'unica leva efficace è la formazione e l'affiancamento sul campo. Se la causa è la motivazione, servono incentivi chiari, un confronto diretto e, nei casi irrecuperabili, l'allontanamento per proteggere le performance del resto del gruppo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T14:01:23.769583+00:00"
+  },
+  {
+   "id": "s9c82e1ee036300eb",
+   "tipo": "schema",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 7",
+   "titolo": "Il processo decisionale basato su libertà e confronto aperto",
+   "testo": "Grove analizza come prendere decisioni complesse in un'organizzazione, bilanciando il contributo dei singoli esperti con l'autorità finale del manager attraverso un percorso strutturato in fasi.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Libertà di parola iniziale totale e senza filtri gerarchici ",
+     "d": ""
+    },
+    {
+     "t": "Raggiungimento del momento di decisione chiara da parte del ",
+     "d": ""
+    },
+    {
+     "t": "Impegno totale e allineamento operativo di tutti i membri, a",
+     "d": ""
+    }
+   ],
+   "time": "2027-01-01T14:01:23.769583+00:00"
+  },
+  {
+   "id": "s7a73b8b4a52bc965",
+   "tipo": "idea",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 1",
+   "titolo": "La resa definitiva all'illusione del controllo temporale",
+   "testo": "Oliver Burkeman osserva che l'intera industria della produttività moderna si basa su una promessa illusoria: l'idea che, con il metodo giusto o l'app perfetta, riusciremo finalmente a completare tutte le nostre attività, azzerare le email e avere la vita perfettamente sotto controllo. Questa corsa infinita genera un'ansia cronica, perché più cerchiamo di ottimizzare il nostro tempo, più aumentano le richieste e la pressione percepita.\n\nLa svolta liberatoria consiste nell'accettare radicalmente la nostra finitezza: la lista delle cose da fare sarà sempre infinita e noi avremo sempre solo un tempo limitato. Invece di cercare di fare tutto più velocemente, il professionista esigente deve imparare a scegliere consapevolmente cosa lasciare indietro, accettando il disagio di deludere alcune aspettative per dedicarsi con totale presenza alle poche cose che contano davvero.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T14:01:23.769583+00:00"
+  },
+  {
+   "id": "s920b31eb110f28a5",
+   "tipo": "domanda",
+   "libro": "Quattromila settimane",
+   "autore": "Oliver Burkeman",
+   "tema": "crescita",
+   "rif": "Capitolo 7",
+   "titolo": "Quali alternative stai tenendo aperte per paura del fallimento?",
+   "testo": "Questa riflessione nasce dall'analisi che Burkeman fa della nostra tendenza a evitare l'impegno profondo, mantenendo aperte decine di opzioni professionali e personali per non dover subire il dolore di scegliere una sola strada e scoprire se siamo all'altezza.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T14:01:23.769583+00:00"
+  },
+  {
+   "id": "s094f0440ba4b2e23",
+   "tipo": "modello",
+   "libro": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "tema": "marketing",
+   "rif": "Sezione 3",
+   "titolo": "Il modello di compressione del tempo per il valore percepito",
+   "testo": "Alex Hormozi spiega che il valore di un'offerta commerciale non dipende solo dal risultato finale promesso al cliente, ma dal tempo necessario per ottenerlo. A parità di beneficio, un servizio che azzera l'attesa e produce un ritorno immediato vale esponenzialmente di più rispetto a uno che richiede mesi di sforzi e incertezze prima di mostrare i primi segni di successo.\n\nNel settore della consulenza patrimoniale o dei servizi professionali di alto livello, questo modello suggerisce di ristrutturare l'offerta eliminando le fasi preliminari lunghe e complesse, inserendo quick win immediati nei primi trenta giorni di rapporto. Mostrare un risultato tangibile fin da subito trasforma la percezione del prezzo da costo a investimento altamente redditizio.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T14:01:23.769583+00:00"
   }
  ],
  "shorts": [
