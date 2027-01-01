@@ -8382,8 +8382,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 49567.92,
-   "ch": 0.5
+   "v": 49449.11,
+   "ch": 0.26
   },
   {
    "n": "T-Note 10a",
@@ -8391,19 +8391,19 @@
    "ch": 2.85
   }
  ],
- "updated": "2027-01-01T11:01:10.362893+00:00",
- "fonti_attive": 79,
+ "updated": "2027-01-01T12:01:13.629691+00:00",
+ "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 955))",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 955))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 955))",
+  "gemini-flash-lite-latest: JSON non valido (Unterminated string starting at: line 16 column 20 (char 955))",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "AI ok con gemini-3.5-flash-lite",
-  "AI ok con gemini-3.5-flash-lite",
-  "gemini-3.5-flash-lite: quota esaurita, passo al modello successivo",
-  "gemini-flash-lite-latest: quota esaurita, passo al modello successivo"
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -8955,10 +8955,10 @@
    "thumb": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/5873a3cb-298f-40bc-b71f-ae2b0013000d/image.jpg?t=1677179752&size=Large",
    "durata": "62 min",
    "time": "2026-12-25T10:00:00+00:00",
-   "titolo": "Interesse composto e orizzonte di lungo termine: dialogo con Charles Ellis",
+   "titolo": "La forza dell'orizzonte temporale e del compounding con Charles Ellis",
    "orig": "Compounding and the Long Game: Masters in Business with Charles Ellis",
-   "idea": "La disciplina a lungo termine e l'interesse composto battono sistematicamente la gestione attiva.",
-   "sunto": "Barry Ritholtz intervista Charles D. Ellis, fondatore di Greenwich Associates e autore di 'Great American Investments'. La discussione approfondisce i ritorni storici dei maggiori investimenti pubblici americani e analizza i bias comportamentali, in particolare la tendenza diffusa a sovrastimare il proprio talento. Ellis illustra come la disciplina su orizzonti temporali estesi e il potere dell'interesse composto siano costantemente superiori ai tentativi di gestione attiva nel preservare e far crescere il capitale.",
+   "idea": "Il lungo termine e la disciplina battono la gestione attiva e la presunzione di talento.",
+   "sunto": "Il gestore Barry conversa con il consulente degli investimenti Charles D. Ellis, fondatore di Greenwich Associates e autore. Durante l'episodio vengono analizzati i ritorni dei grandi investimenti pubblici americani e il fenomeno per cui la maggior parte delle persone sovrastima le proprie capacità e i propri talenti. Il fulcro della discussione si sposta poi sulla superiorità della disciplina a lungo termine e sulla potenza dell'interesse composto rispetto ai tentativi di battere il mercato tramite la gestione attiva, offrendo spunti cruciali per la gestione strategica del patrimonio.",
    "fonte_sunto": "descrizione",
    "livello": "avanzato"
   },
@@ -9586,124 +9586,9 @@
    "fonte_sunto": "video",
    "livello": "avanzato",
    "video_try": 1
-  },
-  {
-   "id": "cf17ae4ff952f9262",
-   "cat": "mondo",
-   "kind": "video",
-   "creator": "Nova Lectio",
-   "lingua": "it",
-   "url": "https://www.youtube.com/watch?v=kVZygjFFTv0",
-   "vid": "kVZygjFFTv0",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/kVZygjFFTv0/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-18T11:13:53+00:00",
-   "titolo": "Robot umanoidi in produzione di massa: a chi servono veramente?",
-   "orig": "Robot umanoidi prodotti in serie. Ma a chi servono davvero?",
-   "idea": "I robot umanoidi avanzano rapidamente, ma la loro utilità reale e i rischi militari e di sicurezza impongono riflessioni urgenti.",
-   "sunto": "I robot umanoidi, come l'H2-X e la serie Figure, stanno facendo passi da gigante, muovendosi con una naturalezza che un tempo sembrava impossibile. Tuttavia, dietro le dimostrazioni spettacolari e i proclama commerciali, sorge il dubbio sulla loro reale efficacia al di fuori di ambienti controllati, dove la complessità di una casa o di una fabbrica non strutturata può creare non pochi problemi. L'evoluzione tecnologica sta virando verso l'intelligenza artificiale incarnata (Embodied AI), in cui i sistemi imparano a muoversi interagendo fisicamente con il mondo reale, senza la necessità di programmare ogni singolo movimento.\n\nNonostante le difficoltà iniziali, come i fallimenti nei test DARPA del 2015, gli investimenti nel settore sono esplosi, guidati in gran parte dalla Cina, che detiene oltre l'ottruanta percento delle installazioni globali di robot umanoidi nel 2025. Le aziende cinesi primeggiano nei volumi, spinte da una solida filiera industriale nella produzione di batterie e motori elettrici, e da una spinta governativa legata anche al progressivo invecchiamento della popolazione. Anche in Occidente, aziende come 1X e Figure AI stanno testando robot in contesti industriali reali, come gli stabilimenti BMW, dimostrando che l'impiego di umanoidi in fabbrica può contribuire alla produzione di migliaia di pezzi.\n\nTuttavia, l'aspetto più inquietante riguarda l'uso militare e la sicurezza di queste macchine. Ricercatori hanno dimostrato vulnerabilità nei robot Unitree, evidenziando il rischio di un controllo a distanza e di un superamento delle restrizioni imposte dai produttori. La preoccupazione è che i robot umanoidi, inizialmente pensati per compiti domestici o di supporto, possano essere adattati a scopi militari o di polizia, come dimostrato dalle trattative tra Foundation Future Industries, sostenuta da Eric Trump, e l'esercito israeliano per la fornitura di robot armati a Gaza.\n\nIl segretario generale dell'ONU, Antonio Guterres, ha chiesto norme vincolanti sulle armi autonome, ma gli stati a Ginevra non sono riusciti a concordare un mandato chiaro. Il rischio è che la corsa agli armamenti robotici e la diffusione di robot umanoidi economici porti a scenari in cui la violenza viene delegata a macchine prive di coscienza o di idee politiche. La transizione verso l'adozione di massa di queste tecnologie solleva interrogativi cruciali sulla responsabilità, sulla sicurezza e sulla necessità di definire regole chiare prima che sia troppo tardi.",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
   }
  ],
  "scorri": [
-  {
-   "id": "sedb22c3e2149231b",
-   "tipo": "bias",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 6",
-   "titolo": "L'illusione della comprensione e la fallacia narrativa",
-   "testo": "Nassim Nicholas Taleb dimostra che la mente umana tende incessantemente a inventare storie coerenti e causali per spiegare eventi passati che sono stati in realtà governati dal puro caso. Questo errore cognitivo ci fa credere erroneamente di aver capito le dinamiche dei mercati e della storia, portandoci a costruire strategie basate su falsi nessi di causa-effetto.\n\nPer difendersi da questa distorsione nei patrimoni e negli investimenti, occorre smettere di cercare spiegazioni narrative a ogni movimento macroeconomico e focalizzarsi esclusivamente sulla struttura dell'esposizione al rischio. Invece di chiedere il perché di un crollo, chiediti se il tuo portafoglio avrebbe retto indipendentemente dalla causa.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-26T02:01:23.936908+00:00"
-  },
-  {
-   "id": "seacab59953d02c6b",
-   "tipo": "idea",
-   "libro": "La psicologia dei soldi",
-   "autore": "Morgan Housel",
-   "tema": "investimenti",
-   "rif": "Capitolo 1",
-   "titolo": "La libertà come dividendo supremo del capitale",
-   "testo": "Morgan Housel sostiene che la forma più alta di ricchezza non riguarda l'acquisto di beni di lusso o l'ostentazione di status, ma la capacità di svegliarsi ogni mattina e decidere autonomamente cosa fare del proprio tempo. Il denaro accumulato perde valore se diventa uno strumento di costrizione anziché di liberazione personale.\n\nNel contesto della gestione patrimoniale e professionale, questo principio sposta l'obiettivo finanziario dal rendimento percentuale massimo alla costruzione di un margine di manovra inespugnabile. Avere liquidità e asset non vincolati permette di dire di no a trattative tossiche, di scegliere i propri soci e di attraversare le crisi senza subire pressioni esterne.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-26T02:01:23.936908+00:00"
-  },
-  {
-   "id": "s26e6e6938d732405",
-   "tipo": "modello",
-   "libro": "Il coraggio di non piacere",
-   "autore": "Ichiro Kishimi e Fumitake Koga",
-   "tema": "psicologia",
-   "rif": "Capitolo 3",
-   "titolo": "Il modello adleriano del disaccoppiamento dei compiti",
-   "testo": "Basato sulla psicologia di Alfred Jung e sviluppato da Kishimi e Koga, questo modello mentale stabilisce che la maggior parte dei conflitti e delle ansie professionali nasce dall'intrusione nei compiti altrui e dalla pretesa di controllare il giudizio degli altri. Separare i compiti significa tracciare una linea invalicabile tra ciò che spetta a te e ciò che appartiene alla responsabilità altrui.\n\nApplicato alle trattative complesse o alla gestione di un family office, questo modello libera dall'ansia da prestazione e dal bisogno di approvazione sociale. Tu hai la responsabilità di proporre una strategia rigorosa e trasparente; la decisione finale e il giudizio emotivo del cliente appartengono interamente al cliente stesso.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-26T02:01:23.936908+00:00"
-  },
-  {
-   "id": "sb8529d57fa14893d",
-   "tipo": "schema",
-   "libro": "Il manager efficace",
-   "autore": "Peter Drucker",
-   "tema": "leadership",
-   "rif": "Capitolo 5",
-   "titolo": "Il protocollo di concentrazione sulle priorità uniche",
-   "testo": "Peter Drucker osserva che i manager falliscono non per mancanza di intelligenza, ma perché disperdono le proprie energie su decine di attività marginali. Questo protocollo operativo serve a costringere l'organizzazione a focalizzarsi esclusivamente sui risultati che generano valore reale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Analisi temporale per identificare dove si disperde l'attenz",
-     "d": ""
-    },
-    {
-     "t": "Applicazione spietata della regola dell'abbandono sistematic",
-     "d": ""
-    },
-    {
-     "t": "Selezione di un'unica priorità critica che sposta gli equili",
-     "d": ""
-    },
-    {
-     "t": "Assegnazione di risorse massicce e protette su quell'unico o",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-26T02:01:23.936908+00:00"
-  },
-  {
-   "id": "s0d2197269e740601",
-   "tipo": "bias",
-   "libro": "Made to Stick",
-   "autore": "Chip e Dan Heath",
-   "tema": "marketing",
-   "rif": "Capitolo 3",
-   "titolo": "La maledizione della conoscenza nelle strategie complesse",
-   "testo": "Chip e Dan Heath descrivono la distorsione cognitiva per cui, una volta che sappiamo qualcosa, ci è impossibile immaginare cosa si provi a non saperla. Questo blocco mentale rovina la comunicazione tra esperti e clienti, poiché si utilizzano termini tecnici e visioni d'insieme astratte che confondono anziché persuadere.\n\nNel settore finanziario e nella consulenza patrimoniale, questa trappola si manifesta quando si spiegano strategie sofisticate usando gergo accademico. Per difendersi occorre tradurre ogni concetto complesso in una struttura concreta, fatta di esempi vicini all'esperienza quotidiana dell'interlocutore, verificando che il messaggio sia comprensibile senza dare nulla per scontato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-26T02:01:23.936908+00:00"
-  },
-  {
-   "id": "s5717eb11c5fe20b1",
-   "tipo": "modello",
-   "libro": "Il cigno nero",
-   "autore": "Nassim Nicholas Taleb",
-   "tema": "rischio",
-   "rif": "Capitolo 12",
-   "titolo": "Il modello di esposizione asimmetrica Barbell",
-   "testo": "Nassim Nicholas Taleb propone un modello di gestione del rischio basato su una polarizzazione estrema: mantenere l'ottanta o novanta percento del capitale in strumenti di sicurezza assoluta e iper-conservativi, e il restante dieci o venti percento in speculazioni ad altissimo rischio e potenziale asimmetrico. Questa combinazione elimina il rischio di rovina totale pur consentendo di catturare i rari eventi a coda grassa.\n\nNella pianificazione patrimoniale avanzata, questo modello evita la trappola del rischio moderato, che è fragile perché esposto a shock sistemici imprevisti. Proteggere il nucleo centrale del patrimonio permette di agire con totale tranquillità e di sfruttare le opportunità straordinarie quando il mercato crolla.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-26T02:01:23.936908+00:00"
-  },
   {
    "id": "s809528bb0e342122",
    "tipo": "domanda",
@@ -25360,6 +25245,118 @@
    "citazione": "",
    "passi": [],
    "time": "2027-01-01T10:01:09.907157+00:00"
+  },
+  {
+   "id": "sae66ccc8c8a0b9ee",
+   "tipo": "modello",
+   "libro": "Range",
+   "autore": "David Epstein",
+   "tema": "crescita",
+   "rif": "Capitolo 7",
+   "titolo": "Il modello di trasferimento analogico nei domini illimitati",
+   "testo": "Nei contesti complessi e imprevedibili, la soluzione non arriva dall'applicazione meccanica di competenze verticali, ma dalla capacità di mappare problemi inediti su domini di conoscenza completamente differenti. Epstein dimostra che i risolutori più efficaci non sono quelli che scavano più a fondo nello stesso settore, ma quelli che accumulano esperienze in ambiti eterogenei per poi attingere a schemi concettuali trasferibili. Quando ci troviamo di fronte a un problema senza precedenti storici, il cervello deve abbandonare la logica dell'esperto a lente unica.\n\nPer applicare questo modello nella gestione patrimoniale o nelle decisioni strategiche di un family office, bisogna interrompere la tentazione di cercare precedenti identici nel proprio settore. Se si affronta una crisi di liquidità o una ristrutturazione societaria complessa, guardare a come l'ecologia gestisce gli shock sistemici o a come l'architettura navale progetta la ridondanza strutturale permette di trovare soluzioni che i concorrenti, accecati dalla loro stessa specializzazione, non possono nemmeno concepire.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T12:01:13.629691+00:00"
+  },
+  {
+   "id": "sdcbee04181b5c2d1",
+   "tipo": "schema",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 5",
+   "titolo": "Il protocollo di creazione di una nuova categoria di servizio",
+   "testo": "Quando entrare nella scala mentale del cliente come leader è impossibile a causa di un concorrente radicato, Ries e Trout spiegano che l'unica via strategica è ridefinire il campo di gioco creando una nuova categoria di cui essere i primi in assoluto.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Mappatura della scala esistente identificando i leader conso",
+     "d": ""
+    },
+    {
+     "t": "Isolamento di un bisogno insoddisfatto o trascurato dai gran",
+     "d": ""
+    },
+    {
+     "t": "Progettazione di un'offerta verticale radicalmente focalizza",
+     "d": ""
+    },
+    {
+     "t": "Denominazione della nuova categoria per diventare il punto d",
+     "d": ""
+    }
+   ],
+   "time": "2027-01-01T12:01:13.629691+00:00"
+  },
+  {
+   "id": "s9d4c11d58ef80b9c",
+   "tipo": "schema",
+   "libro": "Da zero a uno",
+   "autore": "Peter Thiel",
+   "tema": "business",
+   "rif": "Capitolo 5",
+   "titolo": "I quattro requisiti strutturali per costruire un monopolio duraturo",
+   "testo": "Peter Thiel sostiene che la competizione perfetta distrugge i margini di profitto e che le aziende realmente straordinarie puntano a costruire monopoli tecnologici o di mercato attraverso quattro leve fondamentali e interconnesse.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Tecnologia proprietaria che offre un vantaggio minimo stimat",
+     "d": ""
+    },
+    {
+     "t": "Effetti di rete capaci di rendere il servizio esponenzialmen",
+     "d": ""
+    },
+    {
+     "t": "Economie di scala strutturate che permettono di abbassare i ",
+     "d": ""
+    },
+    {
+     "t": "Marchio fortemente differenziato che controlla in modo blind",
+     "d": ""
+    }
+   ],
+   "time": "2027-01-01T12:01:13.629691+00:00"
+  },
+  {
+   "id": "sd628d75539058bc4",
+   "tipo": "domanda",
+   "libro": "Range",
+   "autore": "David Epstein",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Stai applicando una competenza verticale a un problema wicked?",
+   "testo": "Nel tuo lavoro quotidiano con i patrimoni familiari, stai affrontando una sfida complessa, mutevole e senza regole fisse (un problema di tipo wicked) affidandoti unicamente agli strumenti analitici lineari che ti hanno garantito il successo finora?",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T12:01:13.629691+00:00"
+  },
+  {
+   "id": "s4ddca5101dfda353",
+   "tipo": "modello",
+   "libro": "Mastery",
+   "autore": "Robert Greene",
+   "tema": "crescita",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello del mentore ombra e dell'assimilazione tacita",
+   "testo": "Robert Greene spiega che il trasferimento di competenze complesse non avviene attraverso manuali o istruzioni verbali, ma tramite l'immersione prolungata accanto a un professionista esperto. Il modello consiste nell'osservare non solo ciò che il mentore fa apertamente, ma soprattutto i suoi micro-comportamenti, i tempi di reazione, i criteri di selezione delle informazioni e persino i suoi dubbi. Questo apprendimento per osmosi permette di assorbire la conoscenza tacita che non può essere codificata in formule.\n\nNella gestione di un family office, questo modello si traduce nell'affiancare i giovani talenti non in aule di formazione teorica, ma nelle trattative più delicate, nelle riunioni di consiglio e nella gestione delle crisi con i clienti. Lasciare che il junior assorba lo stile decisionale e il giudizio etico del senior è l'unico modo per garantire la continuità e la qualità dell'istituzione nel lungo termine.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T12:01:13.629691+00:00"
+  },
+  {
+   "id": "s42497ad7fffecb9a",
+   "tipo": "idea",
+   "libro": "Positioning",
+   "autore": "Al Ries e Jack Trout",
+   "tema": "marketing",
+   "rif": "Capitolo 3",
+   "titolo": "La legge dell'esclusività nella mente del cliente",
+   "testo": "Al Ries e Jack Trout dimostrano che due aziende non possono occupare lo stesso spazio concettuale nella mente del cliente. Nel settore dei servizi finanziari e della protezione patrimoniale, la tendenza comune è cercare di assomigliare al leader di mercato, adottandone i messaggi, la comunicazione istituzionale e le promesse di eccellenza. Questa strategia è fallimentare perché la mente umana rifiuta la confusione e assegna una sola posizione per ogni categoria.\n\nPer un family office o una boutique di investimento, la conseguenza pratica è radicale: bisogna smettere di comunicare ciò che fanno tutti (affidabilità, competenza, personalizzazione) e trovare un'unica parola o un concetto distintivo di cui appropriarsi in via esclusiva. Se il leader è percepito come il più grande, occorre posizionarsi come il più specializzato in una specifica dinamica generazionale o nella protezione da determinati rischi sistemici, lasciando che il resto del mercato occupi gli spazi marginali.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-01T12:01:13.629691+00:00"
   }
  ],
  "shorts": [
