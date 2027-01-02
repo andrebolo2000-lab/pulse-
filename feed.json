@@ -8355,8 +8355,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46947.3,
-   "ch": -0.84
+   "v": 46797.52,
+   "ch": -1.16
   },
   {
    "n": "T-Note 10a",
@@ -8364,18 +8364,18 @@
    "ch": 2.85
   }
  ],
- "updated": "2027-01-02T13:01:13.943814+00:00",
- "fonti_attive": 78,
+ "updated": "2027-01-02T14:01:10.679853+00:00",
+ "fonti_attive": 79,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-3.7-flash: 503, riprovo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
   "gemini-flash-latest: quota esaurita, passo al modello successivo",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1271))",
-  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1281))",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1172))",
+  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+  "gemini-flash-lite-latest: 503, riprovo",
+  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
@@ -9562,161 +9562,6 @@
   }
  ],
  "scorri": [
-  {
-   "id": "sa6fb3898d5f01bea",
-   "tipo": "schema",
-   "libro": "L'arte del negoziato (Getting to Yes)",
-   "autore": "Roger Fisher e William Ury",
-   "tema": "negoziazione",
-   "rif": "Capitolo 2",
-   "titolo": "Il protocollo per disinnescare gli attacchi personali",
-   "testo": "Quando una trattativa si inquina con attacchi personali o accuse, reagire d'impulso porta al fallimento. Questo framework operativo di Fisher e Ury permette di separare la persona dal problema, deviando l'aggressività sul merito e neutralizzando la tensione emotiva senza cedere terreno sui contenuti.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Riconoscere l'attacco esplicito o implicito senza assorbirlo",
-     "d": ""
-    },
-    {
-     "t": "Ridefinire l'attacco come un sintomo di un problema struttur",
-     "d": ""
-    },
-    {
-     "t": "Invitare la controparte a esprimere le ragioni oggettive all",
-     "d": ""
-    },
-    {
-     "t": "Riportare immediatamente il fuoco della discussione sui crit",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "sa69da86bef754dbb",
-   "tipo": "modello",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Il modello del tirocinio sociale e dell'intelligenza pratica",
-   "testo": "Robert Greene spiega che durante la fase iniziale della carriera l'errore più grave è isolarsi nella teoria o pretendere di guidare subito. Il modello del tirocinio sociale impone di immergersi nelle dinamiche umane reali, osservando le reali leve di potere, le alleanze e i conflitti silenziosi che muovono le organizzazioni complesse. L'intelligenza pratica si sviluppa assorbendo le regole non scritte del contesto. Nella gestione di un family office o nella consulenza patrimoniale, comprendere la psicologia dei decisori e le dinamiche relazionali vale molto di più della sola competenza tecnica specialistica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s3859d292b3503ed2",
-   "tipo": "idea",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 15",
-   "titolo": "Il credito come scommessa fiduciaria sul futuro economico",
-   "testo": "Yuval Noah Harari evidenzia che l'invenzione del credito ha rappresentato la frattura fondamentale che ha permesso al capitalismo di superare i limiti delle risorse presenti. Il denaro non misura solo ciò che esiste oggi, ma si fonda interamente sulla fiducia nella produzione futura. Senza la proiezione ottimistica e condivisa nel domani, l'intero sistema finanziario globale e la concessione di capitali a lungo termine perderebbero istantaneamente ogni fondamento razionale e reale.\n\nQuesto meccanismo guida ogni scelta di investimento contemporanea: allocare capitale significa scommettere sulla validità di una finzione collettiva e sulla capacità delle aziende di generare valore negli anni a venire. Comprendere questa natura fiduciaria evita di scambiare le fluttuazioni macroeconomiche contingenti per crolli strutturali della realtà economica.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s2fe692cdbee40899",
-   "tipo": "bias",
-   "libro": "Da zero a uno",
-   "autore": "Peter Thiel",
-   "tema": "business",
-   "rif": "Capitolo 3",
-   "titolo": "Il bias della competizione distruttiva nei mercati saturi",
-   "testo": "Peter Thiel smonta il mito aziendale secondo cui la concorrenza spietata sia sinonimo di successo e validità di un business. Spesso le aziende si distruggono a vicenda inseguendo mercati affollati dove i margini si azzerano e l'energia viene spesa per sopravvivere anziché per creare valore reale e duraturo.\n\nNel settore degli investimenti e della gestione patrimoniale, cadere in questo bias significa puntare su imprese indistinguibili che competono solo sul prezzo. La difesa strategica richiede invece di individuare o costruire posizioni di monopolio verticale, dove l'unicità del servizio o della tecnologia rende la concorrenza irrilevante.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "sa8d698dea7a394dd",
-   "tipo": "schema",
-   "libro": "Mastery",
-   "autore": "Robert Greene",
-   "tema": "crescita",
-   "rif": "Capitolo 5",
-   "titolo": "Il ciclo di transizione dall'apprendimento meccanico all'intuizione",
-   "testo": "Robert Greene delinea il percorso evolutivo che porta dalla ripetizione meccanica e noiosa di una tecnica complessa fino al raggiungimento della padronanza intuitiva e fluida. Ecco i passaggi chiave per attraversare questa delicata transizione professionale.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Assimilazione disciplinata delle regole di base e pratica ri",
-     "d": ""
-    },
-    {
-     "t": "Interiorizzazione profonda delle procedure fino a renderle a",
-     "d": ""
-    },
-    {
-     "t": "Sperimentazione autonoma e superamento dei vincoli formali a",
-     "d": ""
-    },
-    {
-     "t": "Emersione dell'intuizione superiore, capace di risolvere pro",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s45ffb0d12fb0c284",
-   "tipo": "bias",
-   "libro": "Poor Charlie's Almanack",
-   "autore": "Charlie Munger",
-   "tema": "decisioni",
-   "rif": "Le 25 cause della cattiva呢 giudizio uman",
-   "titolo": "La distorsione da sovrastima della propria utilità",
-   "testo": "Charlie Munger spiega che gli individui tendono a sopravvalutare sistematicamente la qualità delle proprie performance e delle proprie competenze, soprattutto in ambiti complessi come gli investimenti o la gestione di patrimoni familiari. Questo errore cognitivo nasce dal meccanismo di autodifesa dell'ego, che filtra la realtà per confermare le proprie convinzioni passate e dimenticare i fallimenti. Chi gestisce grandi capitali cade spesso in questa trappola dopo una serie di successi di mercato, attribuendo alla propria abilità ciò che spesso è solo fortuna o contesto favorevole.\n\nPer difendersi da questa distorsione nei comitati di investimento o nelle decisioni di wealth management, occorre introdurre il principio della verifica indipendente e del confronto spietato con i dati storici oggettivi. Prima di approvare un'operazione finanziaria complessa, chiediti quali prove concrete supportano la tua competenza specifica in quel settore e quali sono i segnali che indicano che stai agendo per semplice eccesso di sicurezza.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s6aa069737e6093e6",
-   "tipo": "schema",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Capitolo 4",
-   "titolo": "Il modello quadripartito per la gestione delle distrazioni digitali",
-   "testo": "Cal Newport propone un approccio strutturato per eliminare la frammentazione cognitiva e recuperare ore di lavoro ad alto valore intellettuale, indispensabile per chi guida aziende o gestisce patrimoni.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Mappatura della frammentazione temporale e digitale giorn",
-     "d": ""
-    },
-    {
-     "t": "2. Definizione di blocchi di isolamento assoluto di almeno 9",
-     "d": ""
-    },
-    {
-     "t": "3. Sospensione totale di email e chat durante il lavoro prof",
-     "d": ""
-    },
-    {
-     "t": "4. Valutazione serale del volume di valore autentico prodott",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s113a88cb761c0d7d",
-   "tipo": "idea",
-   "libro": "$100M Offers",
-   "autore": "Alex Hormozi",
-   "tema": "marketing",
-   "rif": "Capitolo 3",
-   "titolo": "Il principio del valore tramite la riduzione dello sforzo percepito",
-   "testo": "Alex Hormozi sostiene che la percezione del valore di un servizio non dipende solo da ciò che il cliente ottiene, ma soprattutto da quanto sforzo, tempo e rischio deve investire per raggiungere il risultato. Nei servizi di consulenza patrimoniale o corporate, i clienti non cercano più informazioni complesse, che ormai abbondano, ma cercano qualcuno che si assuma l'intero carico operativo e psicologico dell'esecuzione. Ridurre a zero i passaggi burocratici e le frizioni decisionali permette di giustificare tariffe nettamente superiori.\n\nQuando strutturi un'offerta per un cliente ad alto patrimonio, analizza ogni singolo attrito che separa il suo stato attuale dal suo obiettivo e assumitelo in carico. Se elimini la necessità per il cliente di coordinare commercialisti, legali e banche, creando un unico punto di responsabilità totale, il prezzo del tuo servizio diventa una variabile secondaria rispetto alla comodità e alla sicurezza ottenute.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
   {
    "id": "s2f0bc203b8778f1b",
    "tipo": "modello",
@@ -25239,9 +25084,148 @@
    "citazione": "",
    "passi": [],
    "time": "2027-01-02T13:01:13.943814+00:00"
+  },
+  {
+   "id": "sba2f8212fc78cc32",
+   "tipo": "schema",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Capitolo 28",
+   "titolo": "Il protocollo in tre fasi per correggere senza offendere",
+   "testo": "Dale Carnegie spiega che prima di muovere qualsiasi obiezione all'operato di un collaboratore o di un socio, è necessario disinnescare la naturale resistenza psicologica all'attacco. Questo schema operativo permette di evidenziare gli errori senza compromettere la stima reciproca e la motivazione futura.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Inizio positivo e sincero con apprezzamento reale dei punti ",
+     "d": ""
+    },
+    {
+     "t": "Attenuazione dell'errore ricordando garbatamente i propri si",
+     "d": ""
+    },
+    {
+     "t": "Formulazione della correzione sotto forma di domanda indiret",
+     "d": ""
+    }
+   ],
+   "time": "2027-01-02T14:01:10.679853+00:00"
+  },
+  {
+   "id": "s9e2a8061e7cb1f3f",
+   "tipo": "idea",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 5",
+   "titolo": "Il prezzo come arbitro supremo della qualità finanziaria",
+   "testo": "Howard Marks insiste sul fatto che non esistono asset intrinsecamente buoni o cattivi, ma solo prezzi corretti o errati. Un'azienda eccellente, leader di mercato con flussi di cassa stabili, può rivelarsi un pessimo investimento se acquistata a un multiplo eccessivo che sconta già qualsiasi scenario di crescita futura. Al contrario, un'azienda mediocre comprata a un prezzo talmente depresso da offrire un margine di sicurezza abnorme rappresenta un'opportunità eccezionale. Il professionista patrimoniale deve separare la qualità qualitativa dell'impresa dal giudizio quantitativo sul prezzo corrente.\n\nNella gestione di un family office, questo principio impedisce di cadere nella trappola di pagare premi ingiustificati per veicoli di investimento alla moda o gestiti da nomi blasonati. Quando l'euforia collettiva gonfia le valutazioni, anche il migliore degli asset perde la sua attrattiva asimmetrica. La vera competenza consiste nell'acquistare a sconto ciò che il mercato trascura, accettando temporanee incomprensioni da parte dei terzi in cambio di una protezione strutturale del capitale sul lungo periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T14:01:10.679853+00:00"
+  },
+  {
+   "id": "sa3294b258d773886",
+   "tipo": "modello",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 2",
+   "titolo": "Il modello di misurazione della leva manageriale operativa",
+   "testo": "Andrew Grove definisce la produttività di un manager non attraverso il volume delle attività svolte personalmente, ma come il risultato complessivo della sua organizzazione diviso per le risorse impiegate. La leva manageriale si ottiene quando un'attività a basso costo di esecuzione genera un impatto esponenziale sulle prestazioni di un intero team, modificandone la direzione o accelerandone i processi decisionali.\n\nApplicare questo modello significa identificare all'interno della propria struttura patrimoniale o aziendale quei momenti specifici, come una riunione one-to-one mirata o la stesura di un criterio guida chiaro, che producono un cambiamento duraturo nei comportamenti dei collaboratori. Invece di disperdere energie nel controllo quotidiano, il leader investe tempo nella formazione preventiva e nella rimozione dei colli di bottiglia, ottenendo il massimo rendimento operativo con il minimo sforzo temporale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T14:01:10.679853+00:00"
+  },
+  {
+   "id": "sd3ae970af3e984f9",
+   "tipo": "domanda",
+   "libro": "L'uomo in cerca di senso",
+   "autore": "Viktor Frankl",
+   "tema": "crescita",
+   "rif": "Capitolo 3",
+   "titolo": "Quale compito irrinunciabile ti sta chiedendo la tua posizione?",
+   "testo": "Viktor Frankl ribalta la prospettiva esistenziale: non siamo noi a dover interrogare la vita sul suo senso, ma siamo noi a essere interrogati dalla vita attraverso le circostanze concrete che ci circondano. La domanda fondamentale non riguarda ciò che ci aspettiamo dal nostro patrimonio o dalla nostra carriera, ma ciò che la situazione attuale sta esigendo proprio da noi in termini di responsabilità e integrità.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T14:01:10.679853+00:00"
+  },
+  {
+   "id": "s6b01fe60bd5b5405",
+   "tipo": "bias",
+   "libro": "L'arte del negoziato (Getting to Yes)",
+   "autore": "Roger Fisher e William Ury",
+   "tema": "negoziazione",
+   "rif": "Capitolo 3",
+   "titolo": "Il bias della difesa a oltranza delle posizioni iniziali",
+   "testo": "Nei negoziati complessi, le parti tendono a identificarsi totalmente con la prima posizione dichiarata, arroccandosi su di essa per paura di mostrare debolezza. Questo errore cognitivo trasforma il confronto in una lotta di volontà dove ogni concessione viene vissuta come una perdita personale, impedendo di esplorare le reali esigenze sottostanti che potrebbero soddisfare entrambi gli attori con soluzioni creative.\n\nPer difendersi da questo automatismo, è necessario smettere di discutere di ciò che le parti dicono di volere e iniziare a mappare i bisogni, le paure e le priorità nascoste dietro le richieste. Spostare il focus dalle posizioni rigide agli interessi sottostanti permette di ampliare lo spazio negoziale e di costruire accordi solidi, basati sul reciproco vantaggio anziché sulla vittoria dialettica.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T14:01:10.679853+00:00"
+  },
+  {
+   "id": "s156776c698898d66",
+   "tipo": "idea",
+   "libro": "Come trattare gli altri e farseli amici",
+   "autore": "Dale Carnegie",
+   "tema": "relazioni",
+   "rif": "Capitolo 3",
+   "titolo": "Il principio del nome come investimento emotivo primario",
+   "testo": "Dale Carnegie sottolinea che per ogni individuo il proprio nome costituisce il suono più dolce, importante e carico di significato in qualsiasi lingua. Ricordare e pronunciare con rispetto il nome dell'interlocutore non è una mera tecnica di cortesia formale, ma un riconoscimento sottile ma potentissimo della sua unicità e dignità umana, capace di abbattere istantaneamente le barriere difensive.\n\nNel contesto professionale dei servizi finanziari e della gestione patrimoniale di alto profilo, l'uso attento e misurato del nome crea un ponte immediato di fiducia e familiarità con clienti, partner e controparti. Dimostra che l'attenzione non è rivolta esclusivamente alla transazione economica o al mandato in corso, ma alla persona nella sua interezza, ponendo le basi per una relazione duratura e basata su un leale rispetto reciproco.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T14:01:10.679853+00:00"
+  },
+  {
+   "id": "s739c86e55d1911ea",
+   "tipo": "schema",
+   "libro": "La cosa più importante",
+   "autore": "Howard Marks",
+   "tema": "investimenti",
+   "rif": "Capitolo 7",
+   "titolo": "Il protocollo di valutazione del rischio a tre stadi",
+   "testo": "Howard Marks spiega che la gestione del rischio non consiste nel calcolare la probabilità che accada un evento negativo, ma nel comprendere le conseguenze estreme qualora si verificasse. Questo schema descrive la sequenza mentale rigorosa che ogni investitore esperto deve compiere prima di impegnare capitali significativi.",
+   "citazione": "",
+   "passi": [
+    {
+     "t": "Identificazione dello scenario peggiore stimando l'impatto e",
+     "d": ""
+    },
+    {
+     "t": "Verifica della robustezza del proprio margine di sicurezza p",
+     "d": ""
+    },
+    {
+     "t": "Valutazione del comportamento del gregge per capire se il pr",
+     "d": ""
+    }
+   ],
+   "time": "2027-01-02T14:01:10.679853+00:00"
+  },
+  {
+   "id": "s75bdc504a61c1bb1",
+   "tipo": "idea",
+   "libro": "High Output Management",
+   "autore": "Andrew Grove",
+   "tema": "leadership",
+   "rif": "Capitolo 8",
+   "titolo": "Il valore moltiplicatore delle riunioni one-to-one ben condotte",
+   "testo": "Andrew Grove definisce i colloqui individuali periodici tra manager e collaboratore come lo strumento a più alta leva per influenzare la qualità e la velocità del lavoro. A patto che siano condotti regolarmente e che l'agenda sia stabilita principalmente dal subordinato, questi incontri permettono di affrontare i problemi prima che diventino crisi, di allineare le priorità strategiche e di trasferire competenze operative in tempo reale.\n\nNella gestione di organizzazioni complesse o team di consulenti patrimoniali, saltare i one-to-one per eccesso di impegni operativi è l'errore manageriale più grave. Un colloquio individuale ben gestito funziona come un catalizzatore di chiarezza: riduce le zone d'ombra, previene i malintesi e garantisce che ogni risorsa stia effettivamente concentrando le proprie energie sulle attività che producono il massimo ritorno per la struttura.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T14:01:10.679853+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "yvPZs1Nl2r8c",
+   "vid": "vPZs1Nl2r8c",
+   "creator": "The School of Life",
+   "cat": "psicologia",
+   "lingua": "en",
+   "title": "Why do we work as hard as we do? #theschooloflife",
+   "time": "2027-01-02T14:00:11+00:00"
+  },
   {
    "id": "yic6bsiWV7XA",
    "vid": "ic6bsiWV7XA",
@@ -26582,15 +26566,6 @@
    "lingua": "it",
    "title": "L'italiano che fece saltare in aria le piramidi (circa)",
    "time": "2026-12-20T09:46:25+00:00"
-  },
-  {
-   "id": "ye7jVoMEloEI",
-   "vid": "e7jVoMEloEI",
-   "creator": "Alex Hormozi",
-   "cat": "marketing",
-   "lingua": "en",
-   "title": "*This clip was for a business that targets 70+ year olds*",
-   "time": "2026-12-20T08:24:28+00:00"
   }
  ]
 }
