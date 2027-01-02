@@ -1,6 +1,78 @@
 {
  "posts": [
   {
+   "id": "659a3cb89eb53c3e",
+   "t": "mercati",
+   "time": "2027-01-02T15:42:00+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/tesla-torna-a-crescere-nel-2026-nel-quarto-trimestre-record-di-vendite_9add9e5f-c46e-48cd-8783-c1930a6a6de8.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2027/01/02/tesla-torna-a-crescere-nel-2026-nel-quarto-trimestre-record-di-vendite_9add9e5f-c46e-48cd-8783-c1930a6a6de8.html"
+    }
+   ],
+   "big": "1.835.718",
+   "kick": "Consegne Tesla 2026",
+   "title": "Tesla torna a crescere nel 2026, nel quarto trimestre record di vendite",
+   "punti": [
+    "Nel quarto trimestre Tesla ha prodotto oltre 506.000 veicoli e ne ha consegnati 511.000.",
+    "Installati inoltre 20,7 GWh di sistemi per l'accumulo di energia nei tre mesi.",
+    "Nell'intero 2026 le consegne totali hanno raggiunto 1.835.718 unità, superando il 2023."
+   ],
+   "sunto": "Tesla archivia il 2026 con un bilancio positivo, superando i dati di vendita del 2023 e interrompendo così la serie negativa durata i due anni precedenti. Nel quarto trimestre la casa automobilistica ha prodotto oltre 506.000 veicoli e ne ha consegnati oltre 511.000, segnando un record storico per produzione e consegne.\n\nNello stesso periodo sono stati installati 20,7 GWh di prodotti per l'accumulo di energia. Su base annua, la produzione complessiva ha toccato 1.830.990 veicoli, mentre le consegne hanno raggiunto quota 1.835.718 unità. A trainare i volumi sono stati principalmente i modelli Model 3 e Model Y, che hanno superato complessivamente 1,79 milioni di vendite.",
+   "cosa": "Tesla archivia il 2026 con un bilancio positivo, superando i dati di vendita del 2023 e interrompendo così la serie negativa durata i due anni precedenti. Nel quarto trimestre la casa automobilistica ha prodotto oltre 506.000 veicoli e ne ha consegnati oltre 511.000, segnando un record storico per produzione e consegne.",
+   "perche": "",
+   "concetto": {
+    "termine": "Accumulo di energia",
+    "spiegazione": "L'accumulo di energia tramite batterie permette di immagazzinare elettricità per utilizzarla nei momenti di maggiore richiesta o quando le fonti rinnovabili non producono. Questo settore rappresenta una linea di business cruciale e in forte crescita per i produttori di veicoli elettrici."
+   },
+   "impatto": "medio",
+   "cap": "",
+   "orig_title": "Tesla torna a crescere nel 2026, nel quarto trimestre record di vendite",
+   "ai": true
+  },
+  {
+   "id": "8e2fbaeba5aa95b1",
+   "t": "mercati",
+   "time": "2027-01-02T15:16:43+00:00",
+   "tier": "testata",
+   "src": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/il-petrolio-sale-ancora-brent-sfonda-100-dollari-su-piattaforma-hyperliquid_0c7b2409-b6c0-4a06-b134-d9d16fa483b6.html",
+   "conferme": [
+    "ANSA Economia"
+   ],
+   "links": [
+    {
+     "s": "ANSA Economia",
+     "u": "https://www.ansa.it/sito/notizie/economia/2027/01/02/il-petrolio-sale-ancora-brent-sfonda-100-dollari-su-piattaforma-hyperliquid_0c7b2409-b6c0-4a06-b134-d9d16fa483b6.html"
+    }
+   ],
+   "big": "100 $",
+   "kick": "Prezzo del Brent",
+   "title": "Il petrolio sale ancora, Brent sfonda 100 dollari su piattaforma Hyperliquid",
+   "punti": [
+    "Il Brent ha superato quota 100 dollari al barile sulla piattaforma Hyperliquid.",
+    "Il greggio Wti statunitense si attesta a sua volta a quota 91,20 dollari.",
+    "La corsa dei prezzi è guidata dall'escalation in Iran e dal blocco di Hormuz."
+   ],
+   "sunto": "Il prezzo del petrolio registra una nuova forte accelerazione, spinto direttamente dall'escalation del conflitto in Iran e dalle tensioni legate alla chiusura dello Stretto di Hormuz. Sulla piattaforma di derivati crypto Hyperliquid, operativa 24 ore su 24, il Brent ha superato la soglia psicologica dei 100 dollari al barile.\n\nContemporaneamente, il Wti americano si muove a quota 91,20 dollari. La situazione geopolitica in Medio Oriente continua a condizionare pesantemente i mercati energetici globali, alimentando timori sulla stabilità degli approvvigionamenti e sulla tenuta delle catene logistiche internazionali.",
+   "cosa": "Il prezzo del petrolio registra una nuova forte accelerazione, spinto direttamente dall'escalation del conflitto in Iran e dalle tensioni legate alla chiusura dello Stretto di Hormuz. Sulla piattaforma di derivati crypto Hyperliquid, operativa 24 ore su 24, il Brent ha superato la soglia psicologica dei 100 dollari al barile.",
+   "perche": "",
+   "concetto": {
+    "termine": "Futures",
+    "spiegazione": "I futures sono contratti finanziari standardizzati negoziati su mercati regolamentati che obbligano le parti ad acquistare o vendere un'attività a un prezzo prefissato a una data futura. Vengono utilizzati sia per finalità speculative sia per la copertura contro il rischio di oscillazione dei prezzi"
+   },
+   "impatto": "alto",
+   "cap": "",
+   "orig_title": "Il petrolio sale ancora, Brent sfonda 100 dollari su piattaforma Hyperliquid",
+   "ai": true
+  },
+  {
    "id": "9c2862fe3fac059d",
    "t": "mondo",
    "time": "2027-01-02T14:39:18+00:00",
@@ -7875,78 +7947,6 @@
    "cap": "",
    "orig_title": "Rest Edile, quote blindate per 6 anni: fissato il termine per il blind trust",
    "ai": true
-  },
-  {
-   "id": "baf154b65dc3736a",
-   "t": "mercati",
-   "time": "2026-12-31T02:27:56+00:00",
-   "tier": "testata",
-   "src": "Repubblica Economia",
-   "url": "https://www.repubblica.it/economia/2026/12/31/news/baldelli_mediobanca_2027_cautela_trend_positivi-425837273/?rss",
-   "conferme": [
-    "Repubblica Economia"
-   ],
-   "links": [
-    {
-     "s": "Repubblica Economia",
-     "u": "https://www.repubblica.it/economia/2026/12/31/news/baldelli_mediobanca_2027_cautela_trend_positivi-425837273/?rss"
-    }
-   ],
-   "big": "2027",
-   "kick": "Mediobanca e mercati italiani",
-   "title": "Baldelli (Mediobanca): cautela in avvio di 2027 ma trend positivi e focus sulle IPO",
-   "punti": [
-    "Il 2027 dei mercati finanziari inizierà all'insegna della cautela secondo Mediobanca",
-    "I trend di fondo restano positivi per le aziende con prospettive di crescita",
-    "Possibili nuove opportunità di quotazione (IPO) per le medie e grandi imprese italiane"
-   ],
-   "sunto": "Il 2027 si aprirà con un atteggiamento prudente sui mercati, pur mantenendo prospettive di fondo favorevoli. Secondo quanto dichiarato da Baldelli di Mediobanca, non si escludono nuove opportunità di offerta pubblica iniziale (IPO) dedicate alle aziende italiane di medie e grandi dimensioni che possono vantare previsioni di crescita solide nel medio termine.",
-   "cosa": "Il 2027 si aprirà con un atteggiamento prudente sui mercati, pur mantenendo prospettive di fondo favorevoli. Secondo quanto dichiarato da Baldelli di Mediobanca, non si escludono nuove opportunità di offerta pubblica iniziale (IPO) dedicate alle aziende italiane di medie e grandi dimensioni che possono vantare previsioni di crescita solide nel medio termine.",
-   "perche": "",
-   "concetto": {
-    "termine": "IPO (Initial Public Offering): l'offerta pubblica ",
-    "spiegazione": ""
-   },
-   "impatto": "medio",
-   "cap": "",
-   "orig_title": "Baldelli (Mediobanca): “Il 2027 partirà con cautela ma i trend restano positivi”",
-   "ai": true
-  },
-  {
-   "id": "9c977d6fc84b9756",
-   "t": "mercati",
-   "time": "2026-12-31T02:00:00+00:00",
-   "tier": "testata",
-   "src": "Wall Street Journal",
-   "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
-   "conferme": [
-    "Wall Street Journal"
-   ],
-   "links": [
-    {
-     "s": "Wall Street Journal",
-     "u": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main"
-    }
-   ],
-   "big": "2027",
-   "kick": "Prospettive azionarie",
-   "title": "Wall Street scommette su guadagni a due cifre nel 2027 nonostante le turbolenze sull'IA",
-   "punti": [
-    "Investitori e analisti puntano a guadagni azionari a due cifre per il 2027",
-    "L'ottimismo resiste nonostante un trimestre difficile per i mercati finanziari",
-    "Previsto un rallentamento nella crescita degli utili aziendali nel prossimo periodo"
-   ],
-   "sunto": "Gli investitori e gli analisti di Wall Street mantengono un outlook ottimistico in vista del 2027, scommettendo su guadagni azionari a doppia cifra. Questo orientamento positivo resiste anche dopo un trimestre difficile per i listini e nonostante le stime indichino un rallentamento della crescita degli utili aziendali nel prossimo futuro.",
-   "cosa": "Gli investitori e gli analisti di Wall Street mantengono un outlook ottimistico in vista del 2027, scommettendo su guadagni azionari a doppia cifra. Questo orientamento positivo resiste anche dopo un trimestre difficile per i listini e nonostante le stime indichino un rallentamento della crescita degli utili aziendali nel prossimo futuro.",
-   "perche": "",
-   "concetto": {
-    "termine": "Utili aziendali: i profitti netti generati da una ",
-    "spiegazione": ""
-   },
-   "impatto": "alto",
-   "cap": "",
-   "orig_title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
-   "ai": true
   }
  ],
  "quiz": [
@@ -8355,8 +8355,8 @@
   },
   {
    "n": "Bitcoin $",
-   "v": 46628.3,
-   "ch": -1.52
+   "v": 46918.24,
+   "ch": -0.9
   },
   {
    "n": "T-Note 10a",
@@ -8364,19 +8364,19 @@
    "ch": 2.85
   }
  ],
- "updated": "2027-01-02T15:01:13.612126+00:00",
+ "updated": "2027-01-02T16:01:15.703324+00:00",
  "fonti_attive": 78,
  "ai": true,
  "fonti_totali": 90,
  "ai_log": [
-  "gemini-flash-lite-latest: 503, riprovo",
-  "AI ok con gemini-flash-lite-latest",
+  "gemini-3.8-flash: quota esaurita, passo al modello successivo",
   "gemini-3.7-flash: quota esaurita, passo al modello successivo",
+  "gemini-flash-latest: quota esaurita, passo al modello successivo",
+  "gemini-3.5-flash-lite: JSON non valido (Unterminated string starting at: line 16 column 20 (char 1115))",
+  "AI ok con gemini-3.5-flash-lite",
   "AI ok con gemini-3.5-flash-lite",
   "gemini-3.5-flash-lite: 503, riprovo",
-  "gemini-3.5-flash-lite: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "gemini-flash-lite-latest: 503, riprovo",
-  "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "AI ok con gemini-3.5-flash-lite"
  ],
  "cresci_cat": {
   "finanza": "Finanza e patrimonio",
@@ -9539,154 +9539,9 @@
    "fonte_sunto": "video",
    "livello": "avanzato",
    "video_try": 1
-  },
-  {
-   "id": "cee8aad41fa90b2f5",
-   "cat": "crescita",
-   "kind": "video",
-   "creator": "TED",
-   "lingua": "en",
-   "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
-   "vid": "qdA2RsUHUFA",
-   "audio": null,
-   "thumb": "https://i.ytimg.com/vi/qdA2RsUHUFA/hqdefault.jpg",
-   "durata": null,
-   "time": "2026-12-19T16:00:25+00:00",
-   "titolo": "Cosa l'Intelligenza Artificiale ci insegna sul linguaggio umano",
-   "orig": "Can AI Show Us How Language Works? | Jennifer Hu | TED",
-   "idea": "L'intelligenza artificiale svela come funziona il linguaggio nella mente umana.",
-   "sunto": "Jennifer Hu, scienziata cognitiva computazionale, spiega che studiare il linguaggio umano e il suo funzionamento nella mente è estremamente complesso. Non è possibile isolare i neonati dalle influenze linguistiche esterne, né ricorrere ad esperimenti sugli animali, che non imparano lingue complesse. Per superare questi limiti, la sua ricerca si sposta su in silico: l'intelligenza artificiale offre un'alternativa per fare esperimenti e capire cosa significhi conoscere una lingua, superando le rigide regole grammaticali scolastiche e concentrandosi sulla comprensione di strutture, regole e significati.\n\nIl linguaggio è un superpotere basato su strutture e regole che permettono di creare e capire un numero infinito di frasi, comprese quelle mai sentite prima. Ad esempio, la frase nonsense «The green walrus sneezed the foam off my matcha latte» viene compresa grazie alla conoscenza delle singole parole e delle loro combinazioni. L'intelligenza artificiale permette di studiare queste strutture su larga scala tramite reti neurali profonde addestrate su enormi quantità di testo, come libri e articoli web, imparando pattern statistici simili al completamento automatico.\n\nTuttavia, i modelli di intelligenza artificiale non sono infallibili e i loro fallimenti rivelano i limiti dell'apprendimento basato solo sulle associazioni. Ad esempio, un modello addestrato su dati internet, dove abbondano i barbagianni bruni e il matcha verde, potrebbe sbagliare e generare un barbagianni bruno con matcha verde quando gli viene chiesto un barbagianni verde, mostrando di affidarsi troppo alle associazioni invece che alla struttura corretta.\n\nNonostante l'intelligenza artificiale dimostri grandi capacità, i bambini imparano con molta meno esposizione e dati rispetto ai modelli complessi come GPT-3, addestrato su duecento miliardi di token equivalenti a ventimila anni di testo umano. La mente umana possiede una straordinaria capacità di creare mondi e significati partendo da frazioni minime di dati e risorse.\n\nL'intelligenza artificiale rappresenta uno strumento prezioso per esplorare ciò che rende gli esseri umani unici, offrendo la possibilità di studiare la complessità della mente. Piuttosto che considerarla un oracolo magico, Hu consiglia di interrogarsi su come i comportamenti dei modelli imitino l'intelligenza umana e quali limiti e pregiudizi emergano dai processi di apprendimento.",
-   "fonte_sunto": "video",
-   "livello": "intermedio",
-   "video_try": 1
   }
  ],
  "scorri": [
-  {
-   "id": "s2f0bc203b8778f1b",
-   "tipo": "modello",
-   "libro": "L'uomo in cerca di senso",
-   "autore": "Viktor Frankl",
-   "tema": "crescita",
-   "rif": "Parte seconda",
-   "titolo": "Il modello dello spazio decisionale tra stimolo e reazione",
-   "testo": "Viktor Frankl dimostra che tra qualsiasi evento esterno e la nostra risposta esiste uno spazio di libertà interiore in cui risiede la nostra capacità di scegliere consapevolmente. Nei momenti di crisi economica o di forte volatilità dei mercati, i professionisti meno preparati reagiscono d'impulso facendosi guidare dal panico collettivo. Il modello di Frankl permette di disinnescare l'automatismo emotivo, trasformando una pressione esterna in un'opportunità di azione ponderata e strategica.\n\nApplicare questo modello significa introdurre una pausa deliberata prima di prendere decisioni critiche sul portafoglio o sulla governance aziendale. Di fronte a una cattiva notizia finanziaria, fermati, separa il fatto oggettivo dalla tua interpretazione emotiva e scegli l'azione che rispecchia i tuoi valori di lungo termine anziché cedere all'urgenza del momento.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s1e8157a884f1e415",
-   "tipo": "idea",
-   "libro": "Come trattare gli altri e farseli amici",
-   "autore": "Dale Carnegie",
-   "tema": "relazioni",
-   "rif": "Capitolo 12",
-   "titolo": "Il principio del vantaggio esclusivo dell'interlocutore nelle trattative",
-   "testo": "Dale Carnegie evidenzia che l'unico modo per persuadere persone di successo o clienti complessi è parlare incessantemente di ciò che desiderano e mostrare loro come ottenerlo. Gli interlocutori evoluti fiutano immediatamente l'egoismo di chi propone un accordo basato unicamente sui propri interessi aziendali o professionali. Per costruire una relazione duratura nel wealth management o nel private banking, bisogna spostare totalmente il fuoco sulle priorità esistenziali e finanziarie della controparte.\n\nPrima di un incontro decisivo con un investitore o un partner strategico, scrivi quali sono le sue vere preoccupazioni in termini di protezione del patrimonio e successione aziendale. Struttura l'intera conversazione attorno alla risoluzione dei suoi problemi specifici, senza mai menzionare i tuoi obiettivi di vendita o di fatturato.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s1dd7aa0d9212c866",
-   "tipo": "schema",
-   "libro": "Poor Charlie's Almanack",
-   "autore": "Charlie Munger",
-   "tema": "decisioni",
-   "rif": "Discorso a Harvard",
-   "titolo": "Il protocollo di scomposizione dei problemi tramite l'inversione",
-   "testo": "Munger applica costantemente l'algebra e la logica invertendo i problemi per capire cosa evitare assolutamente, prima di cercare il successo.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "1. Scrivi nero su bianco l'obiettivo patrimoniale o aziendal",
-     "d": ""
-    },
-    {
-     "t": "2. Inverti la domanda: cosa dovrei fare esattamente per fall",
-     "d": ""
-    },
-    {
-     "t": "3. Elenca tutti i comportamenti e le scelte che causerebbero",
-     "d": ""
-    },
-    {
-     "t": "4. Elimina rigorosamente ogni attività emersa dalla lista de",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s30d4acc767f944f6",
-   "tipo": "domanda",
-   "libro": "Deep Work",
-   "autore": "Cal Newport",
-   "tema": "crescita",
-   "rif": "Capitolo 2",
-   "titolo": "Qual è il reale ritorno economico delle tue interruzioni giornaliere?",
-   "testo": "Cal Newport spiega che la costante disponibilità a rispondere a email, messaggi e riunioni non necessarie viene scambiata per efficacia professionale, ma in realtà distrugge la capacità di produrre valore economico reale. Ti stai rifugiando nella frenesia della comunicazione superficiale per evitare la fatica cognitiva di affrontare problemi complessi?",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "s8d699962a1aeeb6c",
-   "tipo": "modello",
-   "libro": "$100M Offers",
-   "autore": "Alex Hormozi",
-   "tema": "marketing",
-   "rif": "Capitolo 5",
-   "titolo": "Il framework Trim & Stack per il pricing ad alto valore",
-   "testo": "Alex Hormozi descrive un modello per aumentare la marginalità riducendo la complessità operativa e concentrando il valore percepito su elementi ad altissimo impatto per il cliente. Invece di offrire un pacchetto infinito di servizi standardizzati che confondono il compratore, il professionista deve eliminare il superfluo e raggruppare solo ciò che risolve il problema principale in modo definitivo.\n\nPer applicare questo modello nel tuo studio o nella tua attività di consulenza, rimuovi i servizi a basso margine che richiedono tempo e introduci soluzioni premium ad alta specializzazione. Spiega al cliente che hai ridotto l'offerta per concentrarti esclusivamente sulla leva critica che protegge o fa crescere il suo capitale, giustificando così un onorario basato sui risultati.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T04:01:18.148416+00:00"
-  },
-  {
-   "id": "sf2e8ed845d0caa31",
-   "tipo": "schema",
-   "libro": "Le 7 regole per avere successo",
-   "autore": "Stephen Covey",
-   "tema": "crescita",
-   "rif": "Abitudine 4",
-   "titolo": "Il framework del deposito e prelievo nel conto emozionale",
-   "testo": "Covey spiega che ogni relazione umana possiede un saldo invisibile, analogo a un conto corrente bancario, che determina la fiducia reciproca. Le azioni e le parole possono rappresentare depositi che aumentano la stabilità del rapporto o prelievi che la erodono. Nelle trattative complesse o nei passaggi generazionali di un family office, un saldo negativo rende impossibile qualsiasi accordo costruttivo.",
-   "citazione": "",
-   "passi": [
-    {
-     "t": "Comprendere l'individuo al di là del ruolo formale e profess",
-     "d": ""
-    },
-    {
-     "t": "Mantenere fede alle piccole promesse e agli impegni apparent",
-     "d": ""
-    },
-    {
-     "t": "Chiarire le aspettative reciproche sin dall'inizio di ogni p",
-     "d": ""
-    },
-    {
-     "t": "Dimostrare lealtà verso gli assenti per consolidare la fiduc",
-     "d": ""
-    }
-   ],
-   "time": "2026-12-27T05:01:23.203782+00:00"
-  },
-  {
-   "id": "s9b0d16b500239511",
-   "tipo": "idea",
-   "libro": "Sapiens",
-   "autore": "Yuval Noah Harari",
-   "tema": "storia",
-   "rif": "Capitolo 7",
-   "titolo": "La finzione legale come fondamento del capitalismo globale",
-   "testo": "Yuval Noah Harari dimostra che la cooperazione su vasta scala tra esseri umani estranei si regge esclusivamente su entità immaginarie che esistono solo nell'immaginazione collettiva. Le corporazioni, le società per azioni e le valute non hanno una realtà fisica tangibile, ma la loro accettazione condivisa permette di mobilitare capitali immensi, costruire infrastrutture globali e regolare i mercati finanziari internazionali con regole codificate da finzioni giuridiche riconosciute da tutti i partecipanti.\n\nNel contesto della gestione patrimoniale e degli investimenti istituzionali, comprendere che i mercati e i titoli non sono entità biologiche ma costrutti narrativi e legali permette di navigare la volatilità con distacco razionale. Quando un'azienda fallisce o un asset si svaluta, crolla una finzione condivisa. Riconoscere questa natura intersoggettiva consente ai professionisti di valutare i rischi sistemici senza farsi travolgere dal panico emotivo generato dalle fluttuazioni di borsa.",
-   "citazione": "",
-   "passi": [],
-   "time": "2026-12-27T05:01:23.203782+00:00"
-  },
   {
    "id": "s1855b26108c5b270",
    "tipo": "modello",
@@ -25214,9 +25069,109 @@
    "citazione": "",
    "passi": [],
    "time": "2027-01-02T14:01:10.679853+00:00"
+  },
+  {
+   "id": "secf77d3e201f38bc",
+   "tipo": "modello",
+   "libro": "Atomic Habits",
+   "autore": "James Clear",
+   "tema": "crescita",
+   "rif": "Capitolo 6",
+   "titolo": "Il modello di sovrapposizione ambientale dei segnali",
+   "testo": "James Clear dimostra che la forza di volontà è una risorsa limitata e che le persone altamente produttive non sono quelle che resistono alle tentazioni, ma quelle che progettano un ambiente in cui le cattive tentazioni sono invisibili e i comportamenti virtuosi sono evidenti. Anziché lottare contro la propria natura, il modello consiste nel saturare gli spazi fisici e digitali di indizi che richiamano l'azione desiderata. Se vuoi analizzare regolarmente i report di portafoglio, il segnale non deve essere sepolto in una cartella del computer, ma posizionato come schermata principale o documento fisico sulla scrivania.\n\nNella gestione di un family office o nella supervisione di grandi patrimoni, questo significa eliminare l'attrito decisionale strutturale. Creare dashboard finanziarie sempre aggiornate e visibili riduce la probabilità di rimandare le analisi complesse. Progettare l'ambiente significa fare in modo che la scelta corretta diventi la linea di minor resistenza, proteggendo il capitale decisionale per le trattative e le valutazioni strategiche di alto livello.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T16:01:15.703324+00:00"
+  },
+  {
+   "id": "s08d2268efe063051",
+   "tipo": "bias",
+   "libro": "Pensieri lenti e veloci",
+   "autore": "Daniel Kahneman",
+   "tema": "psicologia",
+   "rif": "Capitolo 19",
+   "titolo": "Il bias della narrativa e la fallacia della causalità",
+   "testo": "Daniel Kahneman spiega che il nostro cervello (Sistema 1) è una macchina che produce storie coerenti ma spesso false, collegando eventi casuali attraverso nessi di causa-effetto inesistenti. Di fronte al successo straordinario di un'azienda o di un fondo d'investimento, tendiamo a costruire una narrazione lineare basata sulle capacità del management, ignorando completamente il ruolo fondamentale della fortuna e della variabilità statistica. Questa tendenza a cercare schemi logici dove c'è solo casualità genera gravi distorsioni valutative.\n\nNel settore degli investimenti, questo bias porta a idolatrare gestori che hanno semplicemente beneficiato di un ciclo di mercato favorevole, scambiando la fortuna per competenza. Quando si valutano opportunità di investimento o si analizzano i risultati passati di un portafoglio, occorre disinnescare la narrazione affascinante e sottoporre i dati a rigorosi stress test statistici, separando il merito del processo decisionale dall'esito casuale dell'operazione.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T16:01:15.703324+00:00"
+  },
+  {
+   "id": "s90fc0df8877bfe0b",
+   "tipo": "idea",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 14 era moderna modificata dai c",
+   "titolo": "Il protocollo di analisi patrimoniale per l'investitore difensivo",
+   "testo": "Benjamin Graham delinea un processo rigoroso e quantitativo per selezionare le azioni destinate a un portafoglio difensivo, volto a evitare speculazioni e a garantire una solida protezione del capitale nel lungo periodo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T16:01:15.703324+00:00"
+  },
+  {
+   "id": "sdeaba55cb40d515b",
+   "tipo": "idea",
+   "libro": "L'investitore intelligente",
+   "autore": "Benjamin Graham",
+   "tema": "investimenti",
+   "rif": "Capitolo 8",
+   "titolo": "La distinzione fondamentale tra prezzo di mercato e valore intrinseco",
+   "testo": "Benjamin Graham insiste sul fatto che il prezzo di ciò che si acquista sui mercati finanziari è una grandezza volatile guidata dall'emotività collettiva, mentre il valore intrinseco è una proprietà oggettiva fondata sulla capacità patrimoniale e sulla generazione di utili dell'impresa. L'investitore intelligente non guarda al ticker di borsa come a un oracolo della verità, ma come a un termometro delle fluttuazioni emotive altrui. Chi confonde il prezzo con il valore finisce per comprare sull'euforia e vendere nel panico.\n\nQuesta prospettiva è vitale nella gestione dei patrimoni familiari e nelle acquisizioni di partecipazioni non quotate. Trattare ogni quota societaria o asset reale secondo il suo rendimento intrinseco e i flussi di cassa reali, indipendentemente dalle valutazioni volubili del mercato o dei periti improvvisati, permette di mantenere la barra dritta durante le tempeste finanziarie e di cogliere le vere anomalie di prezzo.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T16:01:15.703324+00:00"
+  },
+  {
+   "id": "sf68c8f73259c0a6c",
+   "tipo": "modello",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Regola 7",
+   "titolo": "Il modello di bilanciamento P/CP nella gestione del capitale",
+   "testo": "Stephen Covey introduce il principio universale della Produzione (P) e della Capacità di Produzione (CP), illustrato dalla favola della gallina dalle uova d'oro. Focalizzarsi esclusivamente sui risultati immediati (la produzione) distruggendo la risorsa che li genera (la capacità di produzione) conduce inevitabilmente al collasso. Il modello richiede di bilanciare costantemente i profitti a breve termine con la cura e il rinnovo degli asset materiali, relazionali e personali.\n\nNell'amministrazione di un patrimonio complesso, questo significa che non si può spremere la redditività di un'azienda di famiglia o di un portafoglio immobiliare tagliando gli investimenti in manutenzione, innovazione o capitale umano. La sostenibilità di lungo periodo richiede di reinvestire una quota costante delle risorse per mantenere efficienti le fondamenta che generano la ricchezza futura.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T16:01:15.703324+00:00"
+  },
+  {
+   "id": "scf61e17256a27f80",
+   "tipo": "domanda",
+   "libro": "Le 7 regole per avere successo",
+   "autore": "Stephen Covey",
+   "tema": "crescita",
+   "rif": "Regola 3",
+   "titolo": "Quali attività cruciali ma non urgenti stai costantemente rimandando?",
+   "testo": "Covey evidenzia che i leader più efficaci trascorrono la maggior parte del loro tempo nel Quadrante II (attività importanti ma non urgenti come la pianificazione strategica, la prevenzione dei rischi e la crescita personale). Se ti concentri solo sulle emergenze quotidiane, perdi il controllo della tua traiettoria patrimoniale e personale.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T16:01:15.703324+00:00"
+  },
+  {
+   "id": "sb5c03353e47e374d",
+   "tipo": "idea",
+   "libro": "La psicologia dei soldi",
+   "autore": "Morgan Housel",
+   "tema": "investimenti",
+   "rif": "Capitolo 19",
+   "titolo": "La flessibilità finanziaria supera sempre la previsione ottimale",
+   "testo": "Morgan Housel spiega che nessun piano finanziario o modello economico è così robusto da sopravvivere al contatto con la realtà imprevedibile del futuro. La maggior parte delle persone cerca di costruire il portafoglio perfetto basandosi su previsioni di rendimento a lungo termine, dimenticando che un evento imprevisto può rendere vano qualsiasi calcolo teorico. La vera protezione non deriva dall'aver previsto il futuro, ma dal possedere un margine di manovra economico che permetta di correggere la rotta senza subire perdite catastrofiche.\n\nNella gestione di grandi patrimoni familiari, la flessibilità si traduce nel rifiutare la massima efficienza teorica a favore della resilienza. Mantenere una riserva di liquidità o asset altamente liquidi non significa subire un costo opportunità, ma comprare la libertà di poter sbagliare, di poter cambiare strategia all'istante e di poter sfruttare le crisi di mercato come opportunità straordinarie.",
+   "citazione": "",
+   "passi": [],
+   "time": "2027-01-02T16:01:15.703324+00:00"
   }
  ],
  "shorts": [
+  {
+   "id": "ykHmBw6Vu9lE",
+   "vid": "kHmBw6Vu9lE",
+   "creator": "Simon Sinek",
+   "cat": "leadership",
+   "lingua": "en",
+   "title": "How To Build Trust In Most Relationships",
+   "time": "2027-01-02T15:02:27+00:00"
+  },
   {
    "id": "yvPZs1Nl2r8c",
    "vid": "vPZs1Nl2r8c",
@@ -26557,15 +26512,6 @@
    "lingua": "en",
    "title": "The most powerful time management technique I know",
    "time": "2026-12-20T10:00:04+00:00"
-  },
-  {
-   "id": "yEBEBYsm0ncA",
-   "vid": "EBEBYsm0ncA",
-   "creator": "Nova Lectio",
-   "cat": "mondo",
-   "lingua": "it",
-   "title": "L'italiano che fece saltare in aria le piramidi (circa)",
-   "time": "2026-12-20T09:46:25+00:00"
   }
  ]
 }
